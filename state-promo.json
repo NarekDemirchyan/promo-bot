@@ -1944,7 +1944,8 @@
    "SAS|id:363134|710|490",
    "SAS|id:2372|650|490",
    "SAS|id:598756|2990|1490",
-   "SAS|id:933628|2350|1170"
+   "SAS|id:933628|2350|1170",
+   "SAS|id:946725|2250|1120"
   ],
   "Yerevan City": [
    "Yerevan City|id:52485|89990|59987",
@@ -6106,20 +6107,20 @@
     "img": "https://www.sas.am/upload/Sh/imageCache/391/857/8578651166135345.webp",
     "url": "https://www.sas.am/catalog/dlya_volos2/933628/",
     "key": "SAS|id:933628|2350|1170"
+   },
+   {
+    "store": "SAS",
+    "title": "Մարմնի լոսյոն «Vaseline Advanced Repair» 295մլ",
+    "old": 2250,
+    "new": 1120,
+    "pct": 50,
+    "until": "01.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/vse_dlya_ukhoda_za_telom_ustarelo/946725/",
+    "key": "SAS|id:946725|2250|1120"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղալիք «Ձի ճոճաթոռով» փայլերով 1հտ",
-    "old": 690,
-    "new": 345,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1026306.png",
-    "url": "https://yerevan-city.am/shop/product-details/32332",
-    "key": "Yerevan City|id:32332|690|345"
-   },
    {
     "store": "Yerevan City",
     "title": "Խոհանոցային բռնիչ+ձեռնոց «Յու Հենգ»",
@@ -8312,8 +8313,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-11-28T21:47:02.068628+04:00",
+ "rr": 0,
+ "last_publish": "2026-11-28T22:04:47.756983+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
