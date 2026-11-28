@@ -3908,22 +3908,12 @@
    "Yerevan City|id:153583|560|410",
    "Yerevan City|id:48659|560|490",
    "Yerevan City|id:100042|560|530",
-   "Yerevan City|id:98893|560|530"
+   "Yerevan City|id:98893|560|530",
+   "Yerevan City|id:98894|560|530"
   ]
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Գինի կարմիր «Լուսարև Ռեզերվ» 0․75լ",
-    "old": 11400,
-    "new": 10600,
-    "pct": 7,
-    "until": "08.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/239/786/7866532466206232.webp",
-    "url": "https://www.sas.am/catalog/armyanskoe_vino/593545/",
-    "key": "SAS|id:593545|11400|10600"
-   },
    {
     "store": "SAS",
     "title": "Սափրվելու գել «Nivea Men Увлажняющий» 200մլ",
@@ -8303,12 +8293,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1134344.png",
     "url": "https://yerevan-city.am/shop/product-details/98893",
     "key": "Yerevan City|id:98893|560|530"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ըմպելի յոգուրտ «Չուդո» ելակ-մորի 1.9% 260գր",
+    "old": 560,
+    "new": 530,
+    "pct": 5,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1134345.png",
+    "url": "https://yerevan-city.am/shop/product-details/98894",
+    "key": "Yerevan City|id:98894|560|530"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-11-28T20:32:24.406875+04:00",
+ "rr": 1,
+ "last_publish": "2026-11-28T20:51:01.500173+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
