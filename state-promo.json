@@ -3919,7 +3919,8 @@
    "Yerevan City|id:98897|560|530",
    "Yerevan City|id:194054|550|275",
    "Yerevan City|id:177712|550|290",
-   "Yerevan City|id:170202|550|490"
+   "Yerevan City|id:170202|550|490",
+   "Yerevan City|id:170207|550|490"
   ]
  },
  "queues": {
@@ -8303,6 +8304,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1163933.png",
     "url": "https://yerevan-city.am/shop/product-details/170202",
     "key": "Yerevan City|id:170202|550|490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կետչուպ «Պրիմո» խորովածի 850գր",
+    "old": 550,
+    "new": 490,
+    "pct": 11,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1163936.png",
+    "url": "https://yerevan-city.am/shop/product-details/170207",
+    "key": "Yerevan City|id:170207|550|490"
    }
   ]
  },
