@@ -3934,22 +3934,12 @@
    "Yerevan City|id:192754|550|390",
    "Yerevan City|id:192753|550|290",
    "Yerevan City|id:166397|550|390",
-   "Yerevan City|id:178108|550|480"
+   "Yerevan City|id:178108|550|480",
+   "Yerevan City|id:92404|550|390"
   ]
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Անձեռոցիկ խոնավ «Vinda» 10 հատ",
-    "old": 100,
-    "new": 50,
-    "pct": 50,
-    "until": "01.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/105/682/6825622895607265.webp",
-    "url": "https://www.sas.am/catalog/vetwip_es/571807/",
-    "key": "SAS|id:571807|100|50"
-   },
    {
     "store": "SAS",
     "title": "Ձվիկ անակնկալով «Kinder 7 Eggs Surprises» 140գ",
@@ -8329,12 +8319,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1171763.png",
     "url": "https://yerevan-city.am/shop/product-details/178108",
     "key": "Yerevan City|id:178108|550|480"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հեղուկ օճառ «Դալան» Թերապիա, բրիտ.վարդ 400մլ",
+    "old": 550,
+    "new": 390,
+    "pct": 29,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1129312.png",
+    "url": "https://yerevan-city.am/shop/product-details/92404",
+    "key": "Yerevan City|id:92404|550|390"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-11-29T03:32:17.234742+04:00",
+ "rr": 1,
+ "last_publish": "2026-11-29T03:47:09.315063+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
