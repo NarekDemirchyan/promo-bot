@@ -3922,22 +3922,12 @@
    "Yerevan City|id:194054|550|275",
    "Yerevan City|id:177712|550|290",
    "Yerevan City|id:170202|550|490",
-   "Yerevan City|id:170207|550|490"
+   "Yerevan City|id:170207|550|490",
+   "Yerevan City|id:170209|550|490"
   ]
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Գինի կարմիր «Իջևան Արենի» 0.75լ",
-    "old": 11900,
-    "new": 10900,
-    "pct": 8,
-    "until": "08.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/armyanskoe_vino/571204/",
-    "key": "SAS|id:571204|11900|10900"
-   },
    {
     "store": "SAS",
     "title": "Սափրող սարք «Wilkinson Sensitive»",
@@ -8317,12 +8307,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1163936.png",
     "url": "https://yerevan-city.am/shop/product-details/170207",
     "key": "Yerevan City|id:170207|550|490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կետչուպ «Պրիմո» չիլի 850գր",
+    "old": 550,
+    "new": 490,
+    "pct": 11,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1163938.png",
+    "url": "https://yerevan-city.am/shop/product-details/170209",
+    "key": "Yerevan City|id:170209|550|490"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-11-29T00:02:19.478733+04:00",
+ "rr": 1,
+ "last_publish": "2026-11-29T00:17:02.078058+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
