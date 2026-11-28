@@ -1950,7 +1950,8 @@
    "SAS|id:7558|590|550",
    "SAS|id:101787|550|470",
    "SAS|id:729089|2090|1460",
-   "SAS|id:930196|2190|1530"
+   "SAS|id:930196|2190|1530",
+   "SAS|id:385448|2550|1780"
   ],
   "Yerevan City": [
    "Yerevan City|id:52485|89990|59987",
@@ -3925,7 +3926,8 @@
    "Yerevan City|id:170202|550|490",
    "Yerevan City|id:170207|550|490",
    "Yerevan City|id:170209|550|490",
-   "Yerevan City|id:191626|550|500"
+   "Yerevan City|id:191626|550|500",
+   "Yerevan City|id:192754|550|390"
   ]
  },
  "queues": {
@@ -6118,6 +6120,17 @@
     "img": "",
     "url": "https://www.sas.am/catalog/dlya_volos2/930196/",
     "key": "SAS|id:930196|2190|1530"
+   },
+   {
+    "store": "SAS",
+    "title": "Լոգանքի գել «Felce Azzurra Coconut & Bamboo» 650մլ",
+    "old": 2550,
+    "new": 1780,
+    "pct": 30,
+    "until": "30.11.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/showergell/385448/",
+    "key": "SAS|id:385448|2550|1780"
    }
   ],
   "Yerevan City": [
@@ -8309,6 +8322,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175350.png",
     "url": "https://yerevan-city.am/shop/product-details/191626",
     "key": "Yerevan City|id:191626|550|500"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գրչատուփ կտորից «Հերոսներ» 5503Բ",
+    "old": 550,
+    "new": 390,
+    "pct": 29,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176476.png",
+    "url": "https://yerevan-city.am/shop/product-details/192754",
+    "key": "Yerevan City|id:192754|550|390"
    }
   ]
  },
