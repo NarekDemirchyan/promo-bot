@@ -1943,7 +1943,8 @@
    "SAS|id:874217|1440|1260",
    "SAS|id:363134|710|490",
    "SAS|id:2372|650|490",
-   "SAS|id:598756|2990|1490"
+   "SAS|id:598756|2990|1490",
+   "SAS|id:933628|2350|1170"
   ],
   "Yerevan City": [
    "Yerevan City|id:52485|89990|59987",
@@ -3911,22 +3912,12 @@
    "Yerevan City|id:100042|560|530",
    "Yerevan City|id:98893|560|530",
    "Yerevan City|id:98894|560|530",
-   "Yerevan City|id:98896|560|530"
+   "Yerevan City|id:98896|560|530",
+   "Yerevan City|id:98897|560|530"
   ]
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Վիսկի «Kamiki Sakura Wood» 0.7լ",
-    "old": 38500,
-    "new": 26950,
-    "pct": 30,
-    "until": "30.11.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/viski/593267/",
-    "key": "SAS|id:593267|38500|26950"
-   },
    {
     "store": "SAS",
     "title": "Սափրվելու գել «Nivea Active Comfort» 200մլ",
@@ -6104,6 +6095,17 @@
     "img": "https://www.sas.am/upload/Sh/imageCache/276/245/2457891052713593.webp",
     "url": "https://www.sas.am/catalog/dlya_volos2/598756/",
     "key": "SAS|id:598756|2990|1490"
+   },
+   {
+    "store": "SAS",
+    "title": "Շամպուն-կոնդիցիոներ «Head & Shoulders Men 2 in 1 Total Care» 250մլ",
+    "old": 2350,
+    "new": 1170,
+    "pct": 50,
+    "until": "01.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/391/857/8578651166135345.webp",
+    "url": "https://www.sas.am/catalog/dlya_volos2/933628/",
+    "key": "SAS|id:933628|2350|1170"
    }
   ],
   "Yerevan City": [
@@ -8295,12 +8297,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1134347.png",
     "url": "https://yerevan-city.am/shop/product-details/98896",
     "key": "Yerevan City|id:98896|560|530"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ըմպելի յոգուրտ «Չուդո» հատապտ.պաղպաղակ1.9% 260գր",
+    "old": 560,
+    "new": 530,
+    "pct": 5,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1134348.png",
+    "url": "https://yerevan-city.am/shop/product-details/98897",
+    "key": "Yerevan City|id:98897|560|530"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-11-28T21:32:24.059428+04:00",
+ "rr": 1,
+ "last_publish": "2026-11-28T21:47:02.068628+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
