@@ -3915,22 +3915,12 @@
    "Yerevan City|id:98894|560|530",
    "Yerevan City|id:98896|560|530",
    "Yerevan City|id:98897|560|530",
-   "Yerevan City|id:194054|550|275"
+   "Yerevan City|id:194054|550|275",
+   "Yerevan City|id:177712|550|290"
   ]
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Կոնյակ «Լեռնային Հայաստան» 0.5լ",
-    "old": 4590,
-    "new": 4290,
-    "pct": 7,
-    "until": "08.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/335/050/0507522341509253.webp",
-    "url": "https://www.sas.am/catalog/armyanskiy_konyak/588112/",
-    "key": "SAS|id:588112|4590|4290"
-   },
    {
     "store": "SAS",
     "title": "Սուրճ «Жокей Для турки» 100գ",
@@ -8299,12 +8289,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177820.png",
     "url": "https://yerevan-city.am/shop/product-details/194054",
     "key": "Yerevan City|id:194054|550|275"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ափսե «Իռոպալ» Կլասիկ Ռաունդ, կապ. 26.5սմ 1հտ",
+    "old": 550,
+    "new": 290,
+    "pct": 47,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1171388.png",
+    "url": "https://yerevan-city.am/shop/product-details/177712",
+    "key": "Yerevan City|id:177712|550|290"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-11-28T22:31:15.413406+04:00",
+ "rr": 1,
+ "last_publish": "2026-11-28T22:46:01.076215+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
