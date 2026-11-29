@@ -3958,22 +3958,12 @@
    "Yerevan City|id:194469|490|295",
    "Yerevan City|id:196151|490|360",
    "Yerevan City|id:194305|490|220",
-   "Yerevan City|id:194303|490|270"
+   "Yerevan City|id:194303|490|270",
+   "Yerevan City|id:15233|490|450"
   ]
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Սրբիչ բամբակյա «Coton Pasha» 1 հատ",
-    "old": 390,
-    "new": 190,
-    "pct": 51,
-    "until": "01.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/233/126/126034543543860.webp",
-    "url": "https://www.sas.am/catalog/vetwip_es/876476/",
-    "key": "SAS|id:876476|390|190"
-   },
    {
     "store": "SAS",
     "title": "Չրերի տեսականի «Ֆարմանի» 700գ",
@@ -8353,12 +8343,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178071.png",
     "url": "https://yerevan-city.am/shop/product-details/194303",
     "key": "Yerevan City|id:194303|490|270"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ատամի խոզանակ «Քոլգեյթ» պրեմյեր",
+    "old": 490,
+    "new": 450,
+    "pct": 8,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1021635.png",
+    "url": "https://yerevan-city.am/shop/product-details/15233",
+    "key": "Yerevan City|id:15233|490|450"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-11-29T11:02:16.778693+04:00",
+ "rr": 1,
+ "last_publish": "2026-11-29T11:17:05.004791+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
