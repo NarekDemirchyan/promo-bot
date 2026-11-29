@@ -1977,7 +1977,8 @@
    "SAS|id:416969|1670|1160",
    "SAS|id:206833|1570|1190",
    "SAS|id:946724|2250|1120",
-   "SAS|id:933629|2350|1170"
+   "SAS|id:933629|2350|1170",
+   "SAS|id:5956|1090|990"
   ],
   "Yerevan City": [
    "Yerevan City|id:52485|89990|59987",
@@ -6172,20 +6173,20 @@
     "img": "",
     "url": "https://www.sas.am/catalog/dlya_volos2/933629/",
     "key": "SAS|id:933629|2350|1170"
+   },
+   {
+    "store": "SAS",
+    "title": "Խտացրած կաթ եփած «Алексеевское» 360գ , յուղայնությունը` 8.5",
+    "old": 1090,
+    "new": 990,
+    "pct": 9,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/sgushchennoe_moloko/5956/",
+    "key": "SAS|id:5956|1090|990"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Շոկ.սալիկ «Նեսթլե» կաթնային շոկոլադ 75գր",
-    "old": 680,
-    "new": 420,
-    "pct": 38,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168570.png",
-    "url": "https://yerevan-city.am/shop/product-details/174945",
-    "key": "Yerevan City|id:174945|680|420"
-   },
    {
     "store": "Yerevan City",
     "title": "Շոկ.սալիկ «Նեսթլե» ծակոտկեն, կաթ-սպիտակ շոկ.70գր",
@@ -8378,8 +8379,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-11-29T17:47:08.633150+04:00",
+ "rr": 0,
+ "last_publish": "2026-11-29T18:04:45.633291+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
