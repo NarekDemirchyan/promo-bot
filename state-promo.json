@@ -3970,22 +3970,12 @@
    "Yerevan City|id:170804|490|390",
    "Yerevan City|id:127752|490|390",
    "Yerevan City|id:192948|490|190",
-   "Yerevan City|id:181142|490|190"
+   "Yerevan City|id:181142|490|190",
+   "Yerevan City|id:180948|490|310"
   ]
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Մարմնի սկրաբ «Aphrodite Exfoliating» 200մլ",
-    "old": 8690,
-    "new": 4340,
-    "pct": 50,
-    "until": "01.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/vse_dlya_ukhoda_za_telom_ustarelo/439077/",
-    "key": "SAS|id:439077|8690|4340"
-   },
    {
     "store": "SAS",
     "title": "Մարմնի լոսյոն «Aphrodite Mango & Papaya» 200մլ",
@@ -8365,12 +8355,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174870.png",
     "url": "https://yerevan-city.am/shop/product-details/181142",
     "key": "Yerevan City|id:181142|490|190"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սափոր պլաստմասե «Ֆոլոու մի» բռնակով 1.5լ 3118 00",
+    "old": 490,
+    "new": 310,
+    "pct": 37,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174680.png",
+    "url": "https://yerevan-city.am/shop/product-details/180948",
+    "key": "Yerevan City|id:180948|490|310"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-11-29T14:47:12.330725+04:00",
+ "rr": 1,
+ "last_publish": "2026-11-29T15:02:34.540597+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
