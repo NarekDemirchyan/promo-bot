@@ -3972,17 +3972,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Բաժակ «Vialli» 2 հատ",
-    "old": 8350,
-    "new": 4170,
-    "pct": 50,
-    "until": "01.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/stakany_chashki_kruzhki/631369/",
-    "key": "SAS|id:631369|8350|4170"
-   },
-   {
-    "store": "SAS",
     "title": "Բաժակ «Krosno» 4հատ",
     "old": 5690,
     "new": 2840,
@@ -8375,8 +8364,8 @@
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-11-29T12:49:54.278004+04:00",
+ "rr": 1,
+ "last_publish": "2026-11-29T13:17:03.768541+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
