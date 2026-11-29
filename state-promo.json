@@ -3972,7 +3972,8 @@
    "Yerevan City|id:127752|490|390",
    "Yerevan City|id:192948|490|190",
    "Yerevan City|id:181142|490|190",
-   "Yerevan City|id:180948|490|310"
+   "Yerevan City|id:180948|490|310",
+   "Yerevan City|id:180947|490|250"
   ]
  },
  "queues": {
@@ -8367,6 +8368,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174680.png",
     "url": "https://yerevan-city.am/shop/product-details/180948",
     "key": "Yerevan City|id:180948|490|310"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սափոր պլաստմասե «Ֆոլոու մի» 1.5լ 2137 91",
+    "old": 490,
+    "new": 250,
+    "pct": 49,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174679.png",
+    "url": "https://yerevan-city.am/shop/product-details/180947",
+    "key": "Yerevan City|id:180947|490|250"
    }
   ]
  },
