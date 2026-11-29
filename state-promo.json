@@ -3980,7 +3980,8 @@
    "Yerevan City|id:180947|490|250",
    "Yerevan City|id:180946|490|250",
    "Yerevan City|id:94363|490|245",
-   "Yerevan City|id:19590|490|320"
+   "Yerevan City|id:19590|490|320",
+   "Yerevan City|id:96090|490|430"
   ]
  },
  "queues": {
@@ -8375,6 +8376,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1082516.png",
     "url": "https://yerevan-city.am/shop/product-details/19590",
     "key": "Yerevan City|id:19590|490|320"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մանկական օճառ «Ջոնսոնս» կաթ 90գր",
+    "old": 490,
+    "new": 430,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1132101.png",
+    "url": "https://yerevan-city.am/shop/product-details/96090",
+    "key": "Yerevan City|id:96090|490|430"
    }
   ]
  },
