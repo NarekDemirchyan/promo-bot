@@ -3994,22 +3994,12 @@
    "Yerevan City|id:96946|490|430",
    "Yerevan City|id:178036|490|290",
    "Yerevan City|id:178022|490|290",
-   "Yerevan City|id:60642|490|320"
+   "Yerevan City|id:60642|490|320",
+   "Yerevan City|id:92393|490|360"
   ]
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Հյութ նարնջի «Jeden Tag» 1լ",
-    "old": 1970,
-    "new": 1370,
-    "pct": 30,
-    "until": "01.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/251/161/1616272973259154.webp",
-    "url": "https://www.sas.am/catalog/sok/678195/",
-    "key": "SAS|id:678195|1970|1370"
-   },
    {
     "store": "SAS",
     "title": "Լոգանքի գել «Felce Azzurra White Musk» 650մլ",
@@ -8389,12 +8379,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1022900.png",
     "url": "https://yerevan-city.am/shop/product-details/60642",
     "key": "Yerevan City|id:60642|490|320"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հեղուկ օճառ մից. «Դալան» Մ.Քեյր, վարունգ 400մլ",
+    "old": 490,
+    "new": 360,
+    "pct": 27,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1129301.png",
+    "url": "https://yerevan-city.am/shop/product-details/92393",
+    "key": "Yerevan City|id:92393|490|360"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-11-29T22:32:22.459227+04:00",
+ "rr": 1,
+ "last_publish": "2026-11-29T22:47:08.139395+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
