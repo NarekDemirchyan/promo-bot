@@ -3954,22 +3954,12 @@
    "Yerevan City|id:173685|490|390",
    "Yerevan City|id:173686|490|390",
    "Yerevan City|id:194469|490|295",
-   "Yerevan City|id:196151|490|360"
+   "Yerevan City|id:196151|490|360",
+   "Yerevan City|id:194305|490|220"
   ]
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Հակաքրտինքային աէրոզոլային միջոց «Old Spice Power Start» 150մլ",
-    "old": 2590,
-    "new": 1790,
-    "pct": 31,
-    "until": "01.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/246/477/4779532191280381.webp",
-    "url": "https://www.sas.am/catalog/antiperspirantt/948375/",
-    "key": "SAS|id:948375|2590|1790"
-   },
    {
     "store": "SAS",
     "title": "Հակաքրտինքային աէրոզոլային միջոց «Old Spice Night Power» 150մլ",
@@ -8349,12 +8339,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181254.png",
     "url": "https://yerevan-city.am/shop/product-details/196151",
     "key": "Yerevan City|id:196151|490|360"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թեյի գդալներ 3հտ",
+    "old": 490,
+    "new": 220,
+    "pct": 55,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178073.png",
+    "url": "https://yerevan-city.am/shop/product-details/194305",
+    "key": "Yerevan City|id:194305|490|220"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-11-29T09:47:01.629664+04:00",
+ "rr": 1,
+ "last_publish": "2026-11-29T10:01:19.720396+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
