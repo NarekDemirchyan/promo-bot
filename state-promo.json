@@ -3942,7 +3942,8 @@
    "Yerevan City|id:92404|550|390",
    "Yerevan City|id:113671|490|410",
    "Yerevan City|id:134080|490|190",
-   "Yerevan City|id:159360|490|360"
+   "Yerevan City|id:159360|490|360",
+   "Yerevan City|id:171742|490|350"
   ]
  },
  "queues": {
@@ -8337,6 +8338,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1157020.png",
     "url": "https://yerevan-city.am/shop/product-details/159360",
     "key": "Yerevan City|id:159360|490|360"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տետր զսպանակով «ԲԳ» վանդակավոր 96թ",
+    "old": 490,
+    "new": 350,
+    "pct": 29,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1165239.png",
+    "url": "https://yerevan-city.am/shop/product-details/171742",
+    "key": "Yerevan City|id:171742|490|350"
    }
   ]
  },
