@@ -3974,22 +3974,12 @@
    "Yerevan City|id:192948|490|190",
    "Yerevan City|id:181142|490|190",
    "Yerevan City|id:180948|490|310",
-   "Yerevan City|id:180947|490|250"
+   "Yerevan City|id:180947|490|250",
+   "Yerevan City|id:180946|490|250"
   ]
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Սանհանգույցը մաքրող միջոց «Jeden Tag» 1լ",
-    "old": 870,
-    "new": 590,
-    "pct": 32,
-    "until": "01.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/dlya_santekhniki/363178/",
-    "key": "SAS|id:363178|870|590"
-   },
    {
     "store": "SAS",
     "title": "Լոգանքի սպունգ",
@@ -8369,12 +8359,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174679.png",
     "url": "https://yerevan-city.am/shop/product-details/180947",
     "key": "Yerevan City|id:180947|490|250"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սափոր պլաստմասե «Ֆոլոու մի» 1.5լ 2137 01",
+    "old": 490,
+    "new": 250,
+    "pct": 49,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174678.png",
+    "url": "https://yerevan-city.am/shop/product-details/180946",
+    "key": "Yerevan City|id:180946|490|250"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-11-29T16:16:49.942646+04:00",
+ "rr": 1,
+ "last_publish": "2026-11-29T16:32:05.245465+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
