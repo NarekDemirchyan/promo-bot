@@ -3978,22 +3978,12 @@
    "Yerevan City|id:180948|490|310",
    "Yerevan City|id:180947|490|250",
    "Yerevan City|id:180946|490|250",
-   "Yerevan City|id:94363|490|245"
+   "Yerevan City|id:94363|490|245",
+   "Yerevan City|id:19590|490|320"
   ]
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Սփռոց «Pip»",
-    "old": 16500,
-    "new": 8250,
-    "pct": 50,
-    "until": "01.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/256/508/5083841307151507.webp",
-    "url": "https://www.sas.am/catalog/skatert_polotentse_platok/633753/",
-    "key": "SAS|id:633753|16500|8250"
-   },
    {
     "store": "SAS",
     "title": "Գինի կարմիր «Marani Saperavi» 0.75լ",
@@ -8373,12 +8363,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1131080.png",
     "url": "https://yerevan-city.am/shop/product-details/94363",
     "key": "Yerevan City|id:94363|490|245"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մայոնեզի սոուս «Մախեև» սերուցքային, սխտորով 200գր",
+    "old": 490,
+    "new": 320,
+    "pct": 35,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1082516.png",
+    "url": "https://yerevan-city.am/shop/product-details/19590",
+    "key": "Yerevan City|id:19590|490|320"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-11-29T17:32:39.029813+04:00",
+ "rr": 1,
+ "last_publish": "2026-11-29T17:47:08.633150+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
