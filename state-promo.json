@@ -3986,22 +3986,12 @@
    "Yerevan City|id:19590|490|320",
    "Yerevan City|id:96090|490|430",
    "Yerevan City|id:173336|490|417",
-   "Yerevan City|id:20877|490|390"
+   "Yerevan City|id:20877|490|390",
+   "Yerevan City|id:96946|490|430"
   ]
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Չոր շամպուն «Batiste Original» 200մլ",
-    "old": 2990,
-    "new": 1490,
-    "pct": 50,
-    "until": "01.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/130/607/6071323785343911.webp",
-    "url": "https://www.sas.am/catalog/dlya_volos2/203002/",
-    "key": "SAS|id:203002|2990|1490"
-   },
    {
     "store": "SAS",
     "title": "Չոր շամպուն «Batiste Light & Blonde» 200մլ",
@@ -8381,12 +8371,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1045546.png",
     "url": "https://yerevan-city.am/shop/product-details/20877",
     "key": "Yerevan City|id:20877|490|390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մանկական օճառ «Ջոնսոնս» քնելուց առաջ 90գր",
+    "old": 490,
+    "new": 430,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1132912.png",
+    "url": "https://yerevan-city.am/shop/product-details/96946",
+    "key": "Yerevan City|id:96946|490|430"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-11-29T20:02:36.359191+04:00",
+ "rr": 1,
+ "last_publish": "2026-11-29T20:17:19.282818+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
