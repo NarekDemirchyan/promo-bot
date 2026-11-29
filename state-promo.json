@@ -1963,7 +1963,8 @@
    "SAS|id:101791|550|480",
    "SAS|id:5957|1090|990",
    "SAS|id:962002|820|690",
-   "SAS|id:962001|690|590"
+   "SAS|id:962001|690|590",
+   "SAS|id:962000|1250|1050"
   ],
   "Yerevan City": [
    "Yerevan City|id:52485|89990|59987",
@@ -6144,20 +6145,20 @@
     "img": "",
     "url": "https://www.sas.am/catalog/pechene_pryaniki/962001/",
     "key": "SAS|id:962001|690|590"
+   },
+   {
+    "store": "SAS",
+    "title": "Վաֆլե ձողիկներ վանիլային կրեմով «Papadopoulos Caprice Vanilla» 115գ",
+    "old": 1250,
+    "new": 1050,
+    "pct": 16,
+    "until": "06.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/vafli_vafelnyy_tort/962000/",
+    "key": "SAS|id:962000|1250|1050"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Թաս պլաստմասե «Բագեր» քառ. 3000մլ ԲԳ-305",
-    "old": 690,
-    "new": 390,
-    "pct": 43,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175221.png",
-    "url": "https://yerevan-city.am/shop/product-details/191500",
-    "key": "Yerevan City|id:191500|690|390"
-   },
    {
     "store": "Yerevan City",
     "title": "Ավտոմեքենա մանկական «Դինոզավր» 2հտ 999-42/999-51",
@@ -8350,8 +8351,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-11-29T08:47:12.360514+04:00",
+ "rr": 0,
+ "last_publish": "2026-11-29T09:05:37.488075+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
