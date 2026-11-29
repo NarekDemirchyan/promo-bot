@@ -3964,7 +3964,8 @@
    "Yerevan City|id:194303|490|270",
    "Yerevan City|id:15233|490|450",
    "Yerevan City|id:17985|490|345",
-   "Yerevan City|id:170804|490|390"
+   "Yerevan City|id:170804|490|390",
+   "Yerevan City|id:127752|490|390"
   ]
  },
  "queues": {
@@ -8359,6 +8360,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1164470.png",
     "url": "https://yerevan-city.am/shop/product-details/170804",
     "key": "Yerevan City|id:170804|490|390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գազավորված ըմպելիք «7 Ափ» բալ թ/տ 330մլ",
+    "old": 490,
+    "new": 390,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1147645.png",
+    "url": "https://yerevan-city.am/shop/product-details/127752",
+    "key": "Yerevan City|id:127752|490|390"
    }
   ]
  },
