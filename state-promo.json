@@ -1969,7 +1969,8 @@
    "SAS|id:711625|3250|2270",
    "SAS|id:952095|2770|1380",
    "SAS|id:836257|980|680",
-   "SAS|id:770044|2990|1495"
+   "SAS|id:770044|2990|1495",
+   "SAS|id:930615|6250|4370"
   ],
   "Yerevan City": [
    "Yerevan City|id:52485|89990|59987",
@@ -6156,20 +6157,20 @@
     "img": "",
     "url": "https://www.sas.am/catalog/zhevatelnaya_rezinka/770044/",
     "key": "SAS|id:770044|2990|1495"
+   },
+   {
+    "store": "SAS",
+    "title": "Շամպուն «Head & Shoulders Men Pure Sport Old Spice» 370մլ",
+    "old": 6250,
+    "new": 4370,
+    "pct": 30,
+    "until": "01.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/124/887/887107244359764.webp",
+    "url": "https://www.sas.am/catalog/dlya_volos2/930615/",
+    "key": "SAS|id:930615|6250|4370"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Շոկ.սալիկ «Նեսթլե» կաթ.շոկոլադ-ազնվամորի 75գր",
-    "old": 680,
-    "new": 420,
-    "pct": 38,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1173854.png",
-    "url": "https://yerevan-city.am/shop/product-details/180135",
-    "key": "Yerevan City|id:180135|680|420"
-   },
    {
     "store": "Yerevan City",
     "title": "Շոկ.սալիկ «Նեսթլե» կաթ.շոկ-կարամել-գետնանուշ 75գր",
@@ -8362,8 +8363,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-11-29T12:31:12.203907+04:00",
+ "rr": 0,
+ "last_publish": "2026-11-29T12:49:54.278004+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
