@@ -3996,22 +3996,12 @@
    "Yerevan City|id:178036|490|290",
    "Yerevan City|id:178022|490|290",
    "Yerevan City|id:60642|490|320",
-   "Yerevan City|id:92393|490|360"
+   "Yerevan City|id:92393|490|360",
+   "Yerevan City|id:92399|490|360"
   ]
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Լոգանքի գել «Felce Azzurra White Musk» 650մլ",
-    "old": 2550,
-    "new": 1780,
-    "pct": 30,
-    "until": "30.11.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/showergell/384746/",
-    "key": "SAS|id:384746|2550|1780"
-   },
    {
     "store": "SAS",
     "title": "Լվացքի գել ունիվերսալ «Felce Azzurra Classic» 1595մլ",
@@ -8391,12 +8381,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1129301.png",
     "url": "https://yerevan-city.am/shop/product-details/92393",
     "key": "Yerevan City|id:92393|490|360"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հեղուկ օճառ մից. «Դալան» Մ.Քեյր, թուրինջ 400մլ",
+    "old": 490,
+    "new": 360,
+    "pct": 27,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1129308.png",
+    "url": "https://yerevan-city.am/shop/product-details/92399",
+    "key": "Yerevan City|id:92399|490|360"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-11-29T23:02:19.847626+04:00",
+ "rr": 1,
+ "last_publish": "2026-11-29T23:17:02.201019+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
