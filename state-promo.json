@@ -1988,7 +1988,8 @@
    "SAS|id:876509|6550|3270",
    "SAS|id:533429|3290|2300",
    "SAS|id:275030|8190|7750",
-   "SAS|id:952094|1970|980"
+   "SAS|id:952094|1970|980",
+   "SAS|id:952088|2470|1230"
   ],
   "Yerevan City": [
    "Yerevan City|id:52485|89990|59987",
@@ -4001,22 +4002,12 @@
    "Yerevan City|id:92393|490|360",
    "Yerevan City|id:92399|490|360",
    "Yerevan City|id:178021|490|250",
-   "Yerevan City|id:194256|490|240"
+   "Yerevan City|id:194256|490|240",
+   "Yerevan City|id:173313|490|430"
   ]
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Զովացուցիչ գազավորված ըմպելիք ցիտրուսային «Schweppes» 0.33լ",
-    "old": 650,
-    "new": 450,
-    "pct": 31,
-    "until": "01.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/151/397/3973443079939494.webp",
-    "url": "https://www.sas.am/catalog/osvezhayushchiy_napitok/397050/",
-    "key": "SAS|id:397050|650|450"
-   },
    {
     "store": "SAS",
     "title": "Հաց առանց գլյուտենի «Nutri Free Panfette» 75գ",
@@ -6194,6 +6185,17 @@
     "img": "https://www.sas.am/upload/Sh/imageCache/800/295/2952333706010556.webp",
     "url": "https://www.sas.am/catalog/ruchka_karandash/952094/",
     "key": "SAS|id:952094|1970|980"
+   },
+   {
+    "store": "SAS",
+    "title": "Գրիչ գույնզգույն «Ylvi»",
+    "old": 2470,
+    "new": 1230,
+    "pct": 50,
+    "until": "01.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/293/876/8760282305501954.webp",
+    "url": "https://www.sas.am/catalog/ruchka_karandash/952088/",
+    "key": "SAS|id:952088|2470|1230"
    }
   ],
   "Yerevan City": [
@@ -8385,12 +8387,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178023.png",
     "url": "https://yerevan-city.am/shop/product-details/194256",
     "key": "Yerevan City|id:194256|490|240"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կրեմ-օճառ «Ֆաքս» ավոկադո և կրեմ 4x70գր",
+    "old": 490,
+    "new": 430,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1166914.png",
+    "url": "https://yerevan-city.am/shop/product-details/173313",
+    "key": "Yerevan City|id:173313|490|430"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-11-30T00:31:57.529891+04:00",
+ "rr": 1,
+ "last_publish": "2026-11-30T00:46:47.552143+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
