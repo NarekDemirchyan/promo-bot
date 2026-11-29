@@ -1986,7 +1986,8 @@
    "SAS|id:916405|570|420",
    "SAS|id:27350|2530|2270",
    "SAS|id:876509|6550|3270",
-   "SAS|id:533429|3290|2300"
+   "SAS|id:533429|3290|2300",
+   "SAS|id:275030|8190|7750"
   ],
   "Yerevan City": [
    "Yerevan City|id:52485|89990|59987",
@@ -3997,22 +3998,12 @@
    "Yerevan City|id:178022|490|290",
    "Yerevan City|id:60642|490|320",
    "Yerevan City|id:92393|490|360",
-   "Yerevan City|id:92399|490|360"
+   "Yerevan City|id:92399|490|360",
+   "Yerevan City|id:178021|490|250"
   ]
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Լվացքի գել ունիվերսալ «Felce Azzurra Classic» 1595մլ",
-    "old": 5190,
-    "new": 3630,
-    "pct": 30,
-    "until": "30.11.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/221/762/7624334178166422.webp",
-    "url": "https://www.sas.am/catalog/stiralnyy_poroshok/271443/",
-    "key": "SAS|id:271443|5190|3630"
-   },
    {
     "store": "SAS",
     "title": "Շամպուն «Syoss Men Professional Performance Clean & Cool» 500մլ",
@@ -6190,6 +6181,17 @@
     "img": "",
     "url": "https://www.sas.am/catalog/gotovyy_zavtrak/533429/",
     "key": "SAS|id:533429|3290|2300"
+   },
+   {
+    "store": "SAS",
+    "title": "Օղի «Organic» 0.5լ",
+    "old": 8190,
+    "new": 7750,
+    "pct": 5,
+    "until": "08.01.2027",
+    "img": "https://www.sas.am/upload/Sh/imageCache/192/488/4880262581685245.webp",
+    "url": "https://www.sas.am/catalog/importnoe/275030/",
+    "key": "SAS|id:275030|8190|7750"
    }
   ],
   "Yerevan City": [
@@ -8381,12 +8383,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1129308.png",
     "url": "https://yerevan-city.am/shop/product-details/92399",
     "key": "Yerevan City|id:92399|490|360"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ծեփոն+պատկերներ աքս. «Քարս» 58-5",
+    "old": 490,
+    "new": 250,
+    "pct": 49,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1171704.png",
+    "url": "https://yerevan-city.am/shop/product-details/178021",
+    "key": "Yerevan City|id:178021|490|250"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-11-29T23:31:12.791348+04:00",
+ "rr": 1,
+ "last_publish": "2026-11-29T23:47:25.440917+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
