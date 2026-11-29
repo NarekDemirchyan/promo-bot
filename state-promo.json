@@ -3956,7 +3956,8 @@
    "Yerevan City|id:173686|490|390",
    "Yerevan City|id:194469|490|295",
    "Yerevan City|id:196151|490|360",
-   "Yerevan City|id:194305|490|220"
+   "Yerevan City|id:194305|490|220",
+   "Yerevan City|id:194303|490|270"
   ]
  },
  "queues": {
@@ -8351,6 +8352,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178073.png",
     "url": "https://yerevan-city.am/shop/product-details/194305",
     "key": "Yerevan City|id:194305|490|220"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ապուրաման խորը կեր. կանաչ եզրով 18սմ 1հտ",
+    "old": 490,
+    "new": 270,
+    "pct": 45,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178071.png",
+    "url": "https://yerevan-city.am/shop/product-details/194303",
+    "key": "Yerevan City|id:194303|490|270"
    }
   ]
  },
