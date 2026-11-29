@@ -1994,7 +1994,8 @@
    "SAS|id:887697|2470|1720",
    "SAS|id:285965|550|370",
    "SAS|id:952084|4470|2230",
-   "SAS|id:952083|2750|1370"
+   "SAS|id:952083|2750|1370",
+   "SAS|id:952080|5470|2730"
   ],
   "Yerevan City": [
    "Yerevan City|id:52485|89990|59987",
@@ -4012,22 +4013,12 @@
    "Yerevan City|id:169288|490|290",
    "Yerevan City|id:173312|490|430",
    "Yerevan City|id:194361|490|430",
-   "Yerevan City|id:194362|490|430"
+   "Yerevan City|id:194362|490|430",
+   "Yerevan City|id:194363|490|430"
   ]
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Բաժակ «Crystal Bohemia» 6 հատ",
-    "old": 9190,
-    "new": 6430,
-    "pct": 30,
-    "until": "01.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/stakany_chashki_kruzhki/611914/",
-    "key": "SAS|id:611914|9190|6430"
-   },
    {
     "store": "SAS",
     "title": "Բացիչ էլեկտրական",
@@ -6205,20 +6196,20 @@
     "img": "https://www.sas.am/upload/Sh/imageCache/575/736/736252844685373.webp",
     "url": "https://www.sas.am/catalog/cosmeticsbaby/952083/",
     "key": "SAS|id:952083|2750|1370"
+   },
+   {
+    "store": "SAS",
+    "title": "Այտներկի վրձին մանկական \"Top Model\"",
+    "old": 5470,
+    "new": 2730,
+    "pct": 50,
+    "until": "01.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/185/933/9332103431316718.webp",
+    "url": "https://www.sas.am/catalog/cosmeticsbaby/952080/",
+    "key": "SAS|id:952080|5470|2730"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Ափսե «ՍԴՑ» բեժ, կլոր 20.5սմ 1հտ ՍԴՑ-26-5",
-    "old": 650,
-    "new": 450,
-    "pct": 31,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177657.png",
-    "url": "https://yerevan-city.am/shop/product-details/193896",
-    "key": "Yerevan City|id:193896|650|450"
-   },
    {
     "store": "Yerevan City",
     "title": "Ափսե «ՍԴՑ» կանաչ, կլոր 18.5սմ 1հտ ՍԴ397-2",
@@ -8396,12 +8387,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178132.png",
     "url": "https://yerevan-city.am/shop/product-details/194362",
     "key": "Yerevan City|id:194362|490|430"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կրեմ-օճառ «Ֆաքս» ամռան գրկում 4x70գր",
+    "old": 490,
+    "new": 430,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178133.png",
+    "url": "https://yerevan-city.am/shop/product-details/194363",
+    "key": "Yerevan City|id:194363|490|430"
    }
   ]
  },
  "seeded": true,
  "rr": 1,
- "last_publish": "2026-11-30T03:02:18.246264+04:00",
+ "last_publish": "2026-11-30T03:17:11.473842+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
