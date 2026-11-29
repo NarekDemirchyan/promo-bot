@@ -3976,7 +3976,8 @@
    "Yerevan City|id:181142|490|190",
    "Yerevan City|id:180948|490|310",
    "Yerevan City|id:180947|490|250",
-   "Yerevan City|id:180946|490|250"
+   "Yerevan City|id:180946|490|250",
+   "Yerevan City|id:94363|490|245"
   ]
  },
  "queues": {
@@ -8371,6 +8372,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174678.png",
     "url": "https://yerevan-city.am/shop/product-details/180946",
     "key": "Yerevan City|id:180946|490|250"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կեֆիր «Մինսկայա մարկա» 3.2% 900գր",
+    "old": 490,
+    "new": 245,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1131080.png",
+    "url": "https://yerevan-city.am/shop/product-details/94363",
+    "key": "Yerevan City|id:94363|490|245"
    }
   ]
  },
