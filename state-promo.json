@@ -1989,7 +1989,8 @@
    "SAS|id:533429|3290|2300",
    "SAS|id:275030|8190|7750",
    "SAS|id:952094|1970|980",
-   "SAS|id:952088|2470|1230"
+   "SAS|id:952088|2470|1230",
+   "SAS|id:952086|1970|980"
   ],
   "Yerevan City": [
    "Yerevan City|id:52485|89990|59987",
@@ -6196,20 +6197,20 @@
     "img": "https://www.sas.am/upload/Sh/imageCache/293/876/8760282305501954.webp",
     "url": "https://www.sas.am/catalog/ruchka_karandash/952088/",
     "key": "SAS|id:952088|2470|1230"
+   },
+   {
+    "store": "SAS",
+    "title": "Գրիչ կապույտ «Top Model»",
+    "old": 1970,
+    "new": 980,
+    "pct": 50,
+    "until": "01.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/641/529/5290121553060450.webp",
+    "url": "https://www.sas.am/catalog/ruchka_karandash/952086/",
+    "key": "SAS|id:952086|1970|980"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղալիք «Գունդ» շագան.10սմ 1հտ0226205-1",
-    "old": 650,
-    "new": 490,
-    "pct": 25,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1180715.png",
-    "url": "https://yerevan-city.am/shop/product-details/195919",
-    "key": "Yerevan City|id:195919|650|490"
-   },
    {
     "store": "Yerevan City",
     "title": "Ձիթապտուղ սև «Լոռաս» 181/200 430գր",
@@ -8402,8 +8403,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-11-30T00:46:47.552143+04:00",
+ "rr": 0,
+ "last_publish": "2026-11-30T01:02:25.934085+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
