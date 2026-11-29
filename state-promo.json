@@ -3946,22 +3946,12 @@
    "Yerevan City|id:134080|490|190",
    "Yerevan City|id:159360|490|360",
    "Yerevan City|id:171742|490|350",
-   "Yerevan City|id:173168|490|245"
+   "Yerevan City|id:173168|490|245",
+   "Yerevan City|id:173685|490|390"
   ]
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Պաղպաղակ կաթնային «Frosty Fun Burger» 100գ",
-    "old": 2990,
-    "new": 2090,
-    "pct": 30,
-    "until": "01.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/import_morozenoe/957864/",
-    "key": "SAS|id:957864|2990|2090"
-   },
    {
     "store": "SAS",
     "title": "Շամպուն երանգավորող «Dexe Black Hair Shampoo» 250մլ",
@@ -8341,12 +8331,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1166760.png",
     "url": "https://yerevan-city.am/shop/product-details/173168",
     "key": "Yerevan City|id:173168|490|245"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կրեկեր «Տուկ» Մինի, պանիր 110գր",
+    "old": 490,
+    "new": 390,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167286.png",
+    "url": "https://yerevan-city.am/shop/product-details/173685",
+    "key": "Yerevan City|id:173685|490|390"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-11-29T07:17:12.606251+04:00",
+ "rr": 1,
+ "last_publish": "2026-11-29T07:31:13.297659+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
