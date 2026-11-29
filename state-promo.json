@@ -3984,17 +3984,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Լոգանքի սպունգ",
-    "old": 390,
-    "new": 190,
-    "pct": 51,
-    "until": "01.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/showergell/325462/",
-    "key": "SAS|id:325462|390|190"
-   },
-   {
-    "store": "SAS",
     "title": "Սփռոց «Pip»",
     "old": 16500,
     "new": 8250,
@@ -8387,8 +8376,8 @@
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-11-29T16:49:26.348506+04:00",
+ "rr": 1,
+ "last_publish": "2026-11-29T17:17:49.000237+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
