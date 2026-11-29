@@ -3938,22 +3938,12 @@
    "Yerevan City|id:166397|550|390",
    "Yerevan City|id:178108|550|480",
    "Yerevan City|id:92404|550|390",
-   "Yerevan City|id:113671|490|410"
+   "Yerevan City|id:113671|490|410",
+   "Yerevan City|id:134080|490|190"
   ]
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Պաղպաղակ մրգային «Frosty Fun Fruit Bites» 150գ",
-    "old": 5990,
-    "new": 4190,
-    "pct": 30,
-    "until": "01.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/317/528/5284943686846048.webp",
-    "url": "https://www.sas.am/catalog/import_morozenoe/957869/",
-    "key": "SAS|id:957869|5990|4190"
-   },
    {
     "store": "SAS",
     "title": "Կոշիկները մաքրող անձեռոցիկ 20 հատ",
@@ -8333,12 +8323,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1144027.png",
     "url": "https://yerevan-city.am/shop/product-details/113671",
     "key": "Yerevan City|id:113671|490|410"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թաղանթ գունավոր «Մուլտի Պուլտի» 35X50",
+    "old": 490,
+    "new": 190,
+    "pct": 61,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1153159.png",
+    "url": "https://yerevan-city.am/shop/product-details/134080",
+    "key": "Yerevan City|id:134080|490|190"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-11-29T04:47:04.792199+04:00",
+ "rr": 1,
+ "last_publish": "2026-11-29T05:01:19.895603+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
