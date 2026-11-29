@@ -3968,7 +3968,8 @@
    "Yerevan City|id:17985|490|345",
    "Yerevan City|id:170804|490|390",
    "Yerevan City|id:127752|490|390",
-   "Yerevan City|id:192948|490|190"
+   "Yerevan City|id:192948|490|190",
+   "Yerevan City|id:181142|490|190"
   ]
  },
  "queues": {
@@ -8363,6 +8364,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176689.png",
     "url": "https://yerevan-city.am/shop/product-details/192948",
     "key": "Yerevan City|id:192948|490|190"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Լողի գլխարկ 21х19",
+    "old": 490,
+    "new": 190,
+    "pct": 61,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174870.png",
+    "url": "https://yerevan-city.am/shop/product-details/181142",
+    "key": "Yerevan City|id:181142|490|190"
    }
   ]
  },
