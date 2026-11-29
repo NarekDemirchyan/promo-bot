@@ -1975,7 +1975,8 @@
    "SAS|id:421539|2150|990",
    "SAS|id:416971|1670|1160",
    "SAS|id:416969|1670|1160",
-   "SAS|id:206833|1570|1190"
+   "SAS|id:206833|1570|1190",
+   "SAS|id:946724|2250|1120"
   ],
   "Yerevan City": [
    "Yerevan City|id:52485|89990|59987",
@@ -6168,20 +6169,20 @@
     "img": "https://www.sas.am/upload/Sh/imageCache/330/184/1841732972703928.webp",
     "url": "https://www.sas.am/catalog/plitka/206833/",
     "key": "SAS|id:206833|1570|1190"
+   },
+   {
+    "store": "SAS",
+    "title": "Մարմնի լոսյոն «Vaseline Nourishing Moisture» 295մլ",
+    "old": 2250,
+    "new": 1120,
+    "pct": 50,
+    "until": "01.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/vse_dlya_ukhoda_za_telom_ustarelo/946724/",
+    "key": "SAS|id:946724|2250|1120"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Աջիկա «Արտֆուդ» ռեհանով 260գր",
-    "old": 680,
-    "new": 590,
-    "pct": 13,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1123228.png",
-    "url": "https://yerevan-city.am/shop/product-details/83144",
-    "key": "Yerevan City|id:83144|680|590"
-   },
    {
     "store": "Yerevan City",
     "title": "Աջիկա «Արտֆուդ» կծու 260գր",
@@ -8374,8 +8375,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-11-29T16:32:05.245465+04:00",
+ "rr": 0,
+ "last_publish": "2026-11-29T16:49:26.348506+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
