@@ -3940,22 +3940,12 @@
    "Yerevan City|id:178108|550|480",
    "Yerevan City|id:92404|550|390",
    "Yerevan City|id:113671|490|410",
-   "Yerevan City|id:134080|490|190"
+   "Yerevan City|id:134080|490|190",
+   "Yerevan City|id:159360|490|360"
   ]
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Կոշիկները մաքրող անձեռոցիկ 20 հատ",
-    "old": 1490,
-    "new": 740,
-    "pct": 50,
-    "until": "01.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/dlya_odezhdy_obuvi/907558/",
-    "key": "SAS|id:907558|1490|740"
-   },
    {
     "store": "SAS",
     "title": "Անձեռոցիկ խոնավ «Vinda» 12 հատ",
@@ -8335,12 +8325,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1153159.png",
     "url": "https://yerevan-city.am/shop/product-details/134080",
     "key": "Yerevan City|id:134080|490|190"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թխվածքաբլիթ «Յուբիլեյնոյե» ավանդական 224գր",
+    "old": 490,
+    "new": 360,
+    "pct": 27,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1157020.png",
+    "url": "https://yerevan-city.am/shop/product-details/159360",
+    "key": "Yerevan City|id:159360|490|360"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-11-29T05:17:08.230171+04:00",
+ "rr": 1,
+ "last_publish": "2026-11-29T05:34:34.979377+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
