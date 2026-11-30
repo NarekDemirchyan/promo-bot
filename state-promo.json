@@ -4036,22 +4036,12 @@
    "Yerevan City|id:157693|390|360",
    "Yerevan City|id:157694|390|360",
    "Yerevan City|id:169898|390|360",
-   "Yerevan City|id:169902|390|360"
+   "Yerevan City|id:169902|390|360",
+   "Yerevan City|id:174489|390|240"
   ]
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Արքայադստեր շրջազգեստ «Princess Mimi»",
-    "old": 11500,
-    "new": 5750,
-    "pct": 50,
-    "until": "01.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/cosmeticsbaby/952127/",
-    "key": "SAS|id:952127|11500|5750"
-   },
    {
     "store": "SAS",
     "title": "Սպասք լվանալու հեղուկ «Fairy Pomegranate» 750մլ",
@@ -8431,12 +8421,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1163644.png",
     "url": "https://yerevan-city.am/shop/product-details/169902",
     "key": "Yerevan City|id:169902|390|360"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Քամիչ պլաստմասե «Դունյա» 1.2լ 18սմ",
+    "old": 390,
+    "new": 240,
+    "pct": 38,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168087.png",
+    "url": "https://yerevan-city.am/shop/product-details/174489",
+    "key": "Yerevan City|id:174489|390|240"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-11-30T08:01:20.347968+04:00",
+ "rr": 1,
+ "last_publish": "2026-11-30T08:17:05.556276+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
