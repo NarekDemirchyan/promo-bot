@@ -4048,22 +4048,12 @@
    "Yerevan City|id:99726|390|350",
    "Yerevan City|id:179067|390|150",
    "Yerevan City|id:172460|390|260",
-   "Yerevan City|id:172441|390|250"
+   "Yerevan City|id:172441|390|250",
+   "Yerevan City|id:176034|390|230"
   ]
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Մեկանգամյա օգտագործման մոխրամաններ 25 հատ",
-    "old": 1750,
-    "new": 1220,
-    "pct": 30,
-    "until": "01.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/odnorazovaya/940389/",
-    "key": "SAS|id:940389|1750|1220"
-   },
    {
     "store": "SAS",
     "title": "Շոկոլադե կոնֆետներ «Toblerone Tiny Milk» 240գ",
@@ -8421,12 +8411,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1166017.png",
     "url": "https://yerevan-city.am/shop/product-details/172441",
     "key": "Yerevan City|id:172441|390|250"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ավտոմեքենա մանկական Ա3-31",
+    "old": 390,
+    "new": 230,
+    "pct": 41,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169660.png",
+    "url": "https://yerevan-city.am/shop/product-details/176034",
+    "key": "Yerevan City|id:176034|390|230"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-11-30T11:46:04.951076+04:00",
+ "rr": 1,
+ "last_publish": "2026-11-30T12:01:18.469208+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
