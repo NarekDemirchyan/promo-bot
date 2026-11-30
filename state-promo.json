@@ -4062,22 +4062,12 @@
    "Yerevan City|id:162592|390|270",
    "Yerevan City|id:99728|390|350",
    "Yerevan City|id:87579|390|280",
-   "Yerevan City|id:178371|390|190"
+   "Yerevan City|id:178371|390|190",
+   "Yerevan City|id:193947|390|230"
   ]
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Աղաց էլեկտրական",
-    "old": 1950,
-    "new": 970,
-    "pct": 50,
-    "until": "01.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/419/253/253997357843662.webp",
-    "url": "https://www.sas.am/catalog/tara_polovnik/479960/",
-    "key": "SAS|id:479960|1950|970"
-   },
    {
     "store": "SAS",
     "title": "Պաղպաղակ շոկոլադով և նուշով «Lotte Pepero» 75մլ",
@@ -8457,12 +8447,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1172063.png",
     "url": "https://yerevan-city.am/shop/product-details/178371",
     "key": "Yerevan City|id:178371|390|190"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Զուգարանակոնքի խոզանակ «Մաքսել» Յ-012",
+    "old": 390,
+    "new": 230,
+    "pct": 41,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177715.png",
+    "url": "https://yerevan-city.am/shop/product-details/193947",
+    "key": "Yerevan City|id:193947|390|230"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-11-30T14:47:12.948542+04:00",
+ "rr": 1,
+ "last_publish": "2026-11-30T15:05:09.733578+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
