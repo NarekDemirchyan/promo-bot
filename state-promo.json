@@ -4042,7 +4042,8 @@
    "Yerevan City|id:169902|390|360",
    "Yerevan City|id:174489|390|240",
    "Yerevan City|id:180589|390|220",
-   "Yerevan City|id:191528|390|250"
+   "Yerevan City|id:191528|390|250",
+   "Yerevan City|id:99726|390|350"
   ]
  },
  "queues": {
@@ -8437,6 +8438,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175255.png",
     "url": "https://yerevan-city.am/shop/product-details/191528",
     "key": "Yerevan City|id:191528|390|250"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կետչուպ «Պրիմո» չիլի 400գր",
+    "old": 390,
+    "new": 350,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1135131.png",
+    "url": "https://yerevan-city.am/shop/product-details/99726",
+    "key": "Yerevan City|id:99726|390|350"
    }
   ]
  },
