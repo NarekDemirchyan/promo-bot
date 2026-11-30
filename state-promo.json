@@ -2035,7 +2035,8 @@
    "SAS|id:170281|1990|1390",
    "SAS|id:930158|2350|1640",
    "SAS|id:646644|19500|9750",
-   "SAS|id:919293|2190|1530"
+   "SAS|id:919293|2190|1530",
+   "SAS|id:916336|590|410"
   ],
   "Yerevan City": [
    "Yerevan City|id:52485|89990|59987",
@@ -4094,22 +4095,12 @@
    "Yerevan City|id:5320|390|330",
    "Yerevan City|id:172031|390|220",
    "Yerevan City|id:33926|390|290",
-   "Yerevan City|id:29883|390|195"
+   "Yerevan City|id:29883|390|195",
+   "Yerevan City|id:20660|390|95"
   ]
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Լվացքի գել ունիվերսալ «Ariel Ultra+ » 1035մլ",
-    "old": 5950,
-    "new": 4150,
-    "pct": 30,
-    "until": "01.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/stiralnyy_poroshok/954468/",
-    "key": "SAS|id:954468|5950|4150"
-   },
    {
     "store": "SAS",
     "title": "Մատիտներ գունավոր «Ylvi Flox» 6 հատ",
@@ -6287,20 +6278,20 @@
     "img": "",
     "url": "https://www.sas.am/catalog/baklazhan/919293/",
     "key": "SAS|id:919293|2190|1530"
+   },
+   {
+    "store": "SAS",
+    "title": "Պատառաքաղներ բազմակի օգտագործման 20 հատ",
+    "old": 590,
+    "new": 410,
+    "pct": 31,
+    "until": "01.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/vilki_lozhki_nozh/916336/",
+    "key": "SAS|id:916336|590|410"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Հյութ պար.ըմպելիք «ՕԿՖ» Ֆերմ.հալվե-նուռ 500մլ",
-    "old": 620,
-    "new": 485,
-    "pct": 22,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174205.png",
-    "url": "https://yerevan-city.am/shop/product-details/180478",
-    "key": "Yerevan City|id:180478|620|485"
-   },
    {
     "store": "Yerevan City",
     "title": "Հյութ պար.ըմպելիք «ՕԿՖ» Ֆերմ.հալվե-մրգ.պունշ500մլ",
@@ -8478,12 +8469,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1100766.png",
     "url": "https://yerevan-city.am/shop/product-details/29883",
     "key": "Yerevan City|id:29883|390|195"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թխվածք բիսքվիթային «Նեսքուիկ» կակաո-կաթ.կրեմ 26գր",
+    "old": 390,
+    "new": 95,
+    "pct": 76,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1098497.png",
+    "url": "https://yerevan-city.am/shop/product-details/20660",
+    "key": "Yerevan City|id:20660|390|95"
    }
   ]
  },
  "seeded": true,
  "rr": 1,
- "last_publish": "2026-11-30T23:02:18.802808+04:00",
+ "last_publish": "2026-11-30T23:17:17.051096+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
