@@ -2022,7 +2022,8 @@
    "SAS|id:828319|5490|3840",
    "SAS|id:624718|3250|1620",
    "SAS|id:920395|4350|3040",
-   "SAS|id:869358|2720|1900"
+   "SAS|id:869358|2720|1900",
+   "SAS|id:828314|5490|3840"
   ],
   "Yerevan City": [
    "Yerevan City|id:52485|89990|59987",
@@ -6262,20 +6263,20 @@
     "img": "",
     "url": "https://www.sas.am/catalog/pechene_pryaniki/869358/",
     "key": "SAS|id:869358|2720|1900"
+   },
+   {
+    "store": "SAS",
+    "title": "Լոգանքի գել «Dove Fresh Glowing» 620գ",
+    "old": 5490,
+    "new": 3840,
+    "pct": 30,
+    "until": "01.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/showergell/828314/",
+    "key": "SAS|id:828314|5490|3840"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Խտ.կաթ «Կորովկա իզ Կորենովկի» կր-բր.8.5% փաթ.270գր",
-    "old": 630,
-    "new": 570,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175155.png",
-    "url": "https://yerevan-city.am/shop/product-details/191432",
-    "key": "Yerevan City|id:191432|630|570"
-   },
    {
     "store": "Yerevan City",
     "title": "Ատամի խոզանակ մանկական «Քոլգեյթ» 2+",
@@ -8468,8 +8469,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-11-30T17:02:38.636684+04:00",
+ "rr": 0,
+ "last_publish": "2026-11-30T17:17:14.693727+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
