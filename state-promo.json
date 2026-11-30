@@ -2038,7 +2038,8 @@
    "SAS|id:919293|2190|1530",
    "SAS|id:916336|590|410",
    "SAS|id:879392|5490|3840",
-   "SAS|id:98422|3650|3390"
+   "SAS|id:98422|3650|3390",
+   "SAS|id:832810|3100|1550"
   ],
   "Yerevan City": [
    "Yerevan City|id:52485|89990|59987",
@@ -4100,7 +4101,8 @@
    "Yerevan City|id:29883|390|195",
    "Yerevan City|id:20660|390|95",
    "Yerevan City|id:179068|390|150",
-   "Yerevan City|id:7734|390|280"
+   "Yerevan City|id:7734|390|280",
+   "Yerevan City|id:194106|690|345"
   ]
  },
  "queues": {
@@ -6293,6 +6295,17 @@
     "img": "",
     "url": "https://www.sas.am/catalog/rastitelnoe/98422/",
     "key": "SAS|id:98422|3650|3390"
+   },
+   {
+    "store": "SAS",
+    "title": "Եղունգներ ինքնակպչուն մանկական «Martinelia»",
+    "old": 3100,
+    "new": 1550,
+    "pct": 50,
+    "until": "01.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/212/066/0668682938993195.webp",
+    "url": "https://www.sas.am/catalog/cosmeticsbaby/832810/",
+    "key": "SAS|id:832810|3100|1550"
    }
   ],
   "Yerevan City": [
@@ -8484,6 +8497,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1029222.png",
     "url": "https://yerevan-city.am/shop/product-details/7734",
     "key": "Yerevan City|id:7734|390|280"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պարսատիկ պլաստմասե 1598-2",
+    "old": 690,
+    "new": 345,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177873.png",
+    "url": "https://yerevan-city.am/shop/product-details/194106",
+    "key": "Yerevan City|id:194106|690|345"
    }
   ]
  },
