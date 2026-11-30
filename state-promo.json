@@ -4047,22 +4047,12 @@
    "Yerevan City|id:191528|390|250",
    "Yerevan City|id:99726|390|350",
    "Yerevan City|id:179067|390|150",
-   "Yerevan City|id:172460|390|260"
+   "Yerevan City|id:172460|390|260",
+   "Yerevan City|id:172441|390|250"
   ]
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Սպասք լվանալու հեղուկ «Fairy» 900մլ",
-    "old": 1990,
-    "new": 1390,
-    "pct": 30,
-    "until": "01.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/124/974/9745503600880260.webp",
-    "url": "https://www.sas.am/catalog/sredstva_dlya_posudy/170275/",
-    "key": "SAS|id:170275|1990|1390"
-   },
    {
     "store": "SAS",
     "title": "Մեկանգամյա օգտագործման մոխրամաններ 25 հատ",
@@ -8431,12 +8421,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1166029.png",
     "url": "https://yerevan-city.am/shop/product-details/172460",
     "key": "Yerevan City|id:172460|390|260"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ափսե պլաստմասե «Հայքսին» 17х17սմ 1հտ",
+    "old": 390,
+    "new": 250,
+    "pct": 36,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1166017.png",
+    "url": "https://yerevan-city.am/shop/product-details/172441",
+    "key": "Yerevan City|id:172441|390|250"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-11-30T11:02:25.785333+04:00",
+ "rr": 1,
+ "last_publish": "2026-11-30T11:31:14.292230+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
