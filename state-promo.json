@@ -2023,7 +2023,8 @@
    "SAS|id:624718|3250|1620",
    "SAS|id:920395|4350|3040",
    "SAS|id:869358|2720|1900",
-   "SAS|id:828314|5490|3840"
+   "SAS|id:828314|5490|3840",
+   "SAS|id:796521|3250|1620"
   ],
   "Yerevan City": [
    "Yerevan City|id:52485|89990|59987",
@@ -4071,7 +4072,8 @@
    "Yerevan City|id:178493|390|190",
    "Yerevan City|id:86793|390|350",
    "Yerevan City|id:191567|390|250",
-   "Yerevan City|id:14621|390|195"
+   "Yerevan City|id:14621|390|195",
+   "Yerevan City|id:101186|390|195"
   ]
  },
  "queues": {
@@ -6264,6 +6266,17 @@
     "img": "",
     "url": "https://www.sas.am/catalog/showergell/828314/",
     "key": "SAS|id:828314|5490|3840"
+   },
+   {
+    "store": "SAS",
+    "title": "Ջրի շիշ «Choose Your Favourite Flavor» 650մլ",
+    "old": 3250,
+    "new": 1620,
+    "pct": 50,
+    "until": "01.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/263/623/6230301801407759.webp",
+    "url": "https://www.sas.am/catalog/termos_chaynik_turka/796521/",
+    "key": "SAS|id:796521|3250|1620"
    }
   ],
   "Yerevan City": [
@@ -8455,6 +8468,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1092947.png",
     "url": "https://yerevan-city.am/shop/product-details/14621",
     "key": "Yerevan City|id:14621|390|195"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Գունդ» կապույտ, անփայլ-փայլուն 5սմ 6հտ",
+    "old": 390,
+    "new": 195,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1136075.png",
+    "url": "https://yerevan-city.am/shop/product-details/101186",
+    "key": "Yerevan City|id:101186|390|195"
    }
   ]
  },
