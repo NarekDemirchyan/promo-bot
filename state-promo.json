@@ -4080,7 +4080,8 @@
    "Yerevan City|id:101186|390|195",
    "Yerevan City|id:86792|390|350",
    "Yerevan City|id:75515|390|360",
-   "Yerevan City|id:29886|390|195"
+   "Yerevan City|id:29886|390|195",
+   "Yerevan City|id:75514|390|360"
   ]
  },
  "queues": {
@@ -8475,6 +8476,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1100765.png",
     "url": "https://yerevan-city.am/shop/product-details/29886",
     "key": "Yerevan City|id:29886|390|195"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կետչուպ «Սլոբոդա» խորովածի 300գր",
+    "old": 390,
+    "new": 360,
+    "pct": 8,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1118488.png",
+    "url": "https://yerevan-city.am/shop/product-details/75514",
+    "key": "Yerevan City|id:75514|390|360"
    }
   ]
  },
