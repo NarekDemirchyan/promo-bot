@@ -2016,7 +2016,8 @@
    "SAS|id:884833|4390|2990",
    "SAS|id:786263|1950|970",
    "SAS|id:488236|1630|1140",
-   "SAS|id:63504|970|830"
+   "SAS|id:63504|970|830",
+   "SAS|id:940413|1750|1220"
   ],
   "Yerevan City": [
    "Yerevan City|id:52485|89990|59987",
@@ -4056,7 +4057,8 @@
    "Yerevan City|id:172441|390|250",
    "Yerevan City|id:176034|390|230",
    "Yerevan City|id:88098|390|190",
-   "Yerevan City|id:162592|390|270"
+   "Yerevan City|id:162592|390|270",
+   "Yerevan City|id:99728|390|350"
   ]
  },
  "queues": {
@@ -6249,20 +6251,20 @@
     "img": "https://www.sas.am/upload/Sh/imageCache/260/085/0857761980862800.webp",
     "url": "https://www.sas.am/catalog/ketchup_tomatnyy_sous/63504/",
     "key": "SAS|id:63504|970|830"
+   },
+   {
+    "store": "SAS",
+    "title": "Մեկանգամյա օգտագործման ափսեներ 5 հատ",
+    "old": 1750,
+    "new": 1220,
+    "pct": 30,
+    "until": "01.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/odnorazovaya/940413/",
+    "key": "SAS|id:940413|1750|1220"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Խտ.կաթ «Կորովկա իզ Կորենովկի» վան.8.5% փաթ.270գր",
-    "old": 630,
-    "new": 570,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175156.png",
-    "url": "https://yerevan-city.am/shop/product-details/191439",
-    "key": "Yerevan City|id:191439|630|570"
-   },
    {
     "store": "Yerevan City",
     "title": "Խտացրած կաթ «Ալեքսեևսկոյե» 8.5% փաթեթ 270գր",
@@ -8440,12 +8442,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1160251.png",
     "url": "https://yerevan-city.am/shop/product-details/162592",
     "key": "Yerevan City|id:162592|390|270"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կետչուպ «Պրիմո» հայկական 400գր",
+    "old": 390,
+    "new": 350,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1135133.png",
+    "url": "https://yerevan-city.am/shop/product-details/99728",
+    "key": "Yerevan City|id:99728|390|350"
    }
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-11-30T13:17:04.435017+04:00",
+ "rr": 0,
+ "last_publish": "2026-11-30T13:32:16.866438+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
