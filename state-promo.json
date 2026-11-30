@@ -2018,7 +2018,8 @@
    "SAS|id:488236|1630|1140",
    "SAS|id:63504|970|830",
    "SAS|id:940413|1750|1220",
-   "SAS|id:919535|2150|1490"
+   "SAS|id:919535|2150|1490",
+   "SAS|id:828319|5490|3840"
   ],
   "Yerevan City": [
    "Yerevan City|id:52485|89990|59987",
@@ -6254,20 +6255,20 @@
     "img": "",
     "url": "https://www.sas.am/catalog/showergell/919535/",
     "key": "SAS|id:919535|2150|1490"
+   },
+   {
+    "store": "SAS",
+    "title": "Լոգանքի գել «Dove Fresh Dewy» 620գ",
+    "old": 5490,
+    "new": 3840,
+    "pct": 30,
+    "until": "01.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/showergell/828319/",
+    "key": "SAS|id:828319|5490|3840"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Լոբի «Բոնդյուել» սպիտակ, տոմատի սոուսում 425գր",
-    "old": 630,
-    "new": 540,
-    "pct": 14,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1045034.png",
-    "url": "https://yerevan-city.am/shop/product-details/5839",
-    "key": "Yerevan City|id:5839|630|540"
-   },
    {
     "store": "Yerevan City",
     "title": "Խտ.կաթ «Կորովկա իզ Կորենովկի» շոկ.8.5% փաթ.270գր",
@@ -8460,8 +8461,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-11-30T14:32:42.499133+04:00",
+ "rr": 0,
+ "last_publish": "2026-11-30T14:47:12.948542+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
