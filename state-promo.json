@@ -4020,22 +4020,12 @@
    "Yerevan City|id:194363|490|430",
    "Yerevan City|id:728|490|450",
    "Yerevan City|id:4446|490|450",
-   "Yerevan City|id:40961|390|360"
+   "Yerevan City|id:40961|390|360",
+   "Yerevan City|id:95848|390|360"
   ]
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Պիստակ աղով «Waitrose & Partners» 100գ",
-    "old": 2390,
-    "new": 1670,
-    "pct": 30,
-    "until": "01.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/orekhi/969820/",
-    "key": "SAS|id:969820|2390|1670"
-   },
    {
     "store": "SAS",
     "title": "Զովացուցիչ գազավորված ըմպելիք վարդագույն թուրինջի «The London Essence Co» 150մլ",
@@ -8415,12 +8405,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1085635.png",
     "url": "https://yerevan-city.am/shop/product-details/40961",
     "key": "Yerevan City|id:40961|390|360"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Օճառ «Պրոտեքս» կրեմ 150գր",
+    "old": 390,
+    "new": 360,
+    "pct": 8,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1131859.png",
+    "url": "https://yerevan-city.am/shop/product-details/95848",
+    "key": "Yerevan City|id:95848|390|360"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-11-30T04:32:26.329083+04:00",
+ "rr": 1,
+ "last_publish": "2026-11-30T04:47:13.529786+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
