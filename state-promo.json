@@ -4119,22 +4119,12 @@
    "Yerevan City|id:194213|690|390",
    "Yerevan City|id:194223|690|370",
    "Yerevan City|id:195002|690|610",
-   "Yerevan City|id:23385|690|390"
+   "Yerevan City|id:23385|690|390",
+   "Yerevan City|id:23395|690|390"
   ]
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Լոգանքի գել «Palmolive Sweet Delight » 250մլ",
-    "old": 1590,
-    "new": 790,
-    "pct": 50,
-    "until": "01.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/showergell/611947/",
-    "key": "SAS|id:611947|1590|790"
-   },
    {
     "store": "SAS",
     "title": "Հյութ արքայախնձորի «Sandora» 0.97լ",
@@ -6317,17 +6307,6 @@
   "Yerevan City": [
    {
     "store": "Yerevan City",
-    "title": "Ծովախեցգետնի ձողիկներ «Վիչի» 220գր",
-    "old": 595,
-    "new": 495,
-    "pct": 17,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1046199.png",
-    "url": "https://yerevan-city.am/shop/product-details/1934",
-    "key": "Yerevan City|id:1934|595|495"
-   },
-   {
-    "store": "Yerevan City",
     "title": "Մակարոն-փետուր «Մակֆա» սիրողական 400գր",
     "old": 590,
     "new": 530,
@@ -8503,12 +8482,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1103134.png",
     "url": "https://yerevan-city.am/shop/product-details/23385",
     "key": "Yerevan City|id:23385|690|390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Երշիկ եփած բժշկական «Միթ Ֆուդ» 300գր",
+    "old": 690,
+    "new": 390,
+    "pct": 43,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1103132.png",
+    "url": "https://yerevan-city.am/shop/product-details/23395",
+    "key": "Yerevan City|id:23395|690|390"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-01T02:47:02.626613+04:00",
+ "last_publish": "2026-12-01T03:16:06.873779+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
