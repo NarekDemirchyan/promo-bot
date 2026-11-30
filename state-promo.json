@@ -2008,7 +2008,8 @@
    "SAS|id:511030|990|840",
    "SAS|id:946699|1950|1350",
    "SAS|id:946698|1950|1350",
-   "SAS|id:946658|750|520"
+   "SAS|id:946658|750|520",
+   "SAS|id:940414|1150|800"
   ],
   "Yerevan City": [
    "Yerevan City|id:52485|89990|59987",
@@ -6234,20 +6235,20 @@
     "img": "",
     "url": "https://www.sas.am/catalog/osvezhayushchiy_napitok/946658/",
     "key": "SAS|id:946658|750|520"
+   },
+   {
+    "store": "SAS",
+    "title": "Մեկանգամյա օգտագործման ափսեներ 6 հատ",
+    "old": 1150,
+    "new": 800,
+    "pct": 30,
+    "until": "01.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/230/707/7076092603197651.webp",
+    "url": "https://www.sas.am/catalog/odnorazovaya/940414/",
+    "key": "SAS|id:940414|1150|800"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Տարա ձեթի և քացախի համար «Հերեվին» 275մլ",
-    "old": 650,
-    "new": 390,
-    "pct": 40,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174936.png",
-    "url": "https://yerevan-city.am/shop/product-details/181210",
-    "key": "Yerevan City|id:181210|650|390"
-   },
    {
     "store": "Yerevan City",
     "title": "Կոմպոտ «Անուշ» մոշի 750մլ",
@@ -8440,8 +8441,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-11-30T09:17:04.565251+04:00",
+ "rr": 0,
+ "last_publish": "2026-11-30T09:32:16.203869+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
