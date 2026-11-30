@@ -4022,7 +4022,8 @@
    "Yerevan City|id:728|490|450",
    "Yerevan City|id:4446|490|450",
    "Yerevan City|id:40961|390|360",
-   "Yerevan City|id:95848|390|360"
+   "Yerevan City|id:95848|390|360",
+   "Yerevan City|id:90960|390|290"
   ]
  },
  "queues": {
@@ -8406,6 +8407,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1131859.png",
     "url": "https://yerevan-city.am/shop/product-details/95848",
     "key": "Yerevan City|id:95848|390|360"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոշիկի սպունգ «Սմարտ» սև",
+    "old": 390,
+    "new": 290,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1127940.png",
+    "url": "https://yerevan-city.am/shop/product-details/90960",
+    "key": "Yerevan City|id:90960|390|290"
    }
   ]
  },
