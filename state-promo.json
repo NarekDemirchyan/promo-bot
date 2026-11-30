@@ -2044,7 +2044,8 @@
    "SAS|id:919280|2090|1460",
    "SAS|id:916406|570|420",
    "SAS|id:206855|1570|1190",
-   "SAS|id:202245|930|880"
+   "SAS|id:202245|930|880",
+   "SAS|id:130634|590|530"
   ],
   "Yerevan City": [
    "Yerevan City|id:52485|89990|59987",
@@ -4113,7 +4114,8 @@
    "Yerevan City|id:192571|690|390",
    "Yerevan City|id:193278|690|345",
    "Yerevan City|id:193939|690|550",
-   "Yerevan City|id:194213|690|390"
+   "Yerevan City|id:194213|690|390",
+   "Yerevan City|id:194223|690|370"
   ]
  },
  "queues": {
@@ -6306,6 +6308,17 @@
     "img": "",
     "url": "https://www.sas.am/catalog/chipsy/202245/",
     "key": "SAS|id:202245|930|880"
+   },
+   {
+    "store": "SAS",
+    "title": "Տոմատի մածուկ «Արտֆուդ» 270գ",
+    "old": 590,
+    "new": 530,
+    "pct": 10,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/290/160/1603634093099951.webp",
+    "url": "https://www.sas.am/catalog/pasta_tomatnaya/130634/",
+    "key": "SAS|id:130634|590|530"
    }
   ],
   "Yerevan City": [
@@ -8497,6 +8510,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177984.png",
     "url": "https://yerevan-city.am/shop/product-details/194213",
     "key": "Yerevan City|id:194213|690|390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մատուցման ափսե կերամ.սպիտակ 26x17.5սմ 1հտ ՀԿՊ-4",
+    "old": 690,
+    "new": 370,
+    "pct": 46,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177994.png",
+    "url": "https://yerevan-city.am/shop/product-details/194223",
+    "key": "Yerevan City|id:194223|690|370"
    }
   ]
  },
