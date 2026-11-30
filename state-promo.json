@@ -2029,7 +2029,8 @@
    "SAS|id:786265|1950|970",
    "SAS|id:585029|1250|1050",
    "SAS|id:755751|450|220",
-   "SAS|id:919446|3290|2300"
+   "SAS|id:919446|3290|2300",
+   "SAS|id:711604|1750|1220"
   ],
   "Yerevan City": [
    "Yerevan City|id:52485|89990|59987",
@@ -4082,22 +4083,12 @@
    "Yerevan City|id:86792|390|350",
    "Yerevan City|id:75515|390|360",
    "Yerevan City|id:29886|390|195",
-   "Yerevan City|id:75514|390|360"
+   "Yerevan City|id:75514|390|360",
+   "Yerevan City|id:181327|390|260"
   ]
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Հյութ պարունակող ըմպելիք հատապտղային «Sandora» 0.95լ",
-    "old": 990,
-    "new": 940,
-    "pct": 5,
-    "until": "05.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/sok/167221/",
-    "key": "SAS|id:167221|990|940"
-   },
    {
     "store": "SAS",
     "title": "Նվերի տոպրակ մանկական «Top Model»",
@@ -6275,20 +6266,20 @@
     "img": "https://www.sas.am/upload/Sh/imageCache/100/090/0907602397244689.webp",
     "url": "https://www.sas.am/catalog/pechene_pryaniki/919446/",
     "key": "SAS|id:919446|3290|2300"
+   },
+   {
+    "store": "SAS",
+    "title": "Մեկանգամյա օգտագործման ափսեներ 5 հատ",
+    "old": 1750,
+    "new": 1220,
+    "pct": 30,
+    "until": "01.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/odnorazovaya/711604/",
+    "key": "SAS|id:711604|1750|1220"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Սուրճ աղացած «Կաֆֆա» Տատի, ռոբուստա 100գր",
-    "old": 630,
-    "new": 564,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1082941.png",
-    "url": "https://yerevan-city.am/shop/product-details/16430",
-    "key": "Yerevan City|id:16430|630|564"
-   },
    {
     "store": "Yerevan City",
     "title": "Եգիպտացորեն քաղցր «Օտ Գուրմանա» 425մլ",
@@ -8466,12 +8457,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1118488.png",
     "url": "https://yerevan-city.am/shop/product-details/75514",
     "key": "Yerevan City|id:75514|390|360"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մակարոն-ժապավեն «Գրանչիտելլի» 450գր",
+    "old": 390,
+    "new": 260,
+    "pct": 33,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175037.png",
+    "url": "https://yerevan-city.am/shop/product-details/181327",
+    "key": "Yerevan City|id:181327|390|260"
    }
   ]
  },
  "seeded": true,
  "rr": 1,
- "last_publish": "2026-11-30T20:32:21.589306+04:00",
+ "last_publish": "2026-11-30T20:47:14.689985+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
