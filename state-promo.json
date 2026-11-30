@@ -4046,22 +4046,12 @@
    "Yerevan City|id:180589|390|220",
    "Yerevan City|id:191528|390|250",
    "Yerevan City|id:99726|390|350",
-   "Yerevan City|id:179067|390|150"
+   "Yerevan City|id:179067|390|150",
+   "Yerevan City|id:172460|390|260"
   ]
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Լվացքի գել գունավոր «Felce Azzurra Active» 1595մլ",
-    "old": 5190,
-    "new": 3630,
-    "pct": 30,
-    "until": "30.11.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/stiralnyy_poroshok/271441/",
-    "key": "SAS|id:271441|5190|3630"
-   },
    {
     "store": "SAS",
     "title": "Սպասք լվանալու հեղուկ «Fairy» 900մլ",
@@ -6255,17 +6245,6 @@
   "Yerevan City": [
    {
     "store": "Yerevan City",
-    "title": "Թխվածքաբլիթ «Չոկո Փայ» ձմերուկ 6հտ 180գր",
-    "old": 650,
-    "new": 440,
-    "pct": 32,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1171218.png",
-    "url": "https://yerevan-city.am/shop/product-details/177579",
-    "key": "Yerevan City|id:177579|650|440"
-   },
-   {
-    "store": "Yerevan City",
     "title": "Պիալա «ՍԴՑ» բեժ, կլոր 14.5սմ 1հտ ՍԴՑ-26-6",
     "old": 650,
     "new": 450,
@@ -8441,6 +8420,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1172774.png",
     "url": "https://yerevan-city.am/shop/product-details/179067",
     "key": "Yerevan City|id:179067|390|150"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Զուգարանի թուղթ «ԶհիՅին» ՅաՀուա, 4շերտ 1հտ",
+    "old": 390,
+    "new": 260,
+    "pct": 33,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1166029.png",
+    "url": "https://yerevan-city.am/shop/product-details/172460",
+    "key": "Yerevan City|id:172460|390|260"
    }
   ]
  },
