@@ -2042,7 +2042,8 @@
    "SAS|id:832810|3100|1550",
    "SAS|id:675739|1590|1100",
    "SAS|id:919280|2090|1460",
-   "SAS|id:916406|570|420"
+   "SAS|id:916406|570|420",
+   "SAS|id:206855|1570|1190"
   ],
   "Yerevan City": [
    "Yerevan City|id:52485|89990|59987",
@@ -4109,22 +4110,12 @@
    "Yerevan City|id:161405|690|470",
    "Yerevan City|id:174858|690|495",
    "Yerevan City|id:192571|690|390",
-   "Yerevan City|id:193278|690|345"
+   "Yerevan City|id:193278|690|345",
+   "Yerevan City|id:193939|690|550"
   ]
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Լվացքի գել ունիվերսալ «Felce Azzurra Aleppo» 1595մլ",
-    "old": 5190,
-    "new": 3630,
-    "pct": 30,
-    "until": "30.11.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/stiralnyy_poroshok/384788/",
-    "key": "SAS|id:384788|5190|3630"
-   },
    {
     "store": "SAS",
     "title": "Սափրվելու փրփուր «Gillette XL Original Sensitive» 300մլ",
@@ -6302,20 +6293,20 @@
     "img": "https://www.sas.am/upload/Sh/imageCache/208/921/9217123532926873.webp",
     "url": "https://www.sas.am/catalog/chipsy/916406/",
     "key": "SAS|id:916406|570|420"
+   },
+   {
+    "store": "SAS",
+    "title": "Շոկոլադե սալիկ նուշով «Ritter Sport Whole Almonds» 100գ",
+    "old": 1570,
+    "new": 1190,
+    "pct": 24,
+    "until": "15.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/236/268/2688023487671897.webp",
+    "url": "https://www.sas.am/catalog/plitka/206855/",
+    "key": "SAS|id:206855|1570|1190"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Լոբի «Բոնդյուել» սպիտակ, դասական 425մլ",
-    "old": 610,
-    "new": 510,
-    "pct": 16,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1040635.png",
-    "url": "https://yerevan-city.am/shop/product-details/9953",
-    "key": "Yerevan City|id:9953|610|510"
-   },
    {
     "store": "Yerevan City",
     "title": "Սափրող սարք «Ժիլետ» Բլու3 1հտ",
@@ -8493,12 +8484,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177025.png",
     "url": "https://yerevan-city.am/shop/product-details/193278",
     "key": "Yerevan City|id:193278|690|345"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Աղցանաման «ԻքսՅՑ» բեժ կլոր 17.8սմ 1հտ ՀՖ161-5",
+    "old": 690,
+    "new": 550,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177707.png",
+    "url": "https://yerevan-city.am/shop/product-details/193939",
+    "key": "Yerevan City|id:193939|690|550"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-01T01:46:54.999008+04:00",
+ "last_publish": "2026-12-01T02:02:27.174710+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
