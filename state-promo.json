@@ -4086,22 +4086,12 @@
    "Yerevan City|id:29886|390|195",
    "Yerevan City|id:75514|390|360",
    "Yerevan City|id:181327|390|260",
-   "Yerevan City|id:170896|390|360"
+   "Yerevan City|id:170896|390|360",
+   "Yerevan City|id:5320|390|330"
   ]
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Նվերի տոպրակ մանկական «Top Model»",
-    "old": 100,
-    "new": 50,
-    "pct": 50,
-    "until": "01.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/300/476/4769191875173930.webp",
-    "url": "https://www.sas.am/catalog/_gift_accessories/829139/",
-    "key": "SAS|id:829139|100|50"
-   },
    {
     "store": "SAS",
     "title": "Հյութ նարնջի և մանդարինի «Sandora» 0.95լ",
@@ -8481,12 +8471,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1164562.png",
     "url": "https://yerevan-city.am/shop/product-details/170896",
     "key": "Yerevan City|id:170896|390|360"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Բիսքվիթ «Կինդեր» դելիս 39գր",
+    "old": 390,
+    "new": 330,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1039684.png",
+    "url": "https://yerevan-city.am/shop/product-details/5320",
+    "key": "Yerevan City|id:5320|390|330"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-11-30T21:02:44.454952+04:00",
+ "rr": 1,
+ "last_publish": "2026-11-30T21:19:37.121445+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
