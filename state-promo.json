@@ -4030,22 +4030,12 @@
    "Yerevan City|id:90960|390|290",
    "Yerevan City|id:90961|390|290",
    "Yerevan City|id:95849|390|360",
-   "Yerevan City|id:157693|390|360"
+   "Yerevan City|id:157693|390|360",
+   "Yerevan City|id:157694|390|360"
   ]
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Շամպուն «Head & Shoulders Pure Intense Oil Control» 250մլ",
-    "old": 2350,
-    "new": 1640,
-    "pct": 30,
-    "until": "01.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/137/038/038503694788386.webp",
-    "url": "https://www.sas.am/catalog/dlya_volos2/954683/",
-    "key": "SAS|id:954683|2350|1640"
-   },
    {
     "store": "SAS",
     "title": "Շամպուն «Head & Shoulders Pro-Expert» 250մլ",
@@ -8425,12 +8415,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1155358.png",
     "url": "https://yerevan-city.am/shop/product-details/157693",
     "key": "Yerevan City|id:157693|390|360"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Օճառ «Պրոտեքս» սնուցում 150գր",
+    "old": 390,
+    "new": 360,
+    "pct": 8,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1155359.png",
+    "url": "https://yerevan-city.am/shop/product-details/157694",
+    "key": "Yerevan City|id:157694|390|360"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-11-30T06:46:08.289965+04:00",
+ "rr": 1,
+ "last_publish": "2026-11-30T07:02:24.718203+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
