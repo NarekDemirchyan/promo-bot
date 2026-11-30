@@ -4068,22 +4068,12 @@
    "Yerevan City|id:178371|390|190",
    "Yerevan City|id:193947|390|230",
    "Yerevan City|id:178493|390|190",
-   "Yerevan City|id:86793|390|350"
+   "Yerevan City|id:86793|390|350",
+   "Yerevan City|id:191567|390|250"
   ]
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Չոր շամպուն «Batiste Cherry» 200մլ",
-    "old": 2990,
-    "new": 1490,
-    "pct": 50,
-    "until": "01.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/dlya_volos2/202998/",
-    "key": "SAS|id:202998|2990|1490"
-   },
    {
     "store": "SAS",
     "title": "Լվացքի կոնդիցիոներ «Felce Azzurra Argan & Vanilla» 900մլ",
@@ -8463,12 +8453,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1124629.png",
     "url": "https://yerevan-city.am/shop/product-details/86793",
     "key": "Yerevan City|id:86793|390|350"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թաս պլաստմասե «Բագեր» Քլովեր 1500մլ ԲԳ-294",
+    "old": 390,
+    "new": 250,
+    "pct": 36,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175294.png",
+    "url": "https://yerevan-city.am/shop/product-details/191567",
+    "key": "Yerevan City|id:191567|390|250"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-11-30T16:47:11.272679+04:00",
+ "rr": 1,
+ "last_publish": "2026-11-30T17:02:38.636684+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
