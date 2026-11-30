@@ -2015,7 +2015,8 @@
    "SAS|id:904066|3690|1840",
    "SAS|id:884833|4390|2990",
    "SAS|id:786263|1950|970",
-   "SAS|id:488236|1630|1140"
+   "SAS|id:488236|1630|1140",
+   "SAS|id:63504|970|830"
   ],
   "Yerevan City": [
    "Yerevan City|id:52485|89990|59987",
@@ -4054,22 +4055,12 @@
    "Yerevan City|id:172460|390|260",
    "Yerevan City|id:172441|390|250",
    "Yerevan City|id:176034|390|230",
-   "Yerevan City|id:88098|390|190"
+   "Yerevan City|id:88098|390|190",
+   "Yerevan City|id:162592|390|270"
   ]
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Էներգետիկ գազավորված ըմպելիք «Netflix Squid Game Mango» 0.25լ",
-    "old": 980,
-    "new": 680,
-    "pct": 31,
-    "until": "01.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/585/490/4904272409222334.webp",
-    "url": "https://www.sas.am/catalog/kokteyl_energeticheskiy_napitok/836256/",
-    "key": "SAS|id:836256|980|680"
-   },
    {
     "store": "SAS",
     "title": "Բերանի խոռոչի ողողման հեղուկ «Listerine Spearmint» 250մլ",
@@ -6247,20 +6238,20 @@
     "img": "https://www.sas.am/upload/Sh/imageCache/534/600/6005501462845297.webp",
     "url": "https://www.sas.am/catalog/vermishel_lapsha2/488236/",
     "key": "SAS|id:488236|1630|1140"
+   },
+   {
+    "store": "SAS",
+    "title": "Կետչուպ կծու «Heinz Супер Острый» 320գ",
+    "old": 970,
+    "new": 830,
+    "pct": 14,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/260/085/0857761980862800.webp",
+    "url": "https://www.sas.am/catalog/ketchup_tomatnyy_sous/63504/",
+    "key": "SAS|id:63504|970|830"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Թխվածքաբլիթ-մյուսլի «Լյուբյատովո» լոռ-չամիչ 120գ",
-    "old": 640,
-    "new": 470,
-    "pct": 27,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1099079.png",
-    "url": "https://yerevan-city.am/shop/product-details/10730",
-    "key": "Yerevan City|id:10730|640|470"
-   },
    {
     "store": "Yerevan City",
     "title": "Խտ.կաթ «Կորովկա իզ Կորենովկի» վան.8.5% փաթ.270գր",
@@ -8438,12 +8429,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1125628.png",
     "url": "https://yerevan-city.am/shop/product-details/88098",
     "key": "Yerevan City|id:88098|390|190"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Դանակ ձկան թեփուկները մաքրելու համար Ա224",
+    "old": 390,
+    "new": 270,
+    "pct": 31,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1160251.png",
+    "url": "https://yerevan-city.am/shop/product-details/162592",
+    "key": "Yerevan City|id:162592|390|270"
    }
   ]
  },
  "seeded": true,
  "rr": 1,
- "last_publish": "2026-11-30T13:02:41.810959+04:00",
+ "last_publish": "2026-11-30T13:17:04.435017+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
