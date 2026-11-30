@@ -4058,22 +4058,12 @@
    "Yerevan City|id:176034|390|230",
    "Yerevan City|id:88098|390|190",
    "Yerevan City|id:162592|390|270",
-   "Yerevan City|id:99728|390|350"
+   "Yerevan City|id:99728|390|350",
+   "Yerevan City|id:87579|390|280"
   ]
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Բերանի խոռոչի ողողման հեղուկ «Listerine Spearmint» 250մլ",
-    "old": 2150,
-    "new": 1490,
-    "pct": 31,
-    "until": "01.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/opalaskivatel_rta/495065/",
-    "key": "SAS|id:495065|2150|1490"
-   },
    {
     "store": "SAS",
     "title": "Լոգանքի գել «Reebok Activate Your Senses» 400մլ",
@@ -8453,12 +8443,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1135133.png",
     "url": "https://yerevan-city.am/shop/product-details/99728",
     "key": "Yerevan City|id:99728|390|350"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կարմիր պղպեղ «Զոլոտոյե Տեստո» ապխ.քաղցր, աղաց.15գ",
+    "old": 390,
+    "new": 280,
+    "pct": 28,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1125182.png",
+    "url": "https://yerevan-city.am/shop/product-details/87579",
+    "key": "Yerevan City|id:87579|390|280"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-11-30T13:32:16.866438+04:00",
+ "rr": 1,
+ "last_publish": "2026-11-30T13:49:42.285432+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
