@@ -2002,7 +2002,8 @@
    "SAS|id:951869|27500|13750",
    "SAS|id:951868|27500|13750",
    "SAS|id:951049|8500|7500",
-   "SAS|id:948376|2590|1790"
+   "SAS|id:948376|2590|1790",
+   "SAS|id:948373|2590|1790"
   ],
   "Yerevan City": [
    "Yerevan City|id:52485|89990|59987",
@@ -4028,7 +4029,8 @@
    "Yerevan City|id:95848|390|360",
    "Yerevan City|id:90960|390|290",
    "Yerevan City|id:90961|390|290",
-   "Yerevan City|id:95849|390|360"
+   "Yerevan City|id:95849|390|360",
+   "Yerevan City|id:157693|390|360"
   ]
  },
  "queues": {
@@ -6221,6 +6223,17 @@
     "img": "https://www.sas.am/upload/Sh/imageCache/265/556/5560733343801668.webp",
     "url": "https://www.sas.am/catalog/antiperspirantt/948376/",
     "key": "SAS|id:948376|2590|1790"
+   },
+   {
+    "store": "SAS",
+    "title": "Հակաքրտինքային աէրոզոլային միջոց «Old Spice Cold Spice» 150մլ",
+    "old": 2590,
+    "new": 1790,
+    "pct": 31,
+    "until": "01.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/254/253/2538742178102904.webp",
+    "url": "https://www.sas.am/catalog/antiperspirantt/948373/",
+    "key": "SAS|id:948373|2590|1790"
    }
   ],
   "Yerevan City": [
@@ -8412,6 +8425,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1131860.png",
     "url": "https://yerevan-city.am/shop/product-details/95849",
     "key": "Yerevan City|id:95849|390|360"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Օճառ «Պրոտեքս» զգայուն մաշկի համար 150գր",
+    "old": 390,
+    "new": 360,
+    "pct": 8,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1155358.png",
+    "url": "https://yerevan-city.am/shop/product-details/157693",
+    "key": "Yerevan City|id:157693|390|360"
    }
   ]
  },
