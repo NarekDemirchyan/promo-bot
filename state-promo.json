@@ -2009,7 +2009,8 @@
    "SAS|id:946699|1950|1350",
    "SAS|id:946698|1950|1350",
    "SAS|id:946658|750|520",
-   "SAS|id:940414|1150|800"
+   "SAS|id:940414|1150|800",
+   "SAS|id:729680|1950|1350"
   ],
   "Yerevan City": [
    "Yerevan City|id:52485|89990|59987",
@@ -4043,22 +4044,12 @@
    "Yerevan City|id:174489|390|240",
    "Yerevan City|id:180589|390|220",
    "Yerevan City|id:191528|390|250",
-   "Yerevan City|id:99726|390|350"
+   "Yerevan City|id:99726|390|350",
+   "Yerevan City|id:179067|390|150"
   ]
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Շամպուն «Syoss Keratin» 440մլ",
-    "old": 2190,
-    "new": 1530,
-    "pct": 30,
-    "until": "01.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/263/161/1616012554831944.webp",
-    "url": "https://www.sas.am/catalog/dlya_volos2/707113/",
-    "key": "SAS|id:707113|2190|1530"
-   },
    {
     "store": "SAS",
     "title": "Լվացքի գել գունավոր «Felce Azzurra Active» 1595մլ",
@@ -6236,6 +6227,17 @@
     "img": "https://www.sas.am/upload/Sh/imageCache/230/707/7076092603197651.webp",
     "url": "https://www.sas.am/catalog/odnorazovaya/940414/",
     "key": "SAS|id:940414|1150|800"
+   },
+   {
+    "store": "SAS",
+    "title": "Հակաքրտինքային միջոց-սթիք «Dove Powder» 45գ",
+    "old": 1950,
+    "new": 1350,
+    "pct": 31,
+    "until": "01.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/377/249/2491552317560553.webp",
+    "url": "https://www.sas.am/catalog/antiperspirantt/729680/",
+    "key": "SAS|id:729680|1950|1350"
    }
   ],
   "Yerevan City": [
@@ -8427,12 +8429,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1135131.png",
     "url": "https://yerevan-city.am/shop/product-details/99726",
     "key": "Yerevan City|id:99726|390|350"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ծամվող կոնֆետ «Բարատ» մրգային աղցան 36գր",
+    "old": 390,
+    "new": 150,
+    "pct": 62,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1172774.png",
+    "url": "https://yerevan-city.am/shop/product-details/179067",
+    "key": "Yerevan City|id:179067|390|150"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-11-30T10:31:16.970468+04:00",
+ "rr": 1,
+ "last_publish": "2026-11-30T10:47:07.816551+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
