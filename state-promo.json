@@ -2043,7 +2043,8 @@
    "SAS|id:675739|1590|1100",
    "SAS|id:919280|2090|1460",
    "SAS|id:916406|570|420",
-   "SAS|id:206855|1570|1190"
+   "SAS|id:206855|1570|1190",
+   "SAS|id:202245|930|880"
   ],
   "Yerevan City": [
    "Yerevan City|id:52485|89990|59987",
@@ -4111,22 +4112,12 @@
    "Yerevan City|id:174858|690|495",
    "Yerevan City|id:192571|690|390",
    "Yerevan City|id:193278|690|345",
-   "Yerevan City|id:193939|690|550"
+   "Yerevan City|id:193939|690|550",
+   "Yerevan City|id:194213|690|390"
   ]
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Սափրվելու փրփուր «Gillette XL Original Sensitive» 300մլ",
-    "old": 1950,
-    "new": 970,
-    "pct": 50,
-    "until": "01.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/350/362/3629693169699376.webp",
-    "url": "https://www.sas.am/catalog/pena_gel_dlya_britya/937086/",
-    "key": "SAS|id:937086|1950|970"
-   },
    {
     "store": "SAS",
     "title": "Բերանի խոռոչի ողողման հեղուկ «Colgate Plax Fresh & Protect» 100մլ",
@@ -6304,20 +6295,20 @@
     "img": "https://www.sas.am/upload/Sh/imageCache/236/268/2688023487671897.webp",
     "url": "https://www.sas.am/catalog/plitka/206855/",
     "key": "SAS|id:206855|1570|1190"
+   },
+   {
+    "store": "SAS",
+    "title": "Չիպս պանրի «Lay's Сыр» 150գ",
+    "old": 930,
+    "new": 880,
+    "pct": 5,
+    "until": "04.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/chipsy/202245/",
+    "key": "SAS|id:202245|930|880"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Սափրող սարք «Ժիլետ» Բլու3 1հտ",
-    "old": 610,
-    "new": 560,
-    "pct": 8,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1034978.png",
-    "url": "https://yerevan-city.am/shop/product-details/30730",
-    "key": "Yerevan City|id:30730|610|560"
-   },
    {
     "store": "Yerevan City",
     "title": "Ատամի խոզանակ «Քոլգեյթ» մաքրության էքսպերտ",
@@ -8495,12 +8486,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177707.png",
     "url": "https://yerevan-city.am/shop/product-details/193939",
     "key": "Yerevan City|id:193939|690|550"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հարիչ սուրճի համար «Շենգյա» Ե5952",
+    "old": 690,
+    "new": 390,
+    "pct": 43,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177984.png",
+    "url": "https://yerevan-city.am/shop/product-details/194213",
+    "key": "Yerevan City|id:194213|690|390"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-01T02:02:27.174710+04:00",
+ "last_publish": "2026-12-01T02:20:38.301673+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
