@@ -2020,7 +2020,8 @@
    "SAS|id:940413|1750|1220",
    "SAS|id:919535|2150|1490",
    "SAS|id:828319|5490|3840",
-   "SAS|id:624718|3250|1620"
+   "SAS|id:624718|3250|1620",
+   "SAS|id:920395|4350|3040"
   ],
   "Yerevan City": [
    "Yerevan City|id:52485|89990|59987",
@@ -6258,20 +6259,20 @@
     "img": "https://www.sas.am/upload/Sh/imageCache/332/251/2510193827063401.webp",
     "url": "https://www.sas.am/catalog/chistyashchie_sredstva/624718/",
     "key": "SAS|id:624718|3250|1620"
+   },
+   {
+    "store": "SAS",
+    "title": "Մածուկ սպիտակուցային «Kala Buka» 200գ",
+    "old": 4350,
+    "new": 3040,
+    "pct": 30,
+    "until": "01.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/198/266/266853279444556.webp",
+    "url": "https://www.sas.am/catalog/krem/920395/",
+    "key": "SAS|id:920395|4350|3040"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Խտ.կաթ «Կորովկա իզ Կորենովկի» պիստ.8.5% փաթ.270գր",
-    "old": 630,
-    "new": 570,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175153.png",
-    "url": "https://yerevan-city.am/shop/product-details/191430",
-    "key": "Yerevan City|id:191430|630|570"
-   },
    {
     "store": "Yerevan City",
     "title": "Խտ.կաթ «Կորովկա իզ Կորենովկի» ազնվ.8.5% փաթ.270գր",
@@ -8464,8 +8465,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-11-30T15:47:04.921217+04:00",
+ "rr": 0,
+ "last_publish": "2026-11-30T16:02:33.690734+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
