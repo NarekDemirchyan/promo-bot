@@ -2034,7 +2034,8 @@
    "SAS|id:707564|2590|1290",
    "SAS|id:170281|1990|1390",
    "SAS|id:930158|2350|1640",
-   "SAS|id:646644|19500|9750"
+   "SAS|id:646644|19500|9750",
+   "SAS|id:919293|2190|1530"
   ],
   "Yerevan City": [
    "Yerevan City|id:52485|89990|59987",
@@ -4092,7 +4093,8 @@
    "Yerevan City|id:170896|390|360",
    "Yerevan City|id:5320|390|330",
    "Yerevan City|id:172031|390|220",
-   "Yerevan City|id:33926|390|290"
+   "Yerevan City|id:33926|390|290",
+   "Yerevan City|id:29883|390|195"
   ]
  },
  "queues": {
@@ -6285,6 +6287,17 @@
     "img": "",
     "url": "https://www.sas.am/catalog/vse_dlya_ukhoda_za_telom_ustarelo/646644/",
     "key": "SAS|id:646644|19500|9750"
+   },
+   {
+    "store": "SAS",
+    "title": "Ապուր կարմիր պղպեղով և ռեհանով «Mema Roasted Red Pepper & Basil» 480մլ",
+    "old": 2190,
+    "new": 1530,
+    "pct": 30,
+    "until": "01.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/baklazhan/919293/",
+    "key": "SAS|id:919293|2190|1530"
    }
   ],
   "Yerevan City": [
@@ -8476,6 +8489,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1050362.png",
     "url": "https://yerevan-city.am/shop/product-details/33926",
     "key": "Yerevan City|id:33926|390|290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մարտկոց «Էներջայզեր» Ալկալայն Փաուեր ԱԱԱ 1.5Վ 1հտ",
+    "old": 390,
+    "new": 195,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1100766.png",
+    "url": "https://yerevan-city.am/shop/product-details/29883",
+    "key": "Yerevan City|id:29883|390|195"
    }
   ]
  },
