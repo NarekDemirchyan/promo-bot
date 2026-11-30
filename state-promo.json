@@ -2046,7 +2046,8 @@
    "SAS|id:206855|1570|1190",
    "SAS|id:202245|930|880",
    "SAS|id:130634|590|530",
-   "SAS|id:202316|1460|1340"
+   "SAS|id:202316|1460|1340",
+   "SAS|id:202208|930|880"
   ],
   "Yerevan City": [
    "Yerevan City|id:52485|89990|59987",
@@ -4117,22 +4118,12 @@
    "Yerevan City|id:193939|690|550",
    "Yerevan City|id:194213|690|390",
    "Yerevan City|id:194223|690|370",
-   "Yerevan City|id:195002|690|610"
+   "Yerevan City|id:195002|690|610",
+   "Yerevan City|id:23385|690|390"
   ]
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Հեղուկ օճառ «Method Waterfall» 354մլ",
-    "old": 3250,
-    "new": 1620,
-    "pct": 50,
-    "until": "01.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/liqsoup/830603/",
-    "key": "SAS|id:830603|3250|1620"
-   },
    {
     "store": "SAS",
     "title": "Լոգանքի գել «Palmolive Sweet Delight » 250մլ",
@@ -6310,20 +6301,20 @@
     "img": "https://www.sas.am/upload/Sh/imageCache/368/729/7297212973792192.webp",
     "url": "https://www.sas.am/catalog/chipsy/202316/",
     "key": "SAS|id:202316|1460|1340"
+   },
+   {
+    "store": "SAS",
+    "title": "Չիպս պապրիկայի «Lay's Papryka» 150գ",
+    "old": 930,
+    "new": 880,
+    "pct": 5,
+    "until": "04.01.2027",
+    "img": "https://www.sas.am/upload/Sh/imageCache/161/224/224564453151135.webp",
+    "url": "https://www.sas.am/catalog/chipsy/202208/",
+    "key": "SAS|id:202208|930|880"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Արևածաղկի սերմ «Օտ Մարտինա» գծավոր, ծովի աղ 150գր",
-    "old": 600,
-    "new": 490,
-    "pct": 18,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1071707.png",
-    "url": "https://yerevan-city.am/shop/product-details/16619",
-    "key": "Yerevan City|id:16619|600|490"
-   },
    {
     "store": "Yerevan City",
     "title": "Ծովախեցգետնի ձողիկներ «Վիչի» 220գր",
@@ -8501,6 +8492,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178809.png",
     "url": "https://yerevan-city.am/shop/product-details/195002",
     "key": "Yerevan City|id:195002|690|610"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Երշիկ եփած սիրողական «Միթ Ֆուդ» 300գր",
+    "old": 690,
+    "new": 390,
+    "pct": 43,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1103134.png",
+    "url": "https://yerevan-city.am/shop/product-details/23385",
+    "key": "Yerevan City|id:23385|690|390"
    }
   ]
  },
