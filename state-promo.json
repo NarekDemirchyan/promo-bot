@@ -2005,7 +2005,8 @@
    "SAS|id:948376|2590|1790",
    "SAS|id:948373|2590|1790",
    "SAS|id:947195|3950|2760",
-   "SAS|id:511030|990|840"
+   "SAS|id:511030|990|840",
+   "SAS|id:946699|1950|1350"
   ],
   "Yerevan City": [
    "Yerevan City|id:52485|89990|59987",
@@ -4034,7 +4035,8 @@
    "Yerevan City|id:95849|390|360",
    "Yerevan City|id:157693|390|360",
    "Yerevan City|id:157694|390|360",
-   "Yerevan City|id:169898|390|360"
+   "Yerevan City|id:169898|390|360",
+   "Yerevan City|id:169902|390|360"
   ]
  },
  "queues": {
@@ -6227,6 +6229,17 @@
     "img": "",
     "url": "https://www.sas.am/catalog/orekhi/511030/",
     "key": "SAS|id:511030|990|840"
+   },
+   {
+    "store": "SAS",
+    "title": "Հակաքրտինքային միջոց-սթիք «Dove Advanced Care Cool Essentials» 45գ",
+    "old": 1950,
+    "new": 1350,
+    "pct": 31,
+    "until": "01.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/deodorantbodyspray/946699/",
+    "key": "SAS|id:946699|1950|1350"
    }
   ],
   "Yerevan City": [
@@ -8418,6 +8431,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1163646.png",
     "url": "https://yerevan-city.am/shop/product-details/169898",
     "key": "Yerevan City|id:169898|390|360"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Օճառ «Փալմոլիվ» մերսում 150գր",
+    "old": 390,
+    "new": 360,
+    "pct": 8,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1163644.png",
+    "url": "https://yerevan-city.am/shop/product-details/169902",
+    "key": "Yerevan City|id:169902|390|360"
    }
   ]
  },
