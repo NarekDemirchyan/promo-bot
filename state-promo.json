@@ -2045,7 +2045,8 @@
    "SAS|id:916406|570|420",
    "SAS|id:206855|1570|1190",
    "SAS|id:202245|930|880",
-   "SAS|id:130634|590|530"
+   "SAS|id:130634|590|530",
+   "SAS|id:202316|1460|1340"
   ],
   "Yerevan City": [
    "Yerevan City|id:52485|89990|59987",
@@ -4115,22 +4116,12 @@
    "Yerevan City|id:193278|690|345",
    "Yerevan City|id:193939|690|550",
    "Yerevan City|id:194213|690|390",
-   "Yerevan City|id:194223|690|370"
+   "Yerevan City|id:194223|690|370",
+   "Yerevan City|id:195002|690|610"
   ]
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Լոգանքի գել «Felce Azzurra Narcissus» 650մլ",
-    "old": 2550,
-    "new": 1780,
-    "pct": 30,
-    "until": "30.11.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/showergell/918657/",
-    "key": "SAS|id:918657|2550|1780"
-   },
    {
     "store": "SAS",
     "title": "Հեղուկ օճառ «Method Waterfall» 354մլ",
@@ -6308,20 +6299,20 @@
     "img": "https://www.sas.am/upload/Sh/imageCache/290/160/1603634093099951.webp",
     "url": "https://www.sas.am/catalog/pasta_tomatnaya/130634/",
     "key": "SAS|id:130634|590|530"
+   },
+   {
+    "store": "SAS",
+    "title": "Չիպս օրիգինալ «Pringles» 165գ",
+    "old": 1460,
+    "new": 1340,
+    "pct": 8,
+    "until": "14.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/368/729/7297212973792192.webp",
+    "url": "https://www.sas.am/catalog/chipsy/202316/",
+    "key": "SAS|id:202316|1460|1340"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Հյութ պար.ըմպելիք «ՕԿՖ» Ֆերմ. հալվե 500մլ",
-    "old": 600,
-    "new": 485,
-    "pct": 19,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174202.png",
-    "url": "https://yerevan-city.am/shop/product-details/180469",
-    "key": "Yerevan City|id:180469|600|485"
-   },
    {
     "store": "Yerevan City",
     "title": "Արևածաղկի սերմ «Օտ Մարտինա» գծավոր, ծովի աղ 150գր",
@@ -8499,6 +8490,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177994.png",
     "url": "https://yerevan-city.am/shop/product-details/194223",
     "key": "Yerevan City|id:194223|690|370"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մարինացված կոճղասունկ «Օտ Գուրմանա» ա/տ 314մլ",
+    "old": 690,
+    "new": 610,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178809.png",
+    "url": "https://yerevan-city.am/shop/product-details/195002",
+    "key": "Yerevan City|id:195002|690|610"
    }
   ]
  },
@@ -8513,7 +8515,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 96,
+ "city_page": 97,
  "city_key_migrated": true,
  "city_price_migrated": true
 }
