@@ -2100,7 +2100,8 @@
    "SAS|id:3805|990|910",
    "SAS|id:89003|830|750",
    "SAS|id:75108|1050|930",
-   "SAS|id:738933|390|340"
+   "SAS|id:738933|390|340",
+   "SAS|id:202320|1460|1340"
   ],
   "Yerevan City": [
    "Yerevan City|id:52485|89990|59987",
@@ -4174,7 +4175,29 @@
    "Yerevan City|id:195002|690|610",
    "Yerevan City|id:23385|690|390",
    "Yerevan City|id:23395|690|390",
-   "Yerevan City|id:191663|690|345"
+   "Yerevan City|id:191663|690|345",
+   "Yerevan City|id:194354|490|290",
+   "Yerevan City|id:194358|490|290",
+   "Yerevan City|id:194378|490|220",
+   "Yerevan City|id:194463|490|320",
+   "Yerevan City|id:195649|490|245",
+   "Yerevan City|id:195650|490|245",
+   "Yerevan City|id:1047|480|360",
+   "Yerevan City|id:2054|480|430",
+   "Yerevan City|id:4472|480|390",
+   "Yerevan City|id:8074|480|290",
+   "Yerevan City|id:40526|480|390",
+   "Yerevan City|id:40535|480|390",
+   "Yerevan City|id:40546|480|390",
+   "Yerevan City|id:50649|480|400",
+   "Yerevan City|id:57023|480|400",
+   "Yerevan City|id:57038|480|400",
+   "Yerevan City|id:75982|480|410",
+   "Yerevan City|id:116618|480|420",
+   "Yerevan City|id:116619|480|420",
+   "Yerevan City|id:170211|480|430",
+   "Yerevan City|id:170216|480|430",
+   "Yerevan City|id:170217|480|430"
   ]
  },
  "queues": {
@@ -6367,6 +6390,17 @@
     "img": "https://www.sas.am/upload/Sh/imageCache/975/813/8132052480268263.webp",
     "url": "https://www.sas.am/catalog/osvezhayushchiy_napitok/738933/",
     "key": "SAS|id:738933|390|340"
+   },
+   {
+    "store": "SAS",
+    "title": "Չիպս պապրիկայի «Pringles» 165գ",
+    "old": 1460,
+    "new": 1340,
+    "pct": 8,
+    "until": "14.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/135/905/9058312971041219.webp",
+    "url": "https://www.sas.am/catalog/chipsy/202320/",
+    "key": "SAS|id:202320|1460|1340"
    }
   ],
   "Yerevan City": [
@@ -8008,6 +8042,248 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175382.png",
     "url": "https://yerevan-city.am/shop/product-details/191663",
     "key": "Yerevan City|id:191663|690|345"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գազ.ըմպելիք «Չերնոգոլովկա» Մոխ.մանգո-ելակ 1լ",
+    "old": 490,
+    "new": 290,
+    "pct": 41,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178123.png",
+    "url": "https://yerevan-city.am/shop/product-details/194354",
+    "key": "Yerevan City|id:194354|490|290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գազ.ըմպելիք «Չերնոգոլովկա» Մոխ.լայմ-անանուխ 1լ",
+    "old": 490,
+    "new": 290,
+    "pct": 41,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178127.png",
+    "url": "https://yerevan-city.am/shop/product-details/194358",
+    "key": "Yerevan City|id:194358|490|290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պատառաքաղ աղանդերի 3հտ",
+    "old": 490,
+    "new": 220,
+    "pct": 55,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178145.png",
+    "url": "https://yerevan-city.am/shop/product-details/194378",
+    "key": "Yerevan City|id:194378|490|220"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Աղցանաման պլաստմասե «ՏՀԼ» 30սմ 88-148",
+    "old": 490,
+    "new": 320,
+    "pct": 35,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178242.png",
+    "url": "https://yerevan-city.am/shop/product-details/194463",
+    "key": "Yerevan City|id:194463|490|320"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ըմպ.յոգուրտ «Բ.Կրինկա» ծիրան ա/շ 1.5% 430գր",
+    "old": 490,
+    "new": 245,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179444.png",
+    "url": "https://yerevan-city.am/shop/product-details/195649",
+    "key": "Yerevan City|id:195649|490|245"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ըմպ.յոգուրտ «Բ.Կրինկա» ա/շ 1.5% 430գր",
+    "old": 490,
+    "new": 245,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179445.png",
+    "url": "https://yerevan-city.am/shop/product-details/195650",
+    "key": "Yerevan City|id:195650|490|245"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թեյ սև «Դիլմահ» խոշորատերև 50գր",
+    "old": 480,
+    "new": 360,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1039511.png",
+    "url": "https://yerevan-city.am/shop/product-details/1047",
+    "key": "Yerevan City|id:1047|480|360"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թխվածքաբլիթ «Լոտտե» Չոկո Փայ 6հտ 168գր",
+    "old": 480,
+    "new": 430,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1058616.png",
+    "url": "https://yerevan-city.am/shop/product-details/2054",
+    "key": "Yerevan City|id:2054|480|430"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սև պղպեղ «Մառանիկ» աղացած 50գր",
+    "old": 480,
+    "new": 390,
+    "pct": 19,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1042333.png",
+    "url": "https://yerevan-city.am/shop/product-details/4472",
+    "key": "Yerevan City|id:4472|480|390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սննդային թաղանթ «Ֆինո» 20մ",
+    "old": 480,
+    "new": 290,
+    "pct": 40,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1086685.png",
+    "url": "https://yerevan-city.am/shop/product-details/8074",
+    "key": "Yerevan City|id:8074|480|290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Լիմոնադ «Զեդազենի» տանձ ա/տ 0.5լ",
+    "old": 480,
+    "new": 390,
+    "pct": 19,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1072107.png",
+    "url": "https://yerevan-city.am/shop/product-details/40526",
+    "key": "Yerevan City|id:40526|480|390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Լիմոնադ «Զեդազենի» խաղող ա/տ 0.5լ",
+    "old": 480,
+    "new": 390,
+    "pct": 19,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1072110.png",
+    "url": "https://yerevan-city.am/shop/product-details/40535",
+    "key": "Yerevan City|id:40535|480|390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Լիմոնադ «Զեդազենի» թարխուն ա/տ 0.5լ",
+    "old": 480,
+    "new": 390,
+    "pct": 19,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1072109.png",
+    "url": "https://yerevan-city.am/shop/product-details/40546",
+    "key": "Yerevan City|id:40546|480|390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պաղպաղակ «Իզ Կորենովկի» բաժակ, շոկոլադե 100գր",
+    "old": 480,
+    "new": 400,
+    "pct": 17,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1049827.png",
+    "url": "https://yerevan-city.am/shop/product-details/50649",
+    "key": "Yerevan City|id:50649|480|400"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պաղպաղակ «Իզ Կորենովկի» բաժակ, պլոմբիր 100գր",
+    "old": 480,
+    "new": 400,
+    "pct": 17,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1043474.png",
+    "url": "https://yerevan-city.am/shop/product-details/57023",
+    "key": "Yerevan City|id:57023|480|400"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պաղպաղակ «Իզ Կորենովկի» բաժակ, կրեմ-բրյուլե 100գր",
+    "old": 480,
+    "new": 400,
+    "pct": 17,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1054234.png",
+    "url": "https://yerevan-city.am/shop/product-details/57038",
+    "key": "Yerevan City|id:57038|480|400"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Անձեռոցիկներ «Էկկա» Պրեմիում Էվրիդեյ, երկշերտ 150հտ",
+    "old": 480,
+    "new": 410,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1118931.png",
+    "url": "https://yerevan-city.am/shop/product-details/75982",
+    "key": "Yerevan City|id:75982|480|410"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սպասք լվանալու գել «Բիանկո» հալվե 500մլ",
+    "old": 480,
+    "new": 420,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1146759.png",
+    "url": "https://yerevan-city.am/shop/product-details/116618",
+    "key": "Yerevan City|id:116618|480|420"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սպասք լվանալու գել «Բիանկո» կանաչ թեյ 500մլ",
+    "old": 480,
+    "new": 420,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1146760.png",
+    "url": "https://yerevan-city.am/shop/product-details/116619",
+    "key": "Yerevan City|id:116619|480|420"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կետչուպ «Պրիմո» չիլի 750գր",
+    "old": 480,
+    "new": 430,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1163948.png",
+    "url": "https://yerevan-city.am/shop/product-details/170211",
+    "key": "Yerevan City|id:170211|480|430"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կետչուպ «Պրիմո» լոլիկի 750գր",
+    "old": 480,
+    "new": 430,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1163945.png",
+    "url": "https://yerevan-city.am/shop/product-details/170216",
+    "key": "Yerevan City|id:170216|480|430"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կետչուպ «Պրիմո» խորովածի 750գր",
+    "old": 480,
+    "new": 430,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1163947.png",
+    "url": "https://yerevan-city.am/shop/product-details/170217",
+    "key": "Yerevan City|id:170217|480|430"
    }
   ]
  },
@@ -8022,7 +8298,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 97,
+ "city_page": 98,
  "city_key_migrated": true,
  "city_price_migrated": true
 }
