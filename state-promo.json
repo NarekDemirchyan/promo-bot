@@ -2078,7 +2078,8 @@
    "SAS|id:6034|990|930",
    "SAS|id:971205|1780|1350",
    "SAS|id:971204|1780|1350",
-   "SAS|id:971200|1780|1350"
+   "SAS|id:971200|1780|1350",
+   "SAS|id:962787|5570|5150"
   ],
   "Yerevan City": [
    "Yerevan City|id:52485|89990|59987",
@@ -4157,17 +4158,6 @@
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Մատիտ «Dino World»",
-    "old": 2750,
-    "new": 1370,
-    "pct": 50,
-    "until": "01.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/vse_dlya_chercheniya/952103/",
-    "key": "SAS|id:952103|2750|1370"
-   },
    {
     "store": "SAS",
     "title": "Ֆլոմաստեր և ռետին «Dino World»",
@@ -6345,6 +6335,17 @@
     "img": "https://www.sas.am/upload/Sh/imageCache/424/852/8526081195375828.webp",
     "url": "https://www.sas.am/catalog/plitka/971200/",
     "key": "SAS|id:971200|1780|1350"
+   },
+   {
+    "store": "SAS",
+    "title": "Շոկոլադե կոնֆետների հավաքածու «Abtey Cognac» 220գ",
+    "old": 5570,
+    "new": 5150,
+    "pct": 8,
+    "until": "07.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/nabory_konfet/962787/",
+    "key": "SAS|id:962787|5570|5150"
    }
   ],
   "Yerevan City": [
