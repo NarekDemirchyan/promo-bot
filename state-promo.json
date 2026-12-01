@@ -2055,7 +2055,8 @@
    "SAS|id:765674|7350|6590",
    "SAS|id:544126|580|550",
    "SAS|id:544125|580|550",
-   "SAS|id:245610|930|880"
+   "SAS|id:245610|930|880",
+   "SAS|id:202254|930|880"
   ],
   "Yerevan City": [
    "Yerevan City|id:52485|89990|59987",
@@ -4134,17 +4135,6 @@
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Լվացքի կոնդիցիոներ «Felce Azzurra Pure Freshness» 2լ",
-    "old": 2990,
-    "new": 2090,
-    "pct": 30,
-    "until": "30.11.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/169/809/8095363577340508.webp",
-    "url": "https://www.sas.am/catalog/opolaskivatel_konditsioner_kontsentrat/384787/",
-    "key": "SAS|id:384787|2990|2090"
-   },
    {
     "store": "SAS",
     "title": "Հյութ խնձորի «Sandora» 0.97լ",
@@ -6322,20 +6312,20 @@
     "img": "",
     "url": "https://www.sas.am/catalog/chipsy/245610/",
     "key": "SAS|id:245610|930|880"
+   },
+   {
+    "store": "SAS",
+    "title": "Չիպս խորովածի «Lay's Шашлык» 150գ",
+    "old": 930,
+    "new": 880,
+    "pct": 5,
+    "until": "04.01.2027",
+    "img": "https://www.sas.am/upload/Sh/imageCache/162/971/9712562431575738.webp",
+    "url": "https://www.sas.am/catalog/chipsy/202254/",
+    "key": "SAS|id:202254|930|880"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Մակարոն-ձողիկներ «Մակֆա» 400գր",
-    "old": 590,
-    "new": 530,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1073026.png",
-    "url": "https://yerevan-city.am/shop/product-details/3630",
-    "key": "Yerevan City|id:3630|590|530"
-   },
    {
     "store": "Yerevan City",
     "title": "Վերմիշել «Մակֆա» 400գր",
@@ -8452,7 +8442,7 @@
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-01T06:03:56.819993+04:00",
+ "last_publish": "2026-12-01T06:32:06.380966+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
