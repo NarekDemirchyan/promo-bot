@@ -2090,7 +2090,8 @@
    "SAS|id:206846|1570|1190",
    "SAS|id:853726|550|490",
    "SAS|id:607569|3990|3690",
-   "SAS|id:169039|950|790"
+   "SAS|id:169039|950|790",
+   "SAS|id:166449|1340|1170"
   ],
   "Yerevan City": [
    "Yerevan City|id:52485|89990|59987",
@@ -4169,17 +4170,6 @@
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Յուղը մաքրող միջոց «Method» 828մլ",
-    "old": 3250,
-    "new": 1620,
-    "pct": 50,
-    "until": "01.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/forthekitchen/624702/",
-    "key": "SAS|id:624702|3250|1620"
-   },
    {
     "store": "SAS",
     "title": "Շոկոլադե կոնֆետների հավաքածու «Merci» 250գ",
@@ -6357,20 +6347,20 @@
     "img": "https://www.sas.am/upload/Sh/imageCache/166/615/6156382443694452.webp",
     "url": "https://www.sas.am/catalog/sous/169039/",
     "key": "SAS|id:169039|950|790"
+   },
+   {
+    "store": "SAS",
+    "title": "Հյութ բալի «Happy Day» 1լ",
+    "old": 1340,
+    "new": 1170,
+    "pct": 13,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/413/562/5622312747786437.webp",
+    "url": "https://www.sas.am/catalog/sok/166449/",
+    "key": "SAS|id:166449|1340|1170"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Տարա ձեթի և քացախի համար «Ջահան Բոլոր»",
-    "old": 590,
-    "new": 360,
-    "pct": 39,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175456.png",
-    "url": "https://yerevan-city.am/shop/product-details/191734",
-    "key": "Yerevan City|id:191734|590|360"
-   },
    {
     "store": "Yerevan City",
     "title": "Մաքրող փոշի «Գրանվալդ» կիտրոն 500գր",
@@ -8113,7 +8103,7 @@
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-01T19:32:10.748185+04:00",
+ "last_publish": "2026-12-01T19:47:32.837162+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
