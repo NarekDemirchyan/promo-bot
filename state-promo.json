@@ -2070,7 +2070,8 @@
    "SAS|id:971207|1780|1350",
    "SAS|id:971206|1780|1350",
    "SAS|id:853722|1320|1250",
-   "SAS|id:134098|1090|970"
+   "SAS|id:134098|1090|970",
+   "SAS|id:130638|1150|1040"
   ],
   "Yerevan City": [
    "Yerevan City|id:52485|89990|59987",
@@ -4149,17 +4150,6 @@
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Կետչուպ կծու «Heinz Острый» 350գ",
-    "old": 950,
-    "new": 830,
-    "pct": 13,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/ketchup_tomatnyy_sous/63496/",
-    "key": "SAS|id:63496|950|830"
-   },
    {
     "store": "SAS",
     "title": "Մատիտներ գունավոր «Dino World» 10 հատ",
@@ -6337,6 +6327,17 @@
     "img": "https://www.sas.am/upload/Sh/imageCache/406/969/96973760449971.webp",
     "url": "https://www.sas.am/catalog/pechene_pryaniki/134098/",
     "key": "SAS|id:134098|1090|970"
+   },
+   {
+    "store": "SAS",
+    "title": "Տոմատի մածուկ «Արտֆուդ» 750գ",
+    "old": 1150,
+    "new": 1040,
+    "pct": 10,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/153/016/016155841312162.webp",
+    "url": "https://www.sas.am/catalog/pasta_tomatnaya/130638/",
+    "key": "SAS|id:130638|1150|1040"
    }
   ],
   "Yerevan City": [
@@ -8301,8 +8302,8 @@
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-01T11:47:01.123408+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-01T12:02:39.494852+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
