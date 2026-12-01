@@ -2077,7 +2077,8 @@
    "SAS|id:75115|1050|930",
    "SAS|id:6034|990|930",
    "SAS|id:971205|1780|1350",
-   "SAS|id:971204|1780|1350"
+   "SAS|id:971204|1780|1350",
+   "SAS|id:971200|1780|1350"
   ],
   "Yerevan City": [
    "Yerevan City|id:52485|89990|59987",
@@ -4156,17 +4157,6 @@
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Մատիտ «Ylvi Naya»",
-    "old": 2480,
-    "new": 1240,
-    "pct": 50,
-    "until": "01.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/vse_dlya_chercheniya/952104/",
-    "key": "SAS|id:952104|2480|1240"
-   },
    {
     "store": "SAS",
     "title": "Մատիտ «Dino World»",
@@ -6344,20 +6334,20 @@
     "img": "https://www.sas.am/upload/Sh/imageCache/838/209/2090243654709197.webp",
     "url": "https://www.sas.am/catalog/plitka/971204/",
     "key": "SAS|id:971204|1780|1350"
+   },
+   {
+    "store": "SAS",
+    "title": "Շոկոլադե սալիկ կաթնային «Paradox Armenian Milk Soul» 95գ±5",
+    "old": 1780,
+    "new": 1350,
+    "pct": 24,
+    "until": "07.01.2027",
+    "img": "https://www.sas.am/upload/Sh/imageCache/424/852/8526081195375828.webp",
+    "url": "https://www.sas.am/catalog/plitka/971200/",
+    "key": "SAS|id:971200|1780|1350"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Սպագետտի «Մակֆա» 520գր",
-    "old": 590,
-    "new": 440,
-    "pct": 25,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1099493.png",
-    "url": "https://yerevan-city.am/shop/product-details/114314",
-    "key": "Yerevan City|id:114314|590|440"
-   },
    {
     "store": "Yerevan City",
     "title": "Բատոնչիկ պրոտ. «Փաուեր Պրո» Թվինս, վան.թխ.ա/շ/գ40գր",
@@ -8232,7 +8222,7 @@
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-01T14:32:23.678781+04:00",
+ "last_publish": "2026-12-01T14:47:21.060082+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
