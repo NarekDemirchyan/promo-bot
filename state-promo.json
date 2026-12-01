@@ -2060,7 +2060,8 @@
    "SAS|id:169017|950|790",
    "SAS|id:974198|360|290",
    "SAS|id:948853|520|450",
-   "SAS|id:920972|990|890"
+   "SAS|id:920972|990|890",
+   "SAS|id:130632|1530|1390"
   ],
   "Yerevan City": [
    "Yerevan City|id:52485|89990|59987",
@@ -4139,17 +4140,6 @@
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Շամպուն-կոնդիցիոներ «Head & Shoulders» 270մլ",
-    "old": 2650,
-    "new": 1320,
-    "pct": 50,
-    "until": "01.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/194/552/5525882592860455.webp",
-    "url": "https://www.sas.am/catalog/dlya_volos2/897450/",
-    "key": "SAS|id:897450|2650|1320"
-   },
    {
     "store": "SAS",
     "title": "Լվացքի կոնդիցիոներ «Jeden Tag Bluten Frische» 1.5լ",
@@ -6327,20 +6317,20 @@
     "img": "",
     "url": "https://www.sas.am/catalog/chipsy/920972/",
     "key": "SAS|id:920972|990|890"
+   },
+   {
+    "store": "SAS",
+    "title": "Տոմատի մածուկ «Արտֆուդ» 1060գ",
+    "old": 1530,
+    "new": 1390,
+    "pct": 9,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/178/746/7468024129925114.webp",
+    "url": "https://www.sas.am/catalog/pasta_tomatnaya/130632/",
+    "key": "SAS|id:130632|1530|1390"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Գարեջուր «Ժատեցկիյ Գուս» բաց թ/տ 0.45լ",
-    "old": 590,
-    "new": 530,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1054794.png",
-    "url": "https://yerevan-city.am/shop/product-details/7674",
-    "key": "Yerevan City|id:7674|590|530"
-   },
    {
     "store": "Yerevan City",
     "title": "Տոնածառի խաղալիք «Գունդ» նարնջ.8սմ 1հտ",
@@ -8402,7 +8392,7 @@
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-01T08:16:50.126596+04:00",
+ "last_publish": "2026-12-01T08:35:37.107955+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
