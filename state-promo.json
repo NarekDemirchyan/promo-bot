@@ -2080,7 +2080,8 @@
    "SAS|id:971204|1780|1350",
    "SAS|id:971200|1780|1350",
    "SAS|id:962787|5570|5150",
-   "SAS|id:920971|990|890"
+   "SAS|id:920971|990|890",
+   "SAS|id:916679|1090|970"
   ],
   "Yerevan City": [
    "Yerevan City|id:52485|89990|59987",
@@ -4159,17 +4160,6 @@
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Գրիչ գունավոր «Ylvi»",
-    "old": 2770,
-    "new": 1380,
-    "pct": 50,
-    "until": "01.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/ruchka_karandash/952096/",
-    "key": "SAS|id:952096|2770|1380"
-   },
    {
     "store": "SAS",
     "title": "Սոուս-ջնարակ «De Nigris Classic» 250մլ",
@@ -6347,20 +6337,20 @@
     "img": "",
     "url": "https://www.sas.am/catalog/chipsy/920971/",
     "key": "SAS|id:920971|990|890"
+   },
+   {
+    "store": "SAS",
+    "title": "Ընկույզների և կրեկերների խառնուրդ «Serano Italian» 95գ",
+    "old": 1090,
+    "new": 970,
+    "pct": 11,
+    "until": "07.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/orekhi/916679/",
+    "key": "SAS|id:916679|1090|970"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Բատոնչիկ պրոտ. «Փաուեր Պրո» Թվինս, շոկ.թխ.ա/շ/գ40գր",
-    "old": 590,
-    "new": 470,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1166757.png",
-    "url": "https://yerevan-city.am/shop/product-details/173165",
-    "key": "Yerevan City|id:173165|590|470"
-   },
    {
     "store": "Yerevan City",
     "title": "Ջուր իզոտոնիկ «Ֆարենհեյթ» կիվի 0.5լ",
@@ -8213,7 +8203,7 @@
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-01T15:18:07.639891+04:00",
+ "last_publish": "2026-12-01T15:32:12.733656+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
