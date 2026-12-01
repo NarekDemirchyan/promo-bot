@@ -4139,17 +4139,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Հյութ տոմատի «Sandora» 1լ",
-    "old": 990,
-    "new": 940,
-    "pct": 5,
-    "until": "05.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/202/909/9096912576994585.webp",
-    "url": "https://www.sas.am/catalog/sok/167230/",
-    "key": "SAS|id:167230|990|940"
-   },
-   {
-    "store": "SAS",
     "title": "Զովացուցիչ գազավորված ըմպելիք «Galvanina Organic Bellini» 200մլ",
     "old": 750,
     "new": 520,
@@ -8443,8 +8432,8 @@
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-01T07:02:16.436898+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-01T07:18:53.209374+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
