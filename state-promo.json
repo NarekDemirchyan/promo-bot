@@ -2101,7 +2101,8 @@
    "SAS|id:89003|830|750",
    "SAS|id:75108|1050|930",
    "SAS|id:738933|390|340",
-   "SAS|id:202320|1460|1340"
+   "SAS|id:202320|1460|1340",
+   "SAS|id:902788|1170|990"
   ],
   "Yerevan City": [
    "Yerevan City|id:52485|89990|59987",
@@ -6419,20 +6420,20 @@
     "img": "https://www.sas.am/upload/Sh/imageCache/135/905/9058312971041219.webp",
     "url": "https://www.sas.am/catalog/chipsy/202320/",
     "key": "SAS|id:202320|1460|1340"
+   },
+   {
+    "store": "SAS",
+    "title": "Դոնաթ սպիտակուցային շոկոլադե միջուկով «Fitness Shock Chocolate» 70գ",
+    "old": 1170,
+    "new": 990,
+    "pct": 15,
+    "until": "15.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/151/659/6598041774682479.webp",
+    "url": "https://www.sas.am/catalog/desert_biskvit/902788/",
+    "key": "SAS|id:902788|1170|990"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղ. «Սիրամարգ» արծաթագույն 1հտ",
-    "old": 590,
-    "new": 295,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1118762.png",
-    "url": "https://yerevan-city.am/shop/product-details/75783",
-    "key": "Yerevan City|id:75783|590|295"
-   },
    {
     "store": "Yerevan City",
     "title": "Տոնածառ պլաստմասե, լույսով, սպիտակ 15սմ25-21",
@@ -8625,8 +8626,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-02T00:17:16.441175+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-02T00:32:11.693160+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
