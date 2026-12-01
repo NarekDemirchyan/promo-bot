@@ -2086,7 +2086,8 @@
    "SAS|id:916400|570|420",
    "SAS|id:853725|1190|1130",
    "SAS|id:817122|2090|1840",
-   "SAS|id:777654|610|490"
+   "SAS|id:777654|610|490",
+   "SAS|id:206846|1570|1190"
   ],
   "Yerevan City": [
    "Yerevan City|id:52485|89990|59987",
@@ -4165,17 +4166,6 @@
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Հացուտիկ «3 Toques Mini Sweet» 12 հատ, 72գ",
-    "old": 2250,
-    "new": 1570,
-    "pct": 30,
-    "until": "01.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/khlebtsy/886806/",
-    "key": "SAS|id:886806|2250|1570"
-   },
    {
     "store": "SAS",
     "title": "Մազերի կոնդիցիոներ \"Luxliss Brightening Hair Care\" 500մլ",
@@ -6353,20 +6343,20 @@
     "img": "",
     "url": "https://www.sas.am/catalog/chewingcandy/777654/",
     "key": "SAS|id:777654|610|490"
+   },
+   {
+    "store": "SAS",
+    "title": "Շոկոլադե սալիկ պնդուկով «Ritter Sport Цельный Лесной Орех» 100գ",
+    "old": 1570,
+    "new": 1190,
+    "pct": 24,
+    "until": "15.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/plitka/206846/",
+    "key": "SAS|id:206846|1570|1190"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Բատոնչիկ պրոտ. «Ֆ.Ֆիթ» ՖիթԿոդ, կոկոս ա/շ 50գր",
-    "old": 590,
-    "new": 408,
-    "pct": 31,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176210.png",
-    "url": "https://yerevan-city.am/shop/product-details/192477",
-    "key": "Yerevan City|id:192477|590|408"
-   },
    {
     "store": "Yerevan City",
     "title": "Թխվածք պրոտեինային «Ռեքս-Պայ» վանիլային ա/շ 30գր",
@@ -8153,7 +8143,7 @@
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-01T17:48:57.732316+04:00",
+ "last_publish": "2026-12-01T18:03:22.895702+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
