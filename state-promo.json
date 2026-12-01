@@ -2085,7 +2085,8 @@
    "SAS|id:916678|1090|970",
    "SAS|id:916400|570|420",
    "SAS|id:853725|1190|1130",
-   "SAS|id:817122|2090|1840"
+   "SAS|id:817122|2090|1840",
+   "SAS|id:777654|610|490"
   ],
   "Yerevan City": [
    "Yerevan City|id:52485|89990|59987",
@@ -4164,17 +4165,6 @@
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Ապակիները մաքրելու միջոց «Sprayway World’s Best» 539գ",
-    "old": 2190,
-    "new": 990,
-    "pct": 55,
-    "until": "01.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/chistyashchie_sredstva/903989/",
-    "key": "SAS|id:903989|2190|990"
-   },
    {
     "store": "SAS",
     "title": "Հացուտիկ «3 Toques Mini Sweet» 12 հատ, 72գ",
@@ -6352,20 +6342,20 @@
     "img": "https://www.sas.am/upload/Sh/imageCache/155/424/4249633819719025.webp",
     "url": "https://www.sas.am/catalog/uksus/817122/",
     "key": "SAS|id:817122|2090|1840"
+   },
+   {
+    "store": "SAS",
+    "title": "Մաստակ-կոնֆետ հատապտղային «Mamba» 70գ",
+    "old": 610,
+    "new": 490,
+    "pct": 20,
+    "until": "15.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/chewingcandy/777654/",
+    "key": "SAS|id:777654|610|490"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Քսուք կոշիկի համար «Սմարտ» սև 50մլ",
-    "old": 590,
-    "new": 440,
-    "pct": 25,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176686.png",
-    "url": "https://yerevan-city.am/shop/product-details/192939",
-    "key": "Yerevan City|id:192939|590|440"
-   },
    {
     "store": "Yerevan City",
     "title": "Բատոնչիկ պրոտ. «Ֆ.Ֆիթ» ՖիթԿոդ, կոկոս ա/շ 50գր",
@@ -8163,7 +8153,7 @@
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-01T17:31:37.927836+04:00",
+ "last_publish": "2026-12-01T17:48:57.732316+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
