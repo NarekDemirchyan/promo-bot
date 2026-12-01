@@ -4237,22 +4237,12 @@
    "Yerevan City|id:91030|450|340",
    "Yerevan City|id:71037|450|420",
    "Yerevan City|id:71041|450|420",
-   "Yerevan City|id:178206|450|390"
+   "Yerevan City|id:178206|450|390",
+   "Yerevan City|id:130535|450|225"
   ]
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Կոկտեյլ կաթնային «Danone Растишка» 210գ, յուղայնությունը՝ 2",
-    "old": 550,
-    "new": 370,
-    "pct": 33,
-    "until": "28.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/244/938/938004499676756.webp",
-    "url": "https://www.sas.am/catalog/slivki_kokteyl/832204/",
-    "key": "SAS|id:832204|550|370"
-   },
    {
     "store": "SAS",
     "title": "Բերանի խոռոչի ողողման հեղուկ «Colgate» 10*20մլ",
@@ -8632,12 +8622,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1171882.png",
     "url": "https://yerevan-city.am/shop/product-details/178206",
     "key": "Yerevan City|id:178206|450|390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ. «Կաղին» սպիտակ 9սմ",
+    "old": 450,
+    "new": 225,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1150179.png",
+    "url": "https://yerevan-city.am/shop/product-details/130535",
+    "key": "Yerevan City|id:130535|450|225"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-02T03:16:58.021394+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-02T03:35:08.697092+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
