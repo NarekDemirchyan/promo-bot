@@ -2074,7 +2074,8 @@
    "SAS|id:130638|1150|1040",
    "SAS|id:83053|690|590",
    "SAS|id:79493|1520|1160",
-   "SAS|id:75115|1050|930"
+   "SAS|id:75115|1050|930",
+   "SAS|id:6034|990|930"
   ],
   "Yerevan City": [
    "Yerevan City|id:52485|89990|59987",
@@ -4153,17 +4154,6 @@
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Գրիչ գունավոր «Top Model Glitter» 4 հատ",
-    "old": 2770,
-    "new": 1380,
-    "pct": 50,
-    "until": "01.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/ruchka_karandash/952107/",
-    "key": "SAS|id:952107|2770|1380"
-   },
    {
     "store": "SAS",
     "title": "Մատիտ «Top Model» 3 հատ",
@@ -6341,20 +6331,20 @@
     "img": "",
     "url": "https://www.sas.am/catalog/kompot/75115/",
     "key": "SAS|id:75115|1050|930"
+   },
+   {
+    "store": "SAS",
+    "title": "Հյութ ծիրանի «Sunny Amare From Armenia» 750մլ",
+    "old": 990,
+    "new": 930,
+    "pct": 6,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/557/876/8763933556781709.webp",
+    "url": "https://www.sas.am/catalog/sok/6034/",
+    "key": "SAS|id:6034|990|930"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Կոշիկի միջատակ ՑՈւայ-445",
-    "old": 590,
-    "new": 390,
-    "pct": 34,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1092933.png",
-    "url": "https://yerevan-city.am/shop/product-details/24782",
-    "key": "Yerevan City|id:24782|590|390"
-   },
    {
     "store": "Yerevan City",
     "title": "Հերկուլես «Ռուսսկիյ Պրոդուկտ» մանկական 350գր",
@@ -8262,7 +8252,7 @@
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-01T13:32:40.091959+04:00",
+ "last_publish": "2026-12-01T13:50:16.388956+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
