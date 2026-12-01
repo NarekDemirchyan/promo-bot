@@ -2103,7 +2103,8 @@
    "SAS|id:738933|390|340",
    "SAS|id:202320|1460|1340",
    "SAS|id:902788|1170|990",
-   "SAS|id:832623|6290|5890"
+   "SAS|id:832623|6290|5890",
+   "SAS|id:816979|1840|1590"
   ],
   "Yerevan City": [
    "Yerevan City|id:52485|89990|59987",
@@ -4230,7 +4231,8 @@
    "Yerevan City|id:62757|450|390",
    "Yerevan City|id:63414|450|290",
    "Yerevan City|id:194254|450|225",
-   "Yerevan City|id:91030|450|340"
+   "Yerevan City|id:91030|450|340",
+   "Yerevan City|id:71037|450|420"
   ]
  },
  "queues": {
@@ -6423,6 +6425,17 @@
     "img": "",
     "url": "https://www.sas.am/catalog/rastitelnoe/832623/",
     "key": "SAS|id:832623|6290|5890"
+   },
+   {
+    "store": "SAS",
+    "title": "Քացախ գինու «De Nigris Organic» 500մլ",
+    "old": 1840,
+    "new": 1590,
+    "pct": 14,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/uksus/816979/",
+    "key": "SAS|id:816979|1840|1590"
    }
   ],
   "Yerevan City": [
@@ -8614,6 +8627,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1128012.png",
     "url": "https://yerevan-city.am/shop/product-details/91030",
     "key": "Yerevan City|id:91030|450|340"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Եգիպտացորենի ձողիկներ «Չիտոս» պանիր 85գր",
+    "old": 450,
+    "new": 420,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1114838.png",
+    "url": "https://yerevan-city.am/shop/product-details/71037",
+    "key": "Yerevan City|id:71037|450|420"
    }
   ]
  },
