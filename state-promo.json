@@ -2071,7 +2071,8 @@
    "SAS|id:971206|1780|1350",
    "SAS|id:853722|1320|1250",
    "SAS|id:134098|1090|970",
-   "SAS|id:130638|1150|1040"
+   "SAS|id:130638|1150|1040",
+   "SAS|id:83053|690|590"
   ],
   "Yerevan City": [
    "Yerevan City|id:52485|89990|59987",
@@ -6338,20 +6339,20 @@
     "img": "https://www.sas.am/upload/Sh/imageCache/153/016/016155841312162.webp",
     "url": "https://www.sas.am/catalog/pasta_tomatnaya/130638/",
     "key": "SAS|id:130638|1150|1040"
+   },
+   {
+    "store": "SAS",
+    "title": "Սուրճ աղացած «Կաֆֆա Գոլդ» 100գ",
+    "old": 690,
+    "new": 590,
+    "pct": 14,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/570/766/7664602768632700.webp",
+    "url": "https://www.sas.am/catalog/molotyy/83053/",
+    "key": "SAS|id:83053|690|590"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղալիք «Գունդ» շագանակ.8սմ 1հտ",
-    "old": 590,
-    "new": 450,
-    "pct": 24,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1180697.png",
-    "url": "https://yerevan-city.am/shop/product-details/195904",
-    "key": "Yerevan City|id:195904|590|450"
-   },
    {
     "store": "Yerevan City",
     "title": "Գարեջուր «Բալտիկա» 3 թ/տ 0.45լ",
@@ -8302,8 +8303,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-01T12:02:39.494852+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-01T12:16:59.300760+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
