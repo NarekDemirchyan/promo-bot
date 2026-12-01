@@ -4227,22 +4227,12 @@
    "Yerevan City|id:47742|450|380",
    "Yerevan City|id:57033|450|400",
    "Yerevan City|id:62757|450|390",
-   "Yerevan City|id:63414|450|290"
+   "Yerevan City|id:63414|450|290",
+   "Yerevan City|id:194254|450|225"
   ]
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Հեղուկ օճառ «Method» 354մլ",
-    "old": 3250,
-    "new": 1620,
-    "pct": 50,
-    "until": "01.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/liqsoup/624640/",
-    "key": "SAS|id:624640|3250|1620"
-   },
    {
     "store": "SAS",
     "title": "Մարմնի լոսյոն «Vaseline Intensive Care Sensitive Skin Relief» 295մլ",
@@ -6436,17 +6426,6 @@
   "Yerevan City": [
    {
     "store": "Yerevan City",
-    "title": "Տոնածառ պլաստմասե, լույսով, սպիտակ 15սմ25-21",
-    "old": 590,
-    "new": 295,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168312.png",
-    "url": "https://yerevan-city.am/shop/product-details/174709",
-    "key": "Yerevan City|id:174709|590|295"
-   },
-   {
-    "store": "Yerevan City",
     "title": "Ավտոմեքենա իներցիոն ինժեներական 886-5",
     "old": 590,
     "new": 350,
@@ -8622,12 +8601,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1019710.png",
     "url": "https://yerevan-city.am/shop/product-details/63414",
     "key": "Yerevan City|id:63414|450|290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սափոր պլաստմասե, բռնակով «ՏՀԼ»",
+    "old": 450,
+    "new": 225,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178021.png",
+    "url": "https://yerevan-city.am/shop/product-details/194254",
+    "key": "Yerevan City|id:194254|450|225"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-02T00:32:11.693160+04:00",
+ "last_publish": "2026-12-02T00:48:19.675150+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
