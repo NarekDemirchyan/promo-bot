@@ -2098,7 +2098,9 @@
    "SAS|id:75104|1050|930",
    "SAS|id:37856|990|930",
    "SAS|id:3805|990|910",
-   "SAS|id:89003|830|750"
+   "SAS|id:89003|830|750",
+   "SAS|id:75108|1050|930",
+   "SAS|id:738933|390|340"
   ],
   "Yerevan City": [
    "Yerevan City|id:52485|89990|59987",
@@ -4177,17 +4179,6 @@
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Սանհանգույցը մաքրող միջոց «Method» 828մլ",
-    "old": 3250,
-    "new": 1620,
-    "pct": 50,
-    "until": "01.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/230/800/8002253961104919.webp",
-    "url": "https://www.sas.am/catalog/dlya_santekhniki/624714/",
-    "key": "SAS|id:624714|3250|1620"
-   },
    {
     "store": "SAS",
     "title": "Սոուս տերիյակի «Heinz Терияки» 200գ",
@@ -6354,20 +6345,31 @@
     "img": "",
     "url": "https://www.sas.am/catalog/mannaya_krupa_polba/89003/",
     "key": "SAS|id:89003|830|750"
+   },
+   {
+    "store": "SAS",
+    "title": "Կոմպոտ մոշի «Արտֆուդ» 1լ",
+    "old": 1050,
+    "new": 930,
+    "pct": 11,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/kompot/75108/",
+    "key": "SAS|id:75108|1050|930"
+   },
+   {
+    "store": "SAS",
+    "title": "Ըմպելիք ոչ ալկոհոլային մրգային «Fresh Bar Magic Skills» 0.45լ",
+    "old": 390,
+    "new": 340,
+    "pct": 13,
+    "until": "15.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/975/813/8132052480268263.webp",
+    "url": "https://www.sas.am/catalog/osvezhayushchiy_napitok/738933/",
+    "key": "SAS|id:738933|390|340"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Գրչատուփ պլաստմասե «Դիսնեյ» երկտեղանի",
-    "old": 590,
-    "new": 190,
-    "pct": 68,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1055664.png",
-    "url": "https://yerevan-city.am/shop/product-details/50653",
-    "key": "Yerevan City|id:50653|590|190"
-   },
    {
     "store": "Yerevan City",
     "title": "Տոնածառի խաղ. «Սիրամարգ» արծաթագույն 1հտ",
@@ -8011,7 +8013,7 @@
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-01T23:31:35.109027+04:00",
+ "last_publish": "2026-12-01T23:49:49.438646+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
