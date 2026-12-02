@@ -4273,17 +4273,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Նուշ «Kirkland Signature» 1.13կգ",
-    "old": 13500,
-    "new": 9450,
-    "pct": 30,
-    "until": "01.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/163/950/9507403956710429.webp",
-    "url": "https://www.sas.am/catalog/orekhi/99945/",
-    "key": "SAS|id:99945|13500|9450"
-   },
-   {
-    "store": "SAS",
     "title": "Տոմատի մածուկ «ԱՊԳ» 250գ",
     "old": 390,
     "new": 350,
@@ -6473,17 +6462,6 @@
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Շամպինիոն «Տոպ Սան» կտրատած 425մլ",
-    "old": 580,
-    "new": 465,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1067987.png",
-    "url": "https://yerevan-city.am/shop/product-details/5567",
-    "key": "Yerevan City|id:5567|580|465"
-   },
    {
     "store": "Yerevan City",
     "title": "Ածելի «Վուիլկինսոն Սվորդ» Դասական 5հտ",
@@ -8677,7 +8655,7 @@
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-02T09:50:53.373166+04:00",
+ "last_publish": "2026-12-02T10:18:06.259427+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
