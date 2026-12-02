@@ -2145,7 +2145,8 @@
    "SAS|id:29856|3990|3590",
    "SAS|id:5031|1990|1850",
    "SAS|id:29625|7350|6850",
-   "SAS|id:29855|3990|3590"
+   "SAS|id:29855|3990|3590",
+   "SAS|id:29924|3890|3590"
   ],
   "Yerevan City": [
    "Yerevan City|id:52485|89990|59987",
@@ -4314,7 +4315,8 @@
    "Yerevan City|id:9576|440|370",
    "Yerevan City|id:175139|450|225",
    "Yerevan City|id:175140|450|225",
-   "Yerevan City|id:179117|450|190"
+   "Yerevan City|id:179117|450|190",
+   "Yerevan City|id:170190|450|390"
   ]
  },
  "queues": {
@@ -6507,6 +6509,17 @@
     "img": "",
     "url": "https://www.sas.am/catalog/import_vino/29855/",
     "key": "SAS|id:29855|3990|3590"
+   },
+   {
+    "store": "SAS",
+    "title": "Գինի վարդագույն «La Playa Cabernet Sauvignon» 0.75լ",
+    "old": 3890,
+    "new": 3590,
+    "pct": 8,
+    "until": "08.01.2027",
+    "img": "https://www.sas.am/upload/Sh/imageCache/326/406/4062643319333255.webp",
+    "url": "https://www.sas.am/catalog/import_vino/29924/",
+    "key": "SAS|id:29924|3890|3590"
    }
   ],
   "Yerevan City": [
@@ -8698,6 +8711,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1172823.png",
     "url": "https://yerevan-city.am/shop/product-details/179117",
     "key": "Yerevan City|id:179117|450|190"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մայոնեզ «Պրիմո» դասական 50.5% 460գր",
+    "old": 450,
+    "new": 390,
+    "pct": 13,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1163925.png",
+    "url": "https://yerevan-city.am/shop/product-details/170190",
+    "key": "Yerevan City|id:170190|450|390"
    }
   ]
  },
