@@ -4281,7 +4281,8 @@
    "Yerevan City|id:131638|450|225",
    "Yerevan City|id:162320|450|225",
    "Yerevan City|id:194255|450|195",
-   "Yerevan City|id:192809|450|380"
+   "Yerevan City|id:192809|450|380",
+   "Yerevan City|id:178532|450|225"
   ]
  },
  "queues": {
@@ -8676,6 +8677,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176551.png",
     "url": "https://yerevan-city.am/shop/product-details/192809",
     "key": "Yerevan City|id:192809|450|380"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Բահիկ կրեմի համար սիլիկոնե Ս-078",
+    "old": 450,
+    "new": 225,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1172230.png",
+    "url": "https://yerevan-city.am/shop/product-details/178532",
+    "key": "Yerevan City|id:178532|450|225"
    }
   ]
  },
