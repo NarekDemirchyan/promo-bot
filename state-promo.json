@@ -4307,22 +4307,12 @@
    "Yerevan City|id:174289|450|225",
    "Yerevan City|id:174290|450|225",
    "Yerevan City|id:174293|450|225",
-   "Yerevan City|id:174297|450|225"
+   "Yerevan City|id:174297|450|225",
+   "Yerevan City|id:9576|440|370"
   ]
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Չոր շամպուն «Batiste» 200մլ",
-    "old": 2990,
-    "new": 1490,
-    "pct": 50,
-    "until": "01.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/276/245/2457891052713593.webp",
-    "url": "https://www.sas.am/catalog/dlya_volos2/598756/",
-    "key": "SAS|id:598756|2990|1490"
-   },
    {
     "store": "SAS",
     "title": "Շամպուն-կոնդիցիոներ «Head & Shoulders Men 2 in 1 Total Care» 250մլ",
@@ -6516,17 +6506,6 @@
   "Yerevan City": [
    {
     "store": "Yerevan City",
-    "title": "Ըմպելի յոգուրտ «Չուդո» ելակ-մորի 1.9% 260գր",
-    "old": 560,
-    "new": 530,
-    "pct": 5,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1134345.png",
-    "url": "https://yerevan-city.am/shop/product-details/98894",
-    "key": "Yerevan City|id:98894|560|530"
-   },
-   {
-    "store": "Yerevan City",
     "title": "Ըմպելի յոգուրտ «Չուդո» հապալաս-ազնվամ.1.9% 260գր",
     "old": 560,
     "new": 530,
@@ -8702,12 +8681,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167894.png",
     "url": "https://yerevan-city.am/shop/product-details/174297",
     "key": "Yerevan City|id:174297|450|225"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Անձեռոցիկներ «Կլեոպատրա» փոքր, հոլոգրաֆիկ 130հտ",
+    "old": 440,
+    "new": 370,
+    "pct": 16,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1023186.png",
+    "url": "https://yerevan-city.am/shop/product-details/9576",
+    "key": "Yerevan City|id:9576|440|370"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-02T19:32:18.581956+04:00",
+ "last_publish": "2026-12-02T19:50:04.910269+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
