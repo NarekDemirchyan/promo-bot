@@ -4291,7 +4291,8 @@
    "Yerevan City|id:172388|450|290",
    "Yerevan City|id:111238|440|350",
    "Yerevan City|id:174063|450|225",
-   "Yerevan City|id:98010|440|220"
+   "Yerevan City|id:98010|440|220",
+   "Yerevan City|id:90122|440|350"
   ]
  },
  "queues": {
@@ -8686,6 +8687,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1133517.png",
     "url": "https://yerevan-city.am/shop/product-details/98010",
     "key": "Yerevan City|id:98010|440|220"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Բրինձ կլոր «Օտ Գուրմանա» 450գր",
+    "old": 440,
+    "new": 350,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1127314.png",
+    "url": "https://yerevan-city.am/shop/product-details/90122",
+    "key": "Yerevan City|id:90122|440|350"
    }
   ]
  },
