@@ -2139,7 +2139,8 @@
    "SAS|id:92760|10800|9990",
    "SAS|id:92763|21000|18300",
    "SAS|id:93025|12600|11600",
-   "SAS|id:29926|3890|3590"
+   "SAS|id:29926|3890|3590",
+   "SAS|id:29854|3990|3590"
   ],
   "Yerevan City": [
    "Yerevan City|id:52485|89990|59987",
@@ -6495,20 +6496,20 @@
     "img": "https://www.sas.am/upload/Sh/imageCache/120/421/4213901106885972.webp",
     "url": "https://www.sas.am/catalog/import_vino/29926/",
     "key": "SAS|id:29926|3890|3590"
+   },
+   {
+    "store": "SAS",
+    "title": "Գինի կարմիր «J.P. Chenet Medium Sweet» 0.75լ",
+    "old": 3990,
+    "new": 3590,
+    "pct": 10,
+    "until": "08.01.2027",
+    "img": "https://www.sas.am/upload/Sh/imageCache/183/024/0248941068272603.webp",
+    "url": "https://www.sas.am/catalog/import_vino/29854/",
+    "key": "SAS|id:29854|3990|3590"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Մանկական խոնավ անձեռոցիկներ «Կլեոպատրա» 72հտ",
-    "old": 560,
-    "new": 490,
-    "pct": 12,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1106102.png",
-    "url": "https://yerevan-city.am/shop/product-details/48659",
-    "key": "Yerevan City|id:48659|560|490"
-   },
    {
     "store": "Yerevan City",
     "title": "Կանաչ ոլոռ «Օտ Գուրմանա» 420գր",
@@ -8701,8 +8702,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-02T18:17:20.068599+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-02T18:34:55.683661+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
