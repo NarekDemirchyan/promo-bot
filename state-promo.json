@@ -2140,7 +2140,8 @@
    "SAS|id:92763|21000|18300",
    "SAS|id:93025|12600|11600",
    "SAS|id:29926|3890|3590",
-   "SAS|id:29854|3990|3590"
+   "SAS|id:29854|3990|3590",
+   "SAS|id:30420|5750|5150"
   ],
   "Yerevan City": [
    "Yerevan City|id:52485|89990|59987",
@@ -4304,22 +4305,12 @@
    "Yerevan City|id:15113|440|410",
    "Yerevan City|id:174289|450|225",
    "Yerevan City|id:174290|450|225",
-   "Yerevan City|id:174293|450|225"
+   "Yerevan City|id:174293|450|225",
+   "Yerevan City|id:174297|450|225"
   ]
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Հանքային ջուր «Borjomi» 0.5լ",
-    "old": 650,
-    "new": 490,
-    "pct": 25,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/voda/2372/",
-    "key": "SAS|id:2372|650|490"
-   },
    {
     "store": "SAS",
     "title": "Չոր շամպուն «Batiste» 200մլ",
@@ -6497,6 +6488,17 @@
     "img": "https://www.sas.am/upload/Sh/imageCache/183/024/0248941068272603.webp",
     "url": "https://www.sas.am/catalog/import_vino/29854/",
     "key": "SAS|id:29854|3990|3590"
+   },
+   {
+    "store": "SAS",
+    "title": "Գինի կարմիր «Վան Արդի» 0.75լ",
+    "old": 5750,
+    "new": 5150,
+    "pct": 10,
+    "until": "08.01.2027",
+    "img": "https://www.sas.am/upload/Sh/imageCache/156/887/8875421096557572.webp",
+    "url": "https://www.sas.am/catalog/armyanskoe_vino/30420/",
+    "key": "SAS|id:30420|5750|5150"
    }
   ],
   "Yerevan City": [
@@ -8688,12 +8690,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167893.png",
     "url": "https://yerevan-city.am/shop/product-details/174293",
     "key": "Yerevan City|id:174293|450|225"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ. «Թխվածքաբլիթ» հրեշտակ",
+    "old": 450,
+    "new": 225,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167894.png",
+    "url": "https://yerevan-city.am/shop/product-details/174297",
+    "key": "Yerevan City|id:174297|450|225"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-02T19:02:33.244940+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-02T19:17:55.710738+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
