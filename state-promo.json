@@ -2144,7 +2144,8 @@
    "SAS|id:30420|5750|5150",
    "SAS|id:29856|3990|3590",
    "SAS|id:5031|1990|1850",
-   "SAS|id:29625|7350|6850"
+   "SAS|id:29625|7350|6850",
+   "SAS|id:29855|3990|3590"
   ],
   "Yerevan City": [
    "Yerevan City|id:52485|89990|59987",
@@ -4312,22 +4313,12 @@
    "Yerevan City|id:174297|450|225",
    "Yerevan City|id:9576|440|370",
    "Yerevan City|id:175139|450|225",
-   "Yerevan City|id:175140|450|225"
+   "Yerevan City|id:175140|450|225",
+   "Yerevan City|id:179117|450|190"
   ]
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Մազերի կոնդիցիոներ \"Luxliss Thickening Scalp & Hair\" 500մլ",
-    "old": 3950,
-    "new": 2750,
-    "pct": 30,
-    "until": "01.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/balzam_dlya_volos/711455/",
-    "key": "SAS|id:711455|3950|2750"
-   },
    {
     "store": "SAS",
     "title": "Գարեջուր «Bud King of Beers» 0.33լ",
@@ -6505,20 +6496,20 @@
     "img": "",
     "url": "https://www.sas.am/catalog/import_vino/29625/",
     "key": "SAS|id:29625|7350|6850"
+   },
+   {
+    "store": "SAS",
+    "title": "Գինի վարդագույն «J.P. Chenet Medium» 0.75լ",
+    "old": 3990,
+    "new": 3590,
+    "pct": 10,
+    "until": "08.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/import_vino/29855/",
+    "key": "SAS|id:29855|3990|3590"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Թեյի բաժակ գծավոր 8.5x10.5սմ",
-    "old": 550,
-    "new": 275,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177820.png",
-    "url": "https://yerevan-city.am/shop/product-details/194054",
-    "key": "Yerevan City|id:194054|550|275"
-   },
    {
     "store": "Yerevan City",
     "title": "Ափսե «Իռոպալ» Կլասիկ Ռաունդ, կապ. 26.5սմ 1հտ",
@@ -8696,12 +8687,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168767.png",
     "url": "https://yerevan-city.am/shop/product-details/175140",
     "key": "Yerevan City|id:175140|450|225"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գունաներկում «Ջոյդու» 3Դ 12թերթ ՔԴ-24030",
+    "old": 450,
+    "new": 190,
+    "pct": 58,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1172823.png",
+    "url": "https://yerevan-city.am/shop/product-details/179117",
+    "key": "Yerevan City|id:179117|450|190"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-02T20:32:48.459134+04:00",
+ "last_publish": "2026-12-02T20:47:44.276879+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
