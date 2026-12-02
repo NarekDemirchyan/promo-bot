@@ -2133,7 +2133,8 @@
    "SAS|id:31329|24200|22400",
    "SAS|id:31284|25900|23600",
    "SAS|id:29923|3890|3590",
-   "SAS|id:186899|38590|34590"
+   "SAS|id:186899|38590|34590",
+   "SAS|id:186892|34600|32800"
   ],
   "Yerevan City": [
    "Yerevan City|id:52485|89990|59987",
@@ -6483,20 +6484,20 @@
     "img": "",
     "url": "https://www.sas.am/catalog/rom_i_tekilla/186899/",
     "key": "SAS|id:186899|38590|34590"
+   },
+   {
+    "store": "SAS",
+    "title": "Տեկիլա «Don Julio Blanco» 0.7լ",
+    "old": 34600,
+    "new": 32800,
+    "pct": 5,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/rom_i_tekilla/186892/",
+    "key": "SAS|id:186892|34600|32800"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Եգիպտացորենի ձողիկներ «ՖՆ» խնձոր-բանան ա/շ12 20գ 20գր",
-    "old": 570,
-    "new": 440,
-    "pct": 23,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1141941.png",
-    "url": "https://yerevan-city.am/shop/product-details/110953",
-    "key": "Yerevan City|id:110953|570|440"
-   },
    {
     "store": "Yerevan City",
     "title": "Փաթիլներ 6 հացահատիկ «Կրուպնո» 400գր",
@@ -8689,8 +8690,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-02T15:47:15.566938+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-02T16:05:11.520316+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
