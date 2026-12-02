@@ -2138,7 +2138,8 @@
    "SAS|id:30252|2350|1850",
    "SAS|id:92760|10800|9990",
    "SAS|id:92763|21000|18300",
-   "SAS|id:93025|12600|11600"
+   "SAS|id:93025|12600|11600",
+   "SAS|id:29926|3890|3590"
   ],
   "Yerevan City": [
    "Yerevan City|id:52485|89990|59987",
@@ -4300,22 +4301,12 @@
    "Yerevan City|id:174288|450|225",
    "Yerevan City|id:174287|450|225",
    "Yerevan City|id:15113|440|410",
-   "Yerevan City|id:174289|450|225"
+   "Yerevan City|id:174289|450|225",
+   "Yerevan City|id:174290|450|225"
   ]
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Ըմպելիք մրգային «Zuegg Frutti Di Bosco Zero» 1000մլ",
-    "old": 1440,
-    "new": 1260,
-    "pct": 12,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/sok/874217/",
-    "key": "SAS|id:874217|1440|1260"
-   },
    {
     "store": "SAS",
     "title": "Եգիպտացորենի ձողիկներ աղով «Jeden Tag» 200գ",
@@ -6493,6 +6484,17 @@
     "img": "",
     "url": "https://www.sas.am/catalog/liker/93025/",
     "key": "SAS|id:93025|12600|11600"
+   },
+   {
+    "store": "SAS",
+    "title": "Գինի սպիտակ «La Playa Chardonnay» 0.75լ",
+    "old": 3890,
+    "new": 3590,
+    "pct": 8,
+    "until": "08.01.2027",
+    "img": "https://www.sas.am/upload/Sh/imageCache/120/421/4213901106885972.webp",
+    "url": "https://www.sas.am/catalog/import_vino/29926/",
+    "key": "SAS|id:29926|3890|3590"
    }
   ],
   "Yerevan City": [
@@ -8684,12 +8686,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167889.png",
     "url": "https://yerevan-city.am/shop/product-details/174289",
     "key": "Yerevan City|id:174289|450|225"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ. «Թխվածքաբլիթ» բլիթ",
+    "old": 450,
+    "new": 225,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167890.png",
+    "url": "https://yerevan-city.am/shop/product-details/174290",
+    "key": "Yerevan City|id:174290|450|225"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-02T18:02:31.640799+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-02T18:17:20.068599+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
