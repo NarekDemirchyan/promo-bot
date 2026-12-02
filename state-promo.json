@@ -2129,7 +2129,9 @@
    "SAS|id:32088|18020|10900",
    "SAS|id:32085|30900|19900",
    "SAS|id:29947|4190|3890",
-   "SAS|id:30639|4990|4490"
+   "SAS|id:30639|4990|4490",
+   "SAS|id:31329|24200|22400",
+   "SAS|id:31284|25900|23600"
   ],
   "Yerevan City": [
    "Yerevan City|id:52485|89990|59987",
@@ -4283,22 +4285,12 @@
    "Yerevan City|id:194255|450|195",
    "Yerevan City|id:192809|450|380",
    "Yerevan City|id:178532|450|225",
-   "Yerevan City|id:172388|450|290"
+   "Yerevan City|id:172388|450|290",
+   "Yerevan City|id:111238|440|350"
   ]
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Հանքային ջուր «Borjomi» 1լ",
-    "old": 710,
-    "new": 590,
-    "pct": 17,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/voda/31817/",
-    "key": "SAS|id:31817|710|590"
-   },
    {
     "store": "SAS",
     "title": "Հեղուկ օճառ «Felce Azzurra White Musk» 300մլ",
@@ -6465,6 +6457,28 @@
     "img": "https://www.sas.am/upload/Sh/imageCache/156/180/1809993263320147.webp",
     "url": "https://www.sas.am/catalog/shampanskoe_igristoe_vino/30639/",
     "key": "SAS|id:30639|4990|4490"
+   },
+   {
+    "store": "SAS",
+    "title": "Վիսկի «Johnnie Walker 4 Red Label Old» 1լ",
+    "old": 24200,
+    "new": 22400,
+    "pct": 7,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/viski/31329/",
+    "key": "SAS|id:31329|24200|22400"
+   },
+   {
+    "store": "SAS",
+    "title": "Վիսկի «Johnnie Walker 12 Black Label» 0.7լ",
+    "old": 25900,
+    "new": 23600,
+    "pct": 9,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/viski/31284/",
+    "key": "SAS|id:31284|25900|23600"
    }
   ],
   "Yerevan City": [
@@ -8656,12 +8670,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1165965.png",
     "url": "https://yerevan-city.am/shop/product-details/172388",
     "key": "Yerevan City|id:172388|450|290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Դրաժե «Գրանդ Քենդի» Սալյուտ, փքեցված եգիպտ. 90գր",
+    "old": 440,
+    "new": 350,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1142178.png",
+    "url": "https://yerevan-city.am/shop/product-details/111238",
+    "key": "Yerevan City|id:111238|440|350"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-02T14:31:15.819834+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-02T14:49:35.332727+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
