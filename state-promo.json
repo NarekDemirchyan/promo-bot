@@ -4265,7 +4265,8 @@
    "Yerevan City|id:101342|450|225",
    "Yerevan City|id:128868|450|225",
    "Yerevan City|id:128878|450|225",
-   "Yerevan City|id:162315|450|225"
+   "Yerevan City|id:162315|450|225",
+   "Yerevan City|id:130144|450|225"
   ]
  },
  "queues": {
@@ -8660,6 +8661,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1159905.png",
     "url": "https://yerevan-city.am/shop/product-details/162315",
     "key": "Yerevan City|id:162315|450|225"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա զարդարանք «Արմավենու ճյուղ» 2հտ",
+    "old": 450,
+    "new": 225,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1149914.png",
+    "url": "https://yerevan-city.am/shop/product-details/130144",
+    "key": "Yerevan City|id:130144|450|225"
    }
   ]
  },
