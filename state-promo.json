@@ -4245,22 +4245,12 @@
    "Yerevan City|id:130535|450|225",
    "Yerevan City|id:178207|450|390",
    "Yerevan City|id:194341|450|280",
-   "Yerevan City|id:100911|450|225"
+   "Yerevan City|id:100911|450|225",
+   "Yerevan City|id:174292|450|225"
   ]
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Պաղպաղակ կրեմ-բրյուլե «Из Кореновки Пломбир» 100գ",
-    "old": 550,
-    "new": 480,
-    "pct": 13,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/198/965/9657433885420133.webp",
-    "url": "https://www.sas.am/catalog/import_morozenoe/101794/",
-    "key": "SAS|id:101794|550|480"
-   },
    {
     "store": "SAS",
     "title": "Մազերի կոնդիցիոներ \"Luxliss Balancing Blonde & Silver\" 500մլ",
@@ -8640,12 +8630,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1135804.png",
     "url": "https://yerevan-city.am/shop/product-details/100911",
     "key": "Yerevan City|id:100911|450|225"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ. «Թխվածքաբլիթ» կոնֆետ",
+    "old": 450,
+    "new": 225,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167892.png",
+    "url": "https://yerevan-city.am/shop/product-details/174292",
+    "key": "Yerevan City|id:174292|450|225"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-02T05:31:58.822004+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-02T05:46:52.057143+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
