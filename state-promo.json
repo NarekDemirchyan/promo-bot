@@ -2132,7 +2132,8 @@
    "SAS|id:30639|4990|4490",
    "SAS|id:31329|24200|22400",
    "SAS|id:31284|25900|23600",
-   "SAS|id:29923|3890|3590"
+   "SAS|id:29923|3890|3590",
+   "SAS|id:186899|38590|34590"
   ],
   "Yerevan City": [
    "Yerevan City|id:52485|89990|59987",
@@ -4288,22 +4289,12 @@
    "Yerevan City|id:178532|450|225",
    "Yerevan City|id:172388|450|290",
    "Yerevan City|id:111238|440|350",
-   "Yerevan City|id:174063|450|225"
+   "Yerevan City|id:174063|450|225",
+   "Yerevan City|id:98010|440|220"
   ]
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Հյութ նարնջի «Rauch Bravo» 1լ",
-    "old": 1340,
-    "new": 1050,
-    "pct": 22,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/sok/166107/",
-    "key": "SAS|id:166107|1340|1050"
-   },
    {
     "store": "SAS",
     "title": "Ապակիները մաքրելու միջոց «Jeden Tag» 1լ",
@@ -6481,6 +6472,17 @@
     "img": "",
     "url": "https://www.sas.am/catalog/import_vino/29923/",
     "key": "SAS|id:29923|3890|3590"
+   },
+   {
+    "store": "SAS",
+    "title": "Տեկիլա «Don Julio Reposado» 0.7լ",
+    "old": 38590,
+    "new": 34590,
+    "pct": 10,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/rom_i_tekilla/186899/",
+    "key": "SAS|id:186899|38590|34590"
    }
   ],
   "Yerevan City": [
@@ -8672,12 +8674,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167663.png",
     "url": "https://yerevan-city.am/shop/product-details/174063",
     "key": "Yerevan City|id:174063|450|225"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պայուսակ-տոպրակ «Սիթի» Մինաս 40х43х20սմ",
+    "old": 440,
+    "new": 220,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1133517.png",
+    "url": "https://yerevan-city.am/shop/product-details/98010",
+    "key": "Yerevan City|id:98010|440|220"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-02T15:32:35.786526+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-02T15:47:15.566938+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
