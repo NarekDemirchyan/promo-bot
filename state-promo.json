@@ -2134,7 +2134,8 @@
    "SAS|id:31284|25900|23600",
    "SAS|id:29923|3890|3590",
    "SAS|id:186899|38590|34590",
-   "SAS|id:186892|34600|32800"
+   "SAS|id:186892|34600|32800",
+   "SAS|id:30252|2350|1850"
   ],
   "Yerevan City": [
    "Yerevan City|id:52485|89990|59987",
@@ -4292,22 +4293,12 @@
    "Yerevan City|id:111238|440|350",
    "Yerevan City|id:174063|450|225",
    "Yerevan City|id:98010|440|220",
-   "Yerevan City|id:90122|440|350"
+   "Yerevan City|id:90122|440|350",
+   "Yerevan City|id:174288|450|225"
   ]
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Հեղուկ օճառ հակաբակտերիալ «Safeguard Lemon Fresh» 420գ",
-    "old": 2470,
-    "new": 1720,
-    "pct": 30,
-    "until": "01.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/liqsoup/646639/",
-    "key": "SAS|id:646639|2470|1720"
-   },
    {
     "store": "SAS",
     "title": "Հեղուկ օճառ հակաբակտերիալ «Safeguard Aloe Vera» 420գ",
@@ -6485,20 +6476,20 @@
     "img": "",
     "url": "https://www.sas.am/catalog/rom_i_tekilla/186892/",
     "key": "SAS|id:186892|34600|32800"
+   },
+   {
+    "store": "SAS",
+    "title": "Գինի կարմիր «San Simón Castillo Crianza Monastrell Jumilla» 0.75լ",
+    "old": 2350,
+    "new": 1850,
+    "pct": 21,
+    "until": "08.01.2027",
+    "img": "https://www.sas.am/upload/Sh/imageCache/843/969/9695183993742940.webp",
+    "url": "https://www.sas.am/catalog/import_vino/30252/",
+    "key": "SAS|id:30252|2350|1850"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Մայոնեզ «Հելլմաննս» Ավոկադոի յուղով 20% 300գր",
-    "old": 565,
-    "new": 282,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177290.png",
-    "url": "https://yerevan-city.am/shop/product-details/193532",
-    "key": "Yerevan City|id:193532|565|282"
-   },
    {
     "store": "Yerevan City",
     "title": "Մայոնեզ «Հելլմաննս» Թեթև 20% 300գր",
@@ -8676,12 +8667,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1127314.png",
     "url": "https://yerevan-city.am/shop/product-details/90122",
     "key": "Yerevan City|id:90122|440|350"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ. «Թխվածքաբլիթ» աստղ",
+    "old": 450,
+    "new": 225,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167888.png",
+    "url": "https://yerevan-city.am/shop/product-details/174288",
+    "key": "Yerevan City|id:174288|450|225"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-02T16:32:57.875228+04:00",
+ "last_publish": "2026-12-02T16:47:28.770442+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
