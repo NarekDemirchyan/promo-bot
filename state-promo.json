@@ -4308,7 +4308,8 @@
    "Yerevan City|id:174290|450|225",
    "Yerevan City|id:174293|450|225",
    "Yerevan City|id:174297|450|225",
-   "Yerevan City|id:9576|440|370"
+   "Yerevan City|id:9576|440|370",
+   "Yerevan City|id:175139|450|225"
   ]
  },
  "queues": {
@@ -8692,6 +8693,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1023186.png",
     "url": "https://yerevan-city.am/shop/product-details/9576",
     "key": "Yerevan City|id:9576|440|370"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ. «Պատկերներ»",
+    "old": 450,
+    "new": 225,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168766.png",
+    "url": "https://yerevan-city.am/shop/product-details/175139",
+    "key": "Yerevan City|id:175139|450|225"
    }
   ]
  },
