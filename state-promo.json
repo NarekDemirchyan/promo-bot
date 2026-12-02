@@ -2124,7 +2124,8 @@
    "SAS|id:81114|21200|14900",
    "SAS|id:31292|35500|29500",
    "SAS|id:28369|11900|10900",
-   "SAS|id:202772|39500|35400"
+   "SAS|id:202772|39500|35400",
+   "SAS|id:32568|9590|7890"
   ],
   "Yerevan City": [
    "Yerevan City|id:52485|89990|59987",
@@ -4272,22 +4273,12 @@
    "Yerevan City|id:130144|450|225",
    "Yerevan City|id:194304|450|220",
    "Yerevan City|id:130526|450|225",
-   "Yerevan City|id:130533|450|225"
+   "Yerevan City|id:130533|450|225",
+   "Yerevan City|id:131638|450|225"
   ]
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Շոկոլադե բատոն «Twix Hazelnut» 46գ",
-    "old": 930,
-    "new": 460,
-    "pct": 51,
-    "until": "04.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/155/215/2150792139673967.webp",
-    "url": "https://www.sas.am/catalog/batonchik/976629/",
-    "key": "SAS|id:976629|930|460"
-   },
    {
     "store": "SAS",
     "title": "Շամպուն «Syoss Intense Rizos» 440մլ",
@@ -6465,6 +6456,17 @@
     "img": "https://www.sas.am/upload/Sh/imageCache/389/858/858263330701073.webp",
     "url": "https://www.sas.am/catalog/shampanskoe_igristoe_vino/202772/",
     "key": "SAS|id:202772|39500|35400"
+   },
+   {
+    "store": "SAS",
+    "title": "Օղի «Smirnoff N21» 0.75լ",
+    "old": 9590,
+    "new": 7890,
+    "pct": 18,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/368/214/2149301530692166.webp",
+    "url": "https://www.sas.am/catalog/importnoe/32568/",
+    "key": "SAS|id:32568|9590|7890"
    }
   ],
   "Yerevan City": [
@@ -8656,12 +8658,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1150177.png",
     "url": "https://yerevan-city.am/shop/product-details/130533",
     "key": "Yerevan City|id:130533|450|225"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ձմեռ Պապի գլխարկ թզուկով",
+    "old": 450,
+    "new": 225,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1151192.png",
+    "url": "https://yerevan-city.am/shop/product-details/131638",
+    "key": "Yerevan City|id:131638|450|225"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-02T12:01:20.409757+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-02T12:19:16.188468+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
