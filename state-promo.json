@@ -2109,7 +2109,8 @@
    "SAS|id:32101|15400|11800",
    "SAS|id:30650|5890|4950",
    "SAS|id:5030|1950|1850",
-   "SAS|id:28366|6390|4900"
+   "SAS|id:28366|6390|4900",
+   "SAS|id:32566|6550|5650"
   ],
   "Yerevan City": [
    "Yerevan City|id:52485|89990|59987",
@@ -4242,7 +4243,8 @@
    "Yerevan City|id:178206|450|390",
    "Yerevan City|id:130535|450|225",
    "Yerevan City|id:178207|450|390",
-   "Yerevan City|id:194341|450|280"
+   "Yerevan City|id:194341|450|280",
+   "Yerevan City|id:100911|450|225"
   ]
  },
  "queues": {
@@ -6435,6 +6437,17 @@
     "img": "https://www.sas.am/upload/Sh/imageCache/299/953/9535833924741052.webp",
     "url": "https://www.sas.am/catalog/vermut/28366/",
     "key": "SAS|id:28366|6390|4900"
+   },
+   {
+    "store": "SAS",
+    "title": "Օղի «Smirnoff N21» 0.5լ",
+    "old": 6550,
+    "new": 5650,
+    "pct": 14,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/424/654/6542601578553380.webp",
+    "url": "https://www.sas.am/catalog/importnoe/32566/",
+    "key": "SAS|id:32566|6550|5650"
    }
   ],
   "Yerevan City": [
@@ -8626,6 +8639,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178076.png",
     "url": "https://yerevan-city.am/shop/product-details/194341",
     "key": "Yerevan City|id:194341|450|280"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ. «Սունկ» սպիտակ 8սմ",
+    "old": 450,
+    "new": 225,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1135804.png",
+    "url": "https://yerevan-city.am/shop/product-details/100911",
+    "key": "Yerevan City|id:100911|450|225"
    }
   ]
  },
