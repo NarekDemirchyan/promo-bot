@@ -4269,22 +4269,12 @@
    "Yerevan City|id:128878|450|225",
    "Yerevan City|id:162315|450|225",
    "Yerevan City|id:130144|450|225",
-   "Yerevan City|id:194304|450|220"
+   "Yerevan City|id:194304|450|220",
+   "Yerevan City|id:130526|450|225"
   ]
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Շոկոլադե կոնֆետների հավաքածու «Lindt Lindor» 200գ",
-    "old": 5690,
-    "new": 3750,
-    "pct": 34,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/nabory_konfet/110011/",
-    "key": "SAS|id:110011|5690|3750"
-   },
    {
     "store": "SAS",
     "title": "Նեկտար թուրինջի «Sandora» 0.95լ",
@@ -8664,12 +8654,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178072.png",
     "url": "https://yerevan-city.am/shop/product-details/194304",
     "key": "Yerevan City|id:194304|450|220"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ. «Սունկ» սպիտակ 12սմ",
+    "old": 450,
+    "new": 225,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1150170.png",
+    "url": "https://yerevan-city.am/shop/product-details/130526",
+    "key": "Yerevan City|id:130526|450|225"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-02T10:47:16.497456+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-02T11:04:57.678251+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
