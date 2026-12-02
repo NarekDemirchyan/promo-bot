@@ -4263,22 +4263,12 @@
    "Yerevan City|id:101072|450|225",
    "Yerevan City|id:101342|450|225",
    "Yerevan City|id:128868|450|225",
-   "Yerevan City|id:128878|450|225"
+   "Yerevan City|id:128878|450|225",
+   "Yerevan City|id:162315|450|225"
   ]
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Հյութ պարունակող ըմպելիք բանանի, խնձորի և ելակի «Sandora» 0.95լ",
-    "old": 990,
-    "new": 940,
-    "pct": 5,
-    "until": "05.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/162/357/3579272109850323.webp",
-    "url": "https://www.sas.am/catalog/sok/167182/",
-    "key": "SAS|id:167182|990|940"
-   },
    {
     "store": "SAS",
     "title": "Նուշ «Kirkland Signature» 1.13կգ",
@@ -8658,12 +8648,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1148693.png",
     "url": "https://yerevan-city.am/shop/product-details/128878",
     "key": "Yerevan City|id:128878|450|225"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ. «Գավաթ» շամպայն 10սմ",
+    "old": 450,
+    "new": 225,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1159905.png",
+    "url": "https://yerevan-city.am/shop/product-details/162315",
+    "key": "Yerevan City|id:162315|450|225"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-02T09:16:05.106157+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-02T09:31:13.499902+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
