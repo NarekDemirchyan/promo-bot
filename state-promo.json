@@ -2143,7 +2143,8 @@
    "SAS|id:29854|3990|3590",
    "SAS|id:30420|5750|5150",
    "SAS|id:29856|3990|3590",
-   "SAS|id:5031|1990|1850"
+   "SAS|id:5031|1990|1850",
+   "SAS|id:29625|7350|6850"
   ],
   "Yerevan City": [
    "Yerevan City|id:52485|89990|59987",
@@ -4310,22 +4311,12 @@
    "Yerevan City|id:174293|450|225",
    "Yerevan City|id:174297|450|225",
    "Yerevan City|id:9576|440|370",
-   "Yerevan City|id:175139|450|225"
+   "Yerevan City|id:175139|450|225",
+   "Yerevan City|id:175140|450|225"
   ]
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Մարմնի լոսյոն «Vaseline Advanced Repair» 295մլ",
-    "old": 2250,
-    "new": 1120,
-    "pct": 50,
-    "until": "01.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/vse_dlya_ukhoda_za_telom_ustarelo/946725/",
-    "key": "SAS|id:946725|2250|1120"
-   },
    {
     "store": "SAS",
     "title": "Մազերի կոնդիցիոներ \"Luxliss Thickening Scalp & Hair\" 500մլ",
@@ -6503,20 +6494,20 @@
     "img": "",
     "url": "https://www.sas.am/catalog/import_vino/5031/",
     "key": "SAS|id:5031|1990|1850"
+   },
+   {
+    "store": "SAS",
+    "title": "Գինի կարմիր «Col di Sasso Toscana Banfi» 0.75լ",
+    "old": 7350,
+    "new": 6850,
+    "pct": 7,
+    "until": "08.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/import_vino/29625/",
+    "key": "SAS|id:29625|7350|6850"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Ըմպելի յոգուրտ «Չուդո» հատապտ.պաղպաղակ1.9% 260գր",
-    "old": 560,
-    "new": 530,
-    "pct": 5,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1134348.png",
-    "url": "https://yerevan-city.am/shop/product-details/98897",
-    "key": "Yerevan City|id:98897|560|530"
-   },
    {
     "store": "Yerevan City",
     "title": "Թեյի բաժակ գծավոր 8.5x10.5սմ",
@@ -8694,12 +8685,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168766.png",
     "url": "https://yerevan-city.am/shop/product-details/175139",
     "key": "Yerevan City|id:175139|450|225"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ. «Պատկերներ»",
+    "old": 450,
+    "new": 225,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168767.png",
+    "url": "https://yerevan-city.am/shop/product-details/175140",
+    "key": "Yerevan City|id:175140|450|225"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-02T20:17:14.789144+04:00",
+ "last_publish": "2026-12-02T20:32:48.459134+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
