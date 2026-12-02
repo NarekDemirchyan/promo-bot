@@ -4271,22 +4271,12 @@
    "Yerevan City|id:162315|450|225",
    "Yerevan City|id:130144|450|225",
    "Yerevan City|id:194304|450|220",
-   "Yerevan City|id:130526|450|225"
+   "Yerevan City|id:130526|450|225",
+   "Yerevan City|id:130533|450|225"
   ]
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Նեկտար թուրինջի «Sandora» 0.95լ",
-    "old": 990,
-    "new": 940,
-    "pct": 5,
-    "until": "05.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/229/218/21850526368335.webp",
-    "url": "https://www.sas.am/catalog/sok/4273/",
-    "key": "SAS|id:4273|990|940"
-   },
    {
     "store": "SAS",
     "title": "Շոկոլադե բատոն «Twix Hazelnut» 46գ",
@@ -8666,12 +8656,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1150170.png",
     "url": "https://yerevan-city.am/shop/product-details/130526",
     "key": "Yerevan City|id:130526|450|225"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ. «Նվերի տուփ» կարմիր 6սմ",
+    "old": 450,
+    "new": 225,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1150177.png",
+    "url": "https://yerevan-city.am/shop/product-details/130533",
+    "key": "Yerevan City|id:130533|450|225"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-02T11:32:25.746503+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-02T11:47:06.131118+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
