@@ -2136,7 +2136,8 @@
    "SAS|id:186899|38590|34590",
    "SAS|id:186892|34600|32800",
    "SAS|id:30252|2350|1850",
-   "SAS|id:92760|10800|9990"
+   "SAS|id:92760|10800|9990",
+   "SAS|id:92763|21000|18300"
   ],
   "Yerevan City": [
    "Yerevan City|id:52485|89990|59987",
@@ -4296,7 +4297,8 @@
    "Yerevan City|id:98010|440|220",
    "Yerevan City|id:90122|440|350",
    "Yerevan City|id:174288|450|225",
-   "Yerevan City|id:174287|450|225"
+   "Yerevan City|id:174287|450|225",
+   "Yerevan City|id:15113|440|410"
   ]
  },
  "queues": {
@@ -6489,6 +6491,17 @@
     "img": "",
     "url": "https://www.sas.am/catalog/liker/92760/",
     "key": "SAS|id:92760|10800|9990"
+   },
+   {
+    "store": "SAS",
+    "title": "Լիկյոր «Baileys Original» 1լ",
+    "old": 21000,
+    "new": 18300,
+    "pct": 13,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/liker/92763/",
+    "key": "SAS|id:92763|21000|18300"
    }
   ],
   "Yerevan City": [
@@ -8680,6 +8693,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167887.png",
     "url": "https://yerevan-city.am/shop/product-details/174287",
     "key": "Yerevan City|id:174287|450|225"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հեղուկ օճառ «Նաշ Սադ» խնձոր 330մլ",
+    "old": 440,
+    "new": 410,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1021689.png",
+    "url": "https://yerevan-city.am/shop/product-details/15113",
+    "key": "Yerevan City|id:15113|440|410"
    }
   ]
  },
