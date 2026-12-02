@@ -4261,22 +4261,12 @@
    "Yerevan City|id:101009|450|225",
    "Yerevan City|id:101072|450|225",
    "Yerevan City|id:101342|450|225",
-   "Yerevan City|id:128868|450|225"
+   "Yerevan City|id:128868|450|225",
+   "Yerevan City|id:128878|450|225"
   ]
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Շոկոլադե սալիկ սպիտակ, պնդուկով և փաթիլներով «Ritter Sport Цельный Лесной Орех и Хлопья» 100գ",
-    "old": 1570,
-    "new": 1190,
-    "pct": 24,
-    "until": "15.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/244/598/5988633894004216.webp",
-    "url": "https://www.sas.am/catalog/plitka/206854/",
-    "key": "SAS|id:206854|1570|1190"
-   },
    {
     "store": "SAS",
     "title": "Հյութ պարունակող ըմպելիք բանանի, խնձորի և ելակի «Sandora» 0.95լ",
@@ -8656,12 +8646,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1148683.png",
     "url": "https://yerevan-city.am/shop/product-details/128868",
     "key": "Yerevan City|id:128868|450|225"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ. «Քրիսթմաս» վարդ.մորթ.շրջանով 12սմ",
+    "old": 450,
+    "new": 225,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1148693.png",
+    "url": "https://yerevan-city.am/shop/product-details/128878",
+    "key": "Yerevan City|id:128878|450|225"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-02T08:46:09.920382+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-02T09:01:38.127598+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
