@@ -2115,7 +2115,8 @@
    "SAS|id:6669|5890|5550",
    "SAS|id:59267|1740|1240",
    "SAS|id:901161|3150|2700",
-   "SAS|id:887961|680|580"
+   "SAS|id:887961|680|580",
+   "SAS|id:168502|4990|4350"
   ],
   "Yerevan City": [
    "Yerevan City|id:52485|89990|59987",
@@ -4254,22 +4255,12 @@
    "Yerevan City|id:100939|450|225",
    "Yerevan City|id:100991|450|225",
    "Yerevan City|id:101001|450|225",
-   "Yerevan City|id:101009|450|225"
+   "Yerevan City|id:101009|450|225",
+   "Yerevan City|id:101072|450|225"
   ]
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Լոգանքի գել «Felce Azzurra» 650մլ",
-    "old": 2550,
-    "new": 1780,
-    "pct": 30,
-    "until": "30.11.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/showergell/599035/",
-    "key": "SAS|id:599035|2550|1780"
-   },
    {
     "store": "SAS",
     "title": "Աղի ձողիկներ «Jeden Tag» 250գ",
@@ -6447,20 +6438,20 @@
     "img": "",
     "url": "https://www.sas.am/catalog/moreprodukt/887961/",
     "key": "SAS|id:887961|680|580"
+   },
+   {
+    "store": "SAS",
+    "title": "Նրբերշիկ գրիլի «Greisinger Grillparty» 450գ",
+    "old": 4990,
+    "new": 4350,
+    "pct": 13,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/sosiski_sordelki/168502/",
+    "key": "SAS|id:168502|4990|4350"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Մատուցման ափսե «Կավեհ» Սնոու, օվալ 33սմ",
-    "old": 590,
-    "new": 290,
-    "pct": 51,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174705.png",
-    "url": "https://yerevan-city.am/shop/product-details/180976",
-    "key": "Yerevan City|id:180976|590|290"
-   },
    {
     "store": "Yerevan City",
     "title": "Կաղամբ գազարով թթվեցրած «Ֆուդյան» 400գր",
@@ -8638,12 +8629,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1135903.png",
     "url": "https://yerevan-city.am/shop/product-details/101009",
     "key": "Yerevan City|id:101009|450|225"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Գագաթ» Աստղ, փայլերով 16սմ",
+    "old": 450,
+    "new": 225,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1135960.png",
+    "url": "https://yerevan-city.am/shop/product-details/101072",
+    "key": "Yerevan City|id:101072|450|225"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-02T07:17:46.520914+04:00",
+ "last_publish": "2026-12-02T07:32:46.530762+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
