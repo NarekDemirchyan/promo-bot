@@ -2344,7 +2344,8 @@
    "SAS|id:63263|290|150": "2026-12-24",
    "SAS|id:38870|260|240": "2027-01-03",
    "SAS|id:489880|3140|1570": "2026-12-24",
-   "SAS|id:874210|1520|1090": "2027-01-03"
+   "SAS|id:874210|1520|1090": "2027-01-03",
+   "SAS|id:285965|550|370": "2027-01-31"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -6931,20 +6932,21 @@
     "url": "https://www.sas.am/catalog/sok/874210/",
     "unit": "",
     "key": "SAS|id:874210|1520|1090"
+   },
+   {
+    "store": "SAS",
+    "title": "Կոկտեյլ կաթնային «Danone Растишка» 210մլ Վանիլ",
+    "old": 550,
+    "new": 370,
+    "pct": 33,
+    "until": "28.01.2027",
+    "img": "https://www.sas.am/upload/Sh/imageCache/292/266/266322375963792.webp",
+    "url": "https://www.sas.am/catalog/slivki_kokteyl/285965/",
+    "unit": "",
+    "key": "SAS|id:285965|550|370"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Թխվածքաբլիթ «Յուբիլեյնոյե» ավանդական 224գր",
-    "old": 490,
-    "new": 360,
-    "pct": 27,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1157020.png",
-    "url": "https://yerevan-city.am/shop/product-details/159360",
-    "key": "Yerevan City|id:159360|490|360"
-   },
    {
     "store": "Yerevan City",
     "title": "Տետր զսպանակով «ԲԳ» վանդակավոր 96թ",
@@ -9137,8 +9139,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-03T20:47:20.529260+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-03T21:02:43.031745+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
