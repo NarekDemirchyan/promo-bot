@@ -4542,18 +4542,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Տոմատի մածուկ «Արտֆուդ» 270գ",
-    "old": 590,
-    "new": 530,
-    "pct": 10,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/pasta_tomatnaya/130634/",
-    "unit": "",
-    "key": "SAS|id:130634|590|530"
-   },
-   {
-    "store": "SAS",
     "title": "Լեչո «Արտֆուդ» 700գ",
     "old": 990,
     "new": 890,
@@ -9145,8 +9133,8 @@
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-03T18:36:01.883122+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-03T19:05:26.860594+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
