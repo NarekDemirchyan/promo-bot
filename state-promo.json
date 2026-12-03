@@ -4522,7 +4522,9 @@
    "Yerevan City|dup:սոուս «սլոբոդա» բուրգեր 200մլ|550|500": "2027-01-13",
    "Yerevan City|id:173164|590|350": "2027-02-01",
    "Yerevan City|dup:բատոնչիկ պրոտ. «փաուեր պրո» թվինս, վան.թխ.ա/շ/գ40գր|590|350": "2027-02-01",
-   "Yerevan City|dup:գրչատուփ կտորից «հերոսներ» 5503բ|550|390": "2027-01-06"
+   "Yerevan City|dup:գրչատուփ կտորից «հերոսներ» 5503բ|550|390": "2027-01-06",
+   "Yerevan City|id:196100|590|450": "2027-02-01",
+   "Yerevan City|dup:մարտկոց «էվրեդի» լիթիում ցռ2025 3վ 2հտ|590|450": "2027-02-01"
   }
  },
  "queues": {
@@ -9117,6 +9119,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1166756.png",
     "url": "https://yerevan-city.am/shop/product-details/173164",
     "key": "Yerevan City|id:173164|590|350"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մարտկոց «Էվրեդի» Լիթիում ՑՌ2025 3Վ 2հտ",
+    "old": 590,
+    "new": 450,
+    "pct": 24,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181209.png",
+    "url": "https://yerevan-city.am/shop/product-details/196100",
+    "key": "Yerevan City|id:196100|590|450"
    }
   ]
  },
