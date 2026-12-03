@@ -18,12 +18,18 @@
 14. Սոսնձված կետադրությունը բացատով բաժանվում է։
 15. City-ի նկարը գալիս է API-ից՝ համարով, որ 18+ էջի արգելքն ու էջի
     քմահաճույքը նկարի վրա չազդեն (խմիչքների դեպքը)։
-16. Կշռով ապրանքները (կգ) այժմ հրապարակվում են. գինը 1 կգ-ի համար է
+16. Կշռով ապրանքները (կգ) հրապարակվում են. գինը 1 կգ-ի համար է
     ու մակագրության մեջ գրվում է «/ 1 կգ»։
 17. Նույն անունով ու նույն գներով ապրանքը գնում է մեկ անգամ, թեկուզ
     կայքում տարբեր համարներով լինի (օրինակ՝ «Merci»)։
 18. Սահմանները մեծացված են, որ SAS-ի ամբողջ ցուցակը (990+) կարդացվի։
 19. Փուչիկների բաժինը (/catalog/ballon/) նույնպես չի հրապարակվում։
+20. Բոտի հիշողությունն այլևս չի լցվում. ամեն ապրանք հիշվում է
+    ժամանակավոր՝ SAS-ինը մինչև ակցիայի ավարտն ու +3 օր, մնացածը՝ 60 օր։
+    Դրանից հետո բոտը մոռանում է, ու նոր ակցիայի դեպքում ապրանքը նորից
+    կհրապարակվի։
+21. Մեկանգամյա մաքրում. SAS-ի հին հերթը զրոյանում է և նորից լցվում է
+    նոր կանոններով (կշռով ու կրկնակների կանոնը հերթի վրա էլ է գործում)։
 """
 import io
 import json
@@ -49,7 +55,10 @@ YE = timezone(timedelta(hours=4))
 STEP_MIN = 14
 PUB_FROM, PUB_TO = 0, 24
 QUEUE_CAP = 200
-SEEN_KEEP = 12000
+SEEN_KEEP = 20000
+MEMORY_DAYS = 60
+MEMORY_MAX_DAYS = 370
+GRACE_DAYS = 3
 PAGE_LIMIT = 1100
 PAGE_PAGES = 45
 PAGE_BUDGET = 600
@@ -466,6 +475,67 @@ def dkey(it):
 def legacy_key(it):
     return "%s|%s|%s|%s|%s" % (it["store"], it["title"].lower(), it["old"], it["new"], it["until"])
 
+# ==== Հիշողություն. ամեն «տեսած» բանալի ունի ժամկետ, որից հետո մոռացվում է ====
+def until_dt(s):
+    """«DD.MM.YYYY» -> datetime, կամ None։"""
+    try:
+        dd, mm, yy = [int(x) for x in (s or "").split(".")]
+        return datetime(yy, mm, dd, tzinfo=YE)
+    except Exception:
+        return None
+
+def expiry_for(it, now=None):
+    """Մինչև ե՞րբ հիշել ապրանքը (տեքստ՝ YYYY-MM-DD)։
+    Ակցիայի ավարտը հայտնի է՝ ավարտ + 3 օր։ Հայտնի չէ՝ 60 օր։"""
+    now = now or datetime.now(YE)
+    u = until_dt(it.get("until"))
+    exp = (u + timedelta(days=GRACE_DAYS)) if u else now + timedelta(days=MEMORY_DAYS)
+    lo = now + timedelta(days=GRACE_DAYS)
+    hi = now + timedelta(days=MEMORY_MAX_DAYS)
+    return max(lo, min(hi, exp)).strftime("%Y-%m-%d")
+
+def remember(mem, it, now=None):
+    exp = expiry_for(it, now)
+    for k in (it.get("key") or key(it), dkey(it)):
+        if mem.get(k, "") < exp:
+            mem[k] = exp
+
+def forget(mem, it):
+    for k in (it.get("key"), dkey(it)):
+        if k:
+            mem.pop(k, None)
+
+def migrate_seen(st, now=None):
+    """Հին ցուցակը (list) դարձնում է բառարան՝ ամեն բանալու ժամկետով։"""
+    now = now or datetime.now(YE)
+    default = (now + timedelta(days=MEMORY_DAYS)).strftime("%Y-%m-%d")
+    seen = st.setdefault("seen", {})
+    for s in STORES:
+        v = seen.get(s)
+        if v is None:
+            seen[s] = {}
+        elif isinstance(v, list):
+            seen[s] = {k: default for k in v}
+
+def prune_seen(st, now=None):
+    """Մոռանում է ժամկետանց բանալիները. սահմանը լցվելու դեպքում՝ ամենահինները։"""
+    today = (now or datetime.now(YE)).strftime("%Y-%m-%d")
+    dropped = 0
+    for s, mem in st.get("seen", {}).items():
+        if not isinstance(mem, dict):
+            continue
+        old = [k for k, v in mem.items() if v < today]
+        for k in old:
+            del mem[k]
+        dropped += len(old)
+        if len(mem) > SEEN_KEEP:
+            extra = sorted(mem, key=mem.get)[:len(mem) - SEEN_KEEP]
+            for k in extra:
+                del mem[k]
+            dropped += len(extra)
+    if dropped:
+        print("Հիշողություն. մոռացվեց %d հին բանալի" % dropped)
+
 def fetch_all(store, url):
     items, seen_ids, t0 = [], set(), time.time()
     for p in range(PAGE_PAGES):
@@ -750,6 +820,10 @@ def publish(st):
         # անպայման դեն նետվի ու չհրապարակվի։
         if not it.get("until"):
             it["until"] = card_until(it)
+            if it["until"]:
+                # City-ի ժամկետը հայտնի է դարձել. հիշողությունը երկարացվում է
+                # մինչև ակցիայի ավարտը, որ երկար ակցիան 60 օրից հետո նորից չգա։
+                remember(st["seen"].setdefault(name, {}), it, now)
         if expired(it, now):
             print("Ակցիան վերջացել է՝ %s (%s)" % (it["title"][:40], it["until"]))
             continue
@@ -768,6 +842,7 @@ def publish(st):
     print("Կայքերում նոր բան չկա. բոլոր հերթերը դատարկ են")
 
 def main():
+    now = datetime.now(YE)
     st = load_state()
     if not st.get("reset_done"):
         st["queues"] = {s: [] for s in STORES}
@@ -797,6 +872,24 @@ def main():
         st["city_page"] = 1
         st["city_price_migrated"] = True
         print("City: հերթն ու տեսածը զրոյացան՝ նոր բանալու անցնելու համար")
+    # Հին «տեսած» ցուցակը դառնում է ժամկետով բառարան (մեկ անգամ)։
+    migrate_seen(st, now)
+    # Մեկանգամյա. SAS-ի հին հերթը զրոյանում է, ու նրա ապրանքները նորից
+    # կմտնեն հերթ նոր կանոններով (կշռով, առանց կրկնակների)։ Արդեն
+    # հրապարակվածները «տեսած» են մնում և նորից չեն գա։
+    if not st.get("sas_queue_reset_v2"):
+        q = st["queues"].get("SAS") or []
+        mem = st["seen"].setdefault("SAS", {})
+        for x in q:
+            try:
+                x.setdefault("key", key(x))
+                forget(mem, x)
+            except Exception:
+                pass
+        st["queues"]["SAS"] = []
+        st["sas_queue_reset_v2"] = True
+        print("SAS: հին հերթը զրոյացավ (%d դիրք), նորից կլցվի" % len(q))
+    prune_seen(st, now)
     for store, url in STORES.items():
         pc = 0
         if store == "Yerevan City":
@@ -816,7 +909,7 @@ def main():
                 print("    - %s | %s->%s ֏ (-%s%%) %s %s"
                       % (it["title"][:70], it["old"], it["new"], it["pct"],
                          it.get("unit", ""), it["until"]))
-        seen_set = set(st["seen"].setdefault(store, []))
+        mem = st["seen"].setdefault(store, {})
         in_queue = set(x.get("key") for x in st["queues"].get(store, []))
         in_queue_dup = set(dkey(x) for x in st["queues"].get(store, []))
         batch_dup = set()
@@ -824,10 +917,12 @@ def main():
         for it in items:
             k = key(it)
             it["key"] = k
-            if k in seen_set or legacy_key(it) in seen_set or k in in_queue:
+            if k in mem or legacy_key(it) in mem or k in in_queue:
+                continue
+            if expired(it, now):
                 continue
             d_key = dkey(it)
-            if d_key in seen_set or d_key in in_queue_dup or d_key in batch_dup:
+            if d_key in mem or d_key in in_queue_dup or d_key in batch_dup:
                 continue
             batch_dup.add(d_key)
             fresh.append(it)
@@ -835,15 +930,10 @@ def main():
         room = QUEUE_CAP - len(q)
         take = fresh[:room] if room > 0 else []
         for it in take:
-            seen_set.add(it["key"])
-            seen_set.add(dkey(it))
-            st["seen"][store].append(it["key"])
-            st["seen"][store].append(dkey(it))
+            remember(mem, it, now)
         q.extend(take)
         if store == "Yerevan City" and pc and len(take) == len(fresh):
             st["city_page"] = p % pc + 1
-        if len(st["seen"][store]) > SEEN_KEEP:
-            del st["seen"][store][:-SEEN_KEEP]
         print("%s: ցուցակում %d, հերթ ընդունվեց %d, հերթում %d, ազատ տեղ %d"
               % (store, len(items), len(take), len(q), QUEUE_CAP - len(q)))
     st["seeded"] = True
