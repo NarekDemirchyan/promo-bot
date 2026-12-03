@@ -4554,7 +4554,8 @@
    "Yerevan City|id:172366|550|290": "2027-02-01",
    "Yerevan City|id:173626|550|430": "2027-02-01",
    "Yerevan City|id:1939|650|510": "2027-02-02",
-   "Yerevan City|id:24418|640|550": "2027-02-02"
+   "Yerevan City|id:24418|640|550": "2027-02-02",
+   "Yerevan City|id:11172|640|560": "2027-02-02"
   }
  },
  "queues": {
@@ -9149,6 +9150,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1023231.png",
     "url": "https://yerevan-city.am/shop/product-details/24418",
     "key": "Yerevan City|id:24418|640|550"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գարեջուր ցորենի «Դառգետ» Վայցն ա/տ 0.33լ",
+    "old": 640,
+    "new": 560,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1085422.png",
+    "url": "https://yerevan-city.am/shop/product-details/11172",
+    "key": "Yerevan City|id:11172|640|560"
    }
   ]
  },
