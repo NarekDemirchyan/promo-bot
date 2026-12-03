@@ -18,6 +18,12 @@
 14. Սոսնձված կետադրությունը բացատով բաժանվում է։
 15. City-ի նկարը գալիս է API-ից՝ համարով, որ 18+ էջի արգելքն ու էջի
     քմահաճույքը նկարի վրա չազդեն (խմիչքների դեպքը)։
+16. Կշռով ապրանքները (կգ) այժմ հրապարակվում են. գինը 1 կգ-ի համար է
+    ու մակագրության մեջ գրվում է «/ 1 կգ»։
+17. Նույն անունով ու նույն գներով ապրանքը գնում է մեկ անգամ, թեկուզ
+    կայքում տարբեր համարներով լինի (օրինակ՝ «Merci»)։
+18. Սահմանները մեծացված են, որ SAS-ի ամբողջ ցուցակը (990+) կարդացվի։
+19. Փուչիկների բաժինը (/catalog/ballon/) նույնպես չի հրապարակվում։
 """
 import io
 import json
@@ -43,9 +49,9 @@ YE = timezone(timedelta(hours=4))
 STEP_MIN = 14
 PUB_FROM, PUB_TO = 0, 24
 QUEUE_CAP = 200
-SEEN_KEEP = 6000
-PAGE_LIMIT = 900
-PAGE_PAGES = 40
+SEEN_KEEP = 12000
+PAGE_LIMIT = 1100
+PAGE_PAGES = 45
 PAGE_BUDGET = 600
 PAGE_PAUSE = 1.5
 PAGE_TRIES = 3
@@ -61,7 +67,7 @@ SKIP_IMG = ("logo", "18-plus", "flags/", "icon", "banner", "banniere", "svg",
 
 FLOWER_URL = re.compile(r"/catalog/(?:sasexclusiveflowers|flowers|milaniroses|"
                         r"milani|milancomp|milanbalon|mona|monaflowers|myrose|"
-                        r"my_rose|balloon|balloons|tsvety|flowersas|"
+                        r"my_rose|ballo+n|tsvety|flowersas|"
                         r"cataleya|cataleyabuyser|villaniflowers|milancompos|"
                         r"milanpuchik|cataleyaflowers|milanirose7)", re.I)
 FLOWER_TITLE = re.compile(r"Flowers by Villani|Milani|Ծաղկեփունջ|ծաղկային "
@@ -89,6 +95,8 @@ STORES = {
     "Yerevan City": "https://yerevan-city.am/shop/best-offers",
 }
 PRICE = re.compile(r"([\d][\d\s,\.]{1,12}?)\s*(?:֏|դր\.?|\bnull\b)(?!\.?\s*/)")
+# 1 կգ-ի գինը՝ «10 500 դր./1կգ»
+PER_KG = re.compile(r"(\d[\d\s,]{0,9}?)\s*դր\.?\s*/\s*1\s*կգ")
 DATE = re.compile(r"\b(\d{2}\.\d{2}\.\d{4})\b")
 SAS_CARD = re.compile(r"\[\]\((https://www\.sas\.am/(?!upload/)[^)\s]*/\d{3,}/?)\)")
 SAS_ALT = re.compile(r"!\[(?:Image\s+\d+\s*:\s*)?([^\]]{4,160})\]\(([^)]*)\)")
@@ -224,7 +232,7 @@ def clean_title(t):
             break
     return space_punct(ARTIC.sub("", t).strip(" -|"))
 
-def make(store, title, old, new, until, img, url=""):
+def make(store, title, old, new, until, img, url="", unit=""):
     title = clean_title(title)
     if len(title) < 4 or new <= 0 or old <= new:
         return None
@@ -234,7 +242,8 @@ def make(store, title, old, new, until, img, url=""):
     if pct < 5:
         return None
     return {"store": store, "title": title, "old": old, "new": new,
-            "pct": pct, "until": until or "", "img": img or "", "url": url or ""}
+            "pct": pct, "until": until or "", "img": img or "", "url": url or "",
+            "unit": unit or ""}
 
 def card_title(chunk):
     """Քարտի անունը։ Անունը գալիս է կա՛մ նկարի alt-ով, կա՛մ ուղղակի տողով։
@@ -252,6 +261,31 @@ def card_title(chunk):
             return t
     return ""
 
+def split_cart(chunk):
+    """Քարտի տեքստը բաժանում է երկու մասի՝ «Զամբյուղում»-ից առաջ (անուն,
+    գներ, ամսաթիվ) և նրանից հետո (այնտեղ գրված է ապրանքի չափը՝ հատ կամ կգ)։
+    """
+    cut = chunk.find("Զամբյուղում")
+    if cut == -1:
+        return chunk, ""
+    return chunk[:cut], chunk[cut:cut + 120]
+
+def sas_prices(body, tail):
+    """Վերադարձնում է (հին գին, նոր գին, չափ)։
+
+    Սովորական ապրանք՝ երկու գին կա, չափը դատարկ է։
+    Կշռով ապրանք (կգ)՝ քարտում միայն հին գինն է գրված սովորական ձևով,
+    նորը՝ «10 500 դր./1կգ» ձևով։ Այդ դեպքում երկու գինն էլ 1 կգ-ի համար են։
+    """
+    prices = [p for p in (num(x) for x in PRICE.findall(body)) if p > 0]
+    if len(prices) >= 2:
+        return prices[0], prices[-1], ""
+    if len(prices) == 1 and "կգ" in tail:
+        kg = [p for p in (num(x) for x in PER_KG.findall(body)) if p > 0]
+        if kg:
+            return prices[0], kg[-1], "1 կգ"
+    return 0, 0, ""
+
 def parse_sas(md):
     cards = list(SAS_CARD.finditer(md))
     if not cards and DRY:
@@ -262,10 +296,7 @@ def parse_sas(md):
     for i, m in enumerate(cards):
         url = m.group(1)
         end = cards[i + 1].start() if i + 1 < len(cards) else min(len(md), m.end() + 1200)
-        chunk = md[m.end():end]
-        cut = chunk.find("Զամբյուղում")
-        if cut != -1:
-            chunk = chunk[:cut]
+        chunk, tail = split_cart(md[m.end():end])
         alt = SAS_ALT.search(chunk)
         title = alt.group(1) if alt else card_title(chunk)
         if not title:
@@ -273,13 +304,13 @@ def parse_sas(md):
         if is_flower(url, title):
             flowers += 1
             continue
-        prices = [p for p in (num(x) for x in PRICE.findall(chunk)) if p > 0]
-        if len(prices) < 2:
+        old, new, unit = sas_prices(chunk, tail)
+        if not old:
             continue
         dates = DATE.findall(chunk)
-        out.append(make("SAS", title, prices[0], prices[-1],
+        out.append(make("SAS", title, old, new,
                         dates[-1] if dates else "",
-                        alt.group(2) if alt else img_in(chunk), url))
+                        alt.group(2) if alt else img_in(chunk), url, unit))
     if flowers:
         print("SAS: ծաղիկների բաժինը դուրս մնաց՝ %d դիրք" % flowers)
     return [x for x in out if x]
@@ -297,19 +328,16 @@ def parse_sas_links(md):
         if is_flower(url, text):
             continue
         end = links[i + 1].start() if i + 1 < len(links) else min(len(md), m.end() + 900)
-        chunk = md[m.end():end]
-        cut = chunk.find("Զամբյուղում")
-        if cut != -1:
-            chunk = chunk[:cut]
+        chunk, tail = split_cart(md[m.end():end])
         if not re.search(r"/\d{3,}/?$", url) and "գործում է" not in chunk:
             continue
-        prices = [p for p in (num(x) for x in PRICE.findall(chunk)) if p > 0]
-        if len(prices) < 2:
+        old, new, unit = sas_prices(chunk, tail)
+        if not old:
             continue
         dates = DATE.findall(chunk)
-        out.append(make("SAS", text, prices[0], prices[-1],
+        out.append(make("SAS", text, old, new,
                         dates[-1] if dates else "",
-                        m.group(2) or img_in(chunk), url))
+                        m.group(2) or img_in(chunk), url, unit))
     return [x for x in out if x]
 
 def parse_city(md):
@@ -428,6 +456,12 @@ def key(it):
     base = ("%s|id:%s" % (it["store"], m.group(1)) if m
             else "%s|t:%s" % (it["store"], it["title"].lower()))
     return "%s|%s|%s" % (base, it["old"], it["new"])
+
+def dkey(it):
+    """Կրկնակների բանալի՝ անուն + գներ (առանց ապրանքի համարի)։ Նույն անունով ու
+    նույն գներով ապրանքը, թեկուզ տարբեր համարով, մեկ անգամ է գնում։"""
+    return "%s|dup:%s|%s|%s" % (it.get("store", ""), (it.get("title") or "").lower(),
+                                it.get("old", 0), it.get("new", 0))
 
 def legacy_key(it):
     return "%s|%s|%s|%s|%s" % (it["store"], it["title"].lower(), it["old"], it["new"], it["until"])
@@ -629,13 +663,15 @@ def to_jpeg(data):
     return out
 
 def caption(it):
-    """Մակագրությունը՝ անունը, ջնջված հին գինը, նորը, ապա ժամկետը։"""
+    """Մակագրությունը՝ անունը, ջնջված հին գինը, նորը, ապա ժամկետը։
+    Կշռով ապրանքի դեպքում նոր գնից հետո գրվում է «/ 1 կգ»։"""
     it["title"] = clean_title(it["title"])
     old = "%s ֏" % money(it["old"])
     new = "%s ֏" % money(it["new"])
-    text = "<b>%s</b>\n%s\n%s%s%s %s (-%s%%)" % (
+    unit = " / %s" % it["unit"] if it.get("unit") else ""
+    text = "<b>%s</b>\n%s\n%s%s%s %s%s (-%s%%)" % (
         escape(it["store"]), escape(it["title"]),
-        S_OPEN, old, S_CLOSE, new, it["pct"])
+        S_OPEN, old, S_CLOSE, new, escape(unit), it["pct"])
     if it.get("until"):
         text += "\nՄինչև՝ %s" % it["until"]
     return text
@@ -777,23 +813,32 @@ def main():
             items = fetch_all(store, url)
         if DRY:
             for it in items[:5]:
-                print("    - %s | %s->%s ֏ (-%s%%) %s"
-                      % (it["title"][:70], it["old"], it["new"], it["pct"], it["until"]))
+                print("    - %s | %s->%s ֏ (-%s%%) %s %s"
+                      % (it["title"][:70], it["old"], it["new"], it["pct"],
+                         it.get("unit", ""), it["until"]))
         seen_set = set(st["seen"].setdefault(store, []))
         in_queue = set(x.get("key") for x in st["queues"].get(store, []))
+        in_queue_dup = set(dkey(x) for x in st["queues"].get(store, []))
+        batch_dup = set()
         fresh = []
         for it in items:
             k = key(it)
             it["key"] = k
             if k in seen_set or legacy_key(it) in seen_set or k in in_queue:
                 continue
+            d_key = dkey(it)
+            if d_key in seen_set or d_key in in_queue_dup or d_key in batch_dup:
+                continue
+            batch_dup.add(d_key)
             fresh.append(it)
         q = st["queues"].setdefault(store, [])
         room = QUEUE_CAP - len(q)
         take = fresh[:room] if room > 0 else []
         for it in take:
             seen_set.add(it["key"])
+            seen_set.add(dkey(it))
             st["seen"][store].append(it["key"])
+            st["seen"][store].append(dkey(it))
         q.extend(take)
         if store == "Yerevan City" and pc and len(take) == len(fresh):
             st["city_page"] = p % pc + 1
