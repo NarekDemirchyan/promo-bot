@@ -4526,7 +4526,8 @@
    "Yerevan City|dup:բատոնչիկ պրոտ. «փաուեր պրո» թվինս, վան.թխ.ա/շ/գ40գր|590|350": "2027-02-01",
    "Yerevan City|dup:գրչատուփ կտորից «հերոսներ» 5503բ|550|390": "2027-01-06",
    "Yerevan City|id:196100|590|450": "2027-02-01",
-   "Yerevan City|dup:մարտկոց «էվրեդի» լիթիում ցռ2025 3վ 2հտ|590|450": "2027-02-01"
+   "Yerevan City|dup:մարտկոց «էվրեդի» լիթիում ցռ2025 3վ 2հտ|590|450": "2027-02-01",
+   "Yerevan City|dup:գրչատուփ կտորից «միաեղջյուր»|550|290": "2027-01-06"
   }
  },
  "queues": {
@@ -6935,17 +6936,6 @@
   "Yerevan City": [
    {
     "store": "Yerevan City",
-    "title": "Գրչատուփ կտորից «Միաեղջյուր»",
-    "old": 550,
-    "new": 290,
-    "pct": 47,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176475.png",
-    "url": "https://yerevan-city.am/shop/product-details/192753",
-    "key": "Yerevan City|id:192753|550|290"
-   },
-   {
-    "store": "Yerevan City",
     "title": "Հանքային ջուր «Պերիեր» թ/տ 0.33լ",
     "old": 550,
     "new": 390,
@@ -9136,8 +9126,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-03T16:32:46.299323+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-03T16:48:02.273312+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
