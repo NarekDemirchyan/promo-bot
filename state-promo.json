@@ -2341,7 +2341,8 @@
    "SAS|id:665662|7290|6450": "2026-12-17",
    "SAS|dup:կարագ սերուցքային «valio» 1կգ, յուղայնությունը` 82|7290|6450": "2026-12-17",
    "SAS|id:4658|920|810": "2027-01-03",
-   "SAS|id:63263|290|150": "2026-12-24"
+   "SAS|id:63263|290|150": "2026-12-24",
+   "SAS|id:38870|260|240": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -6925,20 +6926,21 @@
     "url": "https://www.sas.am/catalog/desert_biskvit/63263/",
     "unit": "",
     "key": "SAS|id:63263|290|150"
+   },
+   {
+    "store": "SAS",
+    "title": "Սպունգ սպասք լվանալու «Vileda» 1հատ",
+    "old": 260,
+    "new": 240,
+    "pct": 8,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/200/131/131091392749382.webp",
+    "url": "https://www.sas.am/catalog/sredstva_dlya_posudy/38870/",
+    "unit": "",
+    "key": "SAS|id:38870|260|240"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Հեղուկ օճառ «Դալան» Թերապիա, բրիտ.վարդ 400մլ",
-    "old": 550,
-    "new": 390,
-    "pct": 29,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1129312.png",
-    "url": "https://yerevan-city.am/shop/product-details/92404",
-    "key": "Yerevan City|id:92404|550|390"
-   },
    {
     "store": "Yerevan City",
     "title": "Եգիպտացորեն քաղցր «Օվոշնայա սկազկա» 310գր",
@@ -9131,8 +9133,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-03T18:18:19.002575+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-03T18:36:01.883122+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
