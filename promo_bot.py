@@ -20,8 +20,9 @@
     քմահաճույքը նկարի վրա չազդեն (խմիչքների դեպքը)։
 16. Կշռով ապրանքները (կգ) հրապարակվում են. գինը 1 կգ-ի համար է
     ու մակագրության մեջ գրվում է «/ 1 կգ»։
-17. Նույն անունով ու նույն գներով ապրանքը գնում է մեկ անգամ, թեկուզ
-    կայքում տարբեր համարներով լինի (օրինակ՝ «Merci»)։
+17. Նույն անունով ու նույն գներով, բայց տարբեր համարով ապրանքները (օրինակ՝
+    «Merci»-ի տարբեր տեսակները) հրապարակվում են ԱՌԱՆՁԻՆ, քանի որ դրանք
+    տարբեր ապրանքներ են։
 18. Սահմանները մեծացված են, որ SAS-ի ամբողջ ցուցակը (990+) կարդացվի։
 19. Փուչիկների բաժինը (/catalog/ballon/) նույնպես չի հրապարակվում։
 20. Բոտի հիշողությունն այլևս չի լցվում. ամեն ապրանք հիշվում է
@@ -466,12 +467,6 @@ def key(it):
             else "%s|t:%s" % (it["store"], it["title"].lower()))
     return "%s|%s|%s" % (base, it["old"], it["new"])
 
-def dkey(it):
-    """Կրկնակների բանալի՝ անուն + գներ (առանց ապրանքի համարի)։ Նույն անունով ու
-    նույն գներով ապրանքը, թեկուզ տարբեր համարով, մեկ անգամ է գնում։"""
-    return "%s|dup:%s|%s|%s" % (it.get("store", ""), (it.get("title") or "").lower(),
-                                it.get("old", 0), it.get("new", 0))
-
 def legacy_key(it):
     return "%s|%s|%s|%s|%s" % (it["store"], it["title"].lower(), it["old"], it["new"], it["until"])
 
@@ -496,14 +491,14 @@ def expiry_for(it, now=None):
 
 def remember(mem, it, now=None):
     exp = expiry_for(it, now)
-    for k in (it.get("key") or key(it), dkey(it)):
-        if mem.get(k, "") < exp:
-            mem[k] = exp
+    k = it.get("key") or key(it)
+    if mem.get(k, "") < exp:
+        mem[k] = exp
 
 def forget(mem, it):
-    for k in (it.get("key"), dkey(it)):
-        if k:
-            mem.pop(k, None)
+    k = it.get("key")
+    if k:
+        mem.pop(k, None)
 
 def migrate_seen(st, now=None):
     """Հին ցուցակը (list) դարձնում է բառարան՝ ամեն բանալու ժամկետով։"""
@@ -911,8 +906,6 @@ def main():
                          it.get("unit", ""), it["until"]))
         mem = st["seen"].setdefault(store, {})
         in_queue = set(x.get("key") for x in st["queues"].get(store, []))
-        in_queue_dup = set(dkey(x) for x in st["queues"].get(store, []))
-        batch_dup = set()
         fresh = []
         for it in items:
             k = key(it)
@@ -921,10 +914,6 @@ def main():
                 continue
             if expired(it, now):
                 continue
-            d_key = dkey(it)
-            if d_key in mem or d_key in in_queue_dup or d_key in batch_dup:
-                continue
-            batch_dup.add(d_key)
             fresh.append(it)
         q = st["queues"].setdefault(store, [])
         room = QUEUE_CAP - len(q)
