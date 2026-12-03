@@ -4517,23 +4517,13 @@
    "Yerevan City|dup:կետչուպ «պրիմո» չիլի 850գր|550|490": "2027-01-06",
    "Yerevan City|id:196099|590|450": "2027-02-01",
    "Yerevan City|dup:մարտկոց «էվրեդի» լիթիում ցռ2032 3վ 2հտ|590|450": "2027-02-01",
-   "Yerevan City|dup:սոուս «սլոբոդա» բուրգեր 200մլ|550|500": "2027-01-13"
+   "Yerevan City|dup:սոուս «սլոբոդա» բուրգեր 200մլ|550|500": "2027-01-13",
+   "Yerevan City|id:173164|590|350": "2027-02-01",
+   "Yerevan City|dup:բատոնչիկ պրոտ. «փաուեր պրո» թվինս, վան.թխ.ա/շ/գ40գր|590|350": "2027-02-01"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Կոնյակ «Hennessy VS» 0.5լ",
-    "old": 21200,
-    "new": 14900,
-    "pct": 30,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/112/262/2626801453343292.webp",
-    "url": "https://www.sas.am/catalog/importnyy_konyak_brendi/81114/",
-    "unit": "",
-    "key": "SAS|id:81114|21200|14900"
-   },
    {
     "store": "SAS",
     "title": "Շոկոլադե կոնֆետներ «Laica Snowmen Santa»",
@@ -9112,12 +9102,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181208.png",
     "url": "https://yerevan-city.am/shop/product-details/196099",
     "key": "Yerevan City|id:196099|590|450"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Բատոնչիկ պրոտ. «Փաուեր Պրո» Թվինս, վան.թխ.ա/շ/գ40գր",
+    "old": 590,
+    "new": 350,
+    "pct": 41,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1166756.png",
+    "url": "https://yerevan-city.am/shop/product-details/173164",
+    "key": "Yerevan City|id:173164|590|350"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-03T15:33:06.869588+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-03T15:47:18.777858+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
