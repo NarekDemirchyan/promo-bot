@@ -80,7 +80,7 @@ HDRS = {
     "Accept-Language": "hy,ru;q=0.9,en;q=0.8",
 }
 
-BOOST = "https://t.me/boost/supermarket_promos"
+BOOST = "https://t.me/boost/sale_promos"
 BUTTON = json.dumps(
     {"inline_keyboard": [[{"text": "😊 Աջակցել ալիքին", "url": BOOST}]]},
     ensure_ascii=False,
