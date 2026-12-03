@@ -4536,7 +4536,8 @@
    "Yerevan City|dup:լաթ մանրաթելային «մոբայլ սերվիս» նիբլ 40x40 1հտ|550|390": "2027-02-01",
    "Yerevan City|id:154540|550|295": "2027-02-01",
    "Yerevan City|id:171540|550|490": "2027-02-01",
-   "Yerevan City|id:101091|550|275": "2027-02-01"
+   "Yerevan City|id:101091|550|275": "2027-02-01",
+   "Yerevan City|id:128527|550|490": "2027-02-01"
   }
  },
  "queues": {
@@ -9131,6 +9132,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1135980.png",
     "url": "https://yerevan-city.am/shop/product-details/101091",
     "key": "Yerevan City|id:101091|550|275"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Դեմքի կտորե դիմակ «Գարնիեր» վեր. պրոբիոտիկներ 1հտ",
+    "old": 550,
+    "new": 490,
+    "pct": 11,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1148332.png",
+    "url": "https://yerevan-city.am/shop/product-details/128527",
+    "key": "Yerevan City|id:128527|550|490"
    }
   ]
  },
