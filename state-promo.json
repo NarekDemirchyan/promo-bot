@@ -4530,7 +4530,8 @@
    "Yerevan City|dup:մարտկոց «էվրեդի» լիթիում ցռ2025 3վ 2հտ|590|450": "2027-02-01",
    "Yerevan City|dup:գրչատուփ կտորից «միաեղջյուր»|550|290": "2027-01-06",
    "Yerevan City|id:92104|550|390": "2027-02-01",
-   "Yerevan City|dup:լաթ մանրաթելային «մոբայլ սերվիս» նիբլ 40x40 1հտ|550|390": "2027-02-01"
+   "Yerevan City|dup:լաթ մանրաթելային «մոբայլ սերվիս» նիբլ 40x40 1հտ|550|390": "2027-02-01",
+   "Yerevan City|id:154540|550|295": "2027-02-01"
   }
  },
  "queues": {
@@ -9125,6 +9126,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1129022.png",
     "url": "https://yerevan-city.am/shop/product-details/92104",
     "key": "Yerevan City|id:92104|550|390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Չափաբաժակ «Հոբբի Լայֆ» պլաստմասսե 1.5լ 08 1206/1208",
+    "old": 550,
+    "new": 295,
+    "pct": 46,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1016438.png",
+    "url": "https://yerevan-city.am/shop/product-details/154540",
+    "key": "Yerevan City|id:154540|550|295"
    }
   ]
  },
