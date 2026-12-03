@@ -4507,23 +4507,13 @@
    "Yerevan City|dup:բատոնչիկ պրոտ. «փաուեր պրո» թվինս, շոկ.թխ.ա/շ/գ40գր|590|350": "2027-02-01",
    "Yerevan City|id:180423|590|420": "2027-02-01",
    "Yerevan City|dup:բիսքվիթ «բունգո» մոչի-մուգ շոկ. 4x30գր|590|420": "2027-02-01",
-   "Yerevan City|dup:կետչուպ «պրիմո» խորովածի 850գր|550|490": "2027-01-06"
+   "Yerevan City|dup:կետչուպ «պրիմո» խորովածի 850գր|550|490": "2027-01-06",
+   "Yerevan City|id:175382|590|450": "2027-02-01",
+   "Yerevan City|dup:բարձի երես ամանորյա 42x42 1հտ|590|450": "2027-02-01"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Վարտիք - տակդիրներ «Libero Up&Go №6» 13-20կգ, 18 հատ",
-    "old": 5870,
-    "new": 4870,
-    "pct": 17,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/199/916/916363584147231.webp",
-    "url": "https://www.sas.am/catalog/podguzniki/190989/",
-    "unit": "",
-    "key": "SAS|id:190989|5870|4870"
-   },
    {
     "store": "SAS",
     "title": "Բամբակյա փայտիկներ «Lady Cotton» 200 հատ",
@@ -9102,12 +9092,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174153.png",
     "url": "https://yerevan-city.am/shop/product-details/180423",
     "key": "Yerevan City|id:180423|590|420"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Բարձի երես ամանորյա 42x42 1հտ",
+    "old": 590,
+    "new": 450,
+    "pct": 24,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169011.png",
+    "url": "https://yerevan-city.am/shop/product-details/175382",
+    "key": "Yerevan City|id:175382|590|450"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-03T14:17:20.848565+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-03T14:32:26.107284+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
