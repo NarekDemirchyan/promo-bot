@@ -4552,23 +4552,12 @@
    "Yerevan City|id:90428|550|390": "2027-02-01",
    "Yerevan City|id:172366|550|290": "2027-02-01",
    "Yerevan City|id:173626|550|430": "2027-02-01",
-   "Yerevan City|id:1939|650|510": "2027-02-02"
+   "Yerevan City|id:1939|650|510": "2027-02-02",
+   "Yerevan City|id:24418|640|550": "2027-02-02"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Շամպայն «Moet & Chandon Nectar Impérial» 0.75լ",
-    "old": 39500,
-    "new": 35400,
-    "pct": 10,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/shampanskoe_igristoe_vino/202772/",
-    "unit": "",
-    "key": "SAS|id:202772|39500|35400"
-   },
    {
     "store": "SAS",
     "title": "Օղի «Smirnoff N21» 0.5լ",
@@ -9147,12 +9136,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1022542.png",
     "url": "https://yerevan-city.am/shop/product-details/1939",
     "key": "Yerevan City|id:1939|650|510"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Անձեռոցիկներ ունիվ. «Ֆրեկեն Բոկ» Ֆլամենկո 4+1հտ",
+    "old": 640,
+    "new": 550,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1023231.png",
+    "url": "https://yerevan-city.am/shop/product-details/24418",
+    "key": "Yerevan City|id:24418|640|550"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-04T01:03:19.014625+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-04T01:20:29.268261+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
