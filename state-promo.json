@@ -4511,18 +4511,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Գինի կարմիր «Լուսարև» 0.75լ",
-    "old": 4590,
-    "new": 3990,
-    "pct": 13,
-    "until": "08.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/242/210/2107151381608174.webp",
-    "url": "https://www.sas.am/catalog/armyanskoe_vino/264307/",
-    "unit": "",
-    "key": "SAS|id:264307|4590|3990"
-   },
-   {
-    "store": "SAS",
     "title": "Վարտիք - տակդիրներ «Libero Up&Go №6» 13-20կգ, 18 հատ",
     "old": 5870,
     "new": 4870,
@@ -9114,8 +9102,8 @@
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-03T13:35:39.795682+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-03T14:02:56.173895+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
