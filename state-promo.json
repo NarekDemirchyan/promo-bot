@@ -2333,7 +2333,9 @@
    "SAS|id:887960|460|380": "2027-01-03",
    "SAS|dup:ձողիկներ ծովախեցգետնի \"vici крабок\" 180գ|460|380": "2027-01-03",
    "SAS|id:180245|1980|1620": "2026-12-17",
-   "SAS|dup:պանիր օլտերմաննի «valio» 250գ|1980|1620": "2026-12-17"
+   "SAS|dup:պանիր օլտերմաննի «valio» 250գ|1980|1620": "2026-12-17",
+   "SAS|id:853725|1190|1130": "2027-01-03",
+   "SAS|dup:նեկտար ֆեյխոայի և խնձորի «campa» 750մլ|1190|1130": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -4514,7 +4516,8 @@
    "Yerevan City|dup:բարձի երես ամանորյա 42x42 1հտ|590|450": "2027-02-01",
    "Yerevan City|dup:կետչուպ «պրիմո» չիլի 850գր|550|490": "2027-01-06",
    "Yerevan City|id:196099|590|450": "2027-02-01",
-   "Yerevan City|dup:մարտկոց «էվրեդի» լիթիում ցռ2032 3վ 2հտ|590|450": "2027-02-01"
+   "Yerevan City|dup:մարտկոց «էվրեդի» լիթիում ցռ2032 3վ 2հտ|590|450": "2027-02-01",
+   "Yerevan City|dup:սոուս «սլոբոդա» բուրգեր 200մլ|550|500": "2027-01-13"
   }
  },
  "queues": {
@@ -6906,20 +6909,21 @@
     "url": "https://www.sas.am/catalog/importnyy_syr/180245/",
     "unit": "",
     "key": "SAS|id:180245|1980|1620"
+   },
+   {
+    "store": "SAS",
+    "title": "Նեկտար ֆեյխոայի և խնձորի «Campa» 750մլ",
+    "old": 1190,
+    "new": 1130,
+    "pct": 5,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/610/057/057971788347360.webp",
+    "url": "https://www.sas.am/catalog/sok/853725/",
+    "unit": "",
+    "key": "SAS|id:853725|1190|1130"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Սոուս «Սլոբոդա» բուրգեր 200մլ",
-    "old": 550,
-    "new": 500,
-    "pct": 9,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175350.png",
-    "url": "https://yerevan-city.am/shop/product-details/191626",
-    "key": "Yerevan City|id:191626|550|500"
-   },
    {
     "store": "Yerevan City",
     "title": "Գրչատուփ կտորից «Հերոսներ» 5503Բ",
@@ -9112,8 +9116,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-03T15:17:46.820711+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-03T15:33:06.869588+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
