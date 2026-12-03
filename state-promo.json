@@ -4560,23 +4560,12 @@
    "Yerevan City|id:24418|640|550": "2027-02-02",
    "Yerevan City|id:11172|640|560": "2027-02-02",
    "Yerevan City|id:174542|640|550": "2027-02-02",
-   "Yerevan City|id:194302|650|325": "2027-02-02"
+   "Yerevan City|id:194302|650|325": "2027-02-02",
+   "Yerevan City|id:174543|640|550": "2027-02-02"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Օղի «Noble Beluga Export» 0.5լ",
-    "old": 18020,
-    "new": 10900,
-    "pct": 40,
-    "until": "08.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/149/884/8846771272061621.webp",
-    "url": "https://www.sas.am/catalog/importnoe/32088/",
-    "unit": "",
-    "key": "SAS|id:32088|18020|10900"
-   },
    {
     "store": "SAS",
     "title": "Օղի «Belvedere» 0.5լ",
@@ -9155,12 +9144,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178070.png",
     "url": "https://yerevan-city.am/shop/product-details/194302",
     "key": "Yerevan City|id:194302|650|325"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մաքրող գել «Սանիտա» պլատինում 800գր",
+    "old": 640,
+    "new": 550,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168142.png",
+    "url": "https://yerevan-city.am/shop/product-details/174543",
+    "key": "Yerevan City|id:174543|640|550"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-04T03:33:28.411250+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-04T03:49:38.901907+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
