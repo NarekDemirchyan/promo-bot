@@ -4521,18 +4521,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Բամբակյա փայտիկներ «Lady Cotton» 200 հատ",
-    "old": 380,
-    "new": 330,
-    "pct": 13,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/364/450/4507903054311094.webp",
-    "url": "https://www.sas.am/catalog/vatnye_izdeliya2/27317/",
-    "unit": "",
-    "key": "SAS|id:27317|380|330"
-   },
-   {
-    "store": "SAS",
     "title": "Կոնյակ «Hennessy VS» 0.5լ",
     "old": 21200,
     "new": 14900,
@@ -9124,8 +9112,8 @@
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-03T14:50:41.366582+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-03T15:17:46.820711+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
