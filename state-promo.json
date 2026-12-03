@@ -4502,7 +4502,9 @@
    "Yerevan City|id:170190|450|390": "2027-02-01",
    "Yerevan City|dup:ափսե «իռոպալ» կլասիկ ռաունդ, կապ. 26.5սմ 1հտ|550|290": "2027-01-18",
    "Yerevan City|id:173165|590|350": "2027-02-01",
-   "Yerevan City|dup:բատոնչիկ պրոտ. «փաուեր պրո» թվինս, շոկ.թխ.ա/շ/գ40գր|590|350": "2027-02-01"
+   "Yerevan City|dup:բատոնչիկ պրոտ. «փաուեր պրո» թվինս, շոկ.թխ.ա/շ/գ40գր|590|350": "2027-02-01",
+   "Yerevan City|id:180423|590|420": "2027-02-01",
+   "Yerevan City|dup:բիսքվիթ «բունգո» մոչի-մուգ շոկ. 4x30գր|590|420": "2027-02-01"
   }
  },
  "queues": {
@@ -9097,6 +9099,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1166757.png",
     "url": "https://yerevan-city.am/shop/product-details/173165",
     "key": "Yerevan City|id:173165|590|350"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Բիսքվիթ «Բունգո» մոչի-մուգ շոկ. 4x30գր",
+    "old": 590,
+    "new": 420,
+    "pct": 29,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174153.png",
+    "url": "https://yerevan-city.am/shop/product-details/180423",
+    "key": "Yerevan City|id:180423|590|420"
    }
   ]
  },
