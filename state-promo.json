@@ -2340,7 +2340,8 @@
    "SAS|dup:անձեռոցիկներ խոնավ «պապիրուս մեդիքալ» 100 հատ|970|830": "2027-01-03",
    "SAS|id:665662|7290|6450": "2026-12-17",
    "SAS|dup:կարագ սերուցքային «valio» 1կգ, յուղայնությունը` 82|7290|6450": "2026-12-17",
-   "SAS|id:4658|920|810": "2027-01-03"
+   "SAS|id:4658|920|810": "2027-01-03",
+   "SAS|id:63263|290|150": "2026-12-24"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -4531,23 +4532,12 @@
    "Yerevan City|dup:գրչատուփ կտորից «միաեղջյուր»|550|290": "2027-01-06",
    "Yerevan City|id:92104|550|390": "2027-02-01",
    "Yerevan City|dup:լաթ մանրաթելային «մոբայլ սերվիս» նիբլ 40x40 1հտ|550|390": "2027-02-01",
-   "Yerevan City|id:154540|550|295": "2027-02-01"
+   "Yerevan City|id:154540|550|295": "2027-02-01",
+   "Yerevan City|id:171540|550|490": "2027-02-01"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Չիպս պանրի «Lay's Сыр» 150գ",
-    "old": 930,
-    "new": 880,
-    "pct": 5,
-    "until": "04.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/chipsy/202245/",
-    "unit": "",
-    "key": "SAS|id:202245|930|880"
-   },
    {
     "store": "SAS",
     "title": "Տոմատի մածուկ «Արտֆուդ» 270գ",
@@ -6923,6 +6913,18 @@
     "url": "https://www.sas.am/catalog/khlebtsy/4658/",
     "unit": "",
     "key": "SAS|id:4658|920|810"
+   },
+   {
+    "store": "SAS",
+    "title": "Բիսկվիթ շոկոլադե կտորներով «Milka Cake & Choc» 35գ",
+    "old": 290,
+    "new": 150,
+    "pct": 48,
+    "until": "21.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/desert_biskvit/63263/",
+    "unit": "",
+    "key": "SAS|id:63263|290|150"
    }
   ],
   "Yerevan City": [
@@ -9114,12 +9116,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1016438.png",
     "url": "https://yerevan-city.am/shop/product-details/154540",
     "key": "Yerevan City|id:154540|550|295"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Դեմքի կտորե դիմակ «Գարնիեր» Էքսպերտ+ վիտ.Ց 1հտ",
+    "old": 550,
+    "new": 490,
+    "pct": 11,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1165083.png",
+    "url": "https://yerevan-city.am/shop/product-details/171540",
+    "key": "Yerevan City|id:171540|550|490"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-03T18:01:41.114850+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-03T18:18:19.002575+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
