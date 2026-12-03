@@ -4534,7 +4534,8 @@
    "Yerevan City|id:92104|550|390": "2027-02-01",
    "Yerevan City|dup:լաթ մանրաթելային «մոբայլ սերվիս» նիբլ 40x40 1հտ|550|390": "2027-02-01",
    "Yerevan City|id:154540|550|295": "2027-02-01",
-   "Yerevan City|id:171540|550|490": "2027-02-01"
+   "Yerevan City|id:171540|550|490": "2027-02-01",
+   "Yerevan City|id:101091|550|275": "2027-02-01"
   }
  },
  "queues": {
@@ -9129,6 +9130,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1165083.png",
     "url": "https://yerevan-city.am/shop/product-details/171540",
     "key": "Yerevan City|id:171540|550|490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա զարդարանք փայտիկով «Ծաղիկ» վարդագույն",
+    "old": 550,
+    "new": 275,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1135980.png",
+    "url": "https://yerevan-city.am/shop/product-details/101091",
+    "key": "Yerevan City|id:101091|550|275"
    }
   ]
  },
