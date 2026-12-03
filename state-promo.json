@@ -4556,23 +4556,12 @@
    "Yerevan City|id:173626|550|430": "2027-02-01",
    "Yerevan City|id:1939|650|510": "2027-02-02",
    "Yerevan City|id:24418|640|550": "2027-02-02",
-   "Yerevan City|id:11172|640|560": "2027-02-02"
+   "Yerevan City|id:11172|640|560": "2027-02-02",
+   "Yerevan City|id:174542|640|550": "2027-02-02"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Օղի «Smirnoff N21» 0.75լ",
-    "old": 9590,
-    "new": 7890,
-    "pct": 18,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/368/214/2149301530692166.webp",
-    "url": "https://www.sas.am/catalog/importnoe/32568/",
-    "unit": "",
-    "key": "SAS|id:32568|9590|7890"
-   },
    {
     "store": "SAS",
     "title": "Շոկոլադե բատոն «Bounty Minis»",
@@ -9151,12 +9140,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1085422.png",
     "url": "https://yerevan-city.am/shop/product-details/11172",
     "key": "Yerevan City|id:11172|640|560"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մաքրող գել «Սանիտա» սպիտակ 800գր",
+    "old": 640,
+    "new": 550,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168141.png",
+    "url": "https://yerevan-city.am/shop/product-details/174542",
+    "key": "Yerevan City|id:174542|640|550"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-04T02:18:09.331002+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-04T02:35:46.595564+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
