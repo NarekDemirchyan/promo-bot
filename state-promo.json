@@ -2331,7 +2331,9 @@
    "SAS|id:78721|1670|1140": "2027-01-02",
    "SAS|dup:շոկոլադե կոնֆետներ «kinder happy hippo» 5*20.7գ|1670|1140": "2027-01-02",
    "SAS|id:887960|460|380": "2027-01-03",
-   "SAS|dup:ձողիկներ ծովախեցգետնի \"vici крабок\" 180գ|460|380": "2027-01-03"
+   "SAS|dup:ձողիկներ ծովախեցգետնի \"vici крабок\" 180գ|460|380": "2027-01-03",
+   "SAS|id:180245|1980|1620": "2026-12-17",
+   "SAS|dup:պանիր օլտերմաննի «valio» 250գ|1980|1620": "2026-12-17"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -4509,7 +4511,8 @@
    "Yerevan City|dup:բիսքվիթ «բունգո» մոչի-մուգ շոկ. 4x30գր|590|420": "2027-02-01",
    "Yerevan City|dup:կետչուպ «պրիմո» խորովածի 850գր|550|490": "2027-01-06",
    "Yerevan City|id:175382|590|450": "2027-02-01",
-   "Yerevan City|dup:բարձի երես ամանորյա 42x42 1հտ|590|450": "2027-02-01"
+   "Yerevan City|dup:բարձի երես ամանորյա 42x42 1հտ|590|450": "2027-02-01",
+   "Yerevan City|dup:կետչուպ «պրիմո» չիլի 850գր|550|490": "2027-01-06"
   }
  },
  "queues": {
@@ -6901,20 +6904,21 @@
     "url": "https://www.sas.am/catalog/moreprodukt/887960/",
     "unit": "",
     "key": "SAS|id:887960|460|380"
+   },
+   {
+    "store": "SAS",
+    "title": "Պանիր օլտերմաննի «Valio» 250գ",
+    "old": 1980,
+    "new": 1620,
+    "pct": 18,
+    "until": "14.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/importnyy_syr/180245/",
+    "unit": "",
+    "key": "SAS|id:180245|1980|1620"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Կետչուպ «Պրիմո» չիլի 850գր",
-    "old": 550,
-    "new": 490,
-    "pct": 11,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1163938.png",
-    "url": "https://yerevan-city.am/shop/product-details/170209",
-    "key": "Yerevan City|id:170209|550|490"
-   },
    {
     "store": "Yerevan City",
     "title": "Սոուս «Սլոբոդա» բուրգեր 200մլ",
@@ -9107,8 +9111,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-03T14:32:26.107284+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-03T14:50:41.366582+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
