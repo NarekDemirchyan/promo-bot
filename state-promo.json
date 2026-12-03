@@ -4562,18 +4562,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Օղի «Smirnoff N21» 0.5լ",
-    "old": 6550,
-    "new": 5650,
-    "pct": 14,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/424/654/6542601578553380.webp",
-    "url": "https://www.sas.am/catalog/importnoe/32566/",
-    "unit": "",
-    "key": "SAS|id:32566|6550|5650"
-   },
-   {
-    "store": "SAS",
     "title": "Օղի «Smirnoff N21» 0.75լ",
     "old": 9590,
     "new": 7890,
@@ -9165,8 +9153,8 @@
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-04T01:36:06.023312+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-04T02:02:51.738115+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
