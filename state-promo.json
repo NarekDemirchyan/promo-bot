@@ -4634,18 +4634,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Գինի կարմիր «Calvet Bordeaux Classic» 0.75լ",
-    "old": 4830,
-    "new": 4490,
-    "pct": 7,
-    "until": "08.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/import_vino/29410/",
-    "unit": "",
-    "key": "SAS|id:29410|4830|4490"
-   },
-   {
-    "store": "SAS",
     "title": "Գինի նռան «Մաթևոսյան» 0.75լ",
     "old": 5890,
     "new": 4390,
@@ -9237,8 +9225,8 @@
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-05T03:05:45.366080+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-05T03:32:54.614543+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
