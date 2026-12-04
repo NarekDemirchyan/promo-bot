@@ -4604,23 +4604,12 @@
    "Yerevan City|id:192462|590|350": "2027-02-02",
    "Yerevan City|id:192477|590|490": "2027-02-02",
    "Yerevan City|id:194963|590|510": "2027-02-02",
-   "Yerevan City|id:113652|590|490": "2027-02-02"
+   "Yerevan City|id:113652|590|490": "2027-02-02",
+   "Yerevan City|id:161182|590|490": "2027-02-02"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Գինի կարմիր «J.P. Chenet Medium Sweet» 0.75լ",
-    "old": 3990,
-    "new": 3590,
-    "pct": 10,
-    "until": "08.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/183/024/0248941068272603.webp",
-    "url": "https://www.sas.am/catalog/import_vino/29854/",
-    "unit": "",
-    "key": "SAS|id:29854|3990|3590"
-   },
    {
     "store": "SAS",
     "title": "Գինի կարմիր «Վան Արդի» 0.75լ",
@@ -9199,12 +9188,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1144009.png",
     "url": "https://yerevan-city.am/shop/product-details/113652",
     "key": "Yerevan City|id:113652|590|490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Չորահաց «7 դեյս» պիցցա 80գր",
+    "old": 590,
+    "new": 490,
+    "pct": 17,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1158822.png",
+    "url": "https://yerevan-city.am/shop/product-details/161182",
+    "key": "Yerevan City|id:161182|590|490"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-04T19:03:19.259969+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-04T19:17:22.990550+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -9213,7 +9213,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 99,
+ "city_page": 100,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true
