@@ -4610,7 +4610,8 @@
    "Yerevan City|id:113652|590|490": "2027-02-02",
    "Yerevan City|id:161182|590|490": "2027-02-02",
    "Yerevan City|id:91590|590|490": "2027-02-02",
-   "Yerevan City|id:196101|590|450": "2027-02-02"
+   "Yerevan City|id:196101|590|450": "2027-02-02",
+   "Yerevan City|id:196429|590|295": "2027-02-02"
   }
  },
  "queues": {
@@ -9205,6 +9206,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181210.png",
     "url": "https://yerevan-city.am/shop/product-details/196101",
     "key": "Yerevan City|id:196101|590|450"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թթվասեր «Մինսկայա մարկա» 18% 380գր",
+    "old": 590,
+    "new": 295,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181538.png",
+    "url": "https://yerevan-city.am/shop/product-details/196429",
+    "key": "Yerevan City|id:196429|590|295"
    }
   ]
  },
