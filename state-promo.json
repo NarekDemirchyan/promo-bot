@@ -4564,7 +4564,8 @@
    "Yerevan City|id:174542|640|550": "2027-02-02",
    "Yerevan City|id:194302|650|325": "2027-02-02",
    "Yerevan City|id:174543|640|550": "2027-02-02",
-   "Yerevan City|id:11771|630|530": "2027-02-02"
+   "Yerevan City|id:11771|630|530": "2027-02-02",
+   "Yerevan City|id:62638|630|550": "2027-02-02"
   }
  },
  "queues": {
@@ -9159,6 +9160,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1088982.png",
     "url": "https://yerevan-city.am/shop/product-details/11771",
     "key": "Yerevan City|id:11771|630|530"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գազ.ըմպելիք «Սանպելլեգրինո» նարինջ թ/տ 330մլ",
+    "old": 630,
+    "new": 550,
+    "pct": 13,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1044268.png",
+    "url": "https://yerevan-city.am/shop/product-details/62638",
+    "key": "Yerevan City|id:62638|630|550"
    }
   ]
  },
