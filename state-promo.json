@@ -4570,7 +4570,8 @@
    "Yerevan City|id:11771|630|530": "2027-02-02",
    "Yerevan City|id:62638|630|550": "2027-02-02",
    "Yerevan City|id:62640|630|550": "2027-02-02",
-   "Yerevan City|id:2817|630|580": "2027-02-02"
+   "Yerevan City|id:2817|630|580": "2027-02-02",
+   "Yerevan City|id:6887|630|580": "2027-02-02"
   }
  },
  "queues": {
@@ -9165,6 +9166,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1044541.png",
     "url": "https://yerevan-city.am/shop/product-details/2817",
     "key": "Yerevan City|id:2817|630|580"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ատամի մածուկ «Քոլգեյթ» պաշ.կարիեսից անանուխ 146գր",
+    "old": 630,
+    "new": 580,
+    "pct": 8,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1029445.png",
+    "url": "https://yerevan-city.am/shop/product-details/6887",
+    "key": "Yerevan City|id:6887|630|580"
    }
   ]
  },
