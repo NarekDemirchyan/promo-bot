@@ -4610,18 +4610,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Գինի սպիտակ «La Playa Chardonnay» 0.75լ",
-    "old": 3890,
-    "new": 3590,
-    "pct": 8,
-    "until": "08.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/120/421/4213901106885972.webp",
-    "url": "https://www.sas.am/catalog/import_vino/29926/",
-    "unit": "",
-    "key": "SAS|id:29926|3890|3590"
-   },
-   {
-    "store": "SAS",
     "title": "Գինի կարմիր «J.P. Chenet Medium Sweet» 0.75լ",
     "old": 3990,
     "new": 3590,
@@ -9213,8 +9201,8 @@
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-04T18:20:44.908866+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-04T18:47:27.595673+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
