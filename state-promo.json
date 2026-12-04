@@ -4562,23 +4562,12 @@
    "Yerevan City|id:11172|640|560": "2027-02-02",
    "Yerevan City|id:174542|640|550": "2027-02-02",
    "Yerevan City|id:194302|650|325": "2027-02-02",
-   "Yerevan City|id:174543|640|550": "2027-02-02"
+   "Yerevan City|id:174543|640|550": "2027-02-02",
+   "Yerevan City|id:11771|630|530": "2027-02-02"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Օղի «Belvedere» 0.5լ",
-    "old": 15400,
-    "new": 11800,
-    "pct": 23,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/263/183/1834911472108275.webp",
-    "url": "https://www.sas.am/catalog/importnoe/32101/",
-    "unit": "",
-    "key": "SAS|id:32101|15400|11800"
-   },
    {
     "store": "SAS",
     "title": "Օղի «Beluga Transatlantic Racing» 0.7լ",
@@ -9157,12 +9146,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168142.png",
     "url": "https://yerevan-city.am/shop/product-details/174543",
     "key": "Yerevan City|id:174543|640|550"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Զուգարանի թուղթ «Պապիրուս» երկշերտ 4հտ",
+    "old": 630,
+    "new": 530,
+    "pct": 16,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1088982.png",
+    "url": "https://yerevan-city.am/shop/product-details/11771",
+    "key": "Yerevan City|id:11771|630|530"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-04T04:17:26.854202+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-04T04:31:30.411896+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
