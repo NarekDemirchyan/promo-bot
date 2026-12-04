@@ -4626,7 +4626,8 @@
    "Yerevan City|id:180470|620|490": "2027-02-03",
    "Yerevan City|id:158404|620|420": "2027-02-03",
    "Yerevan City|id:180477|620|490": "2027-02-03",
-   "Yerevan City|id:89113|620|530": "2027-02-03"
+   "Yerevan City|id:89113|620|530": "2027-02-03",
+   "Yerevan City|id:180478|620|490": "2027-02-03"
   }
  },
  "queues": {
@@ -9221,6 +9222,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1126567.png",
     "url": "https://yerevan-city.am/shop/product-details/89113",
     "key": "Yerevan City|id:89113|620|530"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հյութ պար.ըմպելիք «ՕԿՖ» Ֆերմ.հալվե-նուռ 500մլ",
+    "old": 620,
+    "new": 490,
+    "pct": 21,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174205.png",
+    "url": "https://yerevan-city.am/shop/product-details/180478",
+    "key": "Yerevan City|id:180478|620|490"
    }
   ]
  },
