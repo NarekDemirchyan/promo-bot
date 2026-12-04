@@ -4582,7 +4582,8 @@
    "Yerevan City|id:169897|630|580": "2027-02-02",
    "Yerevan City|id:9290|630|580": "2027-02-02",
    "Yerevan City|id:11569|630|580": "2027-02-02",
-   "Yerevan City|id:98797|630|560": "2027-02-02"
+   "Yerevan City|id:98797|630|560": "2027-02-02",
+   "Yerevan City|id:51117|630|560": "2027-02-02"
   }
  },
  "queues": {
@@ -9177,6 +9178,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1134252.png",
     "url": "https://yerevan-city.am/shop/product-details/98797",
     "key": "Yerevan City|id:98797|630|560"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Միջադիրներ «Լիլի» բամբակ 12հտ",
+    "old": 630,
+    "new": 560,
+    "pct": 11,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1087797.png",
+    "url": "https://yerevan-city.am/shop/product-details/51117",
+    "key": "Yerevan City|id:51117|630|560"
    }
   ]
  },
