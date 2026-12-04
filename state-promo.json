@@ -4612,7 +4612,8 @@
    "Yerevan City|id:161182|590|490": "2027-02-02",
    "Yerevan City|id:91590|590|490": "2027-02-02",
    "Yerevan City|id:196101|590|450": "2027-02-02",
-   "Yerevan City|id:196429|590|295": "2027-02-02"
+   "Yerevan City|id:196429|590|295": "2027-02-02",
+   "Yerevan City|id:91273|590|390": "2027-02-02"
   }
  },
  "queues": {
@@ -9207,6 +9208,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181538.png",
     "url": "https://yerevan-city.am/shop/product-details/196429",
     "key": "Yerevan City|id:196429|590|295"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մանկական խոնավ անձեռոցիկներ «Յունիք» 72հտ",
+    "old": 590,
+    "new": 390,
+    "pct": 34,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1128247.png",
+    "url": "https://yerevan-city.am/shop/product-details/91273",
+    "key": "Yerevan City|id:91273|590|390"
    }
   ]
  },
