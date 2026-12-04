@@ -4576,23 +4576,12 @@
    "Yerevan City|id:2817|630|580": "2027-02-02",
    "Yerevan City|id:6887|630|580": "2027-02-02",
    "Yerevan City|id:6965|630|580": "2027-02-02",
-   "Yerevan City|id:169897|630|580": "2027-02-02"
+   "Yerevan City|id:169897|630|580": "2027-02-02",
+   "Yerevan City|id:9290|630|580": "2027-02-02"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Փրփրուն գինի «Martini Prosecco» 0.75լ",
-    "old": 9990,
-    "new": 6900,
-    "pct": 31,
-    "until": "08.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/250/578/5788233151858667.webp",
-    "url": "https://www.sas.am/catalog/shampanskoe_igristoe_vino/202760/",
-    "unit": "",
-    "key": "SAS|id:202760|9990|6900"
-   },
    {
     "store": "SAS",
     "title": "Փրփրուն գինի «Chiarli 1860 Lambrusco Dell'Emillia» 0.75լ",
@@ -9171,12 +9160,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1163637.png",
     "url": "https://yerevan-city.am/shop/product-details/169897",
     "key": "Yerevan City|id:169897|630|580"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ատամի մածուկ «Քոլգեյթ» Եռակի ազդեցություն 146գր",
+    "old": 630,
+    "new": 580,
+    "pct": 8,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1034614.png",
+    "url": "https://yerevan-city.am/shop/product-details/9290",
+    "key": "Yerevan City|id:9290|630|580"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-04T09:17:46.337027+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-04T09:32:47.374508+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
