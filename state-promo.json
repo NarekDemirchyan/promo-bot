@@ -4630,18 +4630,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Գինի վարդագույն «La Playa Cabernet Sauvignon» 0.75լ",
-    "old": 3890,
-    "new": 3590,
-    "pct": 8,
-    "until": "08.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/326/406/4062643319333255.webp",
-    "url": "https://www.sas.am/catalog/import_vino/29924/",
-    "unit": "",
-    "key": "SAS|id:29924|3890|3590"
-   },
-   {
-    "store": "SAS",
     "title": "Գինի կարմիր «Chateau Dassault Saint Emilion» 0,75լ",
     "old": 6590,
     "new": 6190,
@@ -9233,8 +9221,8 @@
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-05T01:50:38.342075+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-05T02:18:23.967095+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
