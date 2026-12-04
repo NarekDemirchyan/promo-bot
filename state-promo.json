@@ -4568,7 +4568,8 @@
    "Yerevan City|id:174543|640|550": "2027-02-02",
    "Yerevan City|id:11771|630|530": "2027-02-02",
    "Yerevan City|id:62638|630|550": "2027-02-02",
-   "Yerevan City|id:62640|630|550": "2027-02-02"
+   "Yerevan City|id:62640|630|550": "2027-02-02",
+   "Yerevan City|id:2817|630|580": "2027-02-02"
   }
  },
  "queues": {
@@ -9163,6 +9164,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1053743.png",
     "url": "https://yerevan-city.am/shop/product-details/62640",
     "key": "Yerevan City|id:62640|630|550"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Խտացրած կաթ «Ալեքսեևսկոյե» 8.5% փաթեթ 270գր",
+    "old": 630,
+    "new": 580,
+    "pct": 8,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1044541.png",
+    "url": "https://yerevan-city.am/shop/product-details/2817",
+    "key": "Yerevan City|id:2817|630|580"
    }
   ]
  },
