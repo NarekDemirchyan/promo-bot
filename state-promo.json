@@ -4620,23 +4620,12 @@
    "Yerevan City|id:91273|590|390": "2027-02-02",
    "Yerevan City|id:91667|590|480": "2027-02-02",
    "Yerevan City|id:17199|620|560": "2027-02-03",
-   "Yerevan City|id:180470|620|490": "2027-02-03"
+   "Yerevan City|id:180470|620|490": "2027-02-03",
+   "Yerevan City|id:158404|620|420": "2027-02-03"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Գինի վարդագույն «J.P. Chenet Medium» 0.75լ",
-    "old": 3990,
-    "new": 3590,
-    "pct": 10,
-    "until": "08.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/614/931/9310572706926109.webp",
-    "url": "https://www.sas.am/catalog/import_vino/29855/",
-    "unit": "",
-    "key": "SAS|id:29855|3990|3590"
-   },
    {
     "store": "SAS",
     "title": "Գինի վարդագույն «La Playa Cabernet Sauvignon» 0.75լ",
@@ -9215,12 +9204,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174203.png",
     "url": "https://yerevan-city.am/shop/product-details/180470",
     "key": "Yerevan City|id:180470|620|490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Աղբի պարկեր «Ֆինո» ձգան. 35լ 15հտ",
+    "old": 620,
+    "new": 420,
+    "pct": 32,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1156044.png",
+    "url": "https://yerevan-city.am/shop/product-details/158404",
+    "key": "Yerevan City|id:158404|620|420"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-05T01:17:54.341436+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-05T01:32:43.366241+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
