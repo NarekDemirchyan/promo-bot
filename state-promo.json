@@ -2358,7 +2358,8 @@
    "SAS|id:231623|20900|18590": "2027-01-03",
    "SAS|id:231622|15500|13770": "2027-01-03",
    "SAS|id:231615|7550|6700": "2027-01-03",
-   "SAS|id:20790|460|430": "2026-12-18"
+   "SAS|id:20790|460|430": "2026-12-18",
+   "SAS|id:32019|9130|8100": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -6959,20 +6960,21 @@
     "url": "https://www.sas.am/catalog/batonchik/20790/",
     "unit": "",
     "key": "SAS|id:20790|460|430"
+   },
+   {
+    "store": "SAS",
+    "title": "Օղի «Absolut» 0.7լ",
+    "old": 9130,
+    "new": 8100,
+    "pct": 11,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/825/531/531923217841188.webp",
+    "url": "https://www.sas.am/catalog/importnoe/32019/",
+    "unit": "",
+    "key": "SAS|id:32019|9130|8100"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Լողի գլխարկ 21х19",
-    "old": 490,
-    "new": 190,
-    "pct": 61,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174870.png",
-    "url": "https://yerevan-city.am/shop/product-details/181142",
-    "key": "Yerevan City|id:181142|490|190"
-   },
    {
     "store": "Yerevan City",
     "title": "Սափոր պլաստմասե «Ֆոլոու մի» բռնակով 1.5լ 3118 00",
@@ -9165,8 +9167,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-04T05:47:37.798851+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-04T06:05:55.376883+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
