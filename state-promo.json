@@ -4580,23 +4580,12 @@
    "Yerevan City|id:6965|630|580": "2027-02-02",
    "Yerevan City|id:169897|630|580": "2027-02-02",
    "Yerevan City|id:9290|630|580": "2027-02-02",
-   "Yerevan City|id:11569|630|580": "2027-02-02"
+   "Yerevan City|id:11569|630|580": "2027-02-02",
+   "Yerevan City|id:98797|630|560": "2027-02-02"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Փրփրուն գինի «J.P. Chenet Ice Edition» 0.75լ",
-    "old": 4990,
-    "new": 4490,
-    "pct": 10,
-    "until": "08.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/156/180/1809993263320147.webp",
-    "url": "https://www.sas.am/catalog/shampanskoe_igristoe_vino/30639/",
-    "unit": "",
-    "key": "SAS|id:30639|4990|4490"
-   },
    {
     "store": "SAS",
     "title": "Վիսկի «Johnnie Walker 4 Red Label Old» 1լ",
@@ -9175,12 +9164,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1007614.png",
     "url": "https://yerevan-city.am/shop/product-details/11569",
     "key": "Yerevan City|id:11569|630|580"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Միջադիրներ «Լիլի» մետաքս, ուլտրա սուպեր, գիշերային 10հտ",
+    "old": 630,
+    "new": 560,
+    "pct": 11,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1134252.png",
+    "url": "https://yerevan-city.am/shop/product-details/98797",
+    "key": "Yerevan City|id:98797|630|560"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-04T10:32:39.277152+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-04T10:48:25.583468+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
