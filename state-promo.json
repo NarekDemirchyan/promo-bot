@@ -4598,18 +4598,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Տեկիլա «Don Julio Blanco» 0.7լ",
-    "old": 34600,
-    "new": 32800,
-    "pct": 5,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/214/684/6841774288887379.webp",
-    "url": "https://www.sas.am/catalog/rom_i_tekilla/186892/",
-    "unit": "",
-    "key": "SAS|id:186892|34600|32800"
-   },
-   {
-    "store": "SAS",
     "title": "Գինի կարմիր «San Simón Castillo Crianza Monastrell Jumilla» 0.75լ",
     "old": 2350,
     "new": 1850,
@@ -9201,8 +9189,8 @@
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-04T13:49:20.990214+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-04T14:17:29.083338+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
