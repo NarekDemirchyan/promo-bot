@@ -4606,7 +4606,8 @@
    "Yerevan City|id:192477|590|490": "2027-02-02",
    "Yerevan City|id:194963|590|510": "2027-02-02",
    "Yerevan City|id:113652|590|490": "2027-02-02",
-   "Yerevan City|id:161182|590|490": "2027-02-02"
+   "Yerevan City|id:161182|590|490": "2027-02-02",
+   "Yerevan City|id:91590|590|490": "2027-02-02"
   }
  },
  "queues": {
@@ -9201,6 +9202,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1158822.png",
     "url": "https://yerevan-city.am/shop/product-details/161182",
     "key": "Yerevan City|id:161182|590|490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Արևածաղկի ձեթ «Կուբանսկոե լյուբիմոե» 0.8լ",
+    "old": 590,
+    "new": 490,
+    "pct": 17,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1128537.png",
+    "url": "https://yerevan-city.am/shop/product-details/91590",
+    "key": "Yerevan City|id:91590|590|490"
    }
   ]
  },
