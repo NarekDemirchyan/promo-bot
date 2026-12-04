@@ -2373,7 +2373,8 @@
    "SAS|id:30949|33500|28040": "2027-01-03",
    "SAS|id:130671|650|590": "2027-01-03",
    "SAS|id:186958|15600|13860": "2027-01-03",
-   "SAS|id:202813|2490|2090": "2027-01-03"
+   "SAS|id:202813|2490|2090": "2027-01-03",
+   "SAS|id:83000|2990|1770": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -6989,20 +6990,21 @@
     "url": "https://www.sas.am/catalog/shampanskoe_igristoe_vino/202813/",
     "unit": "",
     "key": "SAS|id:202813|2490|2090"
+   },
+   {
+    "store": "SAS",
+    "title": "Սուրճ աղացած «Jacobs Monarch» 200գ",
+    "old": 2990,
+    "new": 1770,
+    "pct": 41,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/molotyy/83000/",
+    "unit": "",
+    "key": "SAS|id:83000|2990|1770"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Ծեփոն+պատկերներ աքս. «Քարս» 58-5",
-    "old": 490,
-    "new": 250,
-    "pct": 49,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1171704.png",
-    "url": "https://yerevan-city.am/shop/product-details/178021",
-    "key": "Yerevan City|id:178021|490|250"
-   },
    {
     "store": "Yerevan City",
     "title": "Մատուցման ափսե պլ. «ՏՀԼ» ծաղիկ 20սմ 1հտ",
@@ -9195,8 +9197,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-04T16:46:58.404891+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-04T17:04:41.528162+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
