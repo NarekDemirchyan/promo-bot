@@ -2375,7 +2375,8 @@
    "SAS|id:186958|15600|13860": "2027-01-03",
    "SAS|id:202813|2490|2090": "2027-01-03",
    "SAS|id:83000|2990|1770": "2027-01-03",
-   "SAS|id:4742|5050|3900": "2027-01-11"
+   "SAS|id:4742|5050|3900": "2027-01-11",
+   "SAS|id:30576|5590|4890": "2027-01-11"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -6993,20 +6994,21 @@
     "url": "https://www.sas.am/catalog/shampanskoe_igristoe_vino/4742/",
     "unit": "",
     "key": "SAS|id:4742|5050|3900"
+   },
+   {
+    "store": "SAS",
+    "title": "Փրփրուն գինի «Blue Nun Gold Edition» 0.75լ",
+    "old": 5590,
+    "new": 4890,
+    "pct": 13,
+    "until": "08.01.2027",
+    "img": "https://www.sas.am/upload/Sh/imageCache/296/024/0246163166864578.webp",
+    "url": "https://www.sas.am/catalog/shampanskoe_igristoe_vino/30576/",
+    "unit": "",
+    "key": "SAS|id:30576|5590|4890"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Կրեմ-օճառ «Ֆաքս» ավոկադո և կրեմ 4x70գր",
-    "old": 490,
-    "new": 430,
-    "pct": 12,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1166914.png",
-    "url": "https://yerevan-city.am/shop/product-details/173313",
-    "key": "Yerevan City|id:173313|490|430"
-   },
    {
     "store": "Yerevan City",
     "title": "Քամիչ պլաստմասե «Հոբի լայֆ» բռնակով 21սմ",
@@ -9199,8 +9201,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-04T18:03:47.168712+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-04T18:20:44.908866+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
