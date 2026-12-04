@@ -2357,7 +2357,8 @@
    "SAS|id:231594|12300|10870": "2027-01-03",
    "SAS|id:231623|20900|18590": "2027-01-03",
    "SAS|id:231622|15500|13770": "2027-01-03",
-   "SAS|id:231615|7550|6700": "2027-01-03"
+   "SAS|id:231615|7550|6700": "2027-01-03",
+   "SAS|id:20790|460|430": "2026-12-18"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -6957,20 +6958,21 @@
     "url": "https://www.sas.am/catalog/armyanskiy_konyak/231615/",
     "unit": "",
     "key": "SAS|id:231615|7550|6700"
+   },
+   {
+    "store": "SAS",
+    "title": "Շոկոլադե բատոն «Snickers King size» 80գ",
+    "old": 460,
+    "new": 430,
+    "pct": 7,
+    "until": "15.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/batonchik/20790/",
+    "unit": "",
+    "key": "SAS|id:20790|460|430"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Ռետին «Ջոյդու» Գիրք մատիտ 7հտ",
-    "old": 490,
-    "new": 190,
-    "pct": 61,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176689.png",
-    "url": "https://yerevan-city.am/shop/product-details/192948",
-    "key": "Yerevan City|id:192948|490|190"
-   },
    {
     "store": "Yerevan City",
     "title": "Լողի գլխարկ 21х19",
@@ -9163,8 +9165,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-04T05:17:24.521510+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-04T05:32:45.777993+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
