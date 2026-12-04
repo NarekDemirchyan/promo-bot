@@ -4576,18 +4576,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Շոկոլադե բատոն «Milky Way Minis»",
-    "old": 6200,
-    "new": 4780,
-    "pct": 23,
-    "until": "05.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/227/217/2170663783033601.webp",
-    "url": "https://www.sas.am/catalog/konfety_razvesnye/7050/",
-    "unit": "1 կգ",
-    "key": "SAS|id:7050|6200|4780"
-   },
-   {
-    "store": "SAS",
     "title": "Փրփրուն գինի «Կարաս» 0.75լ",
     "old": 5890,
     "new": 4950,
@@ -9179,8 +9167,8 @@
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-04T06:05:55.376883+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-04T06:31:12.614657+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
