@@ -2356,7 +2356,8 @@
    "SAS|id:3571|1280|1120": "2027-01-03",
    "SAS|id:231594|12300|10870": "2027-01-03",
    "SAS|id:231623|20900|18590": "2027-01-03",
-   "SAS|id:231622|15500|13770": "2027-01-03"
+   "SAS|id:231622|15500|13770": "2027-01-03",
+   "SAS|id:231615|7550|6700": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -6955,20 +6956,21 @@
     "url": "https://www.sas.am/catalog/armyanskiy_konyak/231622/",
     "unit": "",
     "key": "SAS|id:231622|15500|13770"
+   },
+   {
+    "store": "SAS",
+    "title": "Կոնյակ «Արարատ 5*» 0.5լ",
+    "old": 7550,
+    "new": 6700,
+    "pct": 11,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/armyanskiy_konyak/231615/",
+    "unit": "",
+    "key": "SAS|id:231615|7550|6700"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Գազավորված ըմպելիք «7 Ափ» բալ թ/տ 330մլ",
-    "old": 490,
-    "new": 390,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1147645.png",
-    "url": "https://yerevan-city.am/shop/product-details/127752",
-    "key": "Yerevan City|id:127752|490|390"
-   },
    {
     "store": "Yerevan City",
     "title": "Ռետին «Ջոյդու» Գիրք մատիտ 7հտ",
@@ -9161,8 +9163,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-04T04:31:30.411896+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-04T04:50:45.212198+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
