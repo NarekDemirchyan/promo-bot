@@ -4582,18 +4582,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Փրփրուն գինի «Կարաս Դյութիչ» 0.75լ",
-    "old": 5890,
-    "new": 5550,
-    "pct": 6,
-    "until": "08.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/326/291/291962706837092.webp",
-    "url": "https://www.sas.am/catalog/shampanskoe_igristoe_vino/6669/",
-    "unit": "",
-    "key": "SAS|id:6669|5890|5550"
-   },
-   {
-    "store": "SAS",
     "title": "Փրփրուն գինի «Martini Prosecco» 0.75լ",
     "old": 9990,
     "new": 6900,
@@ -9185,8 +9173,8 @@
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-04T08:36:04.789856+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-04T09:02:57.173977+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
