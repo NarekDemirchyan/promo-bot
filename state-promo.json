@@ -2376,7 +2376,8 @@
    "SAS|id:202813|2490|2090": "2027-01-03",
    "SAS|id:83000|2990|1770": "2027-01-03",
    "SAS|id:4742|5050|3900": "2027-01-11",
-   "SAS|id:30576|5590|4890": "2027-01-11"
+   "SAS|id:30576|5590|4890": "2027-01-11",
+   "SAS|id:130678|1320|1190": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -6995,20 +6996,21 @@
     "url": "https://www.sas.am/catalog/shampanskoe_igristoe_vino/30576/",
     "unit": "",
     "key": "SAS|id:30576|5590|4890"
+   },
+   {
+    "store": "SAS",
+    "title": "Տոմատի մածուկ «ՄԱՊ» 750գ",
+    "old": 1320,
+    "new": 1190,
+    "pct": 10,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/269/420/4200323022606448.webp",
+    "url": "https://www.sas.am/catalog/pasta_tomatnaya/130678/",
+    "unit": "",
+    "key": "SAS|id:130678|1320|1190"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Քամիչ պլաստմասե «Հոբի լայֆ» բռնակով 21սմ",
-    "old": 490,
-    "new": 290,
-    "pct": 41,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1163177.png",
-    "url": "https://yerevan-city.am/shop/product-details/169288",
-    "key": "Yerevan City|id:169288|490|290"
-   },
    {
     "store": "Yerevan City",
     "title": "Կրեմ-օճառ «Ֆաքս» նուշի կաթ 4x70գր",
@@ -9201,8 +9203,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-04T18:47:27.595673+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-04T19:03:19.259969+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
