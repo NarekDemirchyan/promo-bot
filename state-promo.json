@@ -2364,7 +2364,8 @@
    "SAS|id:32017|6990|6240": "2027-01-03",
    "SAS|id:20765|300|270": "2026-12-18",
    "SAS|id:31241|19500|16220": "2027-01-03",
-   "SAS|id:39954|1940|1570": "2027-01-03"
+   "SAS|id:39954|1940|1570": "2027-01-03",
+   "SAS|id:39352|1940|1570": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -6971,20 +6972,21 @@
     "url": "https://www.sas.am/catalog/antiperspirantt/39954/",
     "unit": "",
     "key": "SAS|id:39954|1940|1570"
+   },
+   {
+    "store": "SAS",
+    "title": "Հակաքրտինքային աէրոզոլային միջոց «Nivea Men Ultra» 150մլ",
+    "old": 1940,
+    "new": 1570,
+    "pct": 19,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/899/120/1205362692467433.webp",
+    "url": "https://www.sas.am/catalog/antiperspirantt/39352/",
+    "unit": "",
+    "key": "SAS|id:39352|1940|1570"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Մանկական օճառ «Ջոնսոնս» կաթ 90գր",
-    "old": 490,
-    "new": 430,
-    "pct": 12,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1132101.png",
-    "url": "https://yerevan-city.am/shop/product-details/96090",
-    "key": "Yerevan City|id:96090|490|430"
-   },
    {
     "store": "Yerevan City",
     "title": "Մանկական լվացքի փոշի «Տեո Բեբե» հալվե 300գր",
@@ -9177,8 +9179,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-04T10:18:03.524258+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-04T10:32:39.277152+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
