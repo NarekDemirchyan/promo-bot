@@ -2374,7 +2374,8 @@
    "SAS|id:130671|650|590": "2027-01-03",
    "SAS|id:186958|15600|13860": "2027-01-03",
    "SAS|id:202813|2490|2090": "2027-01-03",
-   "SAS|id:83000|2990|1770": "2027-01-03"
+   "SAS|id:83000|2990|1770": "2027-01-03",
+   "SAS|id:4742|5050|3900": "2027-01-11"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -6991,20 +6992,21 @@
     "url": "https://www.sas.am/catalog/molotyy/83000/",
     "unit": "",
     "key": "SAS|id:83000|2990|1770"
+   },
+   {
+    "store": "SAS",
+    "title": "Փրփրուն գինի «Տակառ Extra Brut» 0.75լ",
+    "old": 5050,
+    "new": 3900,
+    "pct": 23,
+    "until": "08.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/shampanskoe_igristoe_vino/4742/",
+    "unit": "",
+    "key": "SAS|id:4742|5050|3900"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Մատուցման ափսե պլ. «ՏՀԼ» ծաղիկ 20սմ 1հտ",
-    "old": 490,
-    "new": 240,
-    "pct": 51,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178023.png",
-    "url": "https://yerevan-city.am/shop/product-details/194256",
-    "key": "Yerevan City|id:194256|490|240"
-   },
    {
     "store": "Yerevan City",
     "title": "Կրեմ-օճառ «Ֆաքս» ավոկադո և կրեմ 4x70գր",
@@ -9197,8 +9199,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-04T17:32:41.059594+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-04T17:47:55.100818+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
