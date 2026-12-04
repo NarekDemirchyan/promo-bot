@@ -4590,7 +4590,8 @@
    "Yerevan City|id:51117|630|560": "2027-02-02",
    "Yerevan City|id:51139|630|560": "2027-02-02",
    "Yerevan City|id:98795|630|560": "2027-02-02",
-   "Yerevan City|id:9399|620|560": "2027-02-02"
+   "Yerevan City|id:9399|620|560": "2027-02-02",
+   "Yerevan City|id:16853|620|460": "2027-02-02"
   }
  },
  "queues": {
@@ -9185,6 +9186,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1082857.png",
     "url": "https://yerevan-city.am/shop/product-details/9399",
     "key": "Yerevan City|id:9399|620|560"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Եգիպտացորեն քաղցր «Լորադո» 425մլ",
+    "old": 620,
+    "new": 460,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1038631.png",
+    "url": "https://yerevan-city.am/shop/product-details/16853",
+    "key": "Yerevan City|id:16853|620|460"
    }
   ]
  },
