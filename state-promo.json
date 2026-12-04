@@ -4602,7 +4602,8 @@
    "Yerevan City|id:96954|590|270": "2027-02-02",
    "Yerevan City|id:192462|590|350": "2027-02-02",
    "Yerevan City|id:192477|590|490": "2027-02-02",
-   "Yerevan City|id:194963|590|510": "2027-02-02"
+   "Yerevan City|id:194963|590|510": "2027-02-02",
+   "Yerevan City|id:113652|590|490": "2027-02-02"
   }
  },
  "queues": {
@@ -9197,6 +9198,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178731.png",
     "url": "https://yerevan-city.am/shop/product-details/194963",
     "key": "Yerevan City|id:194963|590|510"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Եգիպտացորեն քաղցր «Ֆրաու Մարտա» 400գր",
+    "old": 590,
+    "new": 490,
+    "pct": 17,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1144009.png",
+    "url": "https://yerevan-city.am/shop/product-details/113652",
+    "key": "Yerevan City|id:113652|590|490"
    }
   ]
  },
