@@ -2401,7 +2401,8 @@
    "SAS|id:908578|1490|1050": "2027-01-10",
    "SAS|id:98589|1990|1290": "2027-01-03",
    "SAS|id:95741|840|690": "2027-01-03",
-   "SAS|id:886805|1630|1140": "2027-01-02"
+   "SAS|id:886805|1630|1140": "2027-01-02",
+   "SAS|id:253967|690|550": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -7045,20 +7046,21 @@
     "url": "https://www.sas.am/catalog/khlebtsy/886805/",
     "unit": "",
     "key": "SAS|id:886805|1630|1140"
+   },
+   {
+    "store": "SAS",
+    "title": "Զովացուցիչ գազավորված ըմպելիք կլեմենտինի, մանդարինի և նարնջի «Sanpellegrino Clementina» 0.33լ.",
+    "old": 690,
+    "new": 550,
+    "pct": 20,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/400/155/1555793193366365.webp",
+    "url": "https://www.sas.am/catalog/osvezhayushchiy_napitok/253967/",
+    "unit": "",
+    "key": "SAS|id:253967|690|550"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Դանակ ձկան թեփուկները մաքրելու համար Ա224",
-    "old": 390,
-    "new": 270,
-    "pct": 31,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1160251.png",
-    "url": "https://yerevan-city.am/shop/product-details/162592",
-    "key": "Yerevan City|id:162592|390|270"
-   },
    {
     "store": "Yerevan City",
     "title": "Կետչուպ «Պրիմո» հայկական 400գր",
@@ -9251,8 +9253,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-05T12:47:25.886441+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-05T13:03:42.181205+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
