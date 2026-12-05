@@ -4652,18 +4652,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Ալյուր ցորենի «Makfa» 1կգ",
-    "old": 780,
-    "new": 590,
-    "pct": 24,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/risovaya_kukuruznaya/102121/",
-    "unit": "",
-    "key": "SAS|id:102121|780|590"
-   },
-   {
-    "store": "SAS",
     "title": "Չիպս թթվասերի և կանաչիի «Lay's Сметана и Зелень» 140գ",
     "old": 980,
     "new": 880,
@@ -9255,8 +9243,8 @@
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-05T09:20:23.664264+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-05T09:47:48.584982+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
