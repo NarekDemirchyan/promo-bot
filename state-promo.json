@@ -4680,23 +4680,12 @@
    "Yerevan City|id:167357|590|510": "2027-02-03",
    "Yerevan City|id:94367|590|295": "2027-02-03",
    "Yerevan City|id:4685|580|510": "2027-02-03",
-   "Yerevan City|id:23219|580|490": "2027-02-03"
+   "Yerevan City|id:23219|580|490": "2027-02-03",
+   "Yerevan City|id:179680|580|440": "2027-02-03"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Հյութ նարնջի «Campa» 750մլ",
-    "old": 1320,
-    "new": 1250,
-    "pct": 5,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/418/504/504726274223232.webp",
-    "url": "https://www.sas.am/catalog/sok/853722/",
-    "unit": "",
-    "key": "SAS|id:853722|1320|1250"
-   },
    {
     "store": "SAS",
     "title": "Պատիճ սուրճի «Lavazza Qualita Rossa» 10հատ, 57գ",
@@ -9275,12 +9264,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1103045.png",
     "url": "https://yerevan-city.am/shop/product-details/23219",
     "key": "Yerevan City|id:23219|580|490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Անձեռոցիկներ ունիվերսալ «Վորտեքս» 3հտ",
+    "old": 580,
+    "new": 440,
+    "pct": 24,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1173399.png",
+    "url": "https://yerevan-city.am/shop/product-details/179680",
+    "key": "Yerevan City|id:179680|580|440"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-05T21:33:31.016295+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-05T21:49:29.067588+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
