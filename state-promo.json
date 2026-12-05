@@ -2408,7 +2408,8 @@
    "SAS|id:3266|840|690": "2027-01-03",
    "SAS|id:544125|580|550": "2027-01-07",
    "SAS|id:3273|840|690": "2027-01-03",
-   "SAS|id:756283|540|460": "2027-01-03"
+   "SAS|id:756283|540|460": "2027-01-03",
+   "SAS|id:651869|1000|880": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -7059,20 +7060,21 @@
     "url": "https://www.sas.am/catalog/slivki_kokteyl/756283/",
     "unit": "",
     "key": "SAS|id:756283|540|460"
+   },
+   {
+    "store": "SAS",
+    "title": "Սերուցք «President» 200գ, յուղայնությունը`23",
+    "old": 1000,
+    "new": 880,
+    "pct": 12,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/329/720/720380121212397.webp",
+    "url": "https://www.sas.am/catalog/slivki_kokteyl/651869/",
+    "unit": "",
+    "key": "SAS|id:651869|1000|880"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Թաս պլաստմասե «Բագեր» Քլովեր 1500մլ ԲԳ-294",
-    "old": 390,
-    "new": 250,
-    "pct": 36,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175294.png",
-    "url": "https://yerevan-city.am/shop/product-details/191567",
-    "key": "Yerevan City|id:191567|390|250"
-   },
    {
     "store": "Yerevan City",
     "title": "Ապուրաման-բաժակ «Ջի-Հորս» 450մլ 1հտ ԲՄԴՊ-01",
@@ -9265,8 +9267,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-05T17:33:00.501451+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-05T17:47:46.744785+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
