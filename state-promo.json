@@ -4654,7 +4654,8 @@
    "Yerevan City|id:72380|610|540": "2027-02-03",
    "Yerevan City|id:9843|610|560": "2027-02-03",
    "Yerevan City|id:72383|610|540": "2027-02-03",
-   "Yerevan City|id:34127|610|530": "2027-02-03"
+   "Yerevan City|id:34127|610|530": "2027-02-03",
+   "Yerevan City|id:10041|610|510": "2027-02-03"
   }
  },
  "queues": {
@@ -9249,6 +9250,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1104980.png",
     "url": "https://yerevan-city.am/shop/product-details/34127",
     "key": "Yerevan City|id:34127|610|530"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Անձեռոցիկներ «Պապիրուս» եռաշերտ 100հտ",
+    "old": 610,
+    "new": 510,
+    "pct": 16,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1018163.png",
+    "url": "https://yerevan-city.am/shop/product-details/10041",
+    "key": "Yerevan City|id:10041|610|510"
    }
   ]
  },
