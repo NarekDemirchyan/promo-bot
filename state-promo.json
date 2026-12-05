@@ -4670,18 +4670,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Պաղպաղակ վանիլային «Из Кореновки Пломбир» 100գ",
-    "old": 550,
-    "new": 480,
-    "pct": 13,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/384/810/8102782689092159.webp",
-    "url": "https://www.sas.am/catalog/import_morozenoe/101791/",
-    "unit": "",
-    "key": "SAS|id:101791|550|480"
-   },
-   {
-    "store": "SAS",
     "title": "Զուգարանի թուղթ «Zewa Deluxe Peach» 4 հատ",
     "old": 1350,
     "new": 1090,
@@ -9273,8 +9261,8 @@
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-05T15:50:51.849472+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-05T16:17:27.132155+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
