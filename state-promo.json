@@ -4690,23 +4690,12 @@
    "Yerevan City|id:49474|580|290": "2027-02-03",
    "Yerevan City|id:181409|580|480": "2027-02-03",
    "Yerevan City|id:10930|590|390": "2027-02-03",
-   "Yerevan City|id:193909|610|490": "2027-02-04"
+   "Yerevan City|id:193909|610|490": "2027-02-04",
+   "Yerevan City|id:193907|610|490": "2027-02-04"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Պատրաստի նախաճաշ «Kit Kat» 190գ",
-    "old": 1750,
-    "new": 1350,
-    "pct": 23,
-    "until": "25.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/gotovyy_zavtrak/795897/",
-    "unit": "",
-    "key": "SAS|id:795897|1750|1350"
-   },
    {
     "store": "SAS",
     "title": "Ըմպելիք ոչ ալկոհոլային լայմի և անանուխի «Fresh Bar Mojito Lime» 0.45լ",
@@ -9285,12 +9274,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177666.png",
     "url": "https://yerevan-city.am/shop/product-details/193909",
     "key": "Yerevan City|id:193909|610|490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Բատոնչիկ «Սեմպեր» խնձոր-ելակ ա/շ 12ամս. 15գր",
+    "old": 610,
+    "new": 490,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177664.png",
+    "url": "https://yerevan-city.am/shop/product-details/193907",
+    "key": "Yerevan City|id:193907|610|490"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-06T00:47:20.102602+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-06T01:06:14.980153+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
