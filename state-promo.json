@@ -4634,23 +4634,12 @@
    "Yerevan City|id:180478|620|490": "2027-02-03",
    "Yerevan City|id:180479|620|490": "2027-02-03",
    "Yerevan City|id:180480|620|490": "2027-02-03",
-   "Yerevan City|id:18191|620|580": "2027-02-03"
+   "Yerevan City|id:18191|620|580": "2027-02-03",
+   "Yerevan City|id:69482|620|530": "2027-02-03"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Պաղպաղակ ելակի և սերուցքի «Haagen-Dazs Strawberries & Cream» 400գ",
-    "old": 5250,
-    "new": 2630,
-    "pct": 50,
-    "until": "21.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/import_morozenoe/101256/",
-    "unit": "",
-    "key": "SAS|id:101256|5250|2630"
-   },
    {
     "store": "SAS",
     "title": "Ծովախեցգետին մաքրած «Vici Любо есть» 500գ",
@@ -9229,12 +9218,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1044323.png",
     "url": "https://yerevan-city.am/shop/product-details/18191",
     "key": "Yerevan City|id:18191|620|580"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Եգիպտացորեն քաղցր «Օտ Գուրմանա» 425մլ",
+    "old": 620,
+    "new": 530,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1113937.png",
+    "url": "https://yerevan-city.am/shop/product-details/69482",
+    "key": "Yerevan City|id:69482|620|530"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-05T06:02:43.808307+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-05T06:18:06.438739+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
