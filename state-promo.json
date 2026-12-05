@@ -4644,7 +4644,8 @@
    "Yerevan City|id:17209|615|495": "2027-02-03",
    "Yerevan City|id:1728|610|458": "2027-02-03",
    "Yerevan City|id:30730|610|530": "2027-02-03",
-   "Yerevan City|id:196452|610|480": "2027-02-03"
+   "Yerevan City|id:196452|610|480": "2027-02-03",
+   "Yerevan City|id:75598|610|430": "2027-02-03"
   }
  },
  "queues": {
@@ -9239,6 +9240,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181556.png",
     "url": "https://yerevan-city.am/shop/product-details/196452",
     "key": "Yerevan City|id:196452|610|480"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Լաթ վիլյուրային «Մոբայլ Սերվիս» 40x40 1հտ",
+    "old": 610,
+    "new": 430,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1118551.png",
+    "url": "https://yerevan-city.am/shop/product-details/75598",
+    "key": "Yerevan City|id:75598|610|430"
    }
   ]
  },
