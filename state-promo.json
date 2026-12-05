@@ -4668,23 +4668,12 @@
    "Yerevan City|id:157663|600|480": "2027-02-03",
    "Yerevan City|id:180469|600|470": "2027-02-03",
    "Yerevan City|id:160244|600|530": "2027-02-03",
-   "Yerevan City|id:55158|595|550": "2027-02-03"
+   "Yerevan City|id:55158|595|550": "2027-02-03",
+   "Yerevan City|id:55159|595|550": "2027-02-03"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Կոլոլակ գառան սառեցված «M2 Органик» 500գ",
-    "old": 7990,
-    "new": 4000,
-    "pct": 50,
-    "until": "21.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/422/314/3146161080961468.webp",
-    "url": "https://www.sas.am/catalog/ishli_kololak/946839/",
-    "unit": "",
-    "key": "SAS|id:946839|7990|4000"
-   },
    {
     "store": "SAS",
     "title": "Լվացքի կոնդիցիոներ «Vernel Max Свежий Бриз» 960մլ",
@@ -9263,12 +9252,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1109309.png",
     "url": "https://yerevan-city.am/shop/product-details/55158",
     "key": "Yerevan City|id:55158|595|550"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գազ.ըմպելիք «Սանպելլեգրինո» մանդարին թ/տ 330մլ",
+    "old": 595,
+    "new": 550,
+    "pct": 8,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1109308.png",
+    "url": "https://yerevan-city.am/shop/product-details/55159",
+    "key": "Yerevan City|id:55159|595|550"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-05T17:47:46.744785+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-05T18:03:59.679205+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -9277,7 +9277,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 101,
+ "city_page": 102,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true
