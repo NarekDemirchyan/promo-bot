@@ -4654,18 +4654,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Չիպս թթվասերի և կանաչիի «Lay's Сметана и Зелень» 140գ",
-    "old": 980,
-    "new": 880,
-    "pct": 10,
-    "until": "04.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/chipsy/489007/",
-    "unit": "",
-    "key": "SAS|id:489007|980|880"
-   },
-   {
-    "store": "SAS",
     "title": "Պուդինգ սպիտակուցային շոկոլադի «Valio Profeel Chocolate» 180գ",
     "old": 860,
     "new": 770,
@@ -9257,8 +9245,8 @@
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-05T10:03:31.658054+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-05T10:36:49.332435+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
