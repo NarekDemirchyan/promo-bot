@@ -2390,7 +2390,8 @@
    "SAS|id:131357|3590|3250": "2027-01-03",
    "SAS|id:83338|870|720": "2027-01-03",
    "SAS|id:3570|1280|1120": "2027-01-03",
-   "SAS|id:100456|1640|1290": "2027-01-03"
+   "SAS|id:100456|1640|1290": "2027-01-03",
+   "SAS|id:3436|1690|1380": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -7023,6 +7024,18 @@
     "url": "https://www.sas.am/catalog/moloko/100456/",
     "unit": "",
     "key": "SAS|id:100456|1640|1290"
+   },
+   {
+    "store": "SAS",
+    "title": "Կաթ առանց լակտոզայի «Parmalat» 1լ, յուղայնությունը՝ 3.5",
+    "old": 1690,
+    "new": 1380,
+    "pct": 18,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/moloko/3436/",
+    "unit": "",
+    "key": "SAS|id:3436|1690|1380"
    }
   ],
   "Yerevan City": [
@@ -7032,7 +7045,7 @@
     "old": 390,
     "new": 360,
     "pct": 8,
-    "until": "",
+    "until": "10.01.2027",
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1163646.png",
     "url": "https://yerevan-city.am/shop/product-details/169898",
     "key": "Yerevan City|id:169898|390|360"
