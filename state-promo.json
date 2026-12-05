@@ -4696,23 +4696,12 @@
    "Yerevan City|id:193909|610|490": "2027-02-04",
    "Yerevan City|id:193907|610|490": "2027-02-04",
    "Yerevan City|id:193908|610|490": "2027-02-04",
-   "Yerevan City|id:110991|595|470": "2027-02-04"
+   "Yerevan City|id:110991|595|470": "2027-02-04",
+   "Yerevan City|id:104276|590|490": "2027-02-04"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Անձեռոցիկ «Պապիրուս» 300 հատ",
-    "old": 610,
-    "new": 520,
-    "pct": 15,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/salfetki/582743/",
-    "unit": "",
-    "key": "SAS|id:582743|610|520"
-   },
    {
     "store": "SAS",
     "title": "Լվացքի կոնդիցիոներ «Vernel Max Свежесть Лаванды» 960մլ",
@@ -9291,12 +9280,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1141977.png",
     "url": "https://yerevan-city.am/shop/product-details/110991",
     "key": "Yerevan City|id:110991|595|470"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սառը թեյ «Լիպտոն» դեղձ թ/տ 330մլ",
+    "old": 590,
+    "new": 490,
+    "pct": 17,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1138623.png",
+    "url": "https://yerevan-city.am/shop/product-details/104276",
+    "key": "Yerevan City|id:104276|590|490"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-06T02:48:00.002579+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-06T03:03:19.227891+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
