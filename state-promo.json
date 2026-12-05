@@ -4670,23 +4670,12 @@
    "Yerevan City|id:180469|600|470": "2027-02-03",
    "Yerevan City|id:160244|600|530": "2027-02-03",
    "Yerevan City|id:55158|595|550": "2027-02-03",
-   "Yerevan City|id:55159|595|550": "2027-02-03"
+   "Yerevan City|id:55159|595|550": "2027-02-03",
+   "Yerevan City|id:170650|590|520": "2027-02-03"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Լվացքի կոնդիցիոներ «Vernel Max Свежий Бриз» 960մլ",
-    "old": 2250,
-    "new": 1590,
-    "pct": 29,
-    "until": "14.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/182/896/896422586660741.webp",
-    "url": "https://www.sas.am/catalog/opolaskivatel_konditsioner_kontsentrat/940121/",
-    "unit": "",
-    "key": "SAS|id:940121|2250|1590"
-   },
    {
     "store": "SAS",
     "title": "Երշիկ բժշկական, եփած հնդկահավի «Krekenavos Daktariska» 0.300կգ",
@@ -9265,12 +9254,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1109308.png",
     "url": "https://yerevan-city.am/shop/product-details/55159",
     "key": "Yerevan City|id:55159|595|550"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոմատի մածուկ «Արտֆուդ» 380գր",
+    "old": 590,
+    "new": 520,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1164321.png",
+    "url": "https://yerevan-city.am/shop/product-details/170650",
+    "key": "Yerevan City|id:170650|590|520"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-05T18:21:12.327976+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-05T18:47:50.203050+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
