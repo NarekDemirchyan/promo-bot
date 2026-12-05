@@ -4698,23 +4698,12 @@
    "Yerevan City|id:193907|610|490": "2027-02-04",
    "Yerevan City|id:193908|610|490": "2027-02-04",
    "Yerevan City|id:110991|595|470": "2027-02-04",
-   "Yerevan City|id:104276|590|490": "2027-02-04"
+   "Yerevan City|id:104276|590|490": "2027-02-04",
+   "Yerevan City|id:12452|590|510": "2027-02-04"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Լվացքի կոնդիցիոներ «Vernel Max Свежесть Лаванды» 960մլ",
-    "old": 2250,
-    "new": 1590,
-    "pct": 29,
-    "until": "14.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/opolaskivatel_konditsioner_kontsentrat/549866/",
-    "unit": "",
-    "key": "SAS|id:549866|2250|1590"
-   },
    {
     "store": "SAS",
     "title": "Լվացքի կոնդիցիոներ «Vernel» 960մլ",
@@ -9293,12 +9282,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1138623.png",
     "url": "https://yerevan-city.am/shop/product-details/104276",
     "key": "Yerevan City|id:104276|590|490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Խտացրած կաթ «Կորովկա իզ Կորենովկի» 8.5% փաթ․270գ",
+    "old": 590,
+    "new": 510,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1049475.png",
+    "url": "https://yerevan-city.am/shop/product-details/12452",
+    "key": "Yerevan City|id:12452|590|510"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-06T03:19:25.522014+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-06T03:35:06.110801+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
