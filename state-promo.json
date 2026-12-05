@@ -2389,7 +2389,8 @@
    "SAS|id:131376|2670|2380": "2027-01-03",
    "SAS|id:131357|3590|3250": "2027-01-03",
    "SAS|id:83338|870|720": "2027-01-03",
-   "SAS|id:3570|1280|1120": "2027-01-03"
+   "SAS|id:3570|1280|1120": "2027-01-03",
+   "SAS|id:100456|1640|1290": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -7021,20 +7022,21 @@
     "url": "https://www.sas.am/catalog/palochki_naggetsy/3570/",
     "unit": "",
     "key": "SAS|id:3570|1280|1120"
+   },
+   {
+    "store": "SAS",
+    "title": "Կաթ «Parmalat» 1լ, յուղայնությունը` 3.5",
+    "old": 1640,
+    "new": 1290,
+    "pct": 21,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/417/058/0583124110730306.webp",
+    "url": "https://www.sas.am/catalog/moloko/100456/",
+    "unit": "",
+    "key": "SAS|id:100456|1640|1290"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Օճառ «Պրոտեքս» սնուցում 150գր",
-    "old": 390,
-    "new": 360,
-    "pct": 8,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1155359.png",
-    "url": "https://yerevan-city.am/shop/product-details/157694",
-    "key": "Yerevan City|id:157694|390|360"
-   },
    {
     "store": "Yerevan City",
     "title": "Օճառ «Փալմոլիվ» ազնվամորի և քաջվարդ 150գր",
@@ -9227,8 +9229,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-05T04:03:07.769450+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-05T04:20:43.441528+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
