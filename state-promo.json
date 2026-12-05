@@ -4628,23 +4628,12 @@
    "Yerevan City|id:158404|620|420": "2027-02-03",
    "Yerevan City|id:180477|620|490": "2027-02-03",
    "Yerevan City|id:89113|620|530": "2027-02-03",
-   "Yerevan City|id:180478|620|490": "2027-02-03"
+   "Yerevan City|id:180478|620|490": "2027-02-03",
+   "Yerevan City|id:180479|620|490": "2027-02-03"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Գինի նռան «Մաթևոսյան» 0.75լ",
-    "old": 5890,
-    "new": 4390,
-    "pct": 25,
-    "until": "08.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/armyanskoe_vino/30016/",
-    "unit": "",
-    "key": "SAS|id:30016|5890|4390"
-   },
    {
     "store": "SAS",
     "title": "Գինի կարմիր «Հին Արենի» 0.75լ",
@@ -9223,12 +9212,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174205.png",
     "url": "https://yerevan-city.am/shop/product-details/180478",
     "key": "Yerevan City|id:180478|620|490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հյութ պար.ըմպելիք «ՕԿՖ» Ֆերմ.հալվե-մրգ.պունշ500մլ",
+    "old": 620,
+    "new": 490,
+    "pct": 21,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174206.png",
+    "url": "https://yerevan-city.am/shop/product-details/180479",
+    "key": "Yerevan City|id:180479|620|490"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-05T03:47:31.464594+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-05T04:03:07.769450+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
