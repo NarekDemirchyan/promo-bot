@@ -4636,23 +4636,12 @@
    "Yerevan City|id:180479|620|490": "2027-02-03",
    "Yerevan City|id:180480|620|490": "2027-02-03",
    "Yerevan City|id:18191|620|580": "2027-02-03",
-   "Yerevan City|id:69482|620|530": "2027-02-03"
+   "Yerevan City|id:69482|620|530": "2027-02-03",
+   "Yerevan City|id:17209|615|495": "2027-02-03"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Ծովախեցգետին մաքրած «Vici Любо есть» 500գ",
-    "old": 4990,
-    "new": 4290,
-    "pct": 14,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/moreprodukt/88739/",
-    "unit": "",
-    "key": "SAS|id:88739|4990|4290"
-   },
    {
     "store": "SAS",
     "title": "Զուգարանի թուղթ «Պապիրուս Սոֆթ» 4 հատ",
@@ -9231,12 +9220,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1113937.png",
     "url": "https://yerevan-city.am/shop/product-details/69482",
     "key": "Yerevan City|id:69482|620|530"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Նարինջ կգ",
+    "old": 615,
+    "new": 495,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1053175.png",
+    "url": "https://yerevan-city.am/shop/product-details/17209",
+    "key": "Yerevan City|id:17209|615|495"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-05T06:32:41.355353+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-05T06:50:20.030561+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
