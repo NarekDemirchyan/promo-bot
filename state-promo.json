@@ -2417,7 +2417,8 @@
    "SAS|id:356249|3290|2300": "2027-01-02",
    "SAS|id:60185|750|570": "2027-01-03",
    "SAS|id:113684|690|630": "2027-01-03",
-   "SAS|id:77449|3200|2800": "2027-01-09"
+   "SAS|id:77449|3200|2800": "2027-01-09",
+   "SAS|id:66471|2990|2800": "2026-12-17"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -7077,20 +7078,21 @@
     "url": "https://www.sas.am/catalog/konfety_razvesnye/77449/",
     "unit": "1 կգ",
     "key": "SAS|id:77449|3200|2800"
+   },
+   {
+    "store": "SAS",
+    "title": "Երշիկային արտադրանք եփած «Բեկոն Բժշկական Ընտանեկան»",
+    "old": 2990,
+    "new": 2800,
+    "pct": 6,
+    "until": "14.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/100/739/7398962860055962.webp",
+    "url": "https://www.sas.am/catalog/varenaya_kolbasa/66471/",
+    "unit": "1 կգ",
+    "key": "SAS|id:66471|2990|2800"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Բիսքվիթ «Կինդեր» դելիս 39գր",
-    "old": 390,
-    "new": 330,
-    "pct": 15,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1039684.png",
-    "url": "https://yerevan-city.am/shop/product-details/5320",
-    "key": "Yerevan City|id:5320|390|330"
-   },
    {
     "store": "Yerevan City",
     "title": "Վրձինների հավաքածու 6հտ 743-25-1",
@@ -9283,8 +9285,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-05T23:16:02.412755+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-05T23:33:05.932933+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
