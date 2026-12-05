@@ -4638,23 +4638,12 @@
    "Yerevan City|id:180480|620|490": "2027-02-03",
    "Yerevan City|id:18191|620|580": "2027-02-03",
    "Yerevan City|id:69482|620|530": "2027-02-03",
-   "Yerevan City|id:17209|615|495": "2027-02-03"
+   "Yerevan City|id:17209|615|495": "2027-02-03",
+   "Yerevan City|id:1728|610|458": "2027-02-03"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Զուգարանի թուղթ «Պապիրուս Սոֆթ» 4 հատ",
-    "old": 990,
-    "new": 860,
-    "pct": 13,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/tualetnaya_bumaga/6583/",
-    "unit": "",
-    "key": "SAS|id:6583|990|860"
-   },
    {
     "store": "SAS",
     "title": "Հաց տոստի «Harry's American Sandwich» 470գ",
@@ -9233,12 +9222,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1053175.png",
     "url": "https://yerevan-city.am/shop/product-details/17209",
     "key": "Yerevan City|id:17209|615|495"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մարտկոց «Դյուրասելլ» ԴԼ/ՑՌ2032 3Վ 1հտ",
+    "old": 610,
+    "new": 458,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1060336.png",
+    "url": "https://yerevan-city.am/shop/product-details/1728",
+    "key": "Yerevan City|id:1728|610|458"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-05T07:17:48.930997+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-05T07:32:39.010514+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
