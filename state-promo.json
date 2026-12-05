@@ -2414,7 +2414,8 @@
    "SAS|id:488236|1510|820": "2026-12-24",
    "SAS|id:954263|1520|1090": "2027-01-03",
    "SAS|id:887696|2290|1250": "2026-12-24",
-   "SAS|id:356249|3290|2300": "2027-01-02"
+   "SAS|id:356249|3290|2300": "2027-01-02",
+   "SAS|id:60185|750|570": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -7071,20 +7072,21 @@
     "url": "https://www.sas.am/catalog/pitstsa/356249/",
     "unit": "",
     "key": "SAS|id:356249|3290|2300"
+   },
+   {
+    "store": "SAS",
+    "title": "Թուղթ թխման համար «Stella» 38×42սմ",
+    "old": 750,
+    "new": 570,
+    "pct": 24,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/plenka_pishchevaya_folga/60185/",
+    "unit": "",
+    "key": "SAS|id:60185|750|570"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Կետչուպ «Սլոբոդա» խորովածի 300գր",
-    "old": 390,
-    "new": 360,
-    "pct": 8,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1118488.png",
-    "url": "https://yerevan-city.am/shop/product-details/75514",
-    "key": "Yerevan City|id:75514|390|360"
-   },
    {
     "store": "Yerevan City",
     "title": "Մակարոն-ժապավեն «Գրանչիտելլի» 450գր",
@@ -9277,8 +9279,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-05T21:17:32.012090+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-05T21:33:31.016295+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
