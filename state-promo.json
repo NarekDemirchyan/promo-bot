@@ -4674,23 +4674,12 @@
    "Yerevan City|id:55158|595|550": "2027-02-03",
    "Yerevan City|id:55159|595|550": "2027-02-03",
    "Yerevan City|id:170650|590|520": "2027-02-03",
-   "Yerevan City|id:167357|590|510": "2027-02-03"
+   "Yerevan City|id:167357|590|510": "2027-02-03",
+   "Yerevan City|id:94367|590|295": "2027-02-03"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Խոզապուխտ կտրտած «Krekenavos Bajoru» 110գ",
-    "old": 1680,
-    "new": 840,
-    "pct": 50,
-    "until": "21.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/182/941/9416313733101816.webp",
-    "url": "https://www.sas.am/catalog/myasnaya_narezka/936860/",
-    "unit": "",
-    "key": "SAS|id:936860|1680|840"
-   },
    {
     "store": "SAS",
     "title": "Դոնաթ սպիտակուցային շոկոլադե միջուկով «Fitness Shock Chocolate» 70գ",
@@ -9269,12 +9258,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1162815.png",
     "url": "https://yerevan-city.am/shop/product-details/167357",
     "key": "Yerevan City|id:167357|590|510"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թթվասեր «Մինսկայա մարկա» 15% 380գր",
+    "old": 590,
+    "new": 295,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1131084.png",
+    "url": "https://yerevan-city.am/shop/product-details/94367",
+    "key": "Yerevan City|id:94367|590|295"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-05T19:33:21.291129+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-05T19:48:51.930216+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
