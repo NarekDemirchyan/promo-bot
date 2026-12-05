@@ -4694,7 +4694,8 @@
    "Yerevan City|id:10930|590|390": "2027-02-03",
    "Yerevan City|id:193909|610|490": "2027-02-04",
    "Yerevan City|id:193907|610|490": "2027-02-04",
-   "Yerevan City|id:193908|610|490": "2027-02-04"
+   "Yerevan City|id:193908|610|490": "2027-02-04",
+   "Yerevan City|id:110991|595|470": "2027-02-04"
   }
  },
  "queues": {
@@ -9289,6 +9290,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177665.png",
     "url": "https://yerevan-city.am/shop/product-details/193908",
     "key": "Yerevan City|id:193908|610|490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պանիր կաթնաշոռային «Սաբահ» 69% 150գր",
+    "old": 595,
+    "new": 470,
+    "pct": 21,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1141977.png",
+    "url": "https://yerevan-city.am/shop/product-details/110991",
+    "key": "Yerevan City|id:110991|595|470"
    }
   ]
  },
@@ -9303,7 +9315,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 104,
+ "city_page": 105,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true
