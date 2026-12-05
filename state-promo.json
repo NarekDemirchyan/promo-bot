@@ -4652,23 +4652,12 @@
    "Yerevan City|id:75598|610|430": "2027-02-03",
    "Yerevan City|id:72380|610|540": "2027-02-03",
    "Yerevan City|id:9843|610|560": "2027-02-03",
-   "Yerevan City|id:72383|610|540": "2027-02-03"
+   "Yerevan City|id:72383|610|540": "2027-02-03",
+   "Yerevan City|id:34127|610|530": "2027-02-03"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Ալյուր ցորենի «Makfa» 2կգ",
-    "old": 1250,
-    "new": 1050,
-    "pct": 16,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/risovaya_kukuruznaya/102124/",
-    "unit": "",
-    "key": "SAS|id:102124|1250|1050"
-   },
    {
     "store": "SAS",
     "title": "Չիպս աղի «Lay's Соль» 140գ",
@@ -9247,12 +9236,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1115790.png",
     "url": "https://yerevan-city.am/shop/product-details/72383",
     "key": "Yerevan City|id:72383|610|540"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Անձեռոցիկներ «Զեվա» Էվրի դեյ, երկշերտ 100հտ",
+    "old": 610,
+    "new": 530,
+    "pct": 13,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1104980.png",
+    "url": "https://yerevan-city.am/shop/product-details/34127",
+    "key": "Yerevan City|id:34127|610|530"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-05T12:32:41.208977+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-05T12:47:25.886441+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
