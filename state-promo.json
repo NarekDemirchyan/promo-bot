@@ -4658,7 +4658,8 @@
    "Yerevan City|id:72383|610|540": "2027-02-03",
    "Yerevan City|id:34127|610|530": "2027-02-03",
    "Yerevan City|id:10041|610|510": "2027-02-03",
-   "Yerevan City|id:23810|610|490": "2027-02-03"
+   "Yerevan City|id:23810|610|490": "2027-02-03",
+   "Yerevan City|id:23238|610|520": "2027-02-03"
   }
  },
  "queues": {
@@ -9253,6 +9254,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1001782.png",
     "url": "https://yerevan-city.am/shop/product-details/23810",
     "key": "Yerevan City|id:23810|610|490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մանկական խոնավ անձեռոցիկներ «Սիլկ Սոֆթ» 72հտ",
+    "old": 610,
+    "new": 520,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1103074.png",
+    "url": "https://yerevan-city.am/shop/product-details/23238",
+    "key": "Yerevan City|id:23238|610|520"
    }
   ]
  },
