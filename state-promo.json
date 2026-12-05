@@ -4650,7 +4650,8 @@
    "Yerevan City|id:196452|610|480": "2027-02-03",
    "Yerevan City|id:75598|610|430": "2027-02-03",
    "Yerevan City|id:72380|610|540": "2027-02-03",
-   "Yerevan City|id:9843|610|560": "2027-02-03"
+   "Yerevan City|id:9843|610|560": "2027-02-03",
+   "Yerevan City|id:72383|610|540": "2027-02-03"
   }
  },
  "queues": {
@@ -9245,6 +9246,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1047327.png",
     "url": "https://yerevan-city.am/shop/product-details/9843",
     "key": "Yerevan City|id:9843|610|560"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շոկոլադե սալիկ «Ռոշեն» դառը շոկոլադ 80% 85գր",
+    "old": 610,
+    "new": 540,
+    "pct": 11,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1115790.png",
+    "url": "https://yerevan-city.am/shop/product-details/72383",
+    "key": "Yerevan City|id:72383|610|540"
    }
   ]
  },
