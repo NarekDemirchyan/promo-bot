@@ -4676,7 +4676,8 @@
    "Yerevan City|id:55159|595|550": "2027-02-03",
    "Yerevan City|id:170650|590|520": "2027-02-03",
    "Yerevan City|id:167357|590|510": "2027-02-03",
-   "Yerevan City|id:94367|590|295": "2027-02-03"
+   "Yerevan City|id:94367|590|295": "2027-02-03",
+   "Yerevan City|id:4685|580|510": "2027-02-03"
   }
  },
  "queues": {
@@ -9271,6 +9272,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1131084.png",
     "url": "https://yerevan-city.am/shop/product-details/94367",
     "key": "Yerevan City|id:94367|590|295"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Զուգարանի թուղթ «Սիլկ Սոֆթ» երկշերտ 4հտ",
+    "old": 580,
+    "new": 510,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1022765.png",
+    "url": "https://yerevan-city.am/shop/product-details/4685",
+    "key": "Yerevan City|id:4685|580|510"
    }
   ]
  },
