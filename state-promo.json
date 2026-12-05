@@ -4684,7 +4684,8 @@
    "Yerevan City|id:4685|580|510": "2027-02-03",
    "Yerevan City|id:23219|580|490": "2027-02-03",
    "Yerevan City|id:179680|580|440": "2027-02-03",
-   "Yerevan City|id:49474|580|290": "2027-02-03"
+   "Yerevan City|id:49474|580|290": "2027-02-03",
+   "Yerevan City|id:181409|580|480": "2027-02-03"
   }
  },
  "queues": {
@@ -9279,6 +9280,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1031167.png",
     "url": "https://yerevan-city.am/shop/product-details/49474",
     "key": "Yerevan City|id:49474|580|290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոմատի մածուկ «Արտֆուդ» թ/տ 450գր",
+    "old": 580,
+    "new": 480,
+    "pct": 17,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175122.png",
+    "url": "https://yerevan-city.am/shop/product-details/181409",
+    "key": "Yerevan City|id:181409|580|480"
    }
   ]
  },
