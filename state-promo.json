@@ -4664,23 +4664,12 @@
    "Yerevan City|id:23810|610|490": "2027-02-03",
    "Yerevan City|id:23238|610|520": "2027-02-03",
    "Yerevan City|id:157663|600|480": "2027-02-03",
-   "Yerevan City|id:180469|600|470": "2027-02-03"
+   "Yerevan City|id:180469|600|470": "2027-02-03",
+   "Yerevan City|id:160244|600|530": "2027-02-03"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Զուգարանի թուղթ «Zewa Deluxe Peach» 4 հատ",
-    "old": 1350,
-    "new": 1090,
-    "pct": 19,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/105/225/2254461699531936.webp",
-    "url": "https://www.sas.am/catalog/tualetnaya_bumaga/25325/",
-    "unit": "",
-    "key": "SAS|id:25325|1350|1090"
-   },
    {
     "store": "SAS",
     "title": "Կոլոլակ ֆերմերային սառեցված «M2 Органик» 500գ",
@@ -9259,12 +9248,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174202.png",
     "url": "https://yerevan-city.am/shop/product-details/180469",
     "key": "Yerevan City|id:180469|600|470"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գարեջուր «Մոտոր» թունդ թ/տ 0.43լ",
+    "old": 600,
+    "new": 530,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1157864.png",
+    "url": "https://yerevan-city.am/shop/product-details/160244",
+    "key": "Yerevan City|id:160244|600|530"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-05T16:32:37.917104+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-05T16:47:41.196826+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
