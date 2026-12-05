@@ -2416,7 +2416,8 @@
    "SAS|id:887696|2290|1250": "2026-12-24",
    "SAS|id:356249|3290|2300": "2027-01-02",
    "SAS|id:60185|750|570": "2027-01-03",
-   "SAS|id:113684|690|630": "2027-01-03"
+   "SAS|id:113684|690|630": "2027-01-03",
+   "SAS|id:77449|3200|2800": "2027-01-09"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -7075,20 +7076,21 @@
     "url": "https://www.sas.am/catalog/osvezhayushchiy_napitok/113684/",
     "unit": "",
     "key": "SAS|id:113684|690|630"
+   },
+   {
+    "store": "SAS",
+    "title": "Շոկոլադե կոնֆետներ «Roshen Sorrento»",
+    "old": 3200,
+    "new": 2800,
+    "pct": 12,
+    "until": "06.01.2027",
+    "img": "https://www.sas.am/upload/Sh/imageCache/210/040/0407244009103618.webp",
+    "url": "https://www.sas.am/catalog/konfety_razvesnye/77449/",
+    "unit": "1 կգ",
+    "key": "SAS|id:77449|3200|2800"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Կետչուպ «Սլոբոդա» կծու 300գր",
-    "old": 390,
-    "new": 360,
-    "pct": 8,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1164562.png",
-    "url": "https://yerevan-city.am/shop/product-details/170896",
-    "key": "Yerevan City|id:170896|390|360"
-   },
    {
     "store": "Yerevan City",
     "title": "Բիսքվիթ «Կինդեր» դելիս 39գր",
@@ -9281,8 +9283,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-05T22:32:43.899052+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-05T22:50:39.135261+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
