@@ -4678,23 +4678,12 @@
    "Yerevan City|id:170650|590|520": "2027-02-03",
    "Yerevan City|id:167357|590|510": "2027-02-03",
    "Yerevan City|id:94367|590|295": "2027-02-03",
-   "Yerevan City|id:4685|580|510": "2027-02-03"
+   "Yerevan City|id:4685|580|510": "2027-02-03",
+   "Yerevan City|id:23219|580|490": "2027-02-03"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Սպունգ սպասք լվանալու «Фрекен Бок» 6 հատ",
-    "old": 480,
-    "new": 440,
-    "pct": 8,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/323/553/553880340592226.webp",
-    "url": "https://www.sas.am/catalog/sredstva_dlya_posudy/858490/",
-    "unit": "",
-    "key": "SAS|id:858490|480|440"
-   },
    {
     "store": "SAS",
     "title": "Հյութ նարնջի «Campa» 750մլ",
@@ -9273,12 +9262,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1022765.png",
     "url": "https://yerevan-city.am/shop/product-details/4685",
     "key": "Yerevan City|id:4685|580|510"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մանկական խոնավ անձեռոցիկներ «Պապիրուս» 60հտ",
+    "old": 580,
+    "new": 490,
+    "pct": 16,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1103045.png",
+    "url": "https://yerevan-city.am/shop/product-details/23219",
+    "key": "Yerevan City|id:23219|580|490"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-05T21:02:58.655116+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-05T21:17:32.012090+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
