@@ -4726,23 +4726,12 @@
    "Yerevan City|id:6822|560|520": "2027-02-04",
    "Yerevan City|id:9605|560|480": "2027-02-04",
    "Yerevan City|id:15514|560|480": "2027-02-04",
-   "Yerevan City|id:2913|550|510": "2027-02-04"
+   "Yerevan City|id:2913|550|510": "2027-02-04",
+   "Yerevan City|id:192885|550|245": "2027-02-04"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Թխվածքաբլիթ շոկոլադապատ «Orion Choco Pie» 360գ",
-    "old": 1090,
-    "new": 970,
-    "pct": 11,
-    "until": "14.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/pechene_pryaniki/134098/",
-    "unit": "",
-    "key": "SAS|id:134098|1090|970"
-   },
    {
     "store": "SAS",
     "title": "Ձիթապտուղ սև կորիզով «Delphi» 700գ",
@@ -9321,12 +9310,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1054769.png",
     "url": "https://yerevan-city.am/shop/product-details/2913",
     "key": "Yerevan City|id:2913|550|510"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կեֆիր «Բաբուշկինա Կրինկա» 3.5% 900գր",
+    "old": 550,
+    "new": 245,
+    "pct": 55,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176633.png",
+    "url": "https://yerevan-city.am/shop/product-details/192885",
+    "key": "Yerevan City|id:192885|550|245"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-06T12:17:27.770036+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-06T12:32:54.717283+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
