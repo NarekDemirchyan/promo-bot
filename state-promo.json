@@ -4706,7 +4706,8 @@
    "Yerevan City|id:12452|590|510": "2027-02-04",
    "Yerevan City|id:351|590|530": "2027-02-04",
    "Yerevan City|id:36821|590|490": "2027-02-04",
-   "Yerevan City|id:195638|590|490": "2027-02-04"
+   "Yerevan City|id:195638|590|490": "2027-02-04",
+   "Yerevan City|id:51936|590|295": "2027-02-04"
   }
  },
  "queues": {
@@ -9301,6 +9302,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179466.png",
     "url": "https://yerevan-city.am/shop/product-details/195638",
     "key": "Yerevan City|id:195638|590|490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հալվա «Ազովսկայա» գետնանուշով, մրգաշաքարով 180գր",
+    "old": 590,
+    "new": 295,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1040876.png",
+    "url": "https://yerevan-city.am/shop/product-details/51936",
+    "key": "Yerevan City|id:51936|590|295"
    }
   ]
  },
