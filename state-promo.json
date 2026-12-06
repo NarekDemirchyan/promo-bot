@@ -4714,18 +4714,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Պելմենի մինի «Sибирская Коллекция» 700գ",
-    "old": 3790,
-    "new": 3250,
-    "pct": 14,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/pelmeni/483034/",
-    "unit": "",
-    "key": "SAS|id:483034|3790|3250"
-   },
-   {
-    "store": "SAS",
     "title": "Պատրաստի նախաճաշ «Nestle Nesquik» 225գ",
     "old": 1390,
     "new": 1150,
@@ -9317,8 +9305,8 @@
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-06T05:53:41.002700+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-06T06:16:06.330836+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
