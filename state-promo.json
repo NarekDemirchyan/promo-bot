@@ -4700,23 +4700,12 @@
    "Yerevan City|id:193908|610|490": "2027-02-04",
    "Yerevan City|id:110991|595|470": "2027-02-04",
    "Yerevan City|id:104276|590|490": "2027-02-04",
-   "Yerevan City|id:12452|590|510": "2027-02-04"
+   "Yerevan City|id:12452|590|510": "2027-02-04",
+   "Yerevan City|id:351|590|530": "2027-02-04"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Լվացքի կոնդիցիոներ «Vernel» 960մլ",
-    "old": 2250,
-    "new": 1590,
-    "pct": 29,
-    "until": "14.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/opolaskivatel_konditsioner_kontsentrat/549845/",
-    "unit": "",
-    "key": "SAS|id:549845|2250|1590"
-   },
    {
     "store": "SAS",
     "title": "Չիպս կծու «Doritos Taco» 70գ",
@@ -9295,12 +9284,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1049475.png",
     "url": "https://yerevan-city.am/shop/product-details/12452",
     "key": "Yerevan City|id:12452|590|510"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գարեջուր «Կարլսբերգ» Պիլսներ ա/տ 0.33լ",
+    "old": 590,
+    "new": 530,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1040284.png",
+    "url": "https://yerevan-city.am/shop/product-details/351",
+    "key": "Yerevan City|id:351|590|530"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-06T04:02:57.082579+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-06T04:17:40.066107+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
