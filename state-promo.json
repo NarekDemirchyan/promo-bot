@@ -4710,7 +4710,8 @@
    "Yerevan City|id:36821|590|490": "2027-02-04",
    "Yerevan City|id:195638|590|490": "2027-02-04",
    "Yerevan City|id:51936|590|295": "2027-02-04",
-   "Yerevan City|id:113653|590|460": "2027-02-04"
+   "Yerevan City|id:113653|590|460": "2027-02-04",
+   "Yerevan City|id:4006|590|551": "2027-02-04"
   }
  },
  "queues": {
@@ -9305,6 +9306,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1144010.png",
     "url": "https://yerevan-city.am/shop/product-details/113653",
     "key": "Yerevan City|id:113653|590|460"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ատամի խոզանակ «Քոլգեյթ» մաքրության էքսպերտ",
+    "old": 590,
+    "new": 551,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1087954.png",
+    "url": "https://yerevan-city.am/shop/product-details/4006",
+    "key": "Yerevan City|id:4006|590|551"
    }
   ]
  },
@@ -9319,7 +9331,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 105,
+ "city_page": 106,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true
