@@ -2459,7 +2459,8 @@
    "SAS|id:3271|840|690": "2027-01-03",
    "SAS|id:171078|3870|2790": "2027-01-03",
    "SAS|id:98415|1940|1550": "2027-01-03",
-   "SAS|id:954275|1520|1090": "2027-01-03"
+   "SAS|id:954275|1520|1090": "2027-01-03",
+   "SAS|id:970845|4700|4150": "2027-01-09"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -7161,20 +7162,21 @@
     "url": "https://www.sas.am/catalog/sok/954275/",
     "unit": "",
     "key": "SAS|id:954275|1520|1090"
+   },
+   {
+    "store": "SAS",
+    "title": "Շոկոլադե կոնֆետներ «Roshen Sparkling Snow»",
+    "old": 4700,
+    "new": 4150,
+    "pct": 12,
+    "until": "06.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/konfety_razvesnye_jevatelnaja/970845/",
+    "unit": "1 կգ",
+    "key": "SAS|id:970845|4700|4150"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Տոմատի մածուկ «Պրիմո» 280գր",
-    "old": 480,
-    "new": 430,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1171320.png",
-    "url": "https://yerevan-city.am/shop/product-details/177651",
-    "key": "Yerevan City|id:177651|480|430"
-   },
    {
     "store": "Yerevan City",
     "title": "Սպասք լվանալու հեղուկ «Օքսօ» կիտրոն 500մլ",
@@ -9367,8 +9369,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-07T02:47:43.721729+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-07T03:03:12.009239+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
