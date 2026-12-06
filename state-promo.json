@@ -2450,7 +2450,8 @@
    "SAS|id:5957|1090|990": "2027-01-03",
    "SAS|id:3268|840|690": "2027-01-03",
    "SAS|id:2811|1120|950": "2026-12-17",
-   "SAS|id:100453|1470|1030": "2027-01-03"
+   "SAS|id:100453|1470|1030": "2027-01-03",
+   "SAS|id:651870|640|490": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -7143,6 +7144,18 @@
     "url": "https://www.sas.am/catalog/moloko/100453/",
     "unit": "",
     "key": "SAS|id:100453|1470|1030"
+   },
+   {
+    "store": "SAS",
+    "title": "Սերուցք «President» 200գ, յուղայնությունը`11",
+    "old": 640,
+    "new": 490,
+    "pct": 23,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/slivki_kokteyl/651870/",
+    "unit": "",
+    "key": "SAS|id:651870|640|490"
    }
   ],
   "Yerevan City": [
@@ -7152,7 +7165,7 @@
     "old": 480,
     "new": 400,
     "pct": 17,
-    "until": "",
+    "until": "15.12.2026",
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1043474.png",
     "url": "https://yerevan-city.am/shop/product-details/57023",
     "key": "Yerevan City|id:57023|480|400"
