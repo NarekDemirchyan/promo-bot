@@ -4744,18 +4744,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Ձողիկներ ծովախեցգետնի «Vici» 200գ",
-    "old": 1570,
-    "new": 1160,
-    "pct": 26,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/moreprodukt/83909/",
-    "unit": "",
-    "key": "SAS|id:83909|1570|1160"
-   },
-   {
-    "store": "SAS",
     "title": "Կոնյակ «Նոյ Դասական» 0.5լ",
     "old": 12900,
     "new": 11500,
@@ -9347,8 +9335,8 @@
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-06T14:34:08.321725+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-06T15:03:31.694363+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
