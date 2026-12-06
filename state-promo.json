@@ -4748,23 +4748,12 @@
    "Yerevan City|id:15399|550|510": "2027-02-04",
    "Yerevan City|id:15401|550|510": "2027-02-04",
    "Yerevan City|id:16463|550|390": "2027-02-04",
-   "Yerevan City|id:18136|550|510": "2027-02-04"
+   "Yerevan City|id:18136|550|510": "2027-02-04",
+   "Yerevan City|id:74223|550|420": "2027-02-04"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Զուգարանի թուղթ «Zewa Deluxe Pure White» 4 հատ",
-    "old": 1350,
-    "new": 1090,
-    "pct": 19,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/tualetnaya_bumaga/25341/",
-    "unit": "",
-    "key": "SAS|id:25341|1350|1090"
-   },
    {
     "store": "SAS",
     "title": "Զուգարանի թուղթ «Zewa Deluxe Camomile Comfort» 4 հատ",
@@ -9343,12 +9332,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1042265.png",
     "url": "https://yerevan-city.am/shop/product-details/18136",
     "key": "Yerevan City|id:18136|550|510"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ծամվող մարմելադ «Հարիբո» Մայամի ֆիզ 85գր",
+    "old": 550,
+    "new": 420,
+    "pct": 24,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1117229.png",
+    "url": "https://yerevan-city.am/shop/product-details/74223",
+    "key": "Yerevan City|id:74223|550|420"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-06T18:47:28.429280+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-06T19:02:33.690860+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
