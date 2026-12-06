@@ -4750,18 +4750,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Կոմպոտ դեղձի «Արտֆուդ» 1լ",
-    "old": 1050,
-    "new": 930,
-    "pct": 11,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/kompot/75115/",
-    "unit": "",
-    "key": "SAS|id:75115|1050|930"
-   },
-   {
-    "store": "SAS",
     "title": "Զուգարանի թուղթ խոնավ «Zewa Pure» 42 հատ",
     "old": 990,
     "new": 830,
@@ -9353,8 +9341,8 @@
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-06T16:49:45.779175+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-06T17:16:07.103376+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
