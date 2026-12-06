@@ -4760,18 +4760,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Էլեկտրական մարտկոց «Energizer 9V» 1հատ",
-    "old": 2390,
-    "new": 1190,
-    "pct": 50,
-    "until": "04.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/batareyka/20187/",
-    "unit": "",
-    "key": "SAS|id:20187|2390|1190"
-   },
-   {
-    "store": "SAS",
     "title": "Շոկոլադե կոնֆետներ «Mangini Marengo»",
     "old": 10900,
     "new": 9150,
@@ -9363,8 +9351,8 @@
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-06T20:32:44.631683+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-06T21:06:42.517568+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
