@@ -4714,7 +4714,8 @@
    "Yerevan City|id:51936|590|295": "2027-02-04",
    "Yerevan City|id:113653|590|460": "2027-02-04",
    "Yerevan City|id:4006|590|551": "2027-02-04",
-   "Yerevan City|id:12411|570|455": "2027-02-04"
+   "Yerevan City|id:12411|570|455": "2027-02-04",
+   "Yerevan City|id:4741|570|480": "2027-02-04"
   }
  },
  "queues": {
@@ -9309,6 +9310,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1038447.png",
     "url": "https://yerevan-city.am/shop/product-details/12411",
     "key": "Yerevan City|id:12411|570|455"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հերկուլես «Ռուսսկիյ Պրոդուկտ» նուրբ 450գր",
+    "old": 570,
+    "new": 480,
+    "pct": 16,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1068464.png",
+    "url": "https://yerevan-city.am/shop/product-details/4741",
+    "key": "Yerevan City|id:4741|570|480"
    }
   ]
  },
