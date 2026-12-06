@@ -4716,23 +4716,12 @@
    "Yerevan City|id:113653|590|460": "2027-02-04",
    "Yerevan City|id:4006|590|551": "2027-02-04",
    "Yerevan City|id:12411|570|455": "2027-02-04",
-   "Yerevan City|id:4741|570|480": "2027-02-04"
+   "Yerevan City|id:4741|570|480": "2027-02-04",
+   "Yerevan City|id:8324|560|480": "2027-02-04"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Թեյ սև «Ahmad Earl Grey Tea» 25*2գ",
-    "old": 1090,
-    "new": 790,
-    "pct": 28,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/v_paketakh/197942/",
-    "unit": "",
-    "key": "SAS|id:197942|1090|790"
-   },
    {
     "store": "SAS",
     "title": "Փայլաթիթեղ «Stella» 20մ",
@@ -9311,12 +9300,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1068464.png",
     "url": "https://yerevan-city.am/shop/product-details/4741",
     "key": "Yerevan City|id:4741|570|480"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ձեռնոց «Ֆրեկեն Բոկ» Լ 1զույգ",
+    "old": 560,
+    "new": 480,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1006750.png",
+    "url": "https://yerevan-city.am/shop/product-details/8324",
+    "key": "Yerevan City|id:8324|560|480"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-06T09:03:35.577119+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-06T09:17:48.848633+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
