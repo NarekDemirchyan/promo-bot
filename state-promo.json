@@ -4754,23 +4754,12 @@
    "Yerevan City|id:18136|550|510": "2027-02-04",
    "Yerevan City|id:74223|550|420": "2027-02-04",
    "Yerevan City|id:171539|550|490": "2027-02-04",
-   "Yerevan City|id:48804|550|490": "2027-02-04"
+   "Yerevan City|id:48804|550|490": "2027-02-04",
+   "Yerevan City|id:3693|540|430": "2027-02-04"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Շոկոլադե կոնֆետներ «Mangini Marengo»",
-    "old": 10900,
-    "new": 9150,
-    "pct": 16,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/konfety_razvesnye/5343/",
-    "unit": "1 կգ",
-    "key": "SAS|id:5343|10900|9150"
-   },
    {
     "store": "SAS",
     "title": "Յոգուրտ հունական «Միլկին» 160գ, յուղայնությունը՝ 2",
@@ -9349,12 +9338,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1106228.png",
     "url": "https://yerevan-city.am/shop/product-details/48804",
     "key": "Yerevan City|id:48804|550|490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Բամբակե սկավառակ «Լեդի Քոթն» 120հտ",
+    "old": 540,
+    "new": 430,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1002459.png",
+    "url": "https://yerevan-city.am/shop/product-details/3693",
+    "key": "Yerevan City|id:3693|540|430"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-06T21:32:33.820226+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-06T21:47:27.130062+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
