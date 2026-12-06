@@ -2434,7 +2434,8 @@
    "SAS|id:916407|570|420": "2027-01-18",
    "SAS|id:897276|980|820": "2027-01-03",
    "SAS|id:883369|1600|1320": "2027-01-03",
-   "SAS|id:858436|6210|5560": "2027-01-03"
+   "SAS|id:858436|6210|5560": "2027-01-03",
+   "SAS|id:763100|710|360": "2026-12-24"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -7111,20 +7112,21 @@
     "url": "https://www.sas.am/catalog/tualetnaya_bumaga/858436/",
     "unit": "",
     "key": "SAS|id:858436|6210|5560"
+   },
+   {
+    "store": "SAS",
+    "title": "Չիպս լոլիկի համով «Lays» 40գ",
+    "old": 710,
+    "new": 360,
+    "pct": 49,
+    "until": "21.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/chipsy/763100/",
+    "unit": "",
+    "key": "SAS|id:763100|710|360"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Երշիկ եփած բժշկական «Միթ Ֆուդ» 300գր",
-    "old": 690,
-    "new": 390,
-    "pct": 43,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1103132.png",
-    "url": "https://yerevan-city.am/shop/product-details/23395",
-    "key": "Yerevan City|id:23395|690|390"
-   },
    {
     "store": "Yerevan City",
     "title": "Գազավորված ըմպելիք «Ֆանտա» մուգ բալ թ/տ 330մլ",
@@ -9317,8 +9319,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-06T10:03:27.220496+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-06T10:17:56.175198+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
