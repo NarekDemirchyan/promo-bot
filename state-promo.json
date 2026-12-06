@@ -4722,23 +4722,12 @@
    "Yerevan City|id:4741|570|480": "2027-02-04",
    "Yerevan City|id:8324|560|480": "2027-02-04",
    "Yerevan City|id:6822|560|520": "2027-02-04",
-   "Yerevan City|id:9605|560|480": "2027-02-04"
+   "Yerevan City|id:9605|560|480": "2027-02-04",
+   "Yerevan City|id:15514|560|480": "2027-02-04"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Անձեռոցիկ «Պապիրուս» 100հատ",
-    "old": 690,
-    "new": 590,
-    "pct": 14,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/salfetki/153411/",
-    "unit": "",
-    "key": "SAS|id:153411|690|590"
-   },
    {
     "store": "SAS",
     "title": "Բրինձ կլոր «Makfa» 800գ",
@@ -9317,12 +9306,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1023237.png",
     "url": "https://yerevan-city.am/shop/product-details/9605",
     "key": "Yerevan City|id:9605|560|480"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ձեռնոց «Ֆրեկեն Բոկ» Մ 1զույգ",
+    "old": 560,
+    "new": 480,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1014428.png",
+    "url": "https://yerevan-city.am/shop/product-details/15514",
+    "key": "Yerevan City|id:15514|560|480"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-06T11:03:00.362255+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-06T11:18:24.574402+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
