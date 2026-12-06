@@ -4722,18 +4722,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Թեյ սև «Ahmad Tea» 25*2գ",
-    "old": 710,
-    "new": 550,
-    "pct": 23,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/v_paketakh/198015/",
-    "unit": "",
-    "key": "SAS|id:198015|710|550"
-   },
-   {
-    "store": "SAS",
     "title": "Թեյ սև «Ahmad Earl Grey Tea» 25*2գ",
     "old": 1090,
     "new": 790,
@@ -9325,8 +9313,8 @@
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-06T08:21:14.929941+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-06T08:47:19.713224+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
