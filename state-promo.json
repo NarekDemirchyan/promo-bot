@@ -4712,23 +4712,12 @@
    "Yerevan City|id:195638|590|490": "2027-02-04",
    "Yerevan City|id:51936|590|295": "2027-02-04",
    "Yerevan City|id:113653|590|460": "2027-02-04",
-   "Yerevan City|id:4006|590|551": "2027-02-04"
+   "Yerevan City|id:4006|590|551": "2027-02-04",
+   "Yerevan City|id:12411|570|455": "2027-02-04"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Չիպս պապրիկայի «Pringles» 165գ",
-    "old": 1460,
-    "new": 1340,
-    "pct": 8,
-    "until": "14.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/chipsy/202320/",
-    "unit": "",
-    "key": "SAS|id:202320|1460|1340"
-   },
    {
     "store": "SAS",
     "title": "Թեյ սև «Ahmad Tea» 25*2գ",
@@ -9307,12 +9296,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1087954.png",
     "url": "https://yerevan-city.am/shop/product-details/4006",
     "key": "Yerevan City|id:4006|590|551"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հավի աղացած միս «Արաքս» 500գր",
+    "old": 570,
+    "new": 455,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1038447.png",
+    "url": "https://yerevan-city.am/shop/product-details/12411",
+    "key": "Yerevan City|id:12411|570|455"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-06T07:48:17.163748+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-06T08:03:10.301528+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
