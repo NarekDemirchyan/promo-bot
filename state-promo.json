@@ -4742,7 +4742,8 @@
    "Yerevan City|id:175817|550|490": "2027-02-04",
    "Yerevan City|id:174013|550|500": "2027-02-04",
    "Yerevan City|id:8477|550|490": "2027-02-04",
-   "Yerevan City|id:15399|550|510": "2027-02-04"
+   "Yerevan City|id:15399|550|510": "2027-02-04",
+   "Yerevan City|id:15401|550|510": "2027-02-04"
   }
  },
  "queues": {
@@ -9337,6 +9338,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1082122.png",
     "url": "https://yerevan-city.am/shop/product-details/15399",
     "key": "Yerevan City|id:15399|550|510"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Նեկտար «Մենք» բալ-խնձոր 0.97լ",
+    "old": 550,
+    "new": 510,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1082121.png",
+    "url": "https://yerevan-city.am/shop/product-details/15401",
+    "key": "Yerevan City|id:15401|550|510"
    }
   ]
  },
