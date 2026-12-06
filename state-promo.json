@@ -4718,7 +4718,8 @@
    "Yerevan City|id:4006|590|551": "2027-02-04",
    "Yerevan City|id:12411|570|455": "2027-02-04",
    "Yerevan City|id:4741|570|480": "2027-02-04",
-   "Yerevan City|id:8324|560|480": "2027-02-04"
+   "Yerevan City|id:8324|560|480": "2027-02-04",
+   "Yerevan City|id:6822|560|520": "2027-02-04"
   }
  },
  "queues": {
@@ -9313,6 +9314,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1006750.png",
     "url": "https://yerevan-city.am/shop/product-details/8324",
     "key": "Yerevan City|id:8324|560|480"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոմատի մածուկ «ՄԱՊ» 260գր",
+    "old": 560,
+    "new": 520,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1052272.png",
+    "url": "https://yerevan-city.am/shop/product-details/6822",
+    "key": "Yerevan City|id:6822|560|520"
    }
   ]
  },
