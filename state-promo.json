@@ -4720,23 +4720,12 @@
    "Yerevan City|id:12411|570|455": "2027-02-04",
    "Yerevan City|id:4741|570|480": "2027-02-04",
    "Yerevan City|id:8324|560|480": "2027-02-04",
-   "Yerevan City|id:6822|560|520": "2027-02-04"
+   "Yerevan City|id:6822|560|520": "2027-02-04",
+   "Yerevan City|id:9605|560|480": "2027-02-04"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Անձեռոցիկ խոնավ մանկական «Smile Baby» 72 հատ",
-    "old": 950,
-    "new": 860,
-    "pct": 9,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/podguzniki/154810/",
-    "unit": "",
-    "key": "SAS|id:154810|950|860"
-   },
    {
     "store": "SAS",
     "title": "Անձեռոցիկ «Պապիրուս» 100հատ",
@@ -9315,12 +9304,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1052272.png",
     "url": "https://yerevan-city.am/shop/product-details/6822",
     "key": "Yerevan City|id:6822|560|520"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ձեռնոց «Ֆրեկեն Բոկ» Ս 1զույգ",
+    "old": 560,
+    "new": 480,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1023237.png",
+    "url": "https://yerevan-city.am/shop/product-details/9605",
+    "key": "Yerevan City|id:9605|560|480"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-06T10:17:56.175198+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-06T10:35:55.815798+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
