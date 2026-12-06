@@ -4736,7 +4736,8 @@
    "Yerevan City|id:3305|550|510": "2027-02-04",
    "Yerevan City|id:6587|550|510": "2027-02-04",
    "Yerevan City|id:192750|550|390": "2027-02-04",
-   "Yerevan City|id:175817|550|490": "2027-02-04"
+   "Yerevan City|id:175817|550|490": "2027-02-04",
+   "Yerevan City|id:174013|550|500": "2027-02-04"
   }
  },
  "queues": {
@@ -9331,6 +9332,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169446.png",
     "url": "https://yerevan-city.am/shop/product-details/175817",
     "key": "Yerevan City|id:175817|550|490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սոուս «Սլոբոդա» կեսար 200մլ",
+    "old": 550,
+    "new": 500,
+    "pct": 9,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167611.png",
+    "url": "https://yerevan-city.am/shop/product-details/174013",
+    "key": "Yerevan City|id:174013|550|500"
    }
   ]
  },
