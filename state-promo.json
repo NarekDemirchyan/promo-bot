@@ -2440,7 +2440,8 @@
    "SAS|id:756282|550|460": "2027-01-03",
    "SAS|id:206855|1570|1190": "2026-12-18",
    "SAS|id:738933|390|340": "2026-12-18",
-   "SAS|id:510539|4650|3260": "2027-01-02"
+   "SAS|id:510539|4650|3260": "2027-01-02",
+   "SAS|id:897271|960|820": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -4736,18 +4737,6 @@
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Կարագ սերուցքային «Lurpak» 400գ, յուղայնությունը` 82",
-    "old": 3960,
-    "new": 2890,
-    "pct": 27,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/slivochnoe_maslo/97778/",
-    "unit": "",
-    "key": "SAS|id:97778|3960|2890"
-   },
    {
     "store": "SAS",
     "title": "Ձողիկներ ծովախեցգետնի \"Vici\" 500գ",
@@ -7123,20 +7112,21 @@
     "url": "https://www.sas.am/catalog/pitstsa/510539/",
     "unit": "",
     "key": "SAS|id:510539|4650|3260"
+   },
+   {
+    "store": "SAS",
+    "title": "Պանիր կաթնաշոռային գրիլ բանջարեղեններով «President» 140գ",
+    "old": 960,
+    "new": 820,
+    "pct": 15,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/762/220/2204872268609936.webp",
+    "url": "https://www.sas.am/catalog/importnyy_syr/897271/",
+    "unit": "",
+    "key": "SAS|id:897271|960|820"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Ըմպ.յոգուրտ «Բ.Կրինկա» ծիրան ա/շ 1.5% 430գր",
-    "old": 490,
-    "new": 245,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179444.png",
-    "url": "https://yerevan-city.am/shop/product-details/195649",
-    "key": "Yerevan City|id:195649|490|245"
-   },
    {
     "store": "Yerevan City",
     "title": "Ըմպ.յոգուրտ «Բ.Կրինկա» ա/շ 1.5% 430գր",
@@ -9330,7 +9320,7 @@
  },
  "seeded": true,
  "rr": 1,
- "last_publish": "2026-12-06T13:46:50.372106+04:00",
+ "last_publish": "2026-12-06T14:02:40.911961+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
