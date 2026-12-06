@@ -4740,23 +4740,12 @@
    "Yerevan City|id:192750|550|390": "2027-02-04",
    "Yerevan City|id:175817|550|490": "2027-02-04",
    "Yerevan City|id:174013|550|500": "2027-02-04",
-   "Yerevan City|id:8477|550|490": "2027-02-04"
+   "Yerevan City|id:8477|550|490": "2027-02-04",
+   "Yerevan City|id:15399|550|510": "2027-02-04"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Շոկոլադե բատոն «Snickers Minis»",
-    "old": 6200,
-    "new": 4780,
-    "pct": 23,
-    "until": "05.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/konfety_razvesnye/77026/",
-    "unit": "1 կգ",
-    "key": "SAS|id:77026|6200|4780"
-   },
    {
     "store": "SAS",
     "title": "Կոմպոտ դեղձի «Արտֆուդ» 1լ",
@@ -9335,12 +9324,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1080453.png",
     "url": "https://yerevan-city.am/shop/product-details/8477",
     "key": "Yerevan City|id:8477|550|490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Նեկտար «Մենք» Նարինջ 0.97լ",
+    "old": 550,
+    "new": 510,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1082122.png",
+    "url": "https://yerevan-city.am/shop/product-details/15399",
+    "key": "Yerevan City|id:15399|550|510"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-06T16:17:31.050819+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-06T16:33:17.300282+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
