@@ -2447,7 +2447,8 @@
    "SAS|id:262443|1180|990": "2027-01-03",
    "SAS|id:137423|660|570": "2027-01-03",
    "SAS|id:58956|190|150": "2026-12-17",
-   "SAS|id:5957|1090|990": "2027-01-03"
+   "SAS|id:5957|1090|990": "2027-01-03",
+   "SAS|id:3268|840|690": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -7137,6 +7138,18 @@
     "url": "https://www.sas.am/catalog/sgushchennoe_moloko/5957/",
     "unit": "",
     "key": "SAS|id:5957|1090|990"
+   },
+   {
+    "store": "SAS",
+    "title": "Սպագետտի «Barilla № 5» 500գ",
+    "old": 840,
+    "new": 690,
+    "pct": 18,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/198/925/9251183039205317.webp",
+    "url": "https://www.sas.am/catalog/spagetti_kapelini/3268/",
+    "unit": "",
+    "key": "SAS|id:3268|840|690"
    }
   ],
   "Yerevan City": [
@@ -7146,7 +7159,7 @@
     "old": 480,
     "new": 390,
     "pct": 19,
-    "until": "",
+    "until": "07.01.2027",
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1072110.png",
     "url": "https://yerevan-city.am/shop/product-details/40535",
     "key": "Yerevan City|id:40535|480|390"
