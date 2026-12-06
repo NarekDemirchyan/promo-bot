@@ -4764,7 +4764,8 @@
    "Yerevan City|id:13044|540|480": "2027-02-04",
    "Yerevan City|id:13665|540|460": "2027-02-04",
    "Yerevan City|id:56387|540|380": "2027-02-04",
-   "Yerevan City|id:13744|550|490": "2027-02-05"
+   "Yerevan City|id:13744|550|490": "2027-02-05",
+   "Yerevan City|id:13763|550|490": "2027-02-05"
   }
  },
  "queues": {
@@ -9359,6 +9360,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1089059.png",
     "url": "https://yerevan-city.am/shop/product-details/13744",
     "key": "Yerevan City|id:13744|550|490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Դեմքի կտորե դիմակ «Գարնիեր» թարմություն 1հտ",
+    "old": 550,
+    "new": 490,
+    "pct": 11,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1089061.png",
+    "url": "https://yerevan-city.am/shop/product-details/13763",
+    "key": "Yerevan City|id:13763|550|490"
    }
   ]
  },
