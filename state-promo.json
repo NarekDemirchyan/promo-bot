@@ -4708,23 +4708,12 @@
    "Yerevan City|id:351|590|530": "2027-02-04",
    "Yerevan City|id:36821|590|490": "2027-02-04",
    "Yerevan City|id:195638|590|490": "2027-02-04",
-   "Yerevan City|id:51936|590|295": "2027-02-04"
+   "Yerevan City|id:51936|590|295": "2027-02-04",
+   "Yerevan City|id:113653|590|460": "2027-02-04"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Պատրաստի նախաճաշ «Nestle Nesquik» 225գ",
-    "old": 1390,
-    "new": 1150,
-    "pct": 17,
-    "until": "25.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/gotovyy_zavtrak/442339/",
-    "unit": "",
-    "key": "SAS|id:442339|1390|1150"
-   },
    {
     "store": "SAS",
     "title": "Թղթե սրբիչ «Zewa Jumbo Standard» 1 հատ",
@@ -9303,12 +9292,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1040876.png",
     "url": "https://yerevan-city.am/shop/product-details/51936",
     "key": "Yerevan City|id:51936|590|295"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կանաչ ոլոռ «Ֆրաու Մարտա» 400գր",
+    "old": 590,
+    "new": 460,
+    "pct": 22,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1144010.png",
+    "url": "https://yerevan-city.am/shop/product-details/113653",
+    "key": "Yerevan City|id:113653|590|460"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-06T06:32:42.088148+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-06T06:47:41.718285+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
