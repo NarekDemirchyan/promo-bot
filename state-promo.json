@@ -2432,7 +2432,8 @@
    "SAS|id:930711|630|460": "2027-01-03",
    "SAS|id:920997|2350|2190": "2027-01-11",
    "SAS|id:916407|570|420": "2027-01-18",
-   "SAS|id:897276|980|820": "2027-01-03"
+   "SAS|id:897276|980|820": "2027-01-03",
+   "SAS|id:883369|1600|1320": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -7107,20 +7108,21 @@
     "url": "https://www.sas.am/catalog/importnyy_syr/897276/",
     "unit": "",
     "key": "SAS|id:897276|980|820"
+   },
+   {
+    "store": "SAS",
+    "title": "Կաթնային ըմպելիք բարձր սպիտակուցային «Parmalat Protein» 1լ",
+    "old": 1600,
+    "new": 1320,
+    "pct": 18,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/120/154/1540902380275632.webp",
+    "url": "https://www.sas.am/catalog/slivki_kokteyl/883369/",
+    "unit": "",
+    "key": "SAS|id:883369|1600|1320"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Մարինացված կոճղասունկ «Օտ Գուրմանա» ա/տ 314մլ",
-    "old": 690,
-    "new": 610,
-    "pct": 12,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178809.png",
-    "url": "https://yerevan-city.am/shop/product-details/195002",
-    "key": "Yerevan City|id:195002|690|610"
-   },
    {
     "store": "Yerevan City",
     "title": "Երշիկ եփած սիրողական «Միթ Ֆուդ» 300գր",
@@ -9313,8 +9315,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-06T08:47:19.713224+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-06T09:03:35.577119+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
