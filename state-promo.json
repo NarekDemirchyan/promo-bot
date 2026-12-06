@@ -4756,7 +4756,8 @@
    "Yerevan City|id:74223|550|420": "2027-02-04",
    "Yerevan City|id:171539|550|490": "2027-02-04",
    "Yerevan City|id:48804|550|490": "2027-02-04",
-   "Yerevan City|id:3693|540|430": "2027-02-04"
+   "Yerevan City|id:3693|540|430": "2027-02-04",
+   "Yerevan City|id:13044|540|480": "2027-02-04"
   }
  },
  "queues": {
@@ -9351,6 +9352,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1002459.png",
     "url": "https://yerevan-city.am/shop/product-details/3693",
     "key": "Yerevan City|id:3693|540|430"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գարեջուր «Ժիգուլի» Բարնոե թ/տ 0.45լ",
+    "old": 540,
+    "new": 480,
+    "pct": 11,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1081096.png",
+    "url": "https://yerevan-city.am/shop/product-details/13044",
+    "key": "Yerevan City|id:13044|540|480"
    }
   ]
  },
