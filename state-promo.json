@@ -4804,23 +4804,12 @@
    "Yerevan City|id:3019|520|350": "2027-02-05",
    "Yerevan City|id:196153|510|430": "2027-02-05",
    "Yerevan City|id:180483|510|395": "2027-02-05",
-   "Yerevan City|id:180484|510|395": "2027-02-05"
+   "Yerevan City|id:180484|510|395": "2027-02-05",
+   "Yerevan City|id:96025|510|440": "2027-02-05"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Մազի ներկ «Schwarzkopf Creme Supreme» №9-0",
-    "old": 2620,
-    "new": 2350,
-    "pct": 10,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/318/903/9036523808415162.webp",
-    "url": "https://www.sas.am/catalog/kraski_dlya_volos_ustarelo/940126/",
-    "unit": "",
-    "key": "SAS|id:940126|2620|2350"
-   },
    {
     "store": "SAS",
     "title": "Մազի ներկ «Schwarzkopf Creme Supreme» №7-0",
@@ -9399,12 +9388,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174212.png",
     "url": "https://yerevan-city.am/shop/product-details/180484",
     "key": "Yerevan City|id:180484|510|395"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գարեջուր «Ժիգուլի» Բարնոե ա/տ 0.31լ",
+    "old": 510,
+    "new": 440,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1132040.png",
+    "url": "https://yerevan-city.am/shop/product-details/96025",
+    "key": "Yerevan City|id:96025|510|440"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-07T15:02:48.907601+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-07T15:17:34.484062+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
