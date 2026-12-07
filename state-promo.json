@@ -2470,7 +2470,8 @@
    "SAS|id:504926|11400|10090": "2027-01-03",
    "SAS|id:328134|1280|900": "2027-01-02",
    "SAS|id:961999|1360|1160": "2027-01-09",
-   "SAS|id:858420|890|760": "2027-01-03"
+   "SAS|id:858420|890|760": "2027-01-03",
+   "SAS|id:851316|3110|2620": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -7183,20 +7184,21 @@
     "url": "https://www.sas.am/catalog/vetwip_es/858420/",
     "unit": "",
     "key": "SAS|id:858420|890|760"
+   },
+   {
+    "store": "SAS",
+    "title": "Պատիճ սուրճի «Lavazza Qualita Oro» 10հատ, 55գ",
+    "old": 3110,
+    "new": 2620,
+    "pct": 16,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/414/210/2104551553239299.webp",
+    "url": "https://www.sas.am/catalog/drugoy/851316/",
+    "unit": "",
+    "key": "SAS|id:851316|3110|2620"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Բամբակե փայտիկներ «Օլա» Սիլք սենս 200հտ",
-    "old": 460,
-    "new": 320,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1089433.png",
-    "url": "https://yerevan-city.am/shop/product-details/10950",
-    "key": "Yerevan City|id:10950|460|320"
-   },
    {
     "store": "Yerevan City",
     "title": "Վաֆլի «Սլադոնեժ» եփած խտացրած կաթով 120գր",
@@ -9389,8 +9391,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-07T10:47:31.498886+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-07T11:02:46.977877+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
