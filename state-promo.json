@@ -4774,7 +4774,8 @@
    "Yerevan City|id:48799|550|490": "2027-02-05",
    "Yerevan City|id:56389|540|380": "2027-02-05",
    "Yerevan City|id:174454|540|310": "2027-02-05",
-   "Yerevan City|id:110906|520|420": "2027-02-05"
+   "Yerevan City|id:110906|520|420": "2027-02-05",
+   "Yerevan City|id:179684|520|390": "2027-02-05"
   }
  },
  "queues": {
@@ -9369,6 +9370,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1141894.png",
     "url": "https://yerevan-city.am/shop/product-details/110906",
     "key": "Yerevan City|id:110906|520|420"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սպունգ սպասքի համար «Վորտեքս» 5հտ",
+    "old": 520,
+    "new": 390,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1173403.png",
+    "url": "https://yerevan-city.am/shop/product-details/179684",
+    "key": "Yerevan City|id:179684|520|390"
    }
   ]
  },
