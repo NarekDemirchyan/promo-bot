@@ -4816,7 +4816,8 @@
    "Yerevan City|id:8316|510|460": "2027-02-05",
    "Yerevan City|id:180228|520|320": "2027-02-05",
    "Yerevan City|id:195581|520|420": "2027-02-05",
-   "Yerevan City|id:68885|510|380": "2027-02-05"
+   "Yerevan City|id:68885|510|380": "2027-02-05",
+   "Yerevan City|id:5302|520|430": "2027-02-05"
   }
  },
  "queues": {
@@ -9411,6 +9412,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1113650.png",
     "url": "https://yerevan-city.am/shop/product-details/68885",
     "key": "Yerevan City|id:68885|510|380"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Եգիպտացորեն քաղցր «Բոնդյուել» 170գր",
+    "old": 520,
+    "new": 430,
+    "pct": 17,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1039680.png",
+    "url": "https://yerevan-city.am/shop/product-details/5302",
+    "key": "Yerevan City|id:5302|520|430"
    }
   ]
  },
