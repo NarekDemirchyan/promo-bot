@@ -4812,23 +4812,12 @@
    "Yerevan City|id:96025|510|440": "2027-02-05",
    "Yerevan City|id:3159|510|430": "2027-02-05",
    "Yerevan City|id:8316|510|460": "2027-02-05",
-   "Yerevan City|id:180228|520|320": "2027-02-05"
+   "Yerevan City|id:180228|520|320": "2027-02-05",
+   "Yerevan City|id:195581|520|420": "2027-02-05"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Մազի ներկ «Schwarzkopf Creme Supreme» №3-0",
-    "old": 2620,
-    "new": 2350,
-    "pct": 10,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/142/681/681979928020553.webp",
-    "url": "https://www.sas.am/catalog/kraski_dlya_volos_ustarelo/940113/",
-    "unit": "",
-    "key": "SAS|id:940113|2620|2350"
-   },
    {
     "store": "SAS",
     "title": "Մազի ներկ «Schwarzkopf Creme Supreme» №10-0",
@@ -9407,12 +9396,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1173957.png",
     "url": "https://yerevan-city.am/shop/product-details/180228",
     "key": "Yerevan City|id:180228|520|320"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գազավորված ըմպելիք «ՄոլեԿոլա» թ/տ 330մլ",
+    "old": 520,
+    "new": 420,
+    "pct": 19,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179398.png",
+    "url": "https://yerevan-city.am/shop/product-details/195581",
+    "key": "Yerevan City|id:195581|520|420"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-07T18:02:55.899363+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-07T18:21:06.145852+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
