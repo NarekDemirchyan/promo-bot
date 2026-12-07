@@ -4782,7 +4782,8 @@
    "Yerevan City|id:179684|520|390": "2027-02-05",
    "Yerevan City|id:174012|520|470": "2027-02-05",
    "Yerevan City|id:110909|520|420": "2027-02-05",
-   "Yerevan City|id:110910|520|420": "2027-02-05"
+   "Yerevan City|id:110910|520|420": "2027-02-05",
+   "Yerevan City|id:170410|520|470": "2027-02-05"
   }
  },
  "queues": {
@@ -9377,6 +9378,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1141898.png",
     "url": "https://yerevan-city.am/shop/product-details/110910",
     "key": "Yerevan City|id:110910|520|420"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պանրիկ ջնար. «Պաստուխով» եփած խտ.կաթ 40գր",
+    "old": 520,
+    "new": 470,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1164145.png",
+    "url": "https://yerevan-city.am/shop/product-details/170410",
+    "key": "Yerevan City|id:170410|520|470"
    }
   ]
  },
