@@ -4802,18 +4802,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Փրփրուն գինի «Botter Asolo Proseocco» 750մլ",
-    "old": 5570,
-    "new": 4890,
-    "pct": 12,
-    "until": "08.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/417/902/9026362224911145.webp",
-    "url": "https://www.sas.am/catalog/shampanskoe_igristoe_vino/948936/",
-    "unit": "",
-    "key": "SAS|id:948936|5570|4890"
-   },
-   {
-    "store": "SAS",
     "title": "Գինի սպիտակ «Southern Ocean Sauvignon Blanc» 0․75լ",
     "old": 4970,
     "new": 4550,
@@ -9405,8 +9393,8 @@
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-07T11:51:02.498512+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-07T12:17:32.974442+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
