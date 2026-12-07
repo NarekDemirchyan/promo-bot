@@ -4818,23 +4818,12 @@
    "Yerevan City|id:180228|520|320": "2027-02-05",
    "Yerevan City|id:195581|520|420": "2027-02-05",
    "Yerevan City|id:68885|510|380": "2027-02-05",
-   "Yerevan City|id:5302|520|430": "2027-02-05"
+   "Yerevan City|id:5302|520|430": "2027-02-05",
+   "Yerevan City|id:89029|510|460": "2027-02-05"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Մազի ներկ «Schwarzkopf Creme Supreme» №6-0",
-    "old": 2620,
-    "new": 2350,
-    "pct": 10,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/407/576/5763102126111048.webp",
-    "url": "https://www.sas.am/catalog/kraski_dlya_volos_ustarelo/940110/",
-    "unit": "",
-    "key": "SAS|id:940110|2620|2350"
-   },
    {
     "store": "SAS",
     "title": "Մազի ներկ «Schwarzkopf Creme Supreme» №1-0",
@@ -9413,12 +9402,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1039680.png",
     "url": "https://yerevan-city.am/shop/product-details/5302",
     "key": "Yerevan City|id:5302|520|430"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Անձեռոցիկներ «Բենտատի» երկշերտ 160հտ ԲՏ2028",
+    "old": 510,
+    "new": 460,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1126500.png",
+    "url": "https://yerevan-city.am/shop/product-details/89029",
+    "key": "Yerevan City|id:89029|510|460"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-07T20:33:24.660928+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-07T20:51:50.374312+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
