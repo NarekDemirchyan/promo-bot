@@ -4810,18 +4810,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Քացախ սննդային «Արտֆուդ Սննդային» 470մլ",
-    "old": 520,
-    "new": 450,
-    "pct": 13,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/827/270/2709023426759592.webp",
-    "url": "https://www.sas.am/catalog/uksus/948853/",
-    "unit": "",
-    "key": "SAS|id:948853|520|450"
-   },
-   {
-    "store": "SAS",
     "title": "Մազի ներկ «Schwarzkopf Creme Supreme» №9-0",
     "old": 2620,
     "new": 2350,
@@ -9413,8 +9401,8 @@
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-07T14:21:42.719824+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-07T14:47:46.327395+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
