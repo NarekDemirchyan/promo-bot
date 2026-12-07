@@ -2467,7 +2467,8 @@
    "SAS|id:622136|1670|1580": "2027-01-03",
    "SAS|id:552179|5690|5290": "2027-01-11",
    "SAS|id:537763|1210|1070": "2027-01-03",
-   "SAS|id:504926|11400|10090": "2027-01-03"
+   "SAS|id:504926|11400|10090": "2027-01-03",
+   "SAS|id:328134|1280|900": "2027-01-02"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -7177,20 +7178,21 @@
     "url": "https://www.sas.am/catalog/rom_i_tekilla/504926/",
     "unit": "",
     "key": "SAS|id:504926|11400|10090"
+   },
+   {
+    "store": "SAS",
+    "title": "Սալյամի կտրատած «Simonini» 100գ",
+    "old": 1280,
+    "new": 900,
+    "pct": 30,
+    "until": "30.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/myasnaya_narezka/328134/",
+    "unit": "",
+    "key": "SAS|id:328134|1280|900"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Անձեռոցիկներ «Պապիրուս» երկշերտ 200հտ",
-    "old": 470,
-    "new": 390,
-    "pct": 17,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1155253.png",
-    "url": "https://yerevan-city.am/shop/product-details/157591",
-    "key": "Yerevan City|id:157591|470|390"
-   },
    {
     "store": "Yerevan City",
     "title": "Անձեռոցիկներ «Պապիրուս» եռաշերտ 70հտ",
@@ -9383,8 +9385,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-07T08:17:45.106044+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-07T08:49:28.959637+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
