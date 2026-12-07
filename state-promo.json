@@ -2471,7 +2471,8 @@
    "SAS|id:328134|1280|900": "2027-01-02",
    "SAS|id:961999|1360|1160": "2027-01-09",
    "SAS|id:858420|890|760": "2027-01-03",
-   "SAS|id:851316|3110|2620": "2027-01-03"
+   "SAS|id:851316|3110|2620": "2027-01-03",
+   "SAS|id:584543|13900|12500": "2027-01-11"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -7185,20 +7186,21 @@
     "url": "https://www.sas.am/catalog/drugoy/851316/",
     "unit": "",
     "key": "SAS|id:851316|3110|2620"
+   },
+   {
+    "store": "SAS",
+    "title": "Օղի «Summum» 0.7լ",
+    "old": 13900,
+    "new": 12500,
+    "pct": 10,
+    "until": "08.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/importnoe/584543/",
+    "unit": "",
+    "key": "SAS|id:584543|13900|12500"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Վաֆլի «Սլադոնեժ» եփած խտացրած կաթով 120գր",
-    "old": 460,
-    "new": 385,
-    "pct": 16,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1086969.png",
-    "url": "https://yerevan-city.am/shop/product-details/13502",
-    "key": "Yerevan City|id:13502|460|385"
-   },
    {
     "store": "Yerevan City",
     "title": "Խոհանոցային բռնիչ հայկ․ավանդ․նախշով 17x17սմ",
@@ -9391,8 +9393,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-07T11:31:08.208235+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-07T11:51:02.498512+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
