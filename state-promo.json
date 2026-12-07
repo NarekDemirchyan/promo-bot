@@ -4838,23 +4838,12 @@
    "Yerevan City|id:1991|580|540": "2027-02-06",
    "Yerevan City|id:5567|580|470": "2027-02-06",
    "Yerevan City|id:67980|580|540": "2027-02-06",
-   "Yerevan City|id:90914|580|540": "2027-02-06"
+   "Yerevan City|id:90914|580|540": "2027-02-06",
+   "Yerevan City|id:180983|580|540": "2027-02-06"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Զուգարանի թուղթ խոնավ «Zewa Almond Milk» 80 հատ",
-    "old": 1730,
-    "new": 1420,
-    "pct": 18,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/tualetnaya_bumaga/934433/",
-    "unit": "",
-    "key": "SAS|id:934433|1730|1420"
-   },
    {
     "store": "SAS",
     "title": "Զուգարանի թուղթ «Zemma Плюс» 4 հատ",
@@ -9433,12 +9422,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1127894.png",
     "url": "https://yerevan-city.am/shop/product-details/90914",
     "key": "Yerevan City|id:90914|580|540"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Էներգ.ըմպելիք «Ռեդ Բուլ» սպիտակ դեղձ թ/տ 0.25լ",
+    "old": 580,
+    "new": 540,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174437.png",
+    "url": "https://yerevan-city.am/shop/product-details/180983",
+    "key": "Yerevan City|id:180983|580|540"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-08T03:03:18.648792+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-08T03:20:28.351809+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -9447,7 +9447,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 108,
+ "city_page": 109,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true
