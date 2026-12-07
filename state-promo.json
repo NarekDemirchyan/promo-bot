@@ -4830,23 +4830,12 @@
    "Yerevan City|id:30641|510|420": "2027-02-05",
    "Yerevan City|id:63681|510|360": "2027-02-05",
    "Yerevan City|id:63680|510|360": "2027-02-05",
-   "Yerevan City|id:92628|590|490": "2027-02-06"
+   "Yerevan City|id:92628|590|490": "2027-02-06",
+   "Yerevan City|id:1991|580|540": "2027-02-06"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Զուգարանի թուղթ խոնավ «Smile For Kids & Juniors» 10 հատ",
-    "old": 240,
-    "new": 210,
-    "pct": 12,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/tualetnaya_bumaga/934443/",
-    "unit": "",
-    "key": "SAS|id:934443|240|210"
-   },
    {
     "store": "SAS",
     "title": "Զուգարանի թուղթ խոնավ «Smile Comfort» 10 հատ",
@@ -9425,12 +9414,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1129533.png",
     "url": "https://yerevan-city.am/shop/product-details/92628",
     "key": "Yerevan City|id:92628|590|490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Էներգ.ըմպելիք «Ռեդ Բուլ» թ/տ 0.25լ",
+    "old": 580,
+    "new": 540,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1046231.png",
+    "url": "https://yerevan-city.am/shop/product-details/1991",
+    "key": "Yerevan City|id:1991|580|540"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-08T00:32:40.382571+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-08T00:51:10.145488+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
