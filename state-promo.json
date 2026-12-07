@@ -4814,7 +4814,8 @@
    "Yerevan City|id:3159|510|430": "2027-02-05",
    "Yerevan City|id:8316|510|460": "2027-02-05",
    "Yerevan City|id:180228|520|320": "2027-02-05",
-   "Yerevan City|id:195581|520|420": "2027-02-05"
+   "Yerevan City|id:195581|520|420": "2027-02-05",
+   "Yerevan City|id:68885|510|380": "2027-02-05"
   }
  },
  "queues": {
@@ -9409,6 +9410,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179398.png",
     "url": "https://yerevan-city.am/shop/product-details/195581",
     "key": "Yerevan City|id:195581|520|420"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հեղուկ օճառ «Ֆլամինգո» վարդ և կաթ 330մլ",
+    "old": 510,
+    "new": 380,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1113650.png",
+    "url": "https://yerevan-city.am/shop/product-details/68885",
+    "key": "Yerevan City|id:68885|510|380"
    }
   ]
  },
