@@ -2462,7 +2462,8 @@
    "SAS|id:954275|1520|1090": "2027-01-03",
    "SAS|id:970845|4700|4150": "2027-01-09",
    "SAS|id:959058|6290|5840": "2027-01-03",
-   "SAS|id:792767|1590|1490": "2027-01-11"
+   "SAS|id:792767|1590|1490": "2027-01-11",
+   "SAS|id:635651|2090|1950": "2027-01-11"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -7167,20 +7168,21 @@
     "url": "https://www.sas.am/catalog/armyanskoe_vino/792767/",
     "unit": "",
     "key": "SAS|id:792767|1590|1490"
+   },
+   {
+    "store": "SAS",
+    "title": "Գինի սպիտակ «Kangun Wineva» 0.75լ",
+    "old": 2090,
+    "new": 1950,
+    "pct": 7,
+    "until": "08.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/armyanskoe_vino/635651/",
+    "unit": "",
+    "key": "SAS|id:635651|2090|1950"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Հանքային ջուր «Նաբեղլավի» ա/տ 0.5լ",
-    "old": 470,
-    "new": 370,
-    "pct": 21,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1040554.png",
-    "url": "https://yerevan-city.am/shop/product-details/13199",
-    "key": "Yerevan City|id:13199|470|370"
-   },
    {
     "store": "Yerevan City",
     "title": "Մայոնեզ «Պրիմո» Պրովանսալ 67% 400գր",
@@ -9373,8 +9375,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-07T05:02:50.115860+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-07T05:18:09.201048+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
