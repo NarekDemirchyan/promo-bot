@@ -4824,23 +4824,12 @@
    "Yerevan City|id:5302|520|430": "2027-02-05",
    "Yerevan City|id:89029|510|460": "2027-02-05",
    "Yerevan City|id:68887|510|380": "2027-02-05",
-   "Yerevan City|id:30641|510|420": "2027-02-05"
+   "Yerevan City|id:30641|510|420": "2027-02-05",
+   "Yerevan City|id:63681|510|360": "2027-02-05"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Երշիկ բժշկական, եփած խոզապուխտով «Krekenavos Daktariska» 0.500կգ",
-    "old": 2490,
-    "new": 1250,
-    "pct": 50,
-    "until": "21.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/230/331/3310543862986583.webp",
-    "url": "https://www.sas.am/catalog/varenaya_kolbasa/936862/",
-    "unit": "",
-    "key": "SAS|id:936862|2490|1250"
-   },
    {
     "store": "SAS",
     "title": "Կոտլետներ տավարի կիսաֆաբրիկատ «M2 Органик» 300գ",
@@ -9419,12 +9408,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1060569.png",
     "url": "https://yerevan-city.am/shop/product-details/30641",
     "key": "Yerevan City|id:30641|510|420"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Եգիպտացորենի ձողիկներ «Կրոկո» պանիր 75գր",
+    "old": 510,
+    "new": 360,
+    "pct": 29,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1111166.png",
+    "url": "https://yerevan-city.am/shop/product-details/63681",
+    "key": "Yerevan City|id:63681|510|360"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-07T22:32:37.036052+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-07T22:47:34.636068+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
