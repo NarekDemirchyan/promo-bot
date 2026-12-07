@@ -2485,7 +2485,8 @@
    "SAS|id:777654|610|490": "2026-12-18",
    "SAS|id:3382|4150|3470": "2027-01-03",
    "SAS|id:194162|1660|1380": "2027-01-03",
-   "SAS|id:125605|960|830": "2027-01-03"
+   "SAS|id:125605|960|830": "2027-01-03",
+   "SAS|id:88096|1570|1390": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -4821,23 +4822,12 @@
    "Yerevan City|id:68885|510|380": "2027-02-05",
    "Yerevan City|id:5302|520|430": "2027-02-05",
    "Yerevan City|id:89029|510|460": "2027-02-05",
-   "Yerevan City|id:68887|510|380": "2027-02-05"
+   "Yerevan City|id:68887|510|380": "2027-02-05",
+   "Yerevan City|id:30641|510|420": "2027-02-05"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Բեկոն կտրտած «Krekenavos Bajoru Sonine» 120գ",
-    "old": 1490,
-    "new": 750,
-    "pct": 50,
-    "until": "21.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/181/365/3656641910342304.webp",
-    "url": "https://www.sas.am/catalog/myasnaya_narezka/936898/",
-    "unit": "",
-    "key": "SAS|id:936898|1490|750"
-   },
    {
     "store": "SAS",
     "title": "Երշիկ բժշկական, եփած խոզապուխտով «Krekenavos Daktariska» 0.500կգ",
@@ -7213,6 +7203,18 @@
     "url": "https://www.sas.am/catalog/bez_kostochek/125605/",
     "unit": "",
     "key": "SAS|id:125605|960|830"
+   },
+   {
+    "store": "SAS",
+    "title": "Մաքրող կրեմ ունիվերսալ «Cif Active Fresh» 500մլ",
+    "old": 1570,
+    "new": 1390,
+    "pct": 11,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/forhebathroom/88096/",
+    "unit": "",
+    "key": "SAS|id:88096|1570|1390"
    }
   ],
   "Yerevan City": [
@@ -9404,12 +9406,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1113649.png",
     "url": "https://yerevan-city.am/shop/product-details/68887",
     "key": "Yerevan City|id:68887|510|380"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շպարը մաքրող միջոց «Բ.Ժարդին» կ.թեյ-տեր. 85մլ",
+    "old": 510,
+    "new": 420,
+    "pct": 18,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1060569.png",
+    "url": "https://yerevan-city.am/shop/product-details/30641",
+    "key": "Yerevan City|id:30641|510|420"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-07T21:46:07.914308+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-07T22:06:28.941671+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
