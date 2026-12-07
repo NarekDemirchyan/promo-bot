@@ -4826,23 +4826,12 @@
    "Yerevan City|id:89029|510|460": "2027-02-05",
    "Yerevan City|id:68887|510|380": "2027-02-05",
    "Yerevan City|id:30641|510|420": "2027-02-05",
-   "Yerevan City|id:63681|510|360": "2027-02-05"
+   "Yerevan City|id:63681|510|360": "2027-02-05",
+   "Yerevan City|id:63680|510|360": "2027-02-05"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Կոտլետներ տավարի կիսաֆաբրիկատ «M2 Органик» 300գ",
-    "old": 3990,
-    "new": 2000,
-    "pct": 50,
-    "until": "21.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/kotlety/936593/",
-    "unit": "",
-    "key": "SAS|id:936593|3990|2000"
-   },
    {
     "store": "SAS",
     "title": "Կոտլետներ տավարի և գառան կիսաֆաբրիկատ «M2 Органик» 300գ",
@@ -9421,12 +9410,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1111166.png",
     "url": "https://yerevan-city.am/shop/product-details/63681",
     "key": "Yerevan City|id:63681|510|360"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Եգիպտացորենի ձողիկներ «Կրոկո» պիցցա 75գր",
+    "old": 510,
+    "new": 360,
+    "pct": 29,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1111164.png",
+    "url": "https://yerevan-city.am/shop/product-details/63680",
+    "key": "Yerevan City|id:63680|510|360"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-07T23:03:03.778311+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-07T23:40:11.509354+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
