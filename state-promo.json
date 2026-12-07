@@ -4810,7 +4810,8 @@
    "Yerevan City|id:180484|510|395": "2027-02-05",
    "Yerevan City|id:96025|510|440": "2027-02-05",
    "Yerevan City|id:3159|510|430": "2027-02-05",
-   "Yerevan City|id:8316|510|460": "2027-02-05"
+   "Yerevan City|id:8316|510|460": "2027-02-05",
+   "Yerevan City|id:180228|520|320": "2027-02-05"
   }
  },
  "queues": {
@@ -9405,6 +9406,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1035789.png",
     "url": "https://yerevan-city.am/shop/product-details/8316",
     "key": "Yerevan City|id:8316|510|460"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հյութի բաժակներ «Ռայան» 285մլ 3հտ 3018/3",
+    "old": 520,
+    "new": 320,
+    "pct": 38,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1173957.png",
+    "url": "https://yerevan-city.am/shop/product-details/180228",
+    "key": "Yerevan City|id:180228|520|320"
    }
   ]
  },
