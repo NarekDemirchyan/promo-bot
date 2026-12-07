@@ -4772,23 +4772,12 @@
    "Yerevan City|id:13763|550|490": "2027-02-05",
    "Yerevan City|id:48799|550|490": "2027-02-05",
    "Yerevan City|id:56389|540|380": "2027-02-05",
-   "Yerevan City|id:174454|540|310": "2027-02-05"
+   "Yerevan City|id:174454|540|310": "2027-02-05",
+   "Yerevan City|id:110906|520|420": "2027-02-05"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Ընկույզ մակադամիա բոված «Waitrose & Partners» 100գ",
-    "old": 2740,
-    "new": 1480,
-    "pct": 46,
-    "until": "21.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/orekhi/969830/",
-    "unit": "",
-    "key": "SAS|id:969830|2740|1480"
-   },
    {
     "store": "SAS",
     "title": "Պիստակ աղով «Waitrose & Partners» 100գ",
@@ -9367,12 +9356,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168059.png",
     "url": "https://yerevan-city.am/shop/product-details/174454",
     "key": "Yerevan City|id:174454|540|310"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Խյուս «ՖՆ» խնձոր, բանան-տանձ-թխվածք. ա/շ 6 90գր 6ամս. 90գր",
+    "old": 520,
+    "new": 420,
+    "pct": 19,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1141894.png",
+    "url": "https://yerevan-city.am/shop/product-details/110906",
+    "key": "Yerevan City|id:110906|520|420"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-07T03:47:28.030026+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-07T04:03:58.552152+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
