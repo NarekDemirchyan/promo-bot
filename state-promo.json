@@ -4824,18 +4824,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Մազի ներկ «Schwarzkopf Creme Supreme» №8-0",
-    "old": 2620,
-    "new": 2350,
-    "pct": 10,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/349/937/937708968533490.webp",
-    "url": "https://www.sas.am/catalog/kraski_dlya_volos_ustarelo/940111/",
-    "unit": "",
-    "key": "SAS|id:940111|2620|2350"
-   },
-   {
-    "store": "SAS",
     "title": "Մազի ներկ «Schwarzkopf Creme Supreme» №6-0",
     "old": 2620,
     "new": 2350,
@@ -9427,8 +9415,8 @@
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-07T19:36:31.090554+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-07T20:02:38.952253+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
