@@ -4788,7 +4788,8 @@
    "Yerevan City|id:110910|520|420": "2027-02-05",
    "Yerevan City|id:170410|520|470": "2027-02-05",
    "Yerevan City|id:180237|520|390": "2027-02-05",
-   "Yerevan City|id:133088|520|420": "2027-02-05"
+   "Yerevan City|id:133088|520|420": "2027-02-05",
+   "Yerevan City|id:158248|520|450": "2027-02-05"
   }
  },
  "queues": {
@@ -9383,6 +9384,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1152486.png",
     "url": "https://yerevan-city.am/shop/product-details/133088",
     "key": "Yerevan City|id:133088|520|420"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Դրաժե «Լակասիտոս» մատիտ 20գր",
+    "old": 520,
+    "new": 450,
+    "pct": 13,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1155881.png",
+    "url": "https://yerevan-city.am/shop/product-details/158248",
+    "key": "Yerevan City|id:158248|520|450"
    }
   ]
  },
