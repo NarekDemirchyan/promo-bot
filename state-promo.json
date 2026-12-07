@@ -2475,7 +2475,8 @@
    "SAS|id:584543|13900|12500": "2027-01-11",
    "SAS|id:832812|1350|1050": "2027-01-03",
    "SAS|id:431451|1970|1380": "2027-01-02",
-   "SAS|id:197936|1150|890": "2027-01-03"
+   "SAS|id:197936|1150|890": "2027-01-03",
+   "SAS|id:88763|6490|4190": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -7193,20 +7194,21 @@
     "url": "https://www.sas.am/catalog/listovoy/197936/",
     "unit": "",
     "key": "SAS|id:197936|1150|890"
+   },
+   {
+    "store": "SAS",
+    "title": "Ծովախեցգետին թագավորական սառեցված «Agama N4» 300գ",
+    "old": 6490,
+    "new": 4190,
+    "pct": 35,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/265/737/7377343742782868.webp",
+    "url": "https://www.sas.am/catalog/moreprodukt/88763/",
+    "unit": "",
+    "key": "SAS|id:88763|6490|4190"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Սպասք լվանալու հեղուկ «Սավա» հյութալի կիտրոն 500մլ",
-    "old": 460,
-    "new": 380,
-    "pct": 17,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1137318.png",
-    "url": "https://yerevan-city.am/shop/product-details/102429",
-    "key": "Yerevan City|id:102429|460|380"
-   },
    {
     "store": "Yerevan City",
     "title": "Ծովախեցգետնի ձողիկ «Օտ Գուրմանա» 180գր",
@@ -9399,8 +9401,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-07T14:02:53.239237+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-07T14:21:42.719824+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
