@@ -4820,23 +4820,12 @@
    "Yerevan City|id:195581|520|420": "2027-02-05",
    "Yerevan City|id:68885|510|380": "2027-02-05",
    "Yerevan City|id:5302|520|430": "2027-02-05",
-   "Yerevan City|id:89029|510|460": "2027-02-05"
+   "Yerevan City|id:89029|510|460": "2027-02-05",
+   "Yerevan City|id:68887|510|380": "2027-02-05"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Մազի ներկ «Schwarzkopf Creme Supreme» №1-0",
-    "old": 2620,
-    "new": 2350,
-    "pct": 10,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/102/243/2433251295093779.webp",
-    "url": "https://www.sas.am/catalog/kraski_dlya_volos_ustarelo/940109/",
-    "unit": "",
-    "key": "SAS|id:940109|2620|2350"
-   },
    {
     "store": "SAS",
     "title": "Բեկոն կտրտած «Krekenavos Bajoru Sonine» 120գ",
@@ -9415,12 +9404,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1126500.png",
     "url": "https://yerevan-city.am/shop/product-details/89029",
     "key": "Yerevan City|id:89029|510|460"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հեղուկ օճառ «Ֆլամինգո» վանիլ և նուշ 330մլ",
+    "old": 510,
+    "new": 380,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1113649.png",
+    "url": "https://yerevan-city.am/shop/product-details/68887",
+    "key": "Yerevan City|id:68887|510|380"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-07T21:16:10.645484+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-07T21:31:18.624764+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
