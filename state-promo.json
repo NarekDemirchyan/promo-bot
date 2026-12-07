@@ -2468,7 +2468,8 @@
    "SAS|id:552179|5690|5290": "2027-01-11",
    "SAS|id:537763|1210|1070": "2027-01-03",
    "SAS|id:504926|11400|10090": "2027-01-03",
-   "SAS|id:328134|1280|900": "2027-01-02"
+   "SAS|id:328134|1280|900": "2027-01-02",
+   "SAS|id:961999|1360|1160": "2027-01-09"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -7179,20 +7180,21 @@
     "url": "https://www.sas.am/catalog/myasnaya_narezka/328134/",
     "unit": "",
     "key": "SAS|id:328134|1280|900"
+   },
+   {
+    "store": "SAS",
+    "title": "Վաֆլե ձողիկներ մուգ շոկոլադով «Papadopoulos Caprice Dark» 115գ",
+    "old": 1360,
+    "new": 1160,
+    "pct": 15,
+    "until": "06.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/vafli_vafelnyy_tort/961999/",
+    "unit": "",
+    "key": "SAS|id:961999|1360|1160"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Անձեռոցիկներ «Պապիրուս» եռաշերտ 70հտ",
-    "old": 460,
-    "new": 390,
-    "pct": 15,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1012481.png",
-    "url": "https://yerevan-city.am/shop/product-details/8692",
-    "key": "Yerevan City|id:8692|460|390"
-   },
    {
     "store": "Yerevan City",
     "title": "Ծովախեցգետնի ձողիկ «Նորդ Դելայթ» 180գր",
@@ -9385,8 +9387,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-07T09:03:50.672859+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-07T09:33:03.924168+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
