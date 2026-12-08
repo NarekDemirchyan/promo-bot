@@ -4850,23 +4850,12 @@
    "Yerevan City|id:78683|540|445": "2027-02-06",
    "Yerevan City|id:78685|540|445": "2027-02-06",
    "Yerevan City|id:175813|540|470": "2027-02-06",
-   "Yerevan City|id:175814|540|470": "2027-02-06"
+   "Yerevan City|id:175814|540|470": "2027-02-06",
+   "Yerevan City|id:23249|530|460": "2027-02-06"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Կետչուպ կծու «Heinz Острый» 550գ",
-    "old": 1390,
-    "new": 1190,
-    "pct": 14,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/ketchup_tomatnyy_sous/932548/",
-    "unit": "",
-    "key": "SAS|id:932548|1390|1190"
-   },
    {
     "store": "SAS",
     "title": "Գինի սպիտակ «Ալեքսանդրեա Շարդոնե» 750մլ",
@@ -9445,12 +9434,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169443.png",
     "url": "https://yerevan-city.am/shop/product-details/175814",
     "key": "Yerevan City|id:175814|540|470"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Բամբակե սկավառակ «Սիլկ Սոֆթ» 100հտ",
+    "old": 530,
+    "new": 460,
+    "pct": 13,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1103061.png",
+    "url": "https://yerevan-city.am/shop/product-details/23249",
+    "key": "Yerevan City|id:23249|530|460"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-08T07:02:49.671693+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-08T07:18:01.362817+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
