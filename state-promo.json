@@ -4888,23 +4888,12 @@
    "Yerevan City|id:75024|530|480": "2027-02-06",
    "Yerevan City|id:20501|530|450": "2027-02-06",
    "Yerevan City|id:20186|530|450": "2027-02-06",
-   "Yerevan City|id:50577|530|450": "2027-02-06"
+   "Yerevan City|id:50577|530|450": "2027-02-06",
+   "Yerevan City|id:14566|520|470": "2027-02-06"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Արգանակ սնկի «Доширак» 10գ",
-    "old": 50,
-    "new": 30,
-    "pct": 40,
-    "until": "25.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/spicess/918367/",
-    "unit": "",
-    "key": "SAS|id:918367|50|30"
-   },
    {
     "store": "SAS",
     "title": "Թխվածքաբլիթ կարագով «Pingo Doce Butter Cookies» 454գ",
@@ -9483,12 +9472,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1098820.png",
     "url": "https://yerevan-city.am/shop/product-details/50577",
     "key": "Yerevan City|id:50577|530|450"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շամպինիոն «Լուտիկ» կտրատած 425գր",
+    "old": 520,
+    "new": 470,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1040746.png",
+    "url": "https://yerevan-city.am/shop/product-details/14566",
+    "key": "Yerevan City|id:14566|520|470"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-08T19:32:34.386056+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-08T19:47:27.865208+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
