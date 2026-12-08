@@ -4852,7 +4852,8 @@
    "Yerevan City|id:78685|540|445": "2027-02-06",
    "Yerevan City|id:175813|540|470": "2027-02-06",
    "Yerevan City|id:175814|540|470": "2027-02-06",
-   "Yerevan City|id:23249|530|460": "2027-02-06"
+   "Yerevan City|id:23249|530|460": "2027-02-06",
+   "Yerevan City|id:155179|530|450": "2027-02-06"
   }
  },
  "queues": {
@@ -9447,6 +9448,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1103061.png",
     "url": "https://yerevan-city.am/shop/product-details/23249",
     "key": "Yerevan City|id:23249|530|460"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ոսպ կարմիր «Օտ Գուրմանա» 400գր",
+    "old": 530,
+    "new": 450,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1154591.png",
+    "url": "https://yerevan-city.am/shop/product-details/155179",
+    "key": "Yerevan City|id:155179|530|450"
    }
   ]
  },
