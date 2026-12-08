@@ -4866,23 +4866,12 @@
    "Yerevan City|id:5282|530|450": "2027-02-06",
    "Yerevan City|id:179511|530|420": "2027-02-06",
    "Yerevan City|id:8156|530|470": "2027-02-06",
-   "Yerevan City|id:13960|530|450": "2027-02-06"
+   "Yerevan City|id:13960|530|450": "2027-02-06",
+   "Yerevan City|id:13965|530|450": "2027-02-06"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Ազնվամորի կաթնային շոկոլադով «Be Choco Малина» 130գ",
-    "old": 4190,
-    "new": 2100,
-    "pct": 50,
-    "until": "21.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/frukty_ovoshchi_yagody/922683/",
-    "unit": "",
-    "key": "SAS|id:922683|4190|2100"
-   },
    {
     "store": "SAS",
     "title": "Չիպս պանրի «Papa Nachos Сыр» 150գ",
@@ -9461,12 +9450,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1076392.png",
     "url": "https://yerevan-city.am/shop/product-details/13960",
     "key": "Yerevan City|id:13960|530|450"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Էներգետիկ ըմպելիք «Բըրն» խնձոր-կիվի թ/տ 250մլ",
+    "old": 530,
+    "new": 450,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1076395.png",
+    "url": "https://yerevan-city.am/shop/product-details/13965",
+    "key": "Yerevan City|id:13965|530|450"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-08T12:17:47.786516+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-08T12:35:28.520456+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
