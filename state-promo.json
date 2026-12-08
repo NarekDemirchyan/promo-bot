@@ -4871,18 +4871,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Շամպուն «Clear Men Legend By CR7» 380մլ",
-    "old": 2690,
-    "new": 2360,
-    "pct": 12,
-    "until": "14.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/dlya_volos2/924191/",
-    "unit": "",
-    "key": "SAS|id:924191|2690|2360"
-   },
-   {
-    "store": "SAS",
     "title": "Ազնվամորի կաթնային շոկոլադով «Be Choco Малина» 130գ",
     "old": 4190,
     "new": 2100,
@@ -9463,8 +9451,8 @@
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-08T11:47:21.414807+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-08T12:02:42.922165+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -9473,7 +9461,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 110,
+ "city_page": 111,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true
