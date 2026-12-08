@@ -4878,7 +4878,8 @@
    "Yerevan City|id:172264|530|450": "2027-02-06",
    "Yerevan City|id:91668|530|420": "2027-02-06",
    "Yerevan City|id:170566|530|450": "2027-02-06",
-   "Yerevan City|id:159353|530|450": "2027-02-06"
+   "Yerevan City|id:159353|530|450": "2027-02-06",
+   "Yerevan City|id:95511|530|390": "2027-02-06"
   }
  },
  "queues": {
@@ -9473,6 +9474,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1157013.png",
     "url": "https://yerevan-city.am/shop/product-details/159353",
     "key": "Yerevan City|id:159353|530|450"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Բատոնչիկ «ԿիտԿատ» Դուո 64գր",
+    "old": 530,
+    "new": 390,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1131562.png",
+    "url": "https://yerevan-city.am/shop/product-details/95511",
+    "key": "Yerevan City|id:95511|530|390"
    }
   ]
  },
