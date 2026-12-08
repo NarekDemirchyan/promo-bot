@@ -2497,7 +2497,8 @@
    "SAS|id:397644|420|340": "2026-12-17",
    "SAS|id:774309|420|340": "2026-12-17",
    "SAS|id:397646|420|340": "2026-12-17",
-   "SAS|id:397643|420|340": "2026-12-17"
+   "SAS|id:397643|420|340": "2026-12-17",
+   "SAS|id:42905|2110|1700": "2027-01-21"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -7237,20 +7238,21 @@
     "url": "https://www.sas.am/catalog/yogurt_puding/397643/",
     "unit": "",
     "key": "SAS|id:397643|420|340"
+   },
+   {
+    "store": "SAS",
+    "title": "Կոնֆետներ կոկոսի «Raffaello» 150գ",
+    "old": 2110,
+    "new": 1700,
+    "pct": 19,
+    "until": "18.01.2027",
+    "img": "https://www.sas.am/upload/Sh/imageCache/203/551/5519441298596297.webp",
+    "url": "https://www.sas.am/catalog/konfety_v_upakovke/42905/",
+    "unit": "",
+    "key": "SAS|id:42905|2110|1700"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղալիք «Տանձ» արծաթագույն 8սմ",
-    "old": 450,
-    "new": 225,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1135830.png",
-    "url": "https://yerevan-city.am/shop/product-details/100939",
-    "key": "Yerevan City|id:100939|450|225"
-   },
    {
     "store": "Yerevan City",
     "title": "Տոնածառի խաղ. «Ձնեմարդ» գլուխ 11սմ",
@@ -9443,8 +9445,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-08T05:32:39.536992+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-08T05:47:23.419255+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
