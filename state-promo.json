@@ -4904,23 +4904,12 @@
    "Yerevan City|id:193294|520|470": "2027-02-06",
    "Yerevan City|id:180239|520|390": "2027-02-06",
    "Yerevan City|id:110895|520|420": "2027-02-06",
-   "Yerevan City|id:79118|550|455": "2027-02-07"
+   "Yerevan City|id:79118|550|455": "2027-02-07",
+   "Yerevan City|id:79119|550|455": "2027-02-07"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Աղանդեր սպիտակուցային վանիլի և մանգոյի համով «Valio Profeel Mango & Vanilla» 175գ",
-    "old": 880,
-    "new": 770,
-    "pct": 12,
-    "until": "14.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/342/359/3597192815266175.webp",
-    "url": "https://www.sas.am/catalog/yogurt_puding/913224/",
-    "unit": "",
-    "key": "SAS|id:913224|880|770"
-   },
    {
     "store": "SAS",
     "title": "Պուդինգ սպիտակուցային վանիլի և բեզեի «Valio Profeel Vanilla & Meringue» 180գ",
@@ -9499,12 +9488,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1121410.png",
     "url": "https://yerevan-city.am/shop/product-details/79118",
     "key": "Yerevan City|id:79118|550|455"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կետչուպ «Տոպ Սան» կծու 330գր",
+    "old": 550,
+    "new": 455,
+    "pct": 17,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1121409.png",
+    "url": "https://yerevan-city.am/shop/product-details/79119",
+    "key": "Yerevan City|id:79119|550|455"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-09T00:32:56.779664+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-09T00:48:49.530336+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -9513,7 +9513,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 111,
+ "city_page": 112,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true
