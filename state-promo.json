@@ -4856,18 +4856,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Կետչուպ տոմատի «Heinz Томатный» 550գ",
-    "old": 1390,
-    "new": 1190,
-    "pct": 14,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/ketchup_tomatnyy_sous/932549/",
-    "unit": "",
-    "key": "SAS|id:932549|1390|1190"
-   },
-   {
-    "store": "SAS",
     "title": "Կետչուպ կծու «Heinz Острый» 550գ",
     "old": 1390,
     "new": 1190,
@@ -9459,8 +9447,8 @@
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-08T06:20:42.254478+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-08T06:47:25.336827+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
