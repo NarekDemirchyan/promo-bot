@@ -4858,23 +4858,12 @@
    "Yerevan City|id:23249|530|460": "2027-02-06",
    "Yerevan City|id:155179|530|450": "2027-02-06",
    "Yerevan City|id:192823|530|450": "2027-02-06",
-   "Yerevan City|id:157593|530|440": "2027-02-06"
+   "Yerevan City|id:157593|530|440": "2027-02-06",
+   "Yerevan City|id:5282|530|450": "2027-02-06"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Գինի կարմիր «Ալեքսանդրեա Պինո Նուար» 750մլ",
-    "old": 7190,
-    "new": 6390,
-    "pct": 11,
-    "until": "08.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/armyanskoe_vino/927435/",
-    "unit": "",
-    "key": "SAS|id:927435|7190|6390"
-   },
    {
     "store": "SAS",
     "title": "Զովացուցիչ գազավորված ըմպելիք խնձորի, վարունգի և անանուխի «Huel Daily Greens Apple, Cucumber & Mint» 330մլ",
@@ -9453,12 +9442,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1155255.png",
     "url": "https://yerevan-city.am/shop/product-details/157593",
     "key": "Yerevan City|id:157593|530|440"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կանաչ ոլոռ «Բոնդյուել» Նուրբ 212մլ",
+    "old": 530,
+    "new": 450,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1040478.png",
+    "url": "https://yerevan-city.am/shop/product-details/5282",
+    "key": "Yerevan City|id:5282|530|450"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-08T09:47:22.847117+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-08T10:06:08.645244+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
