@@ -4894,18 +4894,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Արգանակ տավարի «Доширак» 10գ",
-    "old": 50,
-    "new": 30,
-    "pct": 40,
-    "until": "25.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/spicess/918372/",
-    "unit": "",
-    "key": "SAS|id:918372|50|30"
-   },
-   {
-    "store": "SAS",
     "title": "Արգանակ սնկի «Доширак» 10գ",
     "old": 50,
     "new": 30,
@@ -9497,8 +9485,8 @@
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-08T18:50:49.433062+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-08T19:18:02.728928+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
