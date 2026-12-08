@@ -4886,7 +4886,8 @@
    "Yerevan City|id:95511|530|390": "2027-02-06",
    "Yerevan City|id:75024|530|480": "2027-02-06",
    "Yerevan City|id:20501|530|450": "2027-02-06",
-   "Yerevan City|id:20186|530|450": "2027-02-06"
+   "Yerevan City|id:20186|530|450": "2027-02-06",
+   "Yerevan City|id:50577|530|450": "2027-02-06"
   }
  },
  "queues": {
@@ -9481,6 +9482,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1072113.png",
     "url": "https://yerevan-city.am/shop/product-details/20186",
     "key": "Yerevan City|id:20186|530|450"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Վաֆլե ձողիկներ «Վիվայլի» կոկոսի համով 95գր",
+    "old": 530,
+    "new": 450,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1098820.png",
+    "url": "https://yerevan-city.am/shop/product-details/50577",
+    "key": "Yerevan City|id:50577|530|450"
    }
   ]
  },
