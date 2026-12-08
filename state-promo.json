@@ -4884,23 +4884,12 @@
    "Yerevan City|id:159353|530|450": "2027-02-06",
    "Yerevan City|id:95511|530|390": "2027-02-06",
    "Yerevan City|id:75024|530|480": "2027-02-06",
-   "Yerevan City|id:20501|530|450": "2027-02-06"
+   "Yerevan City|id:20501|530|450": "2027-02-06",
+   "Yerevan City|id:20186|530|450": "2027-02-06"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Արգանակ հավի «Доширак» 10գ",
-    "old": 50,
-    "new": 30,
-    "pct": 40,
-    "until": "25.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/spicess/918373/",
-    "unit": "",
-    "key": "SAS|id:918373|50|30"
-   },
    {
     "store": "SAS",
     "title": "Արգանակ տավարի «Доширак» 10գ",
@@ -9479,12 +9468,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1098821.png",
     "url": "https://yerevan-city.am/shop/product-details/20501",
     "key": "Yerevan City|id:20501|530|450"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Լիմոնադ «Զեդազենի» տանձ 1լ",
+    "old": 530,
+    "new": 450,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1072113.png",
+    "url": "https://yerevan-city.am/shop/product-details/20186",
+    "key": "Yerevan City|id:20186|530|450"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-08T18:17:34.385995+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-08T18:32:37.594612+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
