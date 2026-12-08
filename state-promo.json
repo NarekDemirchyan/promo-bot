@@ -4882,7 +4882,8 @@
    "Yerevan City|id:170566|530|450": "2027-02-06",
    "Yerevan City|id:159353|530|450": "2027-02-06",
    "Yerevan City|id:95511|530|390": "2027-02-06",
-   "Yerevan City|id:75024|530|480": "2027-02-06"
+   "Yerevan City|id:75024|530|480": "2027-02-06",
+   "Yerevan City|id:20501|530|450": "2027-02-06"
   }
  },
  "queues": {
@@ -9477,6 +9478,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1117963.png",
     "url": "https://yerevan-city.am/shop/product-details/75024",
     "key": "Yerevan City|id:75024|530|480"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Վաֆլե ձողիկներ «Վիվայլի» պլոմբիրի համով 95գր",
+    "old": 530,
+    "new": 450,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1098821.png",
+    "url": "https://yerevan-city.am/shop/product-details/20501",
+    "key": "Yerevan City|id:20501|530|450"
    }
   ]
  },
