@@ -4898,7 +4898,8 @@
    "Yerevan City|id:195965|520|260": "2027-02-06",
    "Yerevan City|id:16983|520|480": "2027-02-06",
    "Yerevan City|id:19811|520|360": "2027-02-06",
-   "Yerevan City|id:193294|520|470": "2027-02-06"
+   "Yerevan City|id:193294|520|470": "2027-02-06",
+   "Yerevan City|id:180239|520|390": "2027-02-06"
   }
  },
  "queues": {
@@ -9493,6 +9494,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177039.png",
     "url": "https://yerevan-city.am/shop/product-details/193294",
     "key": "Yerevan City|id:193294|520|470"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Չիպս «Պրիփս» ապխտած կողիկներ 80գր",
+    "old": 520,
+    "new": 390,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1173968.png",
+    "url": "https://yerevan-city.am/shop/product-details/180239",
+    "key": "Yerevan City|id:180239|520|390"
    }
   ]
  },
