@@ -4894,7 +4894,8 @@
    "Yerevan City|id:50577|530|450": "2027-02-06",
    "Yerevan City|id:14566|520|470": "2027-02-06",
    "Yerevan City|id:195965|520|260": "2027-02-06",
-   "Yerevan City|id:16983|520|480": "2027-02-06"
+   "Yerevan City|id:16983|520|480": "2027-02-06",
+   "Yerevan City|id:19811|520|360": "2027-02-06"
   }
  },
  "queues": {
@@ -9489,6 +9490,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1053040.png",
     "url": "https://yerevan-city.am/shop/product-details/16983",
     "key": "Yerevan City|id:16983|520|480"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սիսեռ 1կգ",
+    "old": 520,
+    "new": 360,
+    "pct": 31,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1102695.png",
+    "url": "https://yerevan-city.am/shop/product-details/19811",
+    "key": "Yerevan City|id:19811|520|360"
    }
   ]
  },
