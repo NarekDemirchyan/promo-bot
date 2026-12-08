@@ -4880,23 +4880,12 @@
    "Yerevan City|id:91668|530|420": "2027-02-06",
    "Yerevan City|id:170566|530|450": "2027-02-06",
    "Yerevan City|id:159353|530|450": "2027-02-06",
-   "Yerevan City|id:95511|530|390": "2027-02-06"
+   "Yerevan City|id:95511|530|390": "2027-02-06",
+   "Yerevan City|id:75024|530|480": "2027-02-06"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Երշիկ ապխտած «Handl Tyrol Knabber Sticks» 80գ",
-    "old": 1990,
-    "new": 1400,
-    "pct": 30,
-    "until": "30.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/kopchenaya_kolbasa/918617/",
-    "unit": "",
-    "key": "SAS|id:918617|1990|1400"
-   },
    {
     "store": "SAS",
     "title": "Երշիկ հում-ապխտած կծու «Handl Tyrol Tiroler Chiliwurzerl» 100գ",
@@ -9475,12 +9464,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1131562.png",
     "url": "https://yerevan-city.am/shop/product-details/95511",
     "key": "Yerevan City|id:95511|530|390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սոուս «Սեն Սոյ» թթու-քաղցր 260գր",
+    "old": 530,
+    "new": 480,
+    "pct": 9,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1117963.png",
+    "url": "https://yerevan-city.am/shop/product-details/75024",
+    "key": "Yerevan City|id:75024|530|480"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-08T17:02:37.668802+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-08T17:17:21.165807+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
