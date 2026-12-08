@@ -4914,23 +4914,12 @@
    "Yerevan City|id:155379|540|395": "2027-02-07",
    "Yerevan City|id:17656|530|450": "2027-02-07",
    "Yerevan City|id:20705|530|450": "2027-02-07",
-   "Yerevan City|id:133099|520|420": "2027-02-07"
+   "Yerevan City|id:133099|520|420": "2027-02-07",
+   "Yerevan City|id:14091|510|430": "2027-02-07"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Վիսկի «Glenmorangie The Original 12*» 0.7լ",
-    "old": 29900,
-    "new": 26900,
-    "pct": 10,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/374/866/8667291320913337.webp",
-    "url": "https://www.sas.am/catalog/viski/909400/",
-    "unit": "",
-    "key": "SAS|id:909400|29900|26900"
-   },
    {
     "store": "SAS",
     "title": "Շոկոլադե կոնֆետներ «Kinder Happy Hippo» 5*20.7գ",
@@ -9509,12 +9498,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1152497.png",
     "url": "https://yerevan-city.am/shop/product-details/133099",
     "key": "Yerevan City|id:133099|520|420"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ջեռոցի տոպրակ «Գոսիա» ԻքսԻքսԷլ 50x50սմ 3հտ",
+    "old": 510,
+    "new": 430,
+    "pct": 16,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1001650.png",
+    "url": "https://yerevan-city.am/shop/product-details/14091",
+    "key": "Yerevan City|id:14091|510|430"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-09T03:33:22.332714+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-09T03:47:53.152783+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
