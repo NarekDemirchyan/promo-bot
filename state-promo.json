@@ -2527,7 +2527,8 @@
    "SAS|id:962890|4900|3750": "2027-01-03",
    "SAS|id:195850|1690|1430": "2026-12-24",
    "SAS|id:934431|810|680": "2027-01-03",
-   "SAS|id:6034|990|930": "2027-01-03"
+   "SAS|id:6034|990|930": "2027-01-03",
+   "SAS|id:202254|930|880": "2027-01-07"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -7297,20 +7298,21 @@
     "url": "https://www.sas.am/catalog/sok/6034/",
     "unit": "",
     "key": "SAS|id:6034|990|930"
+   },
+   {
+    "store": "SAS",
+    "title": "Չիպս խորովածի «Lay's Шашлык» 150գ",
+    "old": 930,
+    "new": 880,
+    "pct": 5,
+    "until": "04.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/chipsy/202254/",
+    "unit": "",
+    "key": "SAS|id:202254|930|880"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Անձեռոցիկներ «Կլեոպատրա» փոքր, հոլոգրաֆիկ 130հտ",
-    "old": 440,
-    "new": 370,
-    "pct": 16,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1023186.png",
-    "url": "https://yerevan-city.am/shop/product-details/9576",
-    "key": "Yerevan City|id:9576|440|370"
-   },
    {
     "store": "Yerevan City",
     "title": "Տոնածառի խաղ. «Պատկերներ»",
@@ -9503,8 +9505,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-09T00:48:49.530336+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-09T01:02:56.032888+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
