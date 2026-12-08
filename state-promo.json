@@ -4890,7 +4890,8 @@
    "Yerevan City|id:20501|530|450": "2027-02-06",
    "Yerevan City|id:20186|530|450": "2027-02-06",
    "Yerevan City|id:50577|530|450": "2027-02-06",
-   "Yerevan City|id:14566|520|470": "2027-02-06"
+   "Yerevan City|id:14566|520|470": "2027-02-06",
+   "Yerevan City|id:195965|520|260": "2027-02-06"
   }
  },
  "queues": {
@@ -9485,6 +9486,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1040746.png",
     "url": "https://yerevan-city.am/shop/product-details/14566",
     "key": "Yerevan City|id:14566|520|470"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Քերիչ կորեական աղցանի համար ՑՊ605146816",
+    "old": 520,
+    "new": 260,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1180932.png",
+    "url": "https://yerevan-city.am/shop/product-details/195965",
+    "key": "Yerevan City|id:195965|520|260"
    }
   ]
  },
