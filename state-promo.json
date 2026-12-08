@@ -2526,7 +2526,8 @@
    "SAS|id:77669|5070|4600": "2027-01-01",
    "SAS|id:962890|4900|3750": "2027-01-03",
    "SAS|id:195850|1690|1430": "2026-12-24",
-   "SAS|id:934431|810|680": "2027-01-03"
+   "SAS|id:934431|810|680": "2027-01-03",
+   "SAS|id:6034|990|930": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -7295,20 +7296,21 @@
     "url": "https://www.sas.am/catalog/tualetnaya_bumaga/934431/",
     "unit": "",
     "key": "SAS|id:934431|810|680"
+   },
+   {
+    "store": "SAS",
+    "title": "Հյութ ծիրանի «Sunny Amare From Armenia» 750մլ",
+    "old": 990,
+    "new": 930,
+    "pct": 6,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/sok/6034/",
+    "unit": "",
+    "key": "SAS|id:6034|990|930"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղ. «Թխվածքաբլիթ» հրեշտակ",
-    "old": 450,
-    "new": 225,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167894.png",
-    "url": "https://yerevan-city.am/shop/product-details/174297",
-    "key": "Yerevan City|id:174297|450|225"
-   },
    {
     "store": "Yerevan City",
     "title": "Անձեռոցիկներ «Կլեոպատրա» փոքր, հոլոգրաֆիկ 130հտ",
@@ -9501,8 +9503,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-09T00:17:19.773263+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-09T00:32:56.779664+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
