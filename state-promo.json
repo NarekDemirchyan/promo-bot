@@ -4874,23 +4874,12 @@
    "Yerevan City|id:13965|530|450": "2027-02-06",
    "Yerevan City|id:20181|530|450": "2027-02-06",
    "Yerevan City|id:172264|530|450": "2027-02-06",
-   "Yerevan City|id:91668|530|420": "2027-02-06"
+   "Yerevan City|id:91668|530|420": "2027-02-06",
+   "Yerevan City|id:170566|530|450": "2027-02-06"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Կոն մուգ շոկոլադով և թխկու կրեմով «Lerable Au Fil Du Temps» 189գ",
-    "old": 6120,
-    "new": 3290,
-    "pct": 46,
-    "until": "21.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/vafli_vafelnyy_tort/919299/",
-    "unit": "",
-    "key": "SAS|id:919299|6120|3290"
-   },
    {
     "store": "SAS",
     "title": "Կոն մուգ շոկոլադով, լոռամրգով և թխկու կրեմով «Lerable Au Fil Du Temps» 189գ",
@@ -9469,12 +9458,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1128611.png",
     "url": "https://yerevan-city.am/shop/product-details/91668",
     "key": "Yerevan City|id:91668|530|420"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Էներգետիկ ըմպելիք «Բըրն» գուավա թ/տ 250մլ",
+    "old": 530,
+    "new": 450,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1164282.png",
+    "url": "https://yerevan-city.am/shop/product-details/170566",
+    "key": "Yerevan City|id:170566|530|450"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-08T14:47:29.978117+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-08T15:06:40.531956+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
