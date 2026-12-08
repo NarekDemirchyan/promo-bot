@@ -4870,23 +4870,12 @@
    "Yerevan City|id:8156|530|470": "2027-02-06",
    "Yerevan City|id:13960|530|450": "2027-02-06",
    "Yerevan City|id:13965|530|450": "2027-02-06",
-   "Yerevan City|id:20181|530|450": "2027-02-06"
+   "Yerevan City|id:20181|530|450": "2027-02-06",
+   "Yerevan City|id:172264|530|450": "2027-02-06"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Չիպս թթվասերի և սոխի «Papa Nachos Сметана и Лук» 150գ",
-    "old": 990,
-    "new": 890,
-    "pct": 10,
-    "until": "07.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/chipsy/920971/",
-    "unit": "",
-    "key": "SAS|id:920971|990|890"
-   },
    {
     "store": "SAS",
     "title": "Ընկույզ «Kala Buka» 200գ",
@@ -9465,12 +9454,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1072116.png",
     "url": "https://yerevan-city.am/shop/product-details/20181",
     "key": "Yerevan City|id:20181|530|450"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Էներգետիկ ըմպելիք «Բըրն» նարնջի կրակ թ/տ 250մլ",
+    "old": 530,
+    "new": 450,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1165818.png",
+    "url": "https://yerevan-city.am/shop/product-details/172264",
+    "key": "Yerevan City|id:172264|530|450"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-08T13:32:47.482699+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-08T13:52:16.438426+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
