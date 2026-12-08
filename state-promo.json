@@ -4892,23 +4892,12 @@
    "Yerevan City|id:20186|530|450": "2027-02-06",
    "Yerevan City|id:50577|530|450": "2027-02-06",
    "Yerevan City|id:14566|520|470": "2027-02-06",
-   "Yerevan City|id:195965|520|260": "2027-02-06"
+   "Yerevan City|id:195965|520|260": "2027-02-06",
+   "Yerevan City|id:16983|520|480": "2027-02-06"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Սուրճ հատիկավոր «Waitrose & Partners India Monsoon Malabar» 227գ",
-    "old": 5450,
-    "new": 3820,
-    "pct": 30,
-    "until": "30.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/356/933/9339483974062992.webp",
-    "url": "https://www.sas.am/catalog/molotyy/916945/",
-    "unit": "",
-    "key": "SAS|id:916945|5450|3820"
-   },
    {
     "store": "SAS",
     "title": "Ընկույզների և կրեկերների խառնուրդ «Serano Italian» 95գ",
@@ -9487,12 +9476,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1180932.png",
     "url": "https://yerevan-city.am/shop/product-details/195965",
     "key": "Yerevan City|id:195965|520|260"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գարեջուր «Բադ» ա/տ 0.33լ",
+    "old": 520,
+    "new": 480,
+    "pct": 8,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1053040.png",
+    "url": "https://yerevan-city.am/shop/product-details/16983",
+    "key": "Yerevan City|id:16983|520|480"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-08T20:47:29.740661+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-08T21:04:29.171609+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
