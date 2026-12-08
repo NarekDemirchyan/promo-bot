@@ -4872,23 +4872,12 @@
    "Yerevan City|id:13960|530|450": "2027-02-06",
    "Yerevan City|id:13965|530|450": "2027-02-06",
    "Yerevan City|id:20181|530|450": "2027-02-06",
-   "Yerevan City|id:172264|530|450": "2027-02-06"
+   "Yerevan City|id:172264|530|450": "2027-02-06",
+   "Yerevan City|id:91668|530|420": "2027-02-06"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Ընկույզ «Kala Buka» 200գ",
-    "old": 2990,
-    "new": 2100,
-    "pct": 30,
-    "until": "30.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/orekhi/920394/",
-    "unit": "",
-    "key": "SAS|id:920394|2990|2100"
-   },
    {
     "store": "SAS",
     "title": "Կոն մուգ շոկոլադով և թխկու կրեմով «Lerable Au Fil Du Temps» 189գ",
@@ -9467,12 +9456,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1165818.png",
     "url": "https://yerevan-city.am/shop/product-details/172264",
     "key": "Yerevan City|id:172264|530|450"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ծամվող կոնֆետ «Մամբա» կախարդական շրջադարձ 70գր",
+    "old": 530,
+    "new": 420,
+    "pct": 21,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1128611.png",
+    "url": "https://yerevan-city.am/shop/product-details/91668",
+    "key": "Yerevan City|id:91668|530|420"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-08T14:17:49.922528+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-08T14:32:30.681590+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
