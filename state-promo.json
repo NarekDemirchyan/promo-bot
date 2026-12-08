@@ -4847,18 +4847,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Զուգարանի թուղթ «Zemma Плюс» 4 հատ",
-    "old": 810,
-    "new": 680,
-    "pct": 16,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/tualetnaya_bumaga/934432/",
-    "unit": "",
-    "key": "SAS|id:934432|810|680"
-   },
-   {
-    "store": "SAS",
     "title": "Զուգարանի թուղթ խոնավ «Smile Procto Care» 40 հատ",
     "old": 820,
     "new": 720,
@@ -9439,8 +9427,8 @@
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-08T03:47:56.575456+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-08T04:02:58.327224+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -9449,7 +9437,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 109,
+ "city_page": 110,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true
