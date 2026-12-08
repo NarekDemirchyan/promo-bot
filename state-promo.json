@@ -4902,18 +4902,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Ընկույզների և կրեկերների խառնուրդ «Serano Italian» 95գ",
-    "old": 1090,
-    "new": 970,
-    "pct": 11,
-    "until": "07.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/389/054/0543514004644092.webp",
-    "url": "https://www.sas.am/catalog/orekhi/916679/",
-    "unit": "",
-    "key": "SAS|id:916679|1090|970"
-   },
-   {
-    "store": "SAS",
     "title": "Ընկույզների և կրեկերների խառնուրդ «Serano Spanish» 95գ",
     "old": 1090,
     "new": 970,
@@ -9505,8 +9493,8 @@
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-08T21:21:55.186238+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-08T21:47:19.219285+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
