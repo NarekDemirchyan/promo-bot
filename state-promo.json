@@ -2500,7 +2500,8 @@
    "SAS|id:397643|420|340": "2026-12-17",
    "SAS|id:42905|2110|1700": "2027-01-21",
    "SAS|id:77642|7680|6900": "2027-01-01",
-   "SAS|id:111090|8350|5990": "2027-01-21"
+   "SAS|id:111090|8350|5990": "2027-01-21",
+   "SAS|id:7024|1090|990": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -7243,20 +7244,21 @@
     "url": "https://www.sas.am/catalog/nabory_konfet/111090/",
     "unit": "",
     "key": "SAS|id:111090|8350|5990"
+   },
+   {
+    "store": "SAS",
+    "title": "Կոմպոտ դեղձի «SAS Product» 1լ",
+    "old": 1090,
+    "new": 990,
+    "pct": 9,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/kompot/7024/",
+    "unit": "",
+    "key": "SAS|id:7024|1090|990"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղալիք փափուկ «Ձնեմարդ» զանգակով, կարմիր 18սմ",
-    "old": 450,
-    "new": 225,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1135903.png",
-    "url": "https://yerevan-city.am/shop/product-details/101009",
-    "key": "Yerevan City|id:101009|450|225"
-   },
    {
     "store": "Yerevan City",
     "title": "Տոնածառի խաղալիք «Գագաթ» Աստղ, փայլերով 16սմ",
@@ -9449,8 +9451,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-08T07:18:01.362817+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-08T07:37:21.437669+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
