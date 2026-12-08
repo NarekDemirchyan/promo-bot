@@ -4844,23 +4844,12 @@
    "Yerevan City|id:90914|580|540": "2027-02-06",
    "Yerevan City|id:180983|580|540": "2027-02-06",
    "Yerevan City|id:56397|540|380": "2027-02-06",
-   "Yerevan City|id:78683|540|445": "2027-02-06"
+   "Yerevan City|id:78683|540|445": "2027-02-06",
+   "Yerevan City|id:78685|540|445": "2027-02-06"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Շամպուն «Clear Men Активспорт Limited Edition» 380մլ",
-    "old": 2690,
-    "new": 2360,
-    "pct": 12,
-    "until": "14.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/dlya_volos2/934396/",
-    "unit": "",
-    "key": "SAS|id:934396|2690|2360"
-   },
    {
     "store": "SAS",
     "title": "Շամպուն «Clear Men Ultra Hydro Boost Limited Edition» 380մլ",
@@ -9439,12 +9428,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1120980.png",
     "url": "https://yerevan-city.am/shop/product-details/78683",
     "key": "Yerevan City|id:78683|540|445"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մայոնեզ «Տոպ Սան» պրովանսալ 67% 400գր",
+    "old": 540,
+    "new": 445,
+    "pct": 18,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1120982.png",
+    "url": "https://yerevan-city.am/shop/product-details/78685",
+    "key": "Yerevan City|id:78685|540|445"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-08T05:17:58.170592+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-08T05:32:39.536992+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
