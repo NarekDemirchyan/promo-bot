@@ -4900,23 +4900,12 @@
    "Yerevan City|id:16983|520|480": "2027-02-06",
    "Yerevan City|id:19811|520|360": "2027-02-06",
    "Yerevan City|id:193294|520|470": "2027-02-06",
-   "Yerevan City|id:180239|520|390": "2027-02-06"
+   "Yerevan City|id:180239|520|390": "2027-02-06",
+   "Yerevan City|id:110895|520|420": "2027-02-06"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Չիպս պանրի «Prips Crunchy Chips» 80գ",
-    "old": 570,
-    "new": 420,
-    "pct": 26,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/185/863/86350257484828.webp",
-    "url": "https://www.sas.am/catalog/chipsy/916405/",
-    "unit": "",
-    "key": "SAS|id:916405|570|420"
-   },
    {
     "store": "SAS",
     "title": "Չիպս կրաբի «Prips Crunchy Chips» 80գ",
@@ -9495,12 +9484,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1173968.png",
     "url": "https://yerevan-city.am/shop/product-details/180239",
     "key": "Yerevan City|id:180239|520|390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Խյուս «ՖՆ» խնձոր, ծիրան-սերուցք ա/շ 6ամս. 90գր",
+    "old": 520,
+    "new": 420,
+    "pct": 19,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1141883.png",
+    "url": "https://yerevan-city.am/shop/product-details/110895",
+    "key": "Yerevan City|id:110895|520|420"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-08T23:18:18.223341+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-08T23:35:46.955805+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
