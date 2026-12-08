@@ -2518,7 +2518,8 @@
    "SAS|id:4298|1090|990": "2027-01-03",
    "SAS|id:130572|2960|2290": "2027-01-21",
    "SAS|id:77635|7870|7200": "2027-01-01",
-   "SAS|id:145210|660|490": "2027-01-03"
+   "SAS|id:145210|660|490": "2027-01-03",
+   "SAS|id:4295|1090|990": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -7279,20 +7280,21 @@
     "url": "https://www.sas.am/catalog/dlya_intimnoy_gigieny2/145210/",
     "unit": "",
     "key": "SAS|id:145210|660|490"
+   },
+   {
+    "store": "SAS",
+    "title": "Նեկտար բալի «Յան» 930մլ",
+    "old": 1090,
+    "new": 990,
+    "pct": 9,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/171/568/5687471544587257.webp",
+    "url": "https://www.sas.am/catalog/sok/4295/",
+    "unit": "",
+    "key": "SAS|id:4295|1090|990"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Պայուսակ-տոպրակ «Սիթի» Մինաս 40х43х20սմ",
-    "old": 440,
-    "new": 220,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1133517.png",
-    "url": "https://yerevan-city.am/shop/product-details/98010",
-    "key": "Yerevan City|id:98010|440|220"
-   },
    {
     "store": "Yerevan City",
     "title": "Բրինձ կլոր «Օտ Գուրմանա» 450գր",
@@ -9485,8 +9487,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-08T19:18:02.728928+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-08T19:32:34.386056+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
