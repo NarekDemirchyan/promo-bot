@@ -4842,7 +4842,8 @@
    "Yerevan City|id:67980|580|540": "2027-02-06",
    "Yerevan City|id:90914|580|540": "2027-02-06",
    "Yerevan City|id:180983|580|540": "2027-02-06",
-   "Yerevan City|id:56397|540|380": "2027-02-06"
+   "Yerevan City|id:56397|540|380": "2027-02-06",
+   "Yerevan City|id:78683|540|445": "2027-02-06"
   }
  },
  "queues": {
@@ -9437,6 +9438,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1110036.png",
     "url": "https://yerevan-city.am/shop/product-details/56397",
     "key": "Yerevan City|id:56397|540|380"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մայոնեզ «Տոպ Սան» դասական 50.5% 400գր",
+    "old": 540,
+    "new": 445,
+    "pct": 18,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1120980.png",
+    "url": "https://yerevan-city.am/shop/product-details/78683",
+    "key": "Yerevan City|id:78683|540|445"
    }
   ]
  },
