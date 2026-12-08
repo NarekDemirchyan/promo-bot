@@ -4856,23 +4856,12 @@
    "Yerevan City|id:175814|540|470": "2027-02-06",
    "Yerevan City|id:23249|530|460": "2027-02-06",
    "Yerevan City|id:155179|530|450": "2027-02-06",
-   "Yerevan City|id:192823|530|450": "2027-02-06"
+   "Yerevan City|id:192823|530|450": "2027-02-06",
+   "Yerevan City|id:157593|530|440": "2027-02-06"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Գինի սպիտակ «Ալեքսանդրեա Ռիսլինգ» 750մլ",
-    "old": 7350,
-    "new": 6750,
-    "pct": 8,
-    "until": "08.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/armyanskoe_vino/927480/",
-    "unit": "",
-    "key": "SAS|id:927480|7350|6750"
-   },
    {
     "store": "SAS",
     "title": "Գինի կարմիր «Ալեքսանդրեա Պինո Նուար» 750մլ",
@@ -9451,12 +9440,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176488.png",
     "url": "https://yerevan-city.am/shop/product-details/192823",
     "key": "Yerevan City|id:192823|530|450"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Անձեռոցիկներ «Պապիրուս» եռաշերտ 150հտ",
+    "old": 530,
+    "new": 440,
+    "pct": 17,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1155255.png",
+    "url": "https://yerevan-city.am/shop/product-details/157593",
+    "key": "Yerevan City|id:157593|530|440"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-08T09:17:42.272232+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-08T09:32:33.370885+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
