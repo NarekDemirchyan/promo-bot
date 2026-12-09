@@ -4978,23 +4978,12 @@
    "Yerevan City|id:172291|490|290": "2027-02-07",
    "Yerevan City|id:172290|490|290": "2027-02-07",
    "Yerevan City|id:13976|490|440": "2027-02-07",
-   "Yerevan City|id:4456|525|455": "2027-02-08"
+   "Yerevan City|id:4456|525|455": "2027-02-08",
+   "Yerevan City|id:1435|510|460": "2027-02-08"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Հակաքրտինքային աէրոզոլային միջոց «Nivea Men Ultra» 150մլ",
-    "old": 1940,
-    "new": 1570,
-    "pct": 19,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/899/120/1205362692467433.webp",
-    "url": "https://www.sas.am/catalog/antiperspirantt/39352/",
-    "unit": "",
-    "key": "SAS|id:39352|1940|1570"
-   },
    {
     "store": "SAS",
     "title": "Գինի կարմիր «Թարիրի» 0.75լ",
@@ -9573,12 +9562,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1042422.png",
     "url": "https://yerevan-city.am/shop/product-details/4456",
     "key": "Yerevan City|id:4456|525|455"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գազավորված ըմպելիք «Նատախտարի» խաղող ա/տ 0.5լ",
+    "old": 510,
+    "new": 460,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1054238.png",
+    "url": "https://yerevan-city.am/shop/product-details/1435",
+    "key": "Yerevan City|id:1435|510|460"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-10T00:16:56.631613+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-10T00:35:26.772163+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
