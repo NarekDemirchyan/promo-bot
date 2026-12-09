@@ -4952,7 +4952,8 @@
    "Yerevan City|id:14101|495|350": "2027-02-07",
    "Yerevan City|id:17868|495|350": "2027-02-07",
    "Yerevan City|id:16226|510|430": "2027-02-07",
-   "Yerevan City|id:9987|510|320": "2027-02-07"
+   "Yerevan City|id:9987|510|320": "2027-02-07",
+   "Yerevan City|id:952|490|430": "2027-02-07"
   }
  },
  "queues": {
@@ -9547,6 +9548,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1086698.png",
     "url": "https://yerevan-city.am/shop/product-details/9987",
     "key": "Yerevan City|id:9987|510|320"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շոկ.սալիկ «Ռոշեն» ծակոտկեն, մուգ կաթնային 85գր",
+    "old": 490,
+    "new": 430,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1047042.png",
+    "url": "https://yerevan-city.am/shop/product-details/952",
+    "key": "Yerevan City|id:952|490|430"
    }
   ]
  },
