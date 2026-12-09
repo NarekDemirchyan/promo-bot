@@ -4974,23 +4974,12 @@
    "Yerevan City|id:18073|490|440": "2027-02-07",
    "Yerevan City|id:172879|490|330": "2027-02-07",
    "Yerevan City|id:172291|490|290": "2027-02-07",
-   "Yerevan City|id:172290|490|290": "2027-02-07"
+   "Yerevan City|id:172290|490|290": "2027-02-07",
+   "Yerevan City|id:13976|490|440": "2027-02-07"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Վիսկի «Jameson» 0.7լ",
-    "old": 19500,
-    "new": 16220,
-    "pct": 17,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/viski/31241/",
-    "unit": "",
-    "key": "SAS|id:31241|19500|16220"
-   },
    {
     "store": "SAS",
     "title": "Հակաքրտինքային աէրոզոլային միջոց «Nivea Men» 150մլ",
@@ -9569,12 +9558,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1165876.png",
     "url": "https://yerevan-city.am/shop/product-details/172290",
     "key": "Yerevan City|id:172290|490|290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մածուն «Մարիլա» 2.5% 450գր",
+    "old": 490,
+    "new": 440,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1046740.png",
+    "url": "https://yerevan-city.am/shop/product-details/13976",
+    "key": "Yerevan City|id:13976|490|440"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-09T23:03:21.774696+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-09T23:20:22.692960+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
