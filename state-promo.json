@@ -4970,23 +4970,12 @@
    "Yerevan City|id:179688|490|350": "2027-02-07",
    "Yerevan City|id:194521|490|245": "2027-02-07",
    "Yerevan City|id:18073|490|440": "2027-02-07",
-   "Yerevan City|id:172879|490|330": "2027-02-07"
+   "Yerevan City|id:172879|490|330": "2027-02-07",
+   "Yerevan City|id:172291|490|290": "2027-02-07"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Օղի «Absolut» 0.5լ",
-    "old": 6990,
-    "new": 6240,
-    "pct": 11,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/693/486/4861931846745386.webp",
-    "url": "https://www.sas.am/catalog/importnoe/32017/",
-    "unit": "",
-    "key": "SAS|id:32017|6990|6240"
-   },
    {
     "store": "SAS",
     "title": "Շոկոլադե բատոն «Snickers» 50.5գ",
@@ -9565,12 +9554,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1166460.png",
     "url": "https://yerevan-city.am/shop/product-details/172879",
     "key": "Yerevan City|id:172879|490|330"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գրչատուփ ռետինե «Միաեղջյուր»",
+    "old": 490,
+    "new": 290,
+    "pct": 41,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1165879.png",
+    "url": "https://yerevan-city.am/shop/product-details/172291",
+    "key": "Yerevan City|id:172291|490|290"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-09T21:47:29.111084+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-09T22:05:50.201244+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
