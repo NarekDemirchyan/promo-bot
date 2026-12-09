@@ -4980,23 +4980,12 @@
    "Yerevan City|id:172290|490|290": "2027-02-07",
    "Yerevan City|id:13976|490|440": "2027-02-07",
    "Yerevan City|id:4456|525|455": "2027-02-08",
-   "Yerevan City|id:1435|510|460": "2027-02-08"
+   "Yerevan City|id:1435|510|460": "2027-02-08",
+   "Yerevan City|id:2942|510|460": "2027-02-08"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Գինի կարմիր «Թարիրի» 0.75լ",
-    "old": 15600,
-    "new": 14150,
-    "pct": 9,
-    "until": "08.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/armyanskoe_vino/30326/",
-    "unit": "",
-    "key": "SAS|id:30326|15600|14150"
-   },
    {
     "store": "SAS",
     "title": "Ջին «Beefeater» 1լ",
@@ -9575,12 +9564,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1054238.png",
     "url": "https://yerevan-city.am/shop/product-details/1435",
     "key": "Yerevan City|id:1435|510|460"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գազավորված ըմպելիք «Նատախտարի» կիտրոն ա/տ 0.5լ",
+    "old": 510,
+    "new": 460,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1052466.png",
+    "url": "https://yerevan-city.am/shop/product-details/2942",
+    "key": "Yerevan City|id:2942|510|460"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-10T01:03:10.170515+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-10T01:17:23.940006+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
