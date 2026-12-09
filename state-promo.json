@@ -4964,23 +4964,12 @@
    "Yerevan City|id:15578|510|430": "2027-02-07",
    "Yerevan City|id:12551|490|390": "2027-02-07",
    "Yerevan City|id:2342|490|410": "2027-02-07",
-   "Yerevan City|id:179688|490|350": "2027-02-07"
+   "Yerevan City|id:179688|490|350": "2027-02-07",
+   "Yerevan City|id:194521|490|245": "2027-02-07"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Շոկոլադե բատոն «Snickers King size» 80գ",
-    "old": 460,
-    "new": 430,
-    "pct": 7,
-    "until": "15.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/batonchik/20790/",
-    "unit": "",
-    "key": "SAS|id:20790|460|430"
-   },
    {
     "store": "SAS",
     "title": "Օղի «Absolut» 0.7լ",
@@ -9559,12 +9548,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1173407.png",
     "url": "https://yerevan-city.am/shop/product-details/179688",
     "key": "Yerevan City|id:179688|490|350"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ըմպ.յոգուրտ «Բ.Կրինկա» վայրի ելակ ա/շ 1.5% 430գր",
+    "old": 490,
+    "new": 245,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178296.png",
+    "url": "https://yerevan-city.am/shop/product-details/194521",
+    "key": "Yerevan City|id:194521|490|245"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-09T20:01:56.328263+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-09T20:16:34.416148+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
