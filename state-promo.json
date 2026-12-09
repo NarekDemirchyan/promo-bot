@@ -4962,7 +4962,8 @@
    "Yerevan City|id:14507|510|430": "2027-02-07",
    "Yerevan City|id:15578|510|430": "2027-02-07",
    "Yerevan City|id:12551|490|390": "2027-02-07",
-   "Yerevan City|id:2342|490|410": "2027-02-07"
+   "Yerevan City|id:2342|490|410": "2027-02-07",
+   "Yerevan City|id:179688|490|350": "2027-02-07"
   }
  },
  "queues": {
@@ -9557,6 +9558,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1038733.png",
     "url": "https://yerevan-city.am/shop/product-details/2342",
     "key": "Yerevan City|id:2342|490|410"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սննդային թաղանթ «Ալյուֆիքս» 20մ",
+    "old": 490,
+    "new": 350,
+    "pct": 29,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1173407.png",
+    "url": "https://yerevan-city.am/shop/product-details/179688",
+    "key": "Yerevan City|id:179688|490|350"
    }
   ]
  },
