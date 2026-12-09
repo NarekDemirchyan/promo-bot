@@ -4968,23 +4968,12 @@
    "Yerevan City|id:2342|490|410": "2027-02-07",
    "Yerevan City|id:179688|490|350": "2027-02-07",
    "Yerevan City|id:194521|490|245": "2027-02-07",
-   "Yerevan City|id:18073|490|440": "2027-02-07"
+   "Yerevan City|id:18073|490|440": "2027-02-07",
+   "Yerevan City|id:172879|490|330": "2027-02-07"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Վիսկի «Chivas Regal 12» 0.7լ",
-    "old": 26900,
-    "new": 23300,
-    "pct": 13,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/171/425/425614872095510.webp",
-    "url": "https://www.sas.am/catalog/viski/31023/",
-    "unit": "",
-    "key": "SAS|id:31023|26900|23300"
-   },
    {
     "store": "SAS",
     "title": "Օղի «Absolut» 0.5լ",
@@ -9563,12 +9552,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1048885.png",
     "url": "https://yerevan-city.am/shop/product-details/18073",
     "key": "Yerevan City|id:18073|490|440"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պահածոյացված սիսեռ «Կամպանյա» 400գր",
+    "old": 490,
+    "new": 330,
+    "pct": 33,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1166460.png",
+    "url": "https://yerevan-city.am/shop/product-details/172879",
+    "key": "Yerevan City|id:172879|490|330"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-09T21:17:16.136460+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-09T21:32:27.176482+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
