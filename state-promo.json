@@ -4960,7 +4960,8 @@
    "Yerevan City|id:952|490|430": "2027-02-07",
    "Yerevan City|id:14507|510|430": "2027-02-07",
    "Yerevan City|id:15578|510|430": "2027-02-07",
-   "Yerevan City|id:12551|490|390": "2027-02-07"
+   "Yerevan City|id:12551|490|390": "2027-02-07",
+   "Yerevan City|id:2342|490|410": "2027-02-07"
   }
  },
  "queues": {
@@ -9555,6 +9556,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1007218.png",
     "url": "https://yerevan-city.am/shop/product-details/12551",
     "key": "Yerevan City|id:12551|490|390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կետչուպ «Արտֆուդ» դասական №3 400մլ",
+    "old": 490,
+    "new": 410,
+    "pct": 16,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1038733.png",
+    "url": "https://yerevan-city.am/shop/product-details/2342",
+    "key": "Yerevan City|id:2342|490|410"
    }
   ]
  },
