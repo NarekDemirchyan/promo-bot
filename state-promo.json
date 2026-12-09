@@ -2532,7 +2532,8 @@
    "SAS|id:197861|960|810": "2026-12-17",
    "SAS|id:935336|2370|2250": "2027-01-03",
    "SAS|id:855585|10700|9700": "2027-01-11",
-   "SAS|id:855584|7140|6490": "2027-01-11"
+   "SAS|id:855584|7140|6490": "2027-01-11",
+   "SAS|id:624381|11080|9990": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -7307,20 +7308,21 @@
     "url": "https://www.sas.am/catalog/import_vino/855584/",
     "unit": "",
     "key": "SAS|id:855584|7140|6490"
+   },
+   {
+    "store": "SAS",
+    "title": "Վարտիք -տակդիրներ «Merries L» 9-14կգ, 44 հատ",
+    "old": 11080,
+    "new": 9990,
+    "pct": 10,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/podguzniki/624381/",
+    "unit": "",
+    "key": "SAS|id:624381|11080|9990"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Բատոնչիկ պրոտ. «Փաուեր Պրո» Թվինս, շոկ.թխ.ա/շ/գ40գր",
-    "old": 590,
-    "new": 350,
-    "pct": 41,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1166757.png",
-    "url": "https://yerevan-city.am/shop/product-details/173165",
-    "key": "Yerevan City|id:173165|590|350"
-   },
    {
     "store": "Yerevan City",
     "title": "Բիսքվիթ «Բունգո» մոչի-մուգ շոկ. 4x30գր",
@@ -9513,8 +9515,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-09T03:47:53.152783+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-09T04:02:52.909167+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
