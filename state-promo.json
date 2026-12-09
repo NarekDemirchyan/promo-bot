@@ -4940,18 +4940,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Սպունգ սպասք լվանալու «Vileda» 1հատ",
-    "old": 260,
-    "new": 240,
-    "pct": 8,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/200/131/131091392749382.webp",
-    "url": "https://www.sas.am/catalog/sredstva_dlya_posudy/38870/",
-    "unit": "",
-    "key": "SAS|id:38870|260|240"
-   },
-   {
-    "store": "SAS",
     "title": "Երշիկ սալյամի չորացրած «Elpozo Salchichon Original» 80գ",
     "old": 3140,
     "new": 1570,
@@ -9543,8 +9531,8 @@
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-09T09:20:26.814979+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-09T09:47:24.649360+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
