@@ -4926,23 +4926,12 @@
    "Yerevan City|id:50349|500|475": "2027-02-07",
    "Yerevan City|id:50628|500|475": "2027-02-07",
    "Yerevan City|id:54041|500|475": "2027-02-07",
-   "Yerevan City|id:64656|500|440": "2027-02-07"
+   "Yerevan City|id:64656|500|440": "2027-02-07",
+   "Yerevan City|id:65124|500|475": "2027-02-07"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Կարագ սերուցքային «Valio» 1կգ, յուղայնությունը` 82",
-    "old": 7290,
-    "new": 6450,
-    "pct": 12,
-    "until": "14.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/slivochnoe_maslo/665662/",
-    "unit": "",
-    "key": "SAS|id:665662|7290|6450"
-   },
    {
     "store": "SAS",
     "title": "Հաց տոստի «Harry's American Sandwich» 470գ",
@@ -9521,12 +9510,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1038999.png",
     "url": "https://yerevan-city.am/shop/product-details/64656",
     "key": "Yerevan City|id:64656|500|440"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կաթնաշոռային դեսերտ «Չուդո» բալ-կեռաս 4.0% 100գր",
+    "old": 500,
+    "new": 475,
+    "pct": 5,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1044183.png",
+    "url": "https://yerevan-city.am/shop/product-details/65124",
+    "key": "Yerevan City|id:65124|500|475"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-09T07:17:29.658064+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-09T07:32:33.280062+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
