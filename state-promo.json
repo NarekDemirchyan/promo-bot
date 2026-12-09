@@ -2542,7 +2542,8 @@
    "SAS|id:167499|1090|990": "2027-01-03",
    "SAS|id:166910|890|820": "2027-01-03",
    "SAS|id:166907|920|820": "2027-01-03",
-   "SAS|id:166842|640|590": "2027-01-03"
+   "SAS|id:166842|640|590": "2027-01-03",
+   "SAS|id:532758|2470|2190": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -7327,20 +7328,21 @@
     "url": "https://www.sas.am/catalog/sok/166842/",
     "unit": "",
     "key": "SAS|id:166842|640|590"
+   },
+   {
+    "store": "SAS",
+    "title": "Ջեմ մրգային «St. Dalfour» 284գ",
+    "old": 2470,
+    "new": 2190,
+    "pct": 11,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/dzhem/532758/",
+    "unit": "",
+    "key": "SAS|id:532758|2470|2190"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Դեմքի կտորե դիմակ «Գարնիեր» վեր. պրոբիոտիկներ 1հտ",
-    "old": 550,
-    "new": 490,
-    "pct": 11,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1148332.png",
-    "url": "https://yerevan-city.am/shop/product-details/128527",
-    "key": "Yerevan City|id:128527|550|490"
-   },
    {
     "store": "Yerevan City",
     "title": "Յոգուրտ «Պարմալատ» ելակ-մասուր ա/լ 3% 130գր",
@@ -9533,8 +9535,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-09T10:18:17.759490+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-09T10:37:36.429137+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
