@@ -4966,23 +4966,12 @@
    "Yerevan City|id:12551|490|390": "2027-02-07",
    "Yerevan City|id:2342|490|410": "2027-02-07",
    "Yerevan City|id:179688|490|350": "2027-02-07",
-   "Yerevan City|id:194521|490|245": "2027-02-07"
+   "Yerevan City|id:194521|490|245": "2027-02-07",
+   "Yerevan City|id:18073|490|440": "2027-02-07"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Օղի «Absolut» 0.7լ",
-    "old": 9130,
-    "new": 8100,
-    "pct": 11,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/825/531/531923217841188.webp",
-    "url": "https://www.sas.am/catalog/importnoe/32019/",
-    "unit": "",
-    "key": "SAS|id:32019|9130|8100"
-   },
    {
     "store": "SAS",
     "title": "Վիսկի «Chivas Regal 12» 0.7լ",
@@ -9561,12 +9550,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178296.png",
     "url": "https://yerevan-city.am/shop/product-details/194521",
     "key": "Yerevan City|id:194521|490|245"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Նեկտար «Ֆրուտա» խնձոր 0.95լ",
+    "old": 490,
+    "new": 440,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1048885.png",
+    "url": "https://yerevan-city.am/shop/product-details/18073",
+    "key": "Yerevan City|id:18073|490|440"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-09T20:31:43.694620+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-09T20:52:02.133234+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
