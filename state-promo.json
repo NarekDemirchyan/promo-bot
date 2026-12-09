@@ -4950,23 +4950,12 @@
    "Yerevan City|id:31722|510|450": "2027-02-07",
    "Yerevan City|id:14101|495|350": "2027-02-07",
    "Yerevan City|id:17868|495|350": "2027-02-07",
-   "Yerevan City|id:16226|510|430": "2027-02-07"
+   "Yerevan City|id:16226|510|430": "2027-02-07",
+   "Yerevan City|id:9987|510|320": "2027-02-07"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Օղի «Marani Imported» 500մլ",
-    "old": 6500,
-    "new": 6150,
-    "pct": 5,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/198/803/8037681253033405.webp",
-    "url": "https://www.sas.am/catalog/armyanskoe_vodka/962891/",
-    "unit": "",
-    "key": "SAS|id:962891|6500|6150"
-   },
    {
     "store": "SAS",
     "title": "Գինի կարմիր «Իջևան Սարգոն» 0.75լ",
@@ -9545,12 +9534,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1042085.png",
     "url": "https://yerevan-city.am/shop/product-details/16226",
     "key": "Yerevan City|id:16226|510|430"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Լոգանքի սպունգ «Ֆինո» Լագունա",
+    "old": 510,
+    "new": 320,
+    "pct": 37,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1086698.png",
+    "url": "https://yerevan-city.am/shop/product-details/9987",
+    "key": "Yerevan City|id:9987|510|320"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-09T15:16:08.757132+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-09T15:31:10.666987+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
