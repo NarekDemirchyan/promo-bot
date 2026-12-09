@@ -4942,23 +4942,12 @@
    "Yerevan City|id:17295|510|430": "2027-02-07",
    "Yerevan City|id:9918|495|460": "2027-02-07",
    "Yerevan City|id:8146|510|440": "2027-02-07",
-   "Yerevan City|id:8174|510|450": "2027-02-07"
+   "Yerevan City|id:8174|510|450": "2027-02-07",
+   "Yerevan City|id:31722|510|450": "2027-02-07"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Սոուս պանրի «Heinz Сырный» 200գ",
-    "old": 950,
-    "new": 790,
-    "pct": 17,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/166/615/6156382443694452.webp",
-    "url": "https://www.sas.am/catalog/sous/169039/",
-    "unit": "",
-    "key": "SAS|id:169039|950|790"
-   },
    {
     "store": "SAS",
     "title": "Թղթե սրբիչ «Zewa Extra Lang» 2 հատ",
@@ -9537,12 +9526,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1082365.png",
     "url": "https://yerevan-city.am/shop/product-details/8174",
     "key": "Yerevan City|id:8174|510|450"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ալյուր «Կուդեսնիցա» վարսակի 400գր",
+    "old": 510,
+    "new": 450,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1104149.png",
+    "url": "https://yerevan-city.am/shop/product-details/31722",
+    "key": "Yerevan City|id:31722|510|450"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-09T12:32:33.920097+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-09T12:47:37.528167+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
