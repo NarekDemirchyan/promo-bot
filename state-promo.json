@@ -4922,23 +4922,12 @@
    "Yerevan City|id:14091|510|430": "2027-02-07",
    "Yerevan City|id:7847|500|435": "2027-02-07",
    "Yerevan City|id:50349|500|475": "2027-02-07",
-   "Yerevan City|id:50628|500|475": "2027-02-07"
+   "Yerevan City|id:50628|500|475": "2027-02-07",
+   "Yerevan City|id:54041|500|475": "2027-02-07"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Նեկտար ֆեյխոայի և խնձորի «Campa» 750մլ",
-    "old": 1190,
-    "new": 1130,
-    "pct": 5,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/610/057/057971788347360.webp",
-    "url": "https://www.sas.am/catalog/sok/853725/",
-    "unit": "",
-    "key": "SAS|id:853725|1190|1130"
-   },
    {
     "store": "SAS",
     "title": "Անձեռոցիկներ խոնավ «Պապիրուս Մեդիքալ» 100 հատ",
@@ -9517,12 +9506,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1040107.png",
     "url": "https://yerevan-city.am/shop/product-details/50628",
     "key": "Yerevan City|id:50628|500|475"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կաթնաշոռային դեսերտ «Չուդո» հապալաս 4.2% 100գր",
+    "old": 500,
+    "new": 475,
+    "pct": 5,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1108522.png",
+    "url": "https://yerevan-city.am/shop/product-details/54041",
+    "key": "Yerevan City|id:54041|500|475"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-09T06:03:18.663014+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-09T06:18:00.282678+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
