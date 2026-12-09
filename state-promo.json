@@ -4936,7 +4936,8 @@
    "Yerevan City|id:64657|500|440": "2027-02-07",
    "Yerevan City|id:64660|500|440": "2027-02-07",
    "Yerevan City|id:6161|495|350": "2027-02-07",
-   "Yerevan City|id:17295|510|430": "2027-02-07"
+   "Yerevan City|id:17295|510|430": "2027-02-07",
+   "Yerevan City|id:9918|495|460": "2027-02-07"
   }
  },
  "queues": {
@@ -9531,6 +9532,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1038724.png",
     "url": "https://yerevan-city.am/shop/product-details/17295",
     "key": "Yerevan City|id:17295|510|430"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թեյ սև «Ակբար» 25x1.5գր",
+    "old": 495,
+    "new": 460,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1044297.png",
+    "url": "https://yerevan-city.am/shop/product-details/9918",
+    "key": "Yerevan City|id:9918|495|460"
    }
   ]
  },
