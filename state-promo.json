@@ -4924,23 +4924,12 @@
    "Yerevan City|id:7847|500|435": "2027-02-07",
    "Yerevan City|id:50349|500|475": "2027-02-07",
    "Yerevan City|id:50628|500|475": "2027-02-07",
-   "Yerevan City|id:54041|500|475": "2027-02-07"
+   "Yerevan City|id:54041|500|475": "2027-02-07",
+   "Yerevan City|id:64656|500|440": "2027-02-07"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Անձեռոցիկներ խոնավ «Պապիրուս Մեդիքալ» 100 հատ",
-    "old": 970,
-    "new": 830,
-    "pct": 14,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/vetwip_es/228809/",
-    "unit": "",
-    "key": "SAS|id:228809|970|830"
-   },
    {
     "store": "SAS",
     "title": "Կարագ սերուցքային «Valio» 1կգ, յուղայնությունը` 82",
@@ -9519,12 +9508,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1108522.png",
     "url": "https://yerevan-city.am/shop/product-details/54041",
     "key": "Yerevan City|id:54041|500|475"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հյութ պարունակող ըմպելիք «Ֆրուտինգ» հալվեի կտորներով թ/տ 238մլ",
+    "old": 500,
+    "new": 440,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1038999.png",
+    "url": "https://yerevan-city.am/shop/product-details/64656",
+    "key": "Yerevan City|id:64656|500|440"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-09T06:32:34.530978+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-09T06:50:58.724043+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
