@@ -4946,23 +4946,12 @@
    "Yerevan City|id:8146|510|440": "2027-02-07",
    "Yerevan City|id:8174|510|450": "2027-02-07",
    "Yerevan City|id:31722|510|450": "2027-02-07",
-   "Yerevan City|id:14101|495|350": "2027-02-07"
+   "Yerevan City|id:14101|495|350": "2027-02-07",
+   "Yerevan City|id:17868|495|350": "2027-02-07"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Թղթե սրբիչ «Zewa Premium decor» 2 հատ",
-    "old": 1120,
-    "new": 890,
-    "pct": 21,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/bum_polotentsa/140564/",
-    "unit": "",
-    "key": "SAS|id:140564|1120|890"
-   },
    {
     "store": "SAS",
     "title": "Օղի «Marani Imported» 700մլ",
@@ -9541,12 +9530,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1035016.png",
     "url": "https://yerevan-city.am/shop/product-details/14101",
     "key": "Yerevan City|id:14101|495|350"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կաթնային կոկտեյլ «Պարմալատ» սուրճով 250մլ",
+    "old": 495,
+    "new": 350,
+    "pct": 29,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1051765.png",
+    "url": "https://yerevan-city.am/shop/product-details/17868",
+    "key": "Yerevan City|id:17868|495|350"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-09T13:47:27.163651+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-09T14:03:49.462527+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
