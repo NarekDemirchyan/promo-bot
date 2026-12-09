@@ -4968,18 +4968,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Կոնյակ «Արարատ Ախթամար 10*» 0.5լ",
-    "old": 15500,
-    "new": 13770,
-    "pct": 11,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/305/741/7415662840097834.webp",
-    "url": "https://www.sas.am/catalog/armyanskiy_konyak/231622/",
-    "unit": "",
-    "key": "SAS|id:231622|15500|13770"
-   },
-   {
-    "store": "SAS",
     "title": "Կոնյակ «Արարատ 5*» 0.5լ",
     "old": 7550,
     "new": 6700,
@@ -9571,8 +9559,8 @@
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-09T18:20:54.214659+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-09T18:47:52.653655+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
