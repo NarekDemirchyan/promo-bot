@@ -4956,7 +4956,8 @@
    "Yerevan City|id:16226|510|430": "2027-02-07",
    "Yerevan City|id:9987|510|320": "2027-02-07",
    "Yerevan City|id:952|490|430": "2027-02-07",
-   "Yerevan City|id:14507|510|430": "2027-02-07"
+   "Yerevan City|id:14507|510|430": "2027-02-07",
+   "Yerevan City|id:15578|510|430": "2027-02-07"
   }
  },
  "queues": {
@@ -9551,6 +9552,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1011224.png",
     "url": "https://yerevan-city.am/shop/product-details/14507",
     "key": "Yerevan City|id:14507|510|430"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շոկոլադե սալիկ «Ալպեն Գոլդ» կաթնային շոկոլադ 80գր",
+    "old": 510,
+    "new": 430,
+    "pct": 16,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1032938.png",
+    "url": "https://yerevan-city.am/shop/product-details/15578",
+    "key": "Yerevan City|id:15578|510|430"
    }
   ]
  },
@@ -9565,7 +9577,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 115,
+ "city_page": 116,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true
