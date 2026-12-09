@@ -2546,7 +2546,8 @@
    "SAS|id:532758|2470|2190": "2027-01-03",
    "SAS|id:197834|960|810": "2026-12-17",
    "SAS|id:158856|1630|1490": "2027-01-03",
-   "SAS|id:77435|2800|2600": "2027-01-09"
+   "SAS|id:77435|2800|2600": "2027-01-09",
+   "SAS|id:945678|6290|3890": "2027-01-11"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -7335,20 +7336,21 @@
     "url": "https://www.sas.am/catalog/konfety_razvesnye/77435/",
     "unit": "1 կգ",
     "key": "SAS|id:77435|2800|2600"
+   },
+   {
+    "store": "SAS",
+    "title": "Գինի կարմիր «Թին Արենի» 750մլ",
+    "old": 6290,
+    "new": 3890,
+    "pct": 38,
+    "until": "08.01.2027",
+    "img": "https://www.sas.am/upload/Sh/imageCache/198/099/0990542985795006.webp",
+    "url": "https://www.sas.am/catalog/armyanskoe_vino/945678/",
+    "unit": "",
+    "key": "SAS|id:945678|6290|3890"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Յոգուրտ «Պարմալատ» բնական ա/լ 3.5% 130գր",
-    "old": 550,
-    "new": 390,
-    "pct": 29,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1127416.png",
-    "url": "https://yerevan-city.am/shop/product-details/90428",
-    "key": "Yerevan City|id:90428|550|390"
-   },
    {
     "store": "Yerevan City",
     "title": "Մարկեր ընդգծող 5հտ Ս-801-5",
@@ -9541,8 +9543,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-09T12:47:37.528167+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-09T13:01:38.895738+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
