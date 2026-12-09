@@ -4928,23 +4928,12 @@
    "Yerevan City|id:50628|500|475": "2027-02-07",
    "Yerevan City|id:54041|500|475": "2027-02-07",
    "Yerevan City|id:64656|500|440": "2027-02-07",
-   "Yerevan City|id:65124|500|475": "2027-02-07"
+   "Yerevan City|id:65124|500|475": "2027-02-07",
+   "Yerevan City|id:64657|500|440": "2027-02-07"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Հաց տոստի «Harry's American Sandwich» 470գ",
-    "old": 920,
-    "new": 810,
-    "pct": 12,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/khlebtsy/4658/",
-    "unit": "",
-    "key": "SAS|id:4658|920|810"
-   },
    {
     "store": "SAS",
     "title": "Բիսկվիթ շոկոլադե կտորներով «Milka Cake & Choc» 35գ",
@@ -9523,12 +9512,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1044183.png",
     "url": "https://yerevan-city.am/shop/product-details/65124",
     "key": "Yerevan City|id:65124|500|475"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հյութ «Ֆրուտինգ» մուլտի թ/տ 238գր",
+    "old": 500,
+    "new": 440,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1052081.png",
+    "url": "https://yerevan-city.am/shop/product-details/64657",
+    "key": "Yerevan City|id:64657|500|440"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-09T07:47:19.963638+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-09T08:05:52.199901+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
