@@ -4930,23 +4930,12 @@
    "Yerevan City|id:54041|500|475": "2027-02-07",
    "Yerevan City|id:64656|500|440": "2027-02-07",
    "Yerevan City|id:65124|500|475": "2027-02-07",
-   "Yerevan City|id:64657|500|440": "2027-02-07"
+   "Yerevan City|id:64657|500|440": "2027-02-07",
+   "Yerevan City|id:64660|500|440": "2027-02-07"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Բիսկվիթ շոկոլադե կտորներով «Milka Cake & Choc» 35գ",
-    "old": 290,
-    "new": 150,
-    "pct": 48,
-    "until": "21.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/desert_biskvit/63263/",
-    "unit": "",
-    "key": "SAS|id:63263|290|150"
-   },
    {
     "store": "SAS",
     "title": "Սպունգ սպասք լվանալու «Vileda» 1հատ",
@@ -9525,12 +9514,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1052081.png",
     "url": "https://yerevan-city.am/shop/product-details/64657",
     "key": "Yerevan City|id:64657|500|440"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հյութ պարունակող ըմպելիք «Ֆրուտինգ» ելակի կտորներով թ/տ 238մլ",
+    "old": 500,
+    "new": 440,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1053192.png",
+    "url": "https://yerevan-city.am/shop/product-details/64660",
+    "key": "Yerevan City|id:64660|500|440"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-09T08:32:36.638901+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-09T08:47:32.088184+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
