@@ -4920,23 +4920,12 @@
    "Yerevan City|id:133099|520|420": "2027-02-07",
    "Yerevan City|id:14091|510|430": "2027-02-07",
    "Yerevan City|id:7847|500|435": "2027-02-07",
-   "Yerevan City|id:50349|500|475": "2027-02-07"
+   "Yerevan City|id:50349|500|475": "2027-02-07",
+   "Yerevan City|id:50628|500|475": "2027-02-07"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Պանիր օլտերմաննի «Valio» 250գ",
-    "old": 1980,
-    "new": 1620,
-    "pct": 18,
-    "until": "14.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/importnyy_syr/180245/",
-    "unit": "",
-    "key": "SAS|id:180245|1980|1620"
-   },
    {
     "store": "SAS",
     "title": "Նեկտար ֆեյխոայի և խնձորի «Campa» 750մլ",
@@ -9515,12 +9504,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1101079.png",
     "url": "https://yerevan-city.am/shop/product-details/50349",
     "key": "Yerevan City|id:50349|500|475"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կաթնաշոռային դեսերտ «Չուդո» ելակ-մորի 4.0% 100գր",
+    "old": 500,
+    "new": 475,
+    "pct": 5,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1040107.png",
+    "url": "https://yerevan-city.am/shop/product-details/50628",
+    "key": "Yerevan City|id:50628|500|475"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-09T05:17:44.682122+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-09T05:35:32.635874+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
