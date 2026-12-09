@@ -4916,23 +4916,12 @@
    "Yerevan City|id:17656|530|450": "2027-02-07",
    "Yerevan City|id:20705|530|450": "2027-02-07",
    "Yerevan City|id:133099|520|420": "2027-02-07",
-   "Yerevan City|id:14091|510|430": "2027-02-07"
+   "Yerevan City|id:14091|510|430": "2027-02-07",
+   "Yerevan City|id:7847|500|435": "2027-02-07"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Շոկոլադե կոնֆետներ «Kinder Happy Hippo» 5*20.7գ",
-    "old": 1670,
-    "new": 1140,
-    "pct": 32,
-    "until": "30.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/344/406/4063623807256049.webp",
-    "url": "https://www.sas.am/catalog/konfety_v_upakovke/78721/",
-    "unit": "",
-    "key": "SAS|id:78721|1670|1140"
-   },
    {
     "store": "SAS",
     "title": "Ձողիկներ ծովախեցգետնի \"Vici Крабок\" 180գ",
@@ -9511,12 +9500,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1001650.png",
     "url": "https://yerevan-city.am/shop/product-details/14091",
     "key": "Yerevan City|id:14091|510|430"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գարեջուր «Ժիգուլյովսկոե» բաց, բարձր կարգ թ/տ 0.45",
+    "old": 500,
+    "new": 435,
+    "pct": 13,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1083673.png",
+    "url": "https://yerevan-city.am/shop/product-details/7847",
+    "key": "Yerevan City|id:7847|500|435"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-09T04:02:52.909167+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-09T04:20:50.681158+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
