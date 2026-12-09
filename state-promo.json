@@ -4918,23 +4918,12 @@
    "Yerevan City|id:20705|530|450": "2027-02-07",
    "Yerevan City|id:133099|520|420": "2027-02-07",
    "Yerevan City|id:14091|510|430": "2027-02-07",
-   "Yerevan City|id:7847|500|435": "2027-02-07"
+   "Yerevan City|id:7847|500|435": "2027-02-07",
+   "Yerevan City|id:50349|500|475": "2027-02-07"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Ձողիկներ ծովախեցգետնի \"Vici Крабок\" 180գ",
-    "old": 460,
-    "new": 380,
-    "pct": 17,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/423/557/5570781585366294.webp",
-    "url": "https://www.sas.am/catalog/moreprodukt/887960/",
-    "unit": "",
-    "key": "SAS|id:887960|460|380"
-   },
    {
     "store": "SAS",
     "title": "Պանիր օլտերմաննի «Valio» 250գ",
@@ -9513,12 +9502,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1083673.png",
     "url": "https://yerevan-city.am/shop/product-details/7847",
     "key": "Yerevan City|id:7847|500|435"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կաթնաշոռ. դեսերտ «Չուդո» ազնվամորի-մոշ 4.2%100գր",
+    "old": 500,
+    "new": 475,
+    "pct": 5,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1101079.png",
+    "url": "https://yerevan-city.am/shop/product-details/50349",
+    "key": "Yerevan City|id:50349|500|475"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-09T04:47:28.399535+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-09T05:02:40.999723+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
