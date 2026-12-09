@@ -4934,23 +4934,12 @@
    "Yerevan City|id:65124|500|475": "2027-02-07",
    "Yerevan City|id:64657|500|440": "2027-02-07",
    "Yerevan City|id:64660|500|440": "2027-02-07",
-   "Yerevan City|id:6161|495|350": "2027-02-07"
+   "Yerevan City|id:6161|495|350": "2027-02-07",
+   "Yerevan City|id:17295|510|430": "2027-02-07"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Երշիկ սալյամի չորացրած «Elpozo Salchichon Original» 80գ",
-    "old": 3140,
-    "new": 1570,
-    "pct": 50,
-    "until": "21.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/336/461/461357641664114.webp",
-    "url": "https://www.sas.am/catalog/myasnaya_narezka/489880/",
-    "unit": "",
-    "key": "SAS|id:489880|3140|1570"
-   },
    {
     "store": "SAS",
     "title": "Ըմպելիք խնձորի «Zuegg Mela Limpida Zero» 1000մլ",
@@ -9529,12 +9518,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1052913.png",
     "url": "https://yerevan-city.am/shop/product-details/6161",
     "key": "Yerevan City|id:6161|495|350"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շոկ.սալիկ «Ալպեն Գոլդ» կաթ.շոկ-անտ.ընկույզ 80գր",
+    "old": 510,
+    "new": 430,
+    "pct": 16,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1038724.png",
+    "url": "https://yerevan-city.am/shop/product-details/17295",
+    "key": "Yerevan City|id:17295|510|430"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-09T10:02:43.499771+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-09T10:18:17.759490+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
