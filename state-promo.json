@@ -4932,7 +4932,8 @@
    "Yerevan City|id:64656|500|440": "2027-02-07",
    "Yerevan City|id:65124|500|475": "2027-02-07",
    "Yerevan City|id:64657|500|440": "2027-02-07",
-   "Yerevan City|id:64660|500|440": "2027-02-07"
+   "Yerevan City|id:64660|500|440": "2027-02-07",
+   "Yerevan City|id:6161|495|350": "2027-02-07"
   }
  },
  "queues": {
@@ -9527,6 +9528,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1053192.png",
     "url": "https://yerevan-city.am/shop/product-details/64660",
     "key": "Yerevan City|id:64660|500|440"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կաթնային կոկտեյլ «Պարմալատ» կապուչինո 250մլ",
+    "old": 495,
+    "new": 350,
+    "pct": 29,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1052913.png",
+    "url": "https://yerevan-city.am/shop/product-details/6161",
+    "key": "Yerevan City|id:6161|495|350"
    }
   ]
  },
