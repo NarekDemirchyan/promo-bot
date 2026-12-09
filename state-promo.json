@@ -2534,7 +2534,8 @@
    "SAS|id:855585|10700|9700": "2027-01-11",
    "SAS|id:855584|7140|6490": "2027-01-11",
    "SAS|id:624381|11080|9990": "2027-01-03",
-   "SAS|id:607570|6350|5550": "2027-01-11"
+   "SAS|id:607570|6350|5550": "2027-01-11",
+   "SAS|id:228564|550|370": "2027-01-31"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -7311,20 +7312,21 @@
     "url": "https://www.sas.am/catalog/armyanskoe_vino/607570/",
     "unit": "",
     "key": "SAS|id:607570|6350|5550"
+   },
+   {
+    "store": "SAS",
+    "title": "Կոկտեյլ կաթնային «Danone Растишка» 210մլ Ելակ",
+    "old": 550,
+    "new": 370,
+    "pct": 33,
+    "until": "28.01.2027",
+    "img": "https://www.sas.am/upload/Sh/imageCache/805/227/2279161873500834.webp",
+    "url": "https://www.sas.am/catalog/slivki_kokteyl/228564/",
+    "unit": "",
+    "key": "SAS|id:228564|550|370"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Բարձի երես ամանորյա 42x42 1հտ",
-    "old": 590,
-    "new": 450,
-    "pct": 24,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169011.png",
-    "url": "https://yerevan-city.am/shop/product-details/175382",
-    "key": "Yerevan City|id:175382|590|450"
-   },
    {
     "store": "Yerevan City",
     "title": "Մարտկոց «Էվրեդի» Լիթիում ՑՌ2032 3Վ 2հտ",
@@ -9517,8 +9519,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-09T05:02:40.999723+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-09T05:17:44.682122+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
