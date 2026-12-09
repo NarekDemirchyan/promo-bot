@@ -2563,7 +2563,8 @@
    "SAS|id:77618|8570|7800": "2027-01-01",
    "SAS|id:4372|2060|1590": "2027-01-03",
    "SAS|id:5956|1090|990": "2027-01-03",
-   "SAS|id:166119|1150|950": "2027-01-03"
+   "SAS|id:166119|1150|950": "2027-01-03",
+   "SAS|id:75104|1050|930": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -7369,20 +7370,21 @@
     "url": "https://www.sas.am/catalog/sok/166119/",
     "unit": "",
     "key": "SAS|id:166119|1150|950"
+   },
+   {
+    "store": "SAS",
+    "title": "Կոմպոտ սերկևիլի «Արտֆուդ» 1լ",
+    "old": 1050,
+    "new": 930,
+    "pct": 11,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/868/007/007611067791812.webp",
+    "url": "https://www.sas.am/catalog/kompot/75104/",
+    "unit": "",
+    "key": "SAS|id:75104|1050|930"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Ատամի մածուկ «Քոլգեյթ» Հերբալ 146գր",
-    "old": 630,
-    "new": 580,
-    "pct": 8,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1007614.png",
-    "url": "https://yerevan-city.am/shop/product-details/11569",
-    "key": "Yerevan City|id:11569|630|580"
-   },
    {
     "store": "Yerevan City",
     "title": "Միջադիրներ «Լիլի» մետաքս, ուլտրա սուպեր, գիշերային 10հտ",
@@ -9575,8 +9577,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-10T00:01:25.013358+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-10T00:16:56.631613+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
