@@ -4948,23 +4948,12 @@
    "Yerevan City|id:8174|510|450": "2027-02-07",
    "Yerevan City|id:31722|510|450": "2027-02-07",
    "Yerevan City|id:14101|495|350": "2027-02-07",
-   "Yerevan City|id:17868|495|350": "2027-02-07"
+   "Yerevan City|id:17868|495|350": "2027-02-07",
+   "Yerevan City|id:16226|510|430": "2027-02-07"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Օղի «Marani Imported» 700մլ",
-    "old": 8300,
-    "new": 7850,
-    "pct": 5,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/452/666/666351397029615.webp",
-    "url": "https://www.sas.am/catalog/armyanskoe_vodka/962892/",
-    "unit": "",
-    "key": "SAS|id:962892|8300|7850"
-   },
    {
     "store": "SAS",
     "title": "Օղի «Marani Imported» 500մլ",
@@ -9543,12 +9532,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1051765.png",
     "url": "https://yerevan-city.am/shop/product-details/17868",
     "key": "Yerevan City|id:17868|495|350"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շոկ.սալիկ «Ալպեն Գոլդ» սպիտակ շոկ-նուշ-կոկոս 85գ",
+    "old": 510,
+    "new": 430,
+    "pct": 16,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1042085.png",
+    "url": "https://yerevan-city.am/shop/product-details/16226",
+    "key": "Yerevan City|id:16226|510|430"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-09T14:31:18.237086+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-09T14:49:47.646875+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
