@@ -2590,7 +2590,8 @@
    "SAS|id:624382|11080|9990": "2027-01-03",
    "SAS|id:25255|2690|2430": "2027-01-03",
    "SAS|id:101261|1690|850": "2026-12-24",
-   "SAS|id:83085|11400|9050": "2027-01-03"
+   "SAS|id:83085|11400|9050": "2027-01-03",
+   "SAS|id:77611|7680|6900": "2027-01-01"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -7423,20 +7424,21 @@
     "url": "https://www.sas.am/catalog/molotyy/83085/",
     "unit": "",
     "key": "SAS|id:83085|11400|9050"
+   },
+   {
+    "store": "SAS",
+    "title": "Շոկոլադե կոնֆետներ «Красный Октябрь Аленка»",
+    "old": 7680,
+    "new": 6900,
+    "pct": 10,
+    "until": "29.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/konfety_razvesnye/77611/",
+    "unit": "1 կգ",
+    "key": "SAS|id:77611|7680|6900"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Կաթնաշոռ «Արզնի Կաթ» 9% 180գր",
-    "old": 620,
-    "new": 580,
-    "pct": 6,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1044323.png",
-    "url": "https://yerevan-city.am/shop/product-details/18191",
-    "key": "Yerevan City|id:18191|620|580"
-   },
    {
     "store": "Yerevan City",
     "title": "Եգիպտացորեն քաղցր «Օտ Գուրմանա» 425մլ",
@@ -9629,8 +9631,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-10T17:47:35.154545+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-10T18:04:00.487245+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
