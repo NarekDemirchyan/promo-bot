@@ -5060,7 +5060,8 @@
    "Yerevan City|id:26976|490|390": "2027-02-09",
    "Yerevan City|id:48419|490|390": "2027-02-09",
    "Yerevan City|id:25275|490|270": "2027-02-09",
-   "Yerevan City|id:27173|490|245": "2027-02-09"
+   "Yerevan City|id:27173|490|245": "2027-02-09",
+   "Yerevan City|id:14953|490|440": "2027-02-09"
   }
  },
  "queues": {
@@ -9655,6 +9656,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1014518.png",
     "url": "https://yerevan-city.am/shop/product-details/27173",
     "key": "Yerevan City|id:27173|490|245"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Նեկտար «Ֆրուտա» բանան-ելակ 0.95լ",
+    "old": 490,
+    "new": 440,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1039317.png",
+    "url": "https://yerevan-city.am/shop/product-details/14953",
+    "key": "Yerevan City|id:14953|490|440"
    }
   ]
  },
