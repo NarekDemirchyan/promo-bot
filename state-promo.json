@@ -5028,23 +5028,12 @@
    "Yerevan City|id:166894|490|440": "2027-02-08",
    "Yerevan City|id:22644|490|360": "2027-02-08",
    "Yerevan City|id:128192|490|250": "2027-02-08",
-   "Yerevan City|id:79083|490|295": "2027-02-08"
+   "Yerevan City|id:79083|490|295": "2027-02-08",
+   "Yerevan City|id:112930|490|295": "2027-02-08"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Կաթ «Parmalat» 1լ, յուղայնությունը` 3.5",
-    "old": 1640,
-    "new": 1290,
-    "pct": 21,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/417/058/0583124110730306.webp",
-    "url": "https://www.sas.am/catalog/moloko/100456/",
-    "unit": "",
-    "key": "SAS|id:100456|1640|1290"
-   },
    {
     "store": "SAS",
     "title": "Կաթ առանց լակտոզայի «Parmalat» 1լ, յուղայնությունը՝ 3.5",
@@ -9623,12 +9612,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1121376.png",
     "url": "https://yerevan-city.am/shop/product-details/79083",
     "key": "Yerevan City|id:79083|490|295"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Յոգուրտ «Բաբուշկինա Կրինկա» Զվոնկա, ելակ 2% 310գր",
+    "old": 490,
+    "new": 295,
+    "pct": 40,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1143440.png",
+    "url": "https://yerevan-city.am/shop/product-details/112930",
+    "key": "Yerevan City|id:112930|490|295"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-10T16:47:21.483523+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-10T17:05:51.483559+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
