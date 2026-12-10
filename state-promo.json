@@ -4996,23 +4996,12 @@
    "Yerevan City|id:198035|510|460": "2027-02-08",
    "Yerevan City|id:4620|490|390": "2027-02-08",
    "Yerevan City|id:4646|490|390": "2027-02-08",
-   "Yerevan City|id:4657|490|390": "2027-02-08"
+   "Yerevan City|id:4657|490|390": "2027-02-08",
+   "Yerevan City|id:4736|490|390": "2027-02-08"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Սուրճ աղացած «Jacobs Monarch» 200գ",
-    "old": 2990,
-    "new": 1770,
-    "pct": 41,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/molotyy/83000/",
-    "unit": "",
-    "key": "SAS|id:83000|2990|1770"
-   },
    {
     "store": "SAS",
     "title": "Փրփրուն գինի «Տակառ Extra Brut» 0.75լ",
@@ -9591,12 +9580,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1083870.png",
     "url": "https://yerevan-city.am/shop/product-details/4657",
     "key": "Yerevan City|id:4657|490|390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մակարոն-խխունջ «Շեբեկինսկիե» №193 450գր",
+    "old": 490,
+    "new": 390,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1083876.png",
+    "url": "https://yerevan-city.am/shop/product-details/4736",
+    "key": "Yerevan City|id:4736|490|390"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-10T06:17:24.835242+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-10T06:33:18.690093+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
