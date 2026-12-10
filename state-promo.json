@@ -5046,23 +5046,12 @@
    "Yerevan City|id:83092|490|410": "2027-02-08",
    "Yerevan City|id:17322|490|440": "2027-02-08",
    "Yerevan City|id:23859|490|270": "2027-02-08",
-   "Yerevan City|id:11607|490|440": "2027-02-08"
+   "Yerevan City|id:11607|490|440": "2027-02-08",
+   "Yerevan City|id:75808|490|420": "2027-02-08"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Կարագ սերուցքային «Lurpak» 200գ, յուղայնությունը` 82",
-    "old": 1990,
-    "new": 1290,
-    "pct": 35,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/210/006/0063832961544735.webp",
-    "url": "https://www.sas.am/catalog/slivochnoe_maslo/98589/",
-    "unit": "",
-    "key": "SAS|id:98589|1990|1290"
-   },
    {
     "store": "SAS",
     "title": "Սպագետտի «Barilla №1 Capellini» 500գ",
@@ -9641,12 +9630,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1048789.png",
     "url": "https://yerevan-city.am/shop/product-details/11607",
     "key": "Yerevan City|id:11607|490|440"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հիլ «Մագիա Վոստոկա» ամբողջական 7գր",
+    "old": 490,
+    "new": 420,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1118753.png",
+    "url": "https://yerevan-city.am/shop/product-details/75808",
+    "key": "Yerevan City|id:75808|490|420"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-10T22:33:01.976944+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-10T22:49:03.042220+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
