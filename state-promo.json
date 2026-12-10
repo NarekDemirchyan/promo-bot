@@ -2596,7 +2596,8 @@
    "SAS|id:959057|370|270": "2026-12-17",
    "SAS|id:515180|1380|750": "2026-12-24",
    "SAS|id:197959|1090|790": "2027-01-03",
-   "SAS|id:925705|860|690": "2027-01-03"
+   "SAS|id:925705|860|690": "2027-01-03",
+   "SAS|id:98284|3890|2790": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -7435,20 +7436,21 @@
     "url": "https://www.sas.am/catalog/sok/925705/",
     "unit": "",
     "key": "SAS|id:925705|860|690"
+   },
+   {
+    "store": "SAS",
+    "title": "Ձեթ ձիթապտղի «Luglio Extra Virgin» 500մլ",
+    "old": 3890,
+    "new": 2790,
+    "pct": 28,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/291/119/1196102314091516.webp",
+    "url": "https://www.sas.am/catalog/rastitelnoe/98284/",
+    "unit": "",
+    "key": "SAS|id:98284|3890|2790"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Լաթ վիլյուրային «Մոբայլ Սերվիս» 40x40 1հտ",
-    "old": 610,
-    "new": 430,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1118551.png",
-    "url": "https://yerevan-city.am/shop/product-details/75598",
-    "key": "Yerevan City|id:75598|610|430"
-   },
    {
     "store": "Yerevan City",
     "title": "Շոկոլադե սալիկ «Ռոշեն» սփեյշլ 56% 85գր",
@@ -9641,8 +9643,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-10T21:32:58.139258+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-10T21:50:24.926865+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
