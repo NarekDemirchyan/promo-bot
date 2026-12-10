@@ -5058,7 +5058,8 @@
    "Yerevan City|id:9703|490|390": "2027-02-09",
    "Yerevan City|id:26976|490|390": "2027-02-09",
    "Yerevan City|id:48419|490|390": "2027-02-09",
-   "Yerevan City|id:25275|490|270": "2027-02-09"
+   "Yerevan City|id:25275|490|270": "2027-02-09",
+   "Yerevan City|id:27173|490|245": "2027-02-09"
   }
  },
  "queues": {
@@ -9653,6 +9654,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1083261.png",
     "url": "https://yerevan-city.am/shop/product-details/25275",
     "key": "Yerevan City|id:25275|490|270"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պիալա կերամիկական, սպիտակ 15սմ 1հտ",
+    "old": 490,
+    "new": 245,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1014518.png",
+    "url": "https://yerevan-city.am/shop/product-details/27173",
+    "key": "Yerevan City|id:27173|490|245"
    }
   ]
  },
@@ -9667,7 +9679,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 122,
+ "city_page": 123,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true
