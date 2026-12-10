@@ -4994,7 +4994,8 @@
    "Yerevan City|id:12086|510|460": "2027-02-08",
    "Yerevan City|id:198035|510|460": "2027-02-08",
    "Yerevan City|id:4620|490|390": "2027-02-08",
-   "Yerevan City|id:4646|490|390": "2027-02-08"
+   "Yerevan City|id:4646|490|390": "2027-02-08",
+   "Yerevan City|id:4657|490|390": "2027-02-08"
   }
  },
  "queues": {
@@ -9589,6 +9590,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1083874.png",
     "url": "https://yerevan-city.am/shop/product-details/4646",
     "key": "Yerevan City|id:4646|490|390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Բուգատինի «Շեբեկինսկիե» №7 350գր",
+    "old": 490,
+    "new": 390,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1083870.png",
+    "url": "https://yerevan-city.am/shop/product-details/4657",
+    "key": "Yerevan City|id:4657|490|390"
    }
   ]
  },
