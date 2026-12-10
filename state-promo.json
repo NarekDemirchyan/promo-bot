@@ -5010,7 +5010,8 @@
    "Yerevan City|id:6153|490|390": "2027-02-08",
    "Yerevan City|id:6166|490|390": "2027-02-08",
    "Yerevan City|id:6180|490|390": "2027-02-08",
-   "Yerevan City|id:170802|490|390": "2027-02-08"
+   "Yerevan City|id:170802|490|390": "2027-02-08",
+   "Yerevan City|id:79082|490|295": "2027-02-08"
   }
  },
  "queues": {
@@ -9605,6 +9606,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1164468.png",
     "url": "https://yerevan-city.am/shop/product-details/170802",
     "key": "Yerevan City|id:170802|490|390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Յոգուրտ «Բ.Կրինկա» Զվոնկա սալոր-հացահատ.2% 310գր",
+    "old": 490,
+    "new": 295,
+    "pct": 40,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1121377.png",
+    "url": "https://yerevan-city.am/shop/product-details/79082",
+    "key": "Yerevan City|id:79082|490|295"
    }
   ]
  },
