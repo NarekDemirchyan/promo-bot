@@ -2578,7 +2578,8 @@
    "SAS|id:170817|1130|1050": "2027-01-03",
    "SAS|id:135737|1120|950": "2027-01-03",
    "SAS|id:125609|880|820": "2027-01-03",
-   "SAS|id:858417|920|740": "2027-01-03"
+   "SAS|id:858417|920|740": "2027-01-03",
+   "SAS|id:97777|3150|2450": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -7399,20 +7400,21 @@
     "url": "https://www.sas.am/catalog/vetwip_es/858417/",
     "unit": "",
     "key": "SAS|id:858417|920|740"
+   },
+   {
+    "store": "SAS",
+    "title": "Կարագ սերուցքային «Elle & Vire» 250գ, յուղայնությունը` 82",
+    "old": 3150,
+    "new": 2450,
+    "pct": 22,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/165/995/995049418961316.webp",
+    "url": "https://www.sas.am/catalog/slivochnoe_maslo/97777/",
+    "unit": "",
+    "key": "SAS|id:97777|3150|2450"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Մարտկոց «Էվրեդի» Լիթիում ՑՌ2016 3Վ 2հտ",
-    "old": 590,
-    "new": 450,
-    "pct": 24,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181210.png",
-    "url": "https://yerevan-city.am/shop/product-details/196101",
-    "key": "Yerevan City|id:196101|590|450"
-   },
    {
     "store": "Yerevan City",
     "title": "Թթվասեր «Մինսկայա մարկա» 18% 380գր",
@@ -9605,8 +9607,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-10T10:02:47.043094+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-10T10:18:06.629172+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -9615,7 +9617,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 119,
+ "city_page": 120,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true
