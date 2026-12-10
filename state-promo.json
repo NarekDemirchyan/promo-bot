@@ -5012,23 +5012,12 @@
    "Yerevan City|id:6166|490|390": "2027-02-08",
    "Yerevan City|id:6180|490|390": "2027-02-08",
    "Yerevan City|id:170802|490|390": "2027-02-08",
-   "Yerevan City|id:79082|490|295": "2027-02-08"
+   "Yerevan City|id:79082|490|295": "2027-02-08",
+   "Yerevan City|id:170194|490|445": "2027-02-08"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Գինի կարմիր «Իջևան Մխիթար Գոշ» 0.75լ",
-    "old": 9230,
-    "new": 7120,
-    "pct": 23,
-    "until": "08.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/367/994/9947093417491524.webp",
-    "url": "https://www.sas.am/catalog/armyanskoe_vino/29838/",
-    "unit": "",
-    "key": "SAS|id:29838|9230|7120"
-   },
    {
     "store": "SAS",
     "title": "Գինի կարմիր «Արյաց» 0.75լ",
@@ -9607,12 +9596,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1121377.png",
     "url": "https://yerevan-city.am/shop/product-details/79082",
     "key": "Yerevan City|id:79082|490|295"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մայոնեզ «Պրիմո» ձիթապտղի 67% 460գր",
+    "old": 490,
+    "new": 445,
+    "pct": 9,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1163930.png",
+    "url": "https://yerevan-city.am/shop/product-details/170194",
+    "key": "Yerevan City|id:170194|490|445"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-10T11:33:19.591945+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-10T11:47:20.635993+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
