@@ -5014,18 +5014,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Աղբյուրի ջուր «Evian from French Alps» 1լ",
-    "old": 950,
-    "new": 890,
-    "pct": 6,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/voda/31632/",
-    "unit": "",
-    "key": "SAS|id:31632|950|890"
-   },
-   {
-    "store": "SAS",
     "title": "Գինի կարմիր «Իջևան» 0.75լ",
     "old": 3090,
     "new": 2370,
@@ -9617,8 +9605,8 @@
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-10T09:35:20.936257+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-10T10:02:47.043094+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
