@@ -5002,18 +5002,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Փրփրուն գինի «Հայկական» 0.75լ",
-    "old": 2490,
-    "new": 2090,
-    "pct": 16,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/shampanskoe_igristoe_vino/202813/",
-    "unit": "",
-    "key": "SAS|id:202813|2490|2090"
-   },
-   {
-    "store": "SAS",
     "title": "Սուրճ աղացած «Jacobs Monarch» 200գ",
     "old": 2990,
     "new": 1770,
@@ -9605,8 +9593,8 @@
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-10T05:37:33.800842+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-10T06:02:59.513442+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
