@@ -2571,7 +2571,8 @@
    "SAS|id:906557|690|620": "2027-01-08",
    "SAS|id:59963|1050|930": "2027-01-03",
    "SAS|id:874225|1440|1260": "2027-01-03",
-   "SAS|id:816979|1840|1590": "2027-01-03"
+   "SAS|id:816979|1840|1590": "2027-01-03",
+   "SAS|id:384416|870|690": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -4992,7 +4993,8 @@
    "Yerevan City|id:11761|510|460": "2027-02-08",
    "Yerevan City|id:12086|510|460": "2027-02-08",
    "Yerevan City|id:198035|510|460": "2027-02-08",
-   "Yerevan City|id:4620|490|390": "2027-02-08"
+   "Yerevan City|id:4620|490|390": "2027-02-08",
+   "Yerevan City|id:4646|490|390": "2027-02-08"
   }
  },
  "queues": {
@@ -7384,6 +7386,18 @@
     "url": "https://www.sas.am/catalog/uksus/816979/",
     "unit": "",
     "key": "SAS|id:816979|1840|1590"
+   },
+   {
+    "store": "SAS",
+    "title": "Անձեռոցիկ «Պամա Գաբբանա» 100 հատ",
+    "old": 870,
+    "new": 690,
+    "pct": 21,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/376/956/9569921244255736.webp",
+    "url": "https://www.sas.am/catalog/salfetki/384416/",
+    "unit": "",
+    "key": "SAS|id:384416|870|690"
    }
   ],
   "Yerevan City": [
@@ -9575,6 +9589,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1083873.png",
     "url": "https://yerevan-city.am/shop/product-details/4620",
     "key": "Yerevan City|id:4620|490|390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մակարոն-աստղիկներ «Շեբեկինսկիե» №190 450գր",
+    "old": 490,
+    "new": 390,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1083874.png",
+    "url": "https://yerevan-city.am/shop/product-details/4646",
+    "key": "Yerevan City|id:4646|490|390"
    }
   ]
  },
