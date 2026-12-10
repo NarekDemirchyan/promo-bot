@@ -5040,7 +5040,8 @@
    "Yerevan City|id:10187|490|410": "2027-02-08",
    "Yerevan City|id:5587|490|450": "2027-02-08",
    "Yerevan City|id:23224|490|410": "2027-02-08",
-   "Yerevan City|id:83092|490|410": "2027-02-08"
+   "Yerevan City|id:83092|490|410": "2027-02-08",
+   "Yerevan City|id:17322|490|440": "2027-02-08"
   }
  },
  "queues": {
@@ -9635,6 +9636,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1112266.png",
     "url": "https://yerevan-city.am/shop/product-details/83092",
     "key": "Yerevan City|id:83092|490|410"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Նեկտար «Ֆրուտա» նարինջ 0.95լ",
+    "old": 490,
+    "new": 440,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1044441.png",
+    "url": "https://yerevan-city.am/shop/product-details/17322",
+    "key": "Yerevan City|id:17322|490|440"
    }
   ]
  },
