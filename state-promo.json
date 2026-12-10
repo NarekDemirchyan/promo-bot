@@ -5038,23 +5038,12 @@
    "Yerevan City|id:113660|490|330": "2027-02-08",
    "Yerevan City|id:10187|490|410": "2027-02-08",
    "Yerevan City|id:5587|490|450": "2027-02-08",
-   "Yerevan City|id:23224|490|410": "2027-02-08"
+   "Yerevan City|id:23224|490|410": "2027-02-08",
+   "Yerevan City|id:83092|490|410": "2027-02-08"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Շուշան մարինացված «Անուշ» 700գ",
-    "old": 2470,
-    "new": 2120,
-    "pct": 14,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/drugie_ovoschnye_konservy/956607/",
-    "unit": "",
-    "key": "SAS|id:956607|2470|2120"
-   },
    {
     "store": "SAS",
     "title": "Սխտոր կանաչ մարինացված «Անուշ» 720գ",
@@ -9633,12 +9622,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1103048.png",
     "url": "https://yerevan-city.am/shop/product-details/23224",
     "key": "Yerevan City|id:23224|490|410"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կետչուպ «Արտֆուդ» իտալական №7 400մլ",
+    "old": 490,
+    "new": 410,
+    "pct": 16,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1112266.png",
+    "url": "https://yerevan-city.am/shop/product-details/83092",
+    "key": "Yerevan City|id:83092|490|410"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-10T20:02:50.248511+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-10T20:18:16.539435+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
