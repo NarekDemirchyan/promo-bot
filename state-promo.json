@@ -5048,18 +5048,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Սխտոր կանաչ մարինացված «Անուշ» 720գ",
-    "old": 1620,
-    "new": 1390,
-    "pct": 14,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/402/255/2553102716745775.webp",
-    "url": "https://www.sas.am/catalog/baklazhan/956597/",
-    "unit": "",
-    "key": "SAS|id:956597|1620|1390"
-   },
-   {
-    "store": "SAS",
     "title": "Սմբուկ տապակած «Անուշ» 710գ",
     "old": 1570,
     "new": 1340,
@@ -9651,8 +9639,8 @@
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-10T20:35:45.321345+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-10T21:02:43.498344+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
