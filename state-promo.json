@@ -4999,18 +4999,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Տեկիլա «Olmeca Blanco» 0.7լ",
-    "old": 15600,
-    "new": 13860,
-    "pct": 11,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/208/646/646998118364390.webp",
-    "url": "https://www.sas.am/catalog/rom_i_tekilla/186958/",
-    "unit": "",
-    "key": "SAS|id:186958|15600|13860"
-   },
-   {
-    "store": "SAS",
     "title": "Փրփրուն գինի «Հայկական» 0.75լ",
     "old": 2490,
     "new": 2090,
@@ -9591,8 +9579,8 @@
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-10T04:47:38.495951+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-10T05:04:03.288341+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
