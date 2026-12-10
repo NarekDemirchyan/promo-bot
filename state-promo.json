@@ -5056,18 +5056,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Սպագետտի «Barilla №1 Capellini» 500գ",
-    "old": 840,
-    "new": 690,
-    "pct": 18,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/spagetti_kapelini/95741/",
-    "unit": "",
-    "key": "SAS|id:95741|840|690"
-   },
-   {
-    "store": "SAS",
     "title": "Հացուտիկ «3 Toques Mini Spoon» 12 հատ, 72գ",
     "old": 1630,
     "new": 1140,
@@ -9659,8 +9647,8 @@
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-10T23:06:03.488013+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-10T23:32:45.104146+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
