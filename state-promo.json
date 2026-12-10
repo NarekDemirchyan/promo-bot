@@ -5014,7 +5014,8 @@
    "Yerevan City|id:6180|490|390": "2027-02-08",
    "Yerevan City|id:170802|490|390": "2027-02-08",
    "Yerevan City|id:79082|490|295": "2027-02-08",
-   "Yerevan City|id:170194|490|445": "2027-02-08"
+   "Yerevan City|id:170194|490|445": "2027-02-08",
+   "Yerevan City|id:166896|490|440": "2027-02-08"
   }
  },
  "queues": {
@@ -9609,6 +9610,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1163930.png",
     "url": "https://yerevan-city.am/shop/product-details/170194",
     "key": "Yerevan City|id:170194|490|445"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Լվացքի փոշի «Սավեքս» թարմություն, ավտոմատ 300գր",
+    "old": 490,
+    "new": 440,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1162512.png",
+    "url": "https://yerevan-city.am/shop/product-details/166896",
+    "key": "Yerevan City|id:166896|490|440"
    }
   ]
  },
