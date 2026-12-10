@@ -2599,7 +2599,8 @@
    "SAS|id:925705|860|690": "2027-01-03",
    "SAS|id:98284|3890|2790": "2027-01-03",
    "SAS|id:95669|760|690": "2027-01-03",
-   "SAS|id:596130|1190|1050": "2027-01-03"
+   "SAS|id:596130|1190|1050": "2027-01-03",
+   "SAS|id:179686|2350|1960": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -7441,20 +7442,21 @@
     "url": "https://www.sas.am/catalog/baklazhan/596130/",
     "unit": "",
     "key": "SAS|id:596130|1190|1050"
+   },
+   {
+    "store": "SAS",
+    "title": "Պանիր բրի «Ile de France Charmidor» 150գ",
+    "old": 2350,
+    "new": 1960,
+    "pct": 17,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/importnyy_syr/179686/",
+    "unit": "",
+    "key": "SAS|id:179686|2350|1960"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Շոկոլադե սալիկ «Ռոշեն» դառը շոկոլադ 80% 85գր",
-    "old": 610,
-    "new": 540,
-    "pct": 11,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1115790.png",
-    "url": "https://yerevan-city.am/shop/product-details/72383",
-    "key": "Yerevan City|id:72383|610|540"
-   },
    {
     "store": "Yerevan City",
     "title": "Անձեռոցիկներ «Զեվա» Էվրի դեյ, երկշերտ 100հտ",
@@ -9647,8 +9649,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-10T23:32:45.104146+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-10T23:47:29.809373+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
