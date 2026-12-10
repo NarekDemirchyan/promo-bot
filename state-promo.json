@@ -2587,7 +2587,8 @@
    "SAS|id:77682|5470|4950": "2027-01-01",
    "SAS|id:198014|710|550": "2027-01-03",
    "SAS|id:167217|990|940": "2027-01-08",
-   "SAS|id:624382|11080|9990": "2027-01-03"
+   "SAS|id:624382|11080|9990": "2027-01-03",
+   "SAS|id:25255|2690|2430": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -7417,20 +7418,21 @@
     "url": "https://www.sas.am/catalog/podguzniki/624382/",
     "unit": "",
     "key": "SAS|id:624382|11080|9990"
+   },
+   {
+    "store": "SAS",
+    "title": "Զուգարանի թուղթ «Selpak Super Soft» 9 հատ",
+    "old": 2690,
+    "new": 2430,
+    "pct": 10,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/tualetnaya_bumaga/25255/",
+    "unit": "",
+    "key": "SAS|id:25255|2690|2430"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Հյութ պար.ըմպելիք «ՕԿՖ» Ֆերմ.հալվե-նուռ 500մլ",
-    "old": 620,
-    "new": 490,
-    "pct": 21,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174205.png",
-    "url": "https://yerevan-city.am/shop/product-details/180478",
-    "key": "Yerevan City|id:180478|620|490"
-   },
    {
     "store": "Yerevan City",
     "title": "Հյութ պար.ըմպելիք «ՕԿՖ» Ֆերմ.հալվե-մրգ.պունշ500մլ",
@@ -9623,8 +9625,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-10T15:50:10.726661+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-10T16:17:42.030551+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
