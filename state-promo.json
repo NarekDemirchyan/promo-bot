@@ -5066,18 +5066,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Մակարոն «Barilla Girandole № 34» 500գ",
-    "old": 840,
-    "new": 690,
-    "pct": 18,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/makaronyy/3266/",
-    "unit": "",
-    "key": "SAS|id:3266|840|690"
-   },
-   {
-    "store": "SAS",
     "title": "Չիպս պանրի «Doritos Nacho» 70գ",
     "old": 580,
     "new": 550,
@@ -9669,8 +9657,8 @@
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-11T02:36:06.105397+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-11T03:02:49.625975+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
