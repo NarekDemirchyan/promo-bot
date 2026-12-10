@@ -5048,7 +5048,8 @@
    "Yerevan City|id:17322|490|440": "2027-02-08",
    "Yerevan City|id:23859|490|270": "2027-02-08",
    "Yerevan City|id:11607|490|440": "2027-02-08",
-   "Yerevan City|id:75808|490|420": "2027-02-08"
+   "Yerevan City|id:75808|490|420": "2027-02-08",
+   "Yerevan City|id:11645|490|410": "2027-02-08"
   }
  },
  "queues": {
@@ -9643,6 +9644,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1118753.png",
     "url": "https://yerevan-city.am/shop/product-details/75808",
     "key": "Yerevan City|id:75808|490|420"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կետչուպ «Արտֆուդ» չիլի №1 400մլ",
+    "old": 490,
+    "new": 410,
+    "pct": 16,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1048774.png",
+    "url": "https://yerevan-city.am/shop/product-details/11645",
+    "key": "Yerevan City|id:11645|490|410"
    }
   ]
  },
