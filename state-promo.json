@@ -5036,23 +5036,12 @@
    "Yerevan City|id:112930|490|295": "2027-02-08",
    "Yerevan City|id:113660|490|330": "2027-02-08",
    "Yerevan City|id:10187|490|410": "2027-02-08",
-   "Yerevan City|id:5587|490|450": "2027-02-08"
+   "Yerevan City|id:5587|490|450": "2027-02-08",
+   "Yerevan City|id:23224|490|410": "2027-02-08"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Գինի սպիտակ «Mucho Mas» 0.75լ",
-    "old": 3150,
-    "new": 2700,
-    "pct": 14,
-    "until": "08.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/import_vino/901161/",
-    "unit": "",
-    "key": "SAS|id:901161|3150|2700"
-   },
    {
     "store": "SAS",
     "title": "Շուշան մարինացված «Անուշ» 700գ",
@@ -9631,12 +9620,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1047228.png",
     "url": "https://yerevan-city.am/shop/product-details/5587",
     "key": "Yerevan City|id:5587|490|450"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Խոնավ անձեռոցիկներ «Պապիրուս» ունիվերսալ 60հտ",
+    "old": 490,
+    "new": 410,
+    "pct": 16,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1103048.png",
+    "url": "https://yerevan-city.am/shop/product-details/23224",
+    "key": "Yerevan City|id:23224|490|410"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-10T19:20:05.456216+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-10T19:34:47.110790+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
