@@ -5057,18 +5057,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Հացուտիկ «3 Toques Mini Spoon» 12 հատ, 72գ",
-    "old": 1630,
-    "new": 1140,
-    "pct": 30,
-    "until": "30.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/khlebtsy/886805/",
-    "unit": "",
-    "key": "SAS|id:886805|1630|1140"
-   },
-   {
-    "store": "SAS",
     "title": "Զովացուցիչ գազավորված ըմպելիք կլեմենտինի, մանդարինի և նարնջի «Sanpellegrino Clementina» 0.33լ.",
     "old": 690,
     "new": 550,
@@ -9649,8 +9637,8 @@
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-10T23:47:29.809373+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-11T00:06:11.801905+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -9659,7 +9647,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 120,
+ "city_page": 121,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true
