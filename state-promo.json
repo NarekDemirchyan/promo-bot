@@ -5044,7 +5044,8 @@
    "Yerevan City|id:23224|490|410": "2027-02-08",
    "Yerevan City|id:83092|490|410": "2027-02-08",
    "Yerevan City|id:17322|490|440": "2027-02-08",
-   "Yerevan City|id:23859|490|270": "2027-02-08"
+   "Yerevan City|id:23859|490|270": "2027-02-08",
+   "Yerevan City|id:11607|490|440": "2027-02-08"
   }
  },
  "queues": {
@@ -9639,6 +9640,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1082764.png",
     "url": "https://yerevan-city.am/shop/product-details/23859",
     "key": "Yerevan City|id:23859|490|270"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Նեկտար «Ֆրուտա» բալ 0.95լ",
+    "old": 490,
+    "new": 440,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1048789.png",
+    "url": "https://yerevan-city.am/shop/product-details/11607",
+    "key": "Yerevan City|id:11607|490|440"
    }
   ]
  },
