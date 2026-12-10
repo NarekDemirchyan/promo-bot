@@ -5056,23 +5056,12 @@
    "Yerevan City|id:11645|490|410": "2027-02-08",
    "Yerevan City|id:9703|490|390": "2027-02-09",
    "Yerevan City|id:26976|490|390": "2027-02-09",
-   "Yerevan City|id:48419|490|390": "2027-02-09"
+   "Yerevan City|id:48419|490|390": "2027-02-09",
+   "Yerevan City|id:25275|490|270": "2027-02-09"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Թղթե սրբիչ «Պապիրուս» 2 հատ",
-    "old": 1120,
-    "new": 920,
-    "pct": 18,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/bum_polotentsa/7584/",
-    "unit": "",
-    "key": "SAS|id:7584|1120|920"
-   },
    {
     "store": "SAS",
     "title": "Մակարոն «Barilla Girandole № 34» 500գ",
@@ -9651,12 +9640,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1105902.png",
     "url": "https://yerevan-city.am/shop/product-details/48419",
     "key": "Yerevan City|id:48419|490|390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թեյի բաժակ նախշերով 1հտ",
+    "old": 490,
+    "new": 270,
+    "pct": 45,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1083261.png",
+    "url": "https://yerevan-city.am/shop/product-details/25275",
+    "key": "Yerevan City|id:25275|490|270"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-11T02:02:52.472249+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-11T02:19:17.909798+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
