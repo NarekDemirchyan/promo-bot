@@ -4990,23 +4990,12 @@
    "Yerevan City|id:4967|510|460": "2027-02-08",
    "Yerevan City|id:11761|510|460": "2027-02-08",
    "Yerevan City|id:12086|510|460": "2027-02-08",
-   "Yerevan City|id:198035|510|460": "2027-02-08"
+   "Yerevan City|id:198035|510|460": "2027-02-08",
+   "Yerevan City|id:4620|490|390": "2027-02-08"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Տոմատի մածուկ «ՄԱՊ» 260գ",
-    "old": 650,
-    "new": 590,
-    "pct": 9,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/pasta_tomatnaya/130671/",
-    "unit": "",
-    "key": "SAS|id:130671|650|590"
-   },
    {
     "store": "SAS",
     "title": "Տեկիլա «Olmeca Blanco» 0.7լ",
@@ -9585,12 +9574,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183458.png",
     "url": "https://yerevan-city.am/shop/product-details/198035",
     "key": "Yerevan City|id:198035|510|460"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Վերմիշել «Շեբեկինսկիե» №111 450գր",
+    "old": 490,
+    "new": 390,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1083873.png",
+    "url": "https://yerevan-city.am/shop/product-details/4620",
+    "key": "Yerevan City|id:4620|490|390"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-10T04:03:25.395316+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-10T04:20:40.091327+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
