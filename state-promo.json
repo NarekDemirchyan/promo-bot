@@ -5018,23 +5018,12 @@
    "Yerevan City|id:79082|490|295": "2027-02-08",
    "Yerevan City|id:170194|490|445": "2027-02-08",
    "Yerevan City|id:166896|490|440": "2027-02-08",
-   "Yerevan City|id:17798|490|410": "2027-02-08"
+   "Yerevan City|id:17798|490|410": "2027-02-08",
+   "Yerevan City|id:17985|490|360": "2027-02-08"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Գինի նռան «365 0.75լ",
-    "old": 4710,
-    "new": 3690,
-    "pct": 22,
-    "until": "08.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/298/560/5600661241068153.webp",
-    "url": "https://www.sas.am/catalog/armyanskoe_vino/29149/",
-    "unit": "",
-    "key": "SAS|id:29149|4710|3690"
-   },
    {
     "store": "SAS",
     "title": "Պելմենի նուրբ «Мираторг» 800g",
@@ -9613,12 +9602,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1051740.png",
     "url": "https://yerevan-city.am/shop/product-details/17798",
     "key": "Yerevan City|id:17798|490|410"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սառը թեյ «Սանտալ» դեղձ թ/տ 0.33լ",
+    "old": 490,
+    "new": 360,
+    "pct": 27,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1048998.png",
+    "url": "https://yerevan-city.am/shop/product-details/17985",
+    "key": "Yerevan City|id:17985|490|360"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-10T13:47:09.228816+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-10T14:02:16.080671+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
