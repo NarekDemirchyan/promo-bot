@@ -5052,7 +5052,8 @@
    "Yerevan City|id:11607|490|440": "2027-02-08",
    "Yerevan City|id:75808|490|420": "2027-02-08",
    "Yerevan City|id:11645|490|410": "2027-02-08",
-   "Yerevan City|id:9703|490|390": "2027-02-09"
+   "Yerevan City|id:9703|490|390": "2027-02-09",
+   "Yerevan City|id:26976|490|390": "2027-02-09"
   }
  },
  "queues": {
@@ -9647,6 +9648,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1092028.png",
     "url": "https://yerevan-city.am/shop/product-details/9703",
     "key": "Yerevan City|id:9703|490|390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մակարոն-ռոժկի «Շեբեկինսկիե» №230 450գր",
+    "old": 490,
+    "new": 390,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1103770.png",
+    "url": "https://yerevan-city.am/shop/product-details/26976",
+    "key": "Yerevan City|id:26976|490|390"
    }
   ]
  },
@@ -9661,7 +9673,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 121,
+ "city_page": 122,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true
