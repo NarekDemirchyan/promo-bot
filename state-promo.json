@@ -4998,7 +4998,8 @@
    "Yerevan City|id:4620|490|390": "2027-02-08",
    "Yerevan City|id:4646|490|390": "2027-02-08",
    "Yerevan City|id:4657|490|390": "2027-02-08",
-   "Yerevan City|id:4736|490|390": "2027-02-08"
+   "Yerevan City|id:4736|490|390": "2027-02-08",
+   "Yerevan City|id:6132|490|390": "2027-02-08"
   }
  },
  "queues": {
@@ -9593,6 +9594,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1083876.png",
     "url": "https://yerevan-city.am/shop/product-details/4736",
     "key": "Yerevan City|id:4736|490|390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մակարոն-գալար «Շեբեկինսկիե» №366 450գր",
+    "old": 490,
+    "new": 390,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1083890.png",
+    "url": "https://yerevan-city.am/shop/product-details/6132",
+    "key": "Yerevan City|id:6132|490|390"
    }
   ]
  },
