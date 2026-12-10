@@ -2600,7 +2600,8 @@
    "SAS|id:98284|3890|2790": "2027-01-03",
    "SAS|id:95669|760|690": "2027-01-03",
    "SAS|id:596130|1190|1050": "2027-01-03",
-   "SAS|id:179686|2350|1960": "2027-01-03"
+   "SAS|id:179686|2350|1960": "2027-01-03",
+   "SAS|id:853730|640|490": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -5050,7 +5051,8 @@
    "Yerevan City|id:23859|490|270": "2027-02-08",
    "Yerevan City|id:11607|490|440": "2027-02-08",
    "Yerevan City|id:75808|490|420": "2027-02-08",
-   "Yerevan City|id:11645|490|410": "2027-02-08"
+   "Yerevan City|id:11645|490|410": "2027-02-08",
+   "Yerevan City|id:9703|490|390": "2027-02-09"
   }
  },
  "queues": {
@@ -7442,6 +7444,18 @@
     "url": "https://www.sas.am/catalog/importnyy_syr/179686/",
     "unit": "",
     "key": "SAS|id:179686|2350|1960"
+   },
+   {
+    "store": "SAS",
+    "title": "Հյութ նարնջի «Campa» 250մլ",
+    "old": 640,
+    "new": 490,
+    "pct": 23,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/315/921/9210303317559112.webp",
+    "url": "https://www.sas.am/catalog/sok/853730/",
+    "unit": "",
+    "key": "SAS|id:853730|640|490"
    }
   ],
   "Yerevan City": [
@@ -9633,6 +9647,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1048774.png",
     "url": "https://yerevan-city.am/shop/product-details/11645",
     "key": "Yerevan City|id:11645|490|410"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մակարոն-պարուրակ «Շեբեկինսկիե» №395 450գր",
+    "old": 490,
+    "new": 390,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1092028.png",
+    "url": "https://yerevan-city.am/shop/product-details/9703",
+    "key": "Yerevan City|id:9703|490|390"
    }
   ]
  },
