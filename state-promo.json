@@ -5078,23 +5078,12 @@
    "Yerevan City|id:195160|460|230": "2027-02-09",
    "Yerevan City|id:195163|460|230": "2027-02-09",
    "Yerevan City|id:101095|450|225": "2027-02-09",
-   "Yerevan City|id:10954|450|370": "2027-02-09"
+   "Yerevan City|id:10954|450|370": "2027-02-09",
+   "Yerevan City|id:113651|450|285": "2027-02-09"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Թուղթ թխման համար «Stella» 38×42սմ",
-    "old": 750,
-    "new": 570,
-    "pct": 24,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/plenka_pishchevaya_folga/60185/",
-    "unit": "",
-    "key": "SAS|id:60185|750|570"
-   },
    {
     "store": "SAS",
     "title": "Բնական գազավորված ըմպելիք «Sanpellegrino Aranciata» 330մլ",
@@ -9673,12 +9662,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1032793.png",
     "url": "https://yerevan-city.am/shop/product-details/10954",
     "key": "Yerevan City|id:10954|450|370"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պահածոյացված սիսեռ «Ֆրաու Մարտա» սոուսի մեջ 310գ",
+    "old": 450,
+    "new": 285,
+    "pct": 37,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1144008.png",
+    "url": "https://yerevan-city.am/shop/product-details/113651",
+    "key": "Yerevan City|id:113651|450|285"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-11T10:02:42.813981+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-11T10:22:26.507854+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -9687,7 +9687,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 124,
+ "city_page": 125,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true
