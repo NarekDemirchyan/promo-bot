@@ -5122,23 +5122,12 @@
    "Yerevan City|id:192326|420|360": "2027-02-09",
    "Yerevan City|id:6888|420|320": "2027-02-09",
    "Yerevan City|id:15352|420|390": "2027-02-09",
-   "Yerevan City|id:69659|495|435": "2027-02-10"
+   "Yerevan City|id:69659|495|435": "2027-02-10",
+   "Yerevan City|id:176032|490|340": "2027-02-10"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Կոկտեյլ կաթնային բանանի համով «Nestle Nesquik» 200մլ",
-    "old": 550,
-    "new": 460,
-    "pct": 16,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/362/555/5557891289153893.webp",
-    "url": "https://www.sas.am/catalog/slivki_kokteyl/756282/",
-    "unit": "",
-    "key": "SAS|id:756282|550|460"
-   },
    {
     "store": "SAS",
     "title": "Շոկոլադե սալիկ նուշով «Ritter Sport Whole Almonds» 100գ",
@@ -9717,12 +9706,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1113995.png",
     "url": "https://yerevan-city.am/shop/product-details/69659",
     "key": "Yerevan City|id:69659|495|435"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ավտոմեքենա կոլեկցիոն բացվող դռներով 6412Ա",
+    "old": 490,
+    "new": 340,
+    "pct": 31,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169658.png",
+    "url": "https://yerevan-city.am/shop/product-details/176032",
+    "key": "Yerevan City|id:176032|490|340"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-12T01:02:47.284787+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-12T01:17:48.962564+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
