@@ -5084,23 +5084,12 @@
    "Yerevan City|id:10954|450|370": "2027-02-09",
    "Yerevan City|id:113651|450|285": "2027-02-09",
    "Yerevan City|id:181005|450|240": "2027-02-09",
-   "Yerevan City|id:180718|450|380": "2027-02-09"
+   "Yerevan City|id:180718|450|380": "2027-02-09",
+   "Yerevan City|id:191742|440|290": "2027-02-09"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Երշիկային արտադրանք եփած «Բեկոն Բժշկական Ընտանեկան»",
-    "old": 2990,
-    "new": 2800,
-    "pct": 6,
-    "until": "14.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/100/739/7398962860055962.webp",
-    "url": "https://www.sas.am/catalog/varenaya_kolbasa/66471/",
-    "unit": "1 կգ",
-    "key": "SAS|id:66471|2990|2800"
-   },
    {
     "store": "SAS",
     "title": "Պանիր հալած սերուցքային «President Protein» 140գ",
@@ -9679,12 +9668,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174450.png",
     "url": "https://yerevan-city.am/shop/product-details/180718",
     "key": "Yerevan City|id:180718|450|380"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թթվասեր «Սվեժիե Նովոստի» բիֆիդոբակտ.20% 180գր",
+    "old": 440,
+    "new": 290,
+    "pct": 34,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175457.png",
+    "url": "https://yerevan-city.am/shop/product-details/191742",
+    "key": "Yerevan City|id:191742|440|290"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-11T12:02:07.237736+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-11T12:16:55.821229+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
