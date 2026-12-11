@@ -5098,23 +5098,12 @@
    "Yerevan City|id:17856|440|220": "2027-02-09",
    "Yerevan City|id:65227|440|370": "2027-02-09",
    "Yerevan City|id:194112|430|330": "2027-02-09",
-   "Yerevan City|id:109252|430|340": "2027-02-09"
+   "Yerevan City|id:109252|430|340": "2027-02-09",
+   "Yerevan City|id:91442|430|390": "2027-02-09"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Յոգուրտային արտադրանք դեղձի հյութով «Campina Нежный» 100գ, յուղայնությունը` 1.2",
-    "old": 190,
-    "new": 150,
-    "pct": 21,
-    "until": "14.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/609/856/8563241468063758.webp",
-    "url": "https://www.sas.am/catalog/yogurt_puding/58962/",
-    "unit": "",
-    "key": "SAS|id:58962|190|150"
-   },
    {
     "store": "SAS",
     "title": "Պանիր Էմենտալ «Ile de France Emmental Style» 150գ",
@@ -9693,12 +9682,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1017108.png",
     "url": "https://yerevan-city.am/shop/product-details/109252",
     "key": "Yerevan City|id:109252|430|340"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Էներգետիկ ըմպելիք «Ադրենալին» Ռաշ թ/տ 0.33լ",
+    "old": 430,
+    "new": 390,
+    "pct": 9,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1128401.png",
+    "url": "https://yerevan-city.am/shop/product-details/91442",
+    "key": "Yerevan City|id:91442|430|390"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-11T17:02:55.290078+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-11T17:20:34.904295+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
