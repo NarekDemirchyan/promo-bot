@@ -5086,23 +5086,12 @@
    "Yerevan City|id:113651|450|285": "2027-02-09",
    "Yerevan City|id:181005|450|240": "2027-02-09",
    "Yerevan City|id:180718|450|380": "2027-02-09",
-   "Yerevan City|id:191742|440|290": "2027-02-09"
+   "Yerevan City|id:191742|440|290": "2027-02-09",
+   "Yerevan City|id:155049|440|390": "2027-02-09"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Պանիր հալած սերուցքային «President Protein» 140գ",
-    "old": 1250,
-    "new": 820,
-    "pct": 34,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/importnyy_syr/975103/",
-    "unit": "",
-    "key": "SAS|id:975103|1250|820"
-   },
    {
     "store": "SAS",
     "title": "Գունային բալզամ «Тоника №3.68» 150մլ",
@@ -9681,12 +9670,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175457.png",
     "url": "https://yerevan-city.am/shop/product-details/191742",
     "key": "Yerevan City|id:191742|440|290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Անձեռոցիկ ունիվերսալ «Ֆրեկեն Բոկ» ծակոտկեն 3հտ",
+    "old": 440,
+    "new": 390,
+    "pct": 11,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1154485.png",
+    "url": "https://yerevan-city.am/shop/product-details/155049",
+    "key": "Yerevan City|id:155049|440|390"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-11T12:32:16.934707+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-11T12:51:38.245338+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
