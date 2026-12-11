@@ -5080,23 +5080,12 @@
    "Yerevan City|id:195163|460|230": "2027-02-09",
    "Yerevan City|id:101095|450|225": "2027-02-09",
    "Yerevan City|id:10954|450|370": "2027-02-09",
-   "Yerevan City|id:113651|450|285": "2027-02-09"
+   "Yerevan City|id:113651|450|285": "2027-02-09",
+   "Yerevan City|id:181005|450|240": "2027-02-09"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Բնական գազավորված ըմպելիք «Sanpellegrino Aranciata» 330մլ",
-    "old": 690,
-    "new": 630,
-    "pct": 9,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/osvezhayushchiy_napitok/113684/",
-    "unit": "",
-    "key": "SAS|id:113684|690|630"
-   },
    {
     "store": "SAS",
     "title": "Շոկոլադե կոնֆետներ «Roshen Sorrento»",
@@ -9675,12 +9664,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1144008.png",
     "url": "https://yerevan-city.am/shop/product-details/113651",
     "key": "Yerevan City|id:113651|450|285"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ափսե «Նորիթազեհ» նեո, ալֆա 25սմ 1հտ",
+    "old": 450,
+    "new": 240,
+    "pct": 47,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174731.png",
+    "url": "https://yerevan-city.am/shop/product-details/181005",
+    "key": "Yerevan City|id:181005|450|240"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-11T10:47:27.987849+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-11T11:02:42.265004+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
