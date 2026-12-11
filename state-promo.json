@@ -2613,7 +2613,8 @@
    "SAS|id:143211|630|570": "2027-01-03",
    "SAS|id:98351|8290|7350": "2027-01-03",
    "SAS|id:98333|6450|4650": "2027-01-03",
-   "SAS|id:93281|580|490": "2027-01-03"
+   "SAS|id:93281|580|490": "2027-01-03",
+   "SAS|id:83303|3870|2320": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -7469,20 +7470,21 @@
     "url": "https://www.sas.am/catalog/osvezhayushchiy_napitok/93281/",
     "unit": "",
     "key": "SAS|id:93281|580|490"
+   },
+   {
+    "store": "SAS",
+    "title": "Սուրճ լուծվող «Nescafe Gold» 95գ",
+    "old": 3870,
+    "new": 2320,
+    "pct": 40,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/305/909/9095734239981597.webp",
+    "url": "https://www.sas.am/catalog/rastvorimyy_kofe/83303/",
+    "unit": "",
+    "key": "SAS|id:83303|3870|2320"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Մանկական խոնավ անձեռոցիկներ «Պապիրուս» 60հտ",
-    "old": 580,
-    "new": 490,
-    "pct": 16,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1103045.png",
-    "url": "https://yerevan-city.am/shop/product-details/23219",
-    "key": "Yerevan City|id:23219|580|490"
-   },
    {
     "store": "Yerevan City",
     "title": "Անձեռոցիկներ ունիվերսալ «Վորտեքս» 3հտ",
@@ -9675,8 +9677,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-11T09:47:33.969890+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-11T10:02:42.813981+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
