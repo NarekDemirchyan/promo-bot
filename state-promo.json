@@ -5096,7 +5096,8 @@
    "Yerevan City|id:7429|440|410": "2027-02-09",
    "Yerevan City|id:17856|440|220": "2027-02-09",
    "Yerevan City|id:65227|440|370": "2027-02-09",
-   "Yerevan City|id:194112|430|330": "2027-02-09"
+   "Yerevan City|id:194112|430|330": "2027-02-09",
+   "Yerevan City|id:109252|430|340": "2027-02-09"
   }
  },
  "queues": {
@@ -9691,6 +9692,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177882.png",
     "url": "https://yerevan-city.am/shop/product-details/194112",
     "key": "Yerevan City|id:194112|430|330"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Եղունգների լաք «Գոլդեն Ռոզ» ՎՕՎ 6մլ",
+    "old": 430,
+    "new": 340,
+    "pct": 21,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1017108.png",
+    "url": "https://yerevan-city.am/shop/product-details/109252",
+    "key": "Yerevan City|id:109252|430|340"
    }
   ]
  },
