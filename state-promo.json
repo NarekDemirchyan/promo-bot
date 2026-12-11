@@ -5126,7 +5126,8 @@
    "Yerevan City|id:15352|420|390": "2027-02-09",
    "Yerevan City|id:69659|495|435": "2027-02-10",
    "Yerevan City|id:176032|490|340": "2027-02-10",
-   "Yerevan City|id:171734|490|245": "2027-02-10"
+   "Yerevan City|id:171734|490|245": "2027-02-10",
+   "Yerevan City|id:176885|490|340": "2027-02-10"
   }
  },
  "queues": {
@@ -9721,6 +9722,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1165287.png",
     "url": "https://yerevan-city.am/shop/product-details/171734",
     "key": "Yerevan City|id:171734|490|245"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թևնոց աղջկա համար ՈՒՏ7007Ա",
+    "old": 490,
+    "new": 340,
+    "pct": 31,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170531.png",
+    "url": "https://yerevan-city.am/shop/product-details/176885",
+    "key": "Yerevan City|id:176885|490|340"
    }
   ]
  },
