@@ -5128,18 +5128,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Երշիկային արտադրանք պիկանտ հում-ապխտած «Բեկոն» 400գ",
-    "old": 3990,
-    "new": 3390,
-    "pct": 15,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/224/803/803481719291411.webp",
-    "url": "https://www.sas.am/catalog/syrokopchenaya_kolbasa/2830/",
-    "unit": "",
-    "key": "SAS|id:2830|3990|3390"
-   },
-   {
-    "store": "SAS",
     "title": "Կոկտեյլ կաթնային բանանի համով «Nestle Nesquik» 200մլ",
     "old": 550,
     "new": 460,
@@ -9731,8 +9719,8 @@
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-12T00:20:30.960503+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-12T00:47:36.340084+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
