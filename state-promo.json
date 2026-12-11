@@ -5070,23 +5070,12 @@
    "Yerevan City|id:132414|480|390": "2027-02-09",
    "Yerevan City|id:174912|480|450": "2027-02-09",
    "Yerevan City|id:13910|480|420": "2027-02-09",
-   "Yerevan City|id:179682|470|330": "2027-02-09"
+   "Yerevan City|id:179682|470|330": "2027-02-09",
+   "Yerevan City|id:195160|460|230": "2027-02-09"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Լապշա տավարի «Nongshim» 86գ",
-    "old": 1510,
-    "new": 820,
-    "pct": 46,
-    "until": "21.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/534/600/6005501462845297.webp",
-    "url": "https://www.sas.am/catalog/vermishel_lapsha2/488236/",
-    "unit": "",
-    "key": "SAS|id:488236|1510|820"
-   },
    {
     "store": "SAS",
     "title": "Հյութ պարունակող ըմպելիք կարմիր մրգերի «Zuegg Intenso Frutti Rossi» 1000մլ",
@@ -9665,12 +9654,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1173401.png",
     "url": "https://yerevan-city.am/shop/product-details/179682",
     "key": "Yerevan City|id:179682|470|330"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Չորահաց «Հուլիգան» պրետցելի կտ. պանրային 65գր",
+    "old": 460,
+    "new": 230,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178965.png",
+    "url": "https://yerevan-city.am/shop/product-details/195160",
+    "key": "Yerevan City|id:195160|460|230"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-11T07:17:34.625388+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-11T07:35:32.879757+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
