@@ -5076,23 +5076,12 @@
    "Yerevan City|id:179682|470|330": "2027-02-09",
    "Yerevan City|id:195160|460|230": "2027-02-09",
    "Yerevan City|id:195163|460|230": "2027-02-09",
-   "Yerevan City|id:101095|450|225": "2027-02-09"
+   "Yerevan City|id:101095|450|225": "2027-02-09",
+   "Yerevan City|id:10954|450|370": "2027-02-09"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Պիցցա սառեցված «Dr.Oetker Ristorante Quattro Formaggi» 340գ",
-    "old": 3290,
-    "new": 2300,
-    "pct": 30,
-    "until": "30.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/309/200/20036930429339.webp",
-    "url": "https://www.sas.am/catalog/pitstsa/356249/",
-    "unit": "",
-    "key": "SAS|id:356249|3290|2300"
-   },
    {
     "store": "SAS",
     "title": "Թուղթ թխման համար «Stella» 38×42սմ",
@@ -9671,12 +9660,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1135984.png",
     "url": "https://yerevan-city.am/shop/product-details/101095",
     "key": "Yerevan City|id:101095|450|225"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Անձեռոցիկ ունիվ. «Վիլեդա» Միկրոֆայբեր 39.5x36.5ս",
+    "old": 450,
+    "new": 370,
+    "pct": 18,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1032793.png",
+    "url": "https://yerevan-city.am/shop/product-details/10954",
+    "key": "Yerevan City|id:10954|450|370"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-11T09:32:37.268553+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-11T09:47:33.969890+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
