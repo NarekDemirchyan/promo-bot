@@ -5074,7 +5074,8 @@
    "Yerevan City|id:13910|480|420": "2027-02-09",
    "Yerevan City|id:179682|470|330": "2027-02-09",
    "Yerevan City|id:195160|460|230": "2027-02-09",
-   "Yerevan City|id:195163|460|230": "2027-02-09"
+   "Yerevan City|id:195163|460|230": "2027-02-09",
+   "Yerevan City|id:101095|450|225": "2027-02-09"
   }
  },
  "queues": {
@@ -9669,6 +9670,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178968.png",
     "url": "https://yerevan-city.am/shop/product-details/195163",
     "key": "Yerevan City|id:195163|460|230"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կետչուպ «Դոբրայա Խոզյայկա» տոմատի 300գր",
+    "old": 450,
+    "new": 225,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1135984.png",
+    "url": "https://yerevan-city.am/shop/product-details/101095",
+    "key": "Yerevan City|id:101095|450|225"
    }
   ]
  },
