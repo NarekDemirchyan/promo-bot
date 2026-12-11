@@ -5072,7 +5072,8 @@
    "Yerevan City|id:174912|480|450": "2027-02-09",
    "Yerevan City|id:13910|480|420": "2027-02-09",
    "Yerevan City|id:179682|470|330": "2027-02-09",
-   "Yerevan City|id:195160|460|230": "2027-02-09"
+   "Yerevan City|id:195160|460|230": "2027-02-09",
+   "Yerevan City|id:195163|460|230": "2027-02-09"
   }
  },
  "queues": {
@@ -9667,6 +9668,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178965.png",
     "url": "https://yerevan-city.am/shop/product-details/195160",
     "key": "Yerevan City|id:195160|460|230"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Չորահաց «Հուլիգան» պրետցելի կտ. հալապենյո 65գր",
+    "old": 460,
+    "new": 230,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178968.png",
+    "url": "https://yerevan-city.am/shop/product-details/195163",
+    "key": "Yerevan City|id:195163|460|230"
    }
   ]
  },
@@ -9681,7 +9693,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 123,
+ "city_page": 124,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true
