@@ -5122,18 +5122,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Կաթնային ըմպելիք բարձր սպիտակուցային «Parmalat Protein» 1լ",
-    "old": 1600,
-    "new": 1320,
-    "pct": 18,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/120/154/1540902380275632.webp",
-    "url": "https://www.sas.am/catalog/slivki_kokteyl/883369/",
-    "unit": "",
-    "key": "SAS|id:883369|1600|1320"
-   },
-   {
-    "store": "SAS",
     "title": "Զուգարանի թուղթ «Zewa Deluxe Delicate Care» 32 հատ",
     "old": 6210,
     "new": 5560,
@@ -9725,8 +9713,8 @@
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-11T22:05:42.142079+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-11T22:32:54.593130+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
