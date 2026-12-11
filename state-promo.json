@@ -5112,23 +5112,12 @@
    "Yerevan City|id:194462|420|210": "2027-02-09",
    "Yerevan City|id:1789|420|340": "2027-02-09",
    "Yerevan City|id:192887|420|250": "2027-02-09",
-   "Yerevan City|id:192783|420|250": "2027-02-09"
+   "Yerevan City|id:192783|420|250": "2027-02-09",
+   "Yerevan City|id:192327|420|360": "2027-02-09"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Պանիր կաթնաշոռային սերուցքային «President» 140գ",
-    "old": 980,
-    "new": 820,
-    "pct": 16,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/118/616/616950388390765.webp",
-    "url": "https://www.sas.am/catalog/importnyy_syr/897276/",
-    "unit": "",
-    "key": "SAS|id:897276|980|820"
-   },
    {
     "store": "SAS",
     "title": "Կաթնային ըմպելիք բարձր սպիտակուցային «Parmalat Protein» 1լ",
@@ -9707,12 +9696,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176518.png",
     "url": "https://yerevan-city.am/shop/product-details/192783",
     "key": "Yerevan City|id:192783|420|250"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Լապշա «Ռոլլտոն» տավարի մսի համով, կծու չիլի 100գր",
+    "old": 420,
+    "new": 360,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176039.png",
+    "url": "https://yerevan-city.am/shop/product-details/192327",
+    "key": "Yerevan City|id:192327|420|360"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-11T21:32:37.741774+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-11T21:47:35.591606+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
