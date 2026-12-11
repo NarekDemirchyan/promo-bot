@@ -5062,23 +5062,12 @@
    "Yerevan City|id:48419|490|390": "2027-02-09",
    "Yerevan City|id:25275|490|270": "2027-02-09",
    "Yerevan City|id:27173|490|245": "2027-02-09",
-   "Yerevan City|id:14953|490|440": "2027-02-09"
+   "Yerevan City|id:14953|490|440": "2027-02-09",
+   "Yerevan City|id:132414|480|390": "2027-02-09"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Մակարոն «Barilla Fusilli № 98» 500գ",
-    "old": 840,
-    "new": 690,
-    "pct": 18,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/278/694/694501719430795.webp",
-    "url": "https://www.sas.am/catalog/makaronyy/3273/",
-    "unit": "",
-    "key": "SAS|id:3273|840|690"
-   },
    {
     "store": "SAS",
     "title": "Կոկտեյլ կաթնային ելակի համով «Nestle Nesquik» 200մլ",
@@ -9657,12 +9646,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1039317.png",
     "url": "https://yerevan-city.am/shop/product-details/14953",
     "key": "Yerevan City|id:14953|490|440"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կետչուպ «Տոպ Սան» տոմատի 400գր",
+    "old": 480,
+    "new": 390,
+    "pct": 19,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1151870.png",
+    "url": "https://yerevan-city.am/shop/product-details/132414",
+    "key": "Yerevan City|id:132414|480|390"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-11T04:17:29.622909+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-11T04:32:38.973413+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
