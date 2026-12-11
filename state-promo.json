@@ -5108,23 +5108,12 @@
    "Yerevan City|id:169652|430|160": "2027-02-09",
    "Yerevan City|id:166884|430|370": "2027-02-09",
    "Yerevan City|id:194462|420|210": "2027-02-09",
-   "Yerevan City|id:1789|420|340": "2027-02-09"
+   "Yerevan City|id:1789|420|340": "2027-02-09",
+   "Yerevan City|id:192887|420|250": "2027-02-09"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Սիդր «Santo Stefano Aperini Spritz» 0.75լ",
-    "old": 2350,
-    "new": 2190,
-    "pct": 7,
-    "until": "08.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/kokteyl_energeticheskiy_napitok/920997/",
-    "unit": "",
-    "key": "SAS|id:920997|2350|2190"
-   },
    {
     "store": "SAS",
     "title": "Չիպս թթվասերի և սոխի «Prips Crunchy Chips» 80գ",
@@ -9703,12 +9692,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1058353.png",
     "url": "https://yerevan-city.am/shop/product-details/1789",
     "key": "Yerevan City|id:1789|420|340"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մատիտ 12հտ ՈւՍԼ-967",
+    "old": 420,
+    "new": 250,
+    "pct": 40,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176635.png",
+    "url": "https://yerevan-city.am/shop/product-details/192887",
+    "key": "Yerevan City|id:192887|420|250"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-11T20:17:27.922570+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-11T20:32:48.440293+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
