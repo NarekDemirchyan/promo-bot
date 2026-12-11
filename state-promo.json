@@ -5102,23 +5102,12 @@
    "Yerevan City|id:194112|430|330": "2027-02-09",
    "Yerevan City|id:109252|430|340": "2027-02-09",
    "Yerevan City|id:91442|430|390": "2027-02-09",
-   "Yerevan City|id:169652|430|160": "2027-02-09"
+   "Yerevan City|id:169652|430|160": "2027-02-09",
+   "Yerevan City|id:166884|430|370": "2027-02-09"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Օղի «Marani Imported» 500մլ",
-    "old": 3650,
-    "new": 2790,
-    "pct": 24,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/armyanskoe_vodka/962889/",
-    "unit": "",
-    "key": "SAS|id:962889|3650|2790"
-   },
    {
     "store": "SAS",
     "title": "Դրաժե շոկոլադե նուշով «Kirkland» 1.36կգ",
@@ -9697,12 +9686,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1163403.png",
     "url": "https://yerevan-city.am/shop/product-details/169652",
     "key": "Yerevan City|id:169652|430|160"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Լվացքի փոշի «Սավեքս» սպիտակ և գունավոր 300գր",
+    "old": 430,
+    "new": 370,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1162500.png",
+    "url": "https://yerevan-city.am/shop/product-details/166884",
+    "key": "Yerevan City|id:166884|430|370"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-11T18:17:27.924624+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-11T18:36:19.637587+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
