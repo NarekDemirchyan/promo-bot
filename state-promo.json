@@ -5082,23 +5082,12 @@
    "Yerevan City|id:101095|450|225": "2027-02-09",
    "Yerevan City|id:10954|450|370": "2027-02-09",
    "Yerevan City|id:113651|450|285": "2027-02-09",
-   "Yerevan City|id:181005|450|240": "2027-02-09"
+   "Yerevan City|id:181005|450|240": "2027-02-09",
+   "Yerevan City|id:180718|450|380": "2027-02-09"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Շոկոլադե կոնֆետներ «Roshen Sorrento»",
-    "old": 3200,
-    "new": 2800,
-    "pct": 12,
-    "until": "06.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/210/040/0407244009103618.webp",
-    "url": "https://www.sas.am/catalog/konfety_razvesnye/77449/",
-    "unit": "1 կգ",
-    "key": "SAS|id:77449|3200|2800"
-   },
    {
     "store": "SAS",
     "title": "Երշիկային արտադրանք եփած «Բեկոն Բժշկական Ընտանեկան»",
@@ -9677,12 +9666,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174731.png",
     "url": "https://yerevan-city.am/shop/product-details/181005",
     "key": "Yerevan City|id:181005|450|240"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Քացախ խնձորի «Արտֆուդ» 4.2% 470մլ",
+    "old": 450,
+    "new": 380,
+    "pct": 16,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174450.png",
+    "url": "https://yerevan-city.am/shop/product-details/180718",
+    "key": "Yerevan City|id:180718|450|380"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-11T11:17:22.849153+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-11T11:34:02.899716+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
