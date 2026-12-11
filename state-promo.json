@@ -2607,7 +2607,8 @@
    "SAS|id:906555|640|590": "2027-01-08",
    "SAS|id:597407|1570|1420": "2027-01-03",
    "SAS|id:597406|1920|1730": "2027-01-03",
-   "SAS|id:884506|17900|13990": "2027-01-11"
+   "SAS|id:884506|17900|13990": "2027-01-11",
+   "SAS|id:179107|1590|1050": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -7457,20 +7458,21 @@
     "url": "https://www.sas.am/catalog/importnoe/884506/",
     "unit": "",
     "key": "SAS|id:884506|17900|13990"
+   },
+   {
+    "store": "SAS",
+    "title": "Պանիր հալած «President Мааздам» 200գ",
+    "old": 1590,
+    "new": 1050,
+    "pct": 34,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/importnyy_syr/179107/",
+    "unit": "",
+    "key": "SAS|id:179107|1590|1050"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Գազ.ըմպելիք «Սանպելլեգրինո» նարինջ-նուռ թ/տ 330մլ",
-    "old": 595,
-    "new": 550,
-    "pct": 8,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1109309.png",
-    "url": "https://yerevan-city.am/shop/product-details/55158",
-    "key": "Yerevan City|id:55158|595|550"
-   },
    {
     "store": "Yerevan City",
     "title": "Գազ.ըմպելիք «Սանպելլեգրինո» մանդարին թ/տ 330մլ",
@@ -9663,8 +9665,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-11T05:32:30.553273+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-11T06:02:56.492555+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
