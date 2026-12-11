@@ -5068,23 +5068,12 @@
    "Yerevan City|id:14953|490|440": "2027-02-09",
    "Yerevan City|id:132414|480|390": "2027-02-09",
    "Yerevan City|id:174912|480|450": "2027-02-09",
-   "Yerevan City|id:13910|480|420": "2027-02-09"
+   "Yerevan City|id:13910|480|420": "2027-02-09",
+   "Yerevan City|id:179682|470|330": "2027-02-09"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Պատրաստի նախաճաշ «Post Fruity Pebbles» 425գ",
-    "old": 3050,
-    "new": 1650,
-    "pct": 46,
-    "until": "21.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/418/157/157431719078866.webp",
-    "url": "https://www.sas.am/catalog/gotovyy_zavtrak/533429/",
-    "unit": "",
-    "key": "SAS|id:533429|3050|1650"
-   },
    {
     "store": "SAS",
     "title": "Լապշա տավարի «Nongshim» 86գ",
@@ -9663,12 +9652,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1035049.png",
     "url": "https://yerevan-city.am/shop/product-details/13910",
     "key": "Yerevan City|id:13910|480|420"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սպունգ ունիվերսալ «Վորտեքս» 1հտ",
+    "old": 470,
+    "new": 330,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1173401.png",
+    "url": "https://yerevan-city.am/shop/product-details/179682",
+    "key": "Yerevan City|id:179682|470|330"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-11T06:47:41.746657+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-11T07:02:53.213477+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
