@@ -2615,7 +2615,8 @@
    "SAS|id:98333|6450|4650": "2027-01-03",
    "SAS|id:93281|580|490": "2027-01-03",
    "SAS|id:83303|3870|2320": "2027-01-03",
-   "SAS|id:969020|1120|920": "2026-12-17"
+   "SAS|id:969020|1120|920": "2026-12-17",
+   "SAS|id:657128|1440|1220": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -7473,20 +7474,21 @@
     "url": "https://www.sas.am/catalog/matsoni/969020/",
     "unit": "",
     "key": "SAS|id:969020|1120|920"
+   },
+   {
+    "store": "SAS",
+    "title": "Լվացքի կոնդիցիոներ «Savex Soft Mystic» 800մլ",
+    "old": 1440,
+    "new": 1220,
+    "pct": 15,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/589/353/3536161617617964.webp",
+    "url": "https://www.sas.am/catalog/opolaskivatel_konditsioner_kontsentrat/657128/",
+    "unit": "",
+    "key": "SAS|id:657128|1440|1220"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Միջադիրներ «Բելլա» նովա, կոմֆորտ 10հտ",
-    "old": 580,
-    "new": 290,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1031167.png",
-    "url": "https://yerevan-city.am/shop/product-details/49474",
-    "key": "Yerevan City|id:49474|580|290"
-   },
    {
     "store": "Yerevan City",
     "title": "Տոմատի մածուկ «Արտֆուդ» թ/տ 450գր",
@@ -9679,8 +9681,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-11T11:02:42.265004+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-11T11:17:22.849153+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
