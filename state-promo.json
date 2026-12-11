@@ -5100,23 +5100,12 @@
    "Yerevan City|id:65227|440|370": "2027-02-09",
    "Yerevan City|id:194112|430|330": "2027-02-09",
    "Yerevan City|id:109252|430|340": "2027-02-09",
-   "Yerevan City|id:91442|430|390": "2027-02-09"
+   "Yerevan City|id:91442|430|390": "2027-02-09",
+   "Yerevan City|id:169652|430|160": "2027-02-09"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Պանիր Էմենտալ «Ile de France Emmental Style» 150գ",
-    "old": 2350,
-    "new": 2120,
-    "pct": 10,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/164/696/696261790518812.webp",
-    "url": "https://www.sas.am/catalog/importnyy_syr/974645/",
-    "unit": "",
-    "key": "SAS|id:974645|2350|2120"
-   },
    {
     "store": "SAS",
     "title": "Օղի «Marani Imported» 500մլ",
@@ -9695,12 +9684,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1128401.png",
     "url": "https://yerevan-city.am/shop/product-details/91442",
     "key": "Yerevan City|id:91442|430|390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Միջադիրներ «Գուդ մուդ» ուլտրա Մ 10հտ",
+    "old": 430,
+    "new": 160,
+    "pct": 63,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1163403.png",
+    "url": "https://yerevan-city.am/shop/product-details/169652",
+    "key": "Yerevan City|id:169652|430|160"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-11T17:47:29.925543+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-11T18:02:55.133810+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
