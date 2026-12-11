@@ -5092,23 +5092,12 @@
    "Yerevan City|id:191742|440|290": "2027-02-09",
    "Yerevan City|id:155049|440|390": "2027-02-09",
    "Yerevan City|id:7429|440|410": "2027-02-09",
-   "Yerevan City|id:17856|440|220": "2027-02-09"
+   "Yerevan City|id:17856|440|220": "2027-02-09",
+   "Yerevan City|id:65227|440|370": "2027-02-09"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Լապշա հավի «Samyang» 145գ",
-    "old": 1790,
-    "new": 1250,
-    "pct": 30,
-    "until": "30.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/403/161/161919430312804.webp",
-    "url": "https://www.sas.am/catalog/vermishel_lapsha2/402738/",
-    "unit": "",
-    "key": "SAS|id:402738|1790|1250"
-   },
    {
     "store": "SAS",
     "title": "Ըմպելիք սպիտակուցային կարամելի «Valio Profeel Salted Caramel» 250մլ",
@@ -9687,12 +9676,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1092794.png",
     "url": "https://yerevan-city.am/shop/product-details/17856",
     "key": "Yerevan City|id:17856|440|220"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Բատոնչիկ «Սնիկերս» Սուպեր 2x40գր",
+    "old": 440,
+    "new": 370,
+    "pct": 16,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1111855.png",
+    "url": "https://yerevan-city.am/shop/product-details/65227",
+    "key": "Yerevan City|id:65227|440|370"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-11T14:47:36.754581+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-11T15:03:04.628380+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -9701,7 +9701,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 125,
+ "city_page": 126,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true
