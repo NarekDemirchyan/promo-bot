@@ -5110,7 +5110,8 @@
    "Yerevan City|id:166884|430|370": "2027-02-09",
    "Yerevan City|id:194462|420|210": "2027-02-09",
    "Yerevan City|id:1789|420|340": "2027-02-09",
-   "Yerevan City|id:192887|420|250": "2027-02-09"
+   "Yerevan City|id:192887|420|250": "2027-02-09",
+   "Yerevan City|id:192783|420|250": "2027-02-09"
   }
  },
  "queues": {
@@ -9705,6 +9706,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176635.png",
     "url": "https://yerevan-city.am/shop/product-details/192887",
     "key": "Yerevan City|id:192887|420|250"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մանկական դրոշմեր 10հտ",
+    "old": 420,
+    "new": 250,
+    "pct": 40,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176518.png",
+    "url": "https://yerevan-city.am/shop/product-details/192783",
+    "key": "Yerevan City|id:192783|420|250"
    }
   ]
  },
