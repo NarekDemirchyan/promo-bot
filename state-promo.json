@@ -5124,7 +5124,8 @@
    "Yerevan City|id:6888|420|320": "2027-02-09",
    "Yerevan City|id:15352|420|390": "2027-02-09",
    "Yerevan City|id:69659|495|435": "2027-02-10",
-   "Yerevan City|id:176032|490|340": "2027-02-10"
+   "Yerevan City|id:176032|490|340": "2027-02-10",
+   "Yerevan City|id:171734|490|245": "2027-02-10"
   }
  },
  "queues": {
@@ -9719,6 +9720,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169658.png",
     "url": "https://yerevan-city.am/shop/product-details/176032",
     "key": "Yerevan City|id:176032|490|340"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Յոգուրտ «Բ.Կրինկա» Դետոքս, ազնվ-հացահատ.2% 230գր",
+    "old": 490,
+    "new": 245,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1165287.png",
+    "url": "https://yerevan-city.am/shop/product-details/171734",
+    "key": "Yerevan City|id:171734|490|245"
    }
   ]
  },
