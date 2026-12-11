@@ -2606,7 +2606,8 @@
    "SAS|id:4280|790|690": "2026-12-28",
    "SAS|id:906555|640|590": "2027-01-08",
    "SAS|id:597407|1570|1420": "2027-01-03",
-   "SAS|id:597406|1920|1730": "2027-01-03"
+   "SAS|id:597406|1920|1730": "2027-01-03",
+   "SAS|id:884506|17900|13990": "2027-01-11"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -7455,20 +7456,21 @@
     "url": "https://www.sas.am/catalog/driedfruitsraisin/597406/",
     "unit": "",
     "key": "SAS|id:597406|1920|1730"
+   },
+   {
+    "store": "SAS",
+    "title": "Թուրմ ալկոհոլային «Mamont Blood» 0.5լ",
+    "old": 17900,
+    "new": 13990,
+    "pct": 22,
+    "until": "08.01.2027",
+    "img": "https://www.sas.am/upload/Sh/imageCache/107/369/3699601463959995.webp",
+    "url": "https://www.sas.am/catalog/importnoe/884506/",
+    "unit": "",
+    "key": "SAS|id:884506|17900|13990"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Գարեջուր «Մոտոր» թունդ թ/տ 0.43լ",
-    "old": 600,
-    "new": 530,
-    "pct": 12,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1157864.png",
-    "url": "https://yerevan-city.am/shop/product-details/160244",
-    "key": "Yerevan City|id:160244|600|530"
-   },
    {
     "store": "Yerevan City",
     "title": "Գազ.ըմպելիք «Սանպելլեգրինո» նարինջ-նուռ թ/տ 330մլ",
@@ -9661,8 +9663,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-11T04:32:38.973413+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-11T05:06:17.401124+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
