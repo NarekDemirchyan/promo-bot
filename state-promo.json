@@ -5093,23 +5093,12 @@
    "Yerevan City|id:155049|440|390": "2027-02-09",
    "Yerevan City|id:7429|440|410": "2027-02-09",
    "Yerevan City|id:17856|440|220": "2027-02-09",
-   "Yerevan City|id:65227|440|370": "2027-02-09"
+   "Yerevan City|id:65227|440|370": "2027-02-09",
+   "Yerevan City|id:194112|430|330": "2027-02-09"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Ըմպելիք սպիտակուցային կարամելի «Valio Profeel Salted Caramel» 250մլ",
-    "old": 1000,
-    "new": 940,
-    "pct": 6,
-    "until": "14.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/slivki_kokteyl/957053/",
-    "unit": "",
-    "key": "SAS|id:957053|1000|940"
-   },
    {
     "store": "SAS",
     "title": "Մազերի կոնդիցիոներ «Dove Coconut Oil Damage Expert» 350մլ",
@@ -9676,12 +9665,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1111855.png",
     "url": "https://yerevan-city.am/shop/product-details/65227",
     "key": "Yerevan City|id:65227|440|370"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Բատոնչիկ «Նեսթլե» Նաթս, պրոտեին 15% 45գր",
+    "old": 430,
+    "new": 330,
+    "pct": 23,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177882.png",
+    "url": "https://yerevan-city.am/shop/product-details/194112",
+    "key": "Yerevan City|id:194112|430|330"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-11T15:31:08.124425+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-11T15:46:00.861319+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
