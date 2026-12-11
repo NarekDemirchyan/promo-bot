@@ -5072,18 +5072,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Կոկտեյլ կաթնային ելակի համով «Nestle Nesquik» 200մլ",
-    "old": 540,
-    "new": 460,
-    "pct": 15,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/slivki_kokteyl/756283/",
-    "unit": "",
-    "key": "SAS|id:756283|540|460"
-   },
-   {
-    "store": "SAS",
     "title": "Սերուցք «President» 200գ, յուղայնությունը`23",
     "old": 1000,
     "new": 880,
@@ -9675,8 +9663,8 @@
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-11T05:06:17.401124+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-11T05:32:30.553273+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
