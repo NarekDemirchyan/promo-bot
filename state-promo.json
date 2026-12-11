@@ -5128,23 +5128,12 @@
    "Yerevan City|id:69659|495|435": "2027-02-10",
    "Yerevan City|id:176032|490|340": "2027-02-10",
    "Yerevan City|id:171734|490|245": "2027-02-10",
-   "Yerevan City|id:176885|490|340": "2027-02-10"
+   "Yerevan City|id:176885|490|340": "2027-02-10",
+   "Yerevan City|id:171735|490|245": "2027-02-10"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Պիցցա սառեցված «Wagner» 270գ",
-    "old": 4650,
-    "new": 3260,
-    "pct": 30,
-    "until": "30.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/350/899/8992701015733295.webp",
-    "url": "https://www.sas.am/catalog/pitstsa/510539/",
-    "unit": "",
-    "key": "SAS|id:510539|4650|3260"
-   },
    {
     "store": "SAS",
     "title": "Պանիր կաթնաշոռային գրիլ բանջարեղեններով «President» 140գ",
@@ -9723,12 +9712,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170531.png",
     "url": "https://yerevan-city.am/shop/product-details/176885",
     "key": "Yerevan City|id:176885|490|340"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Յոգուրտ «Բ.Կրինկա» Դետոքս, մանգո-չիա 2% 230գր",
+    "old": 490,
+    "new": 245,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1165288.png",
+    "url": "https://yerevan-city.am/shop/product-details/171735",
+    "key": "Yerevan City|id:171735|490|245"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-12T03:17:35.084731+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-12T03:32:43.148207+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -9737,7 +9737,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 129,
+ "city_page": 130,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true
