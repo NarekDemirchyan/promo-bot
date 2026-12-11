@@ -2623,7 +2623,8 @@
    "SAS|id:626867|370|340": "2027-01-08",
    "SAS|id:129224|590|480": "2027-01-03",
    "SAS|id:37887|1050|960": "2026-12-28",
-   "SAS|id:113659|380|310": "2026-12-17"
+   "SAS|id:113659|380|310": "2026-12-17",
+   "SAS|id:95673|760|690": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -7489,20 +7490,21 @@
     "url": "https://www.sas.am/catalog/osvezhayushchiy_napitok/113659/",
     "unit": "",
     "key": "SAS|id:113659|380|310"
+   },
+   {
+    "store": "SAS",
+    "title": "Մայոնեզ պրովանսալ «Слобода Провансаль» 400մլ",
+    "old": 760,
+    "new": 690,
+    "pct": 9,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/127/439/4399341202930053.webp",
+    "url": "https://www.sas.am/catalog/mayonez/95673/",
+    "unit": "",
+    "key": "SAS|id:95673|760|690"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Խտացրած կաթ «Կորովկա իզ Կորենովկի» 8.5% փաթ․270գ",
-    "old": 590,
-    "new": 510,
-    "pct": 14,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1049475.png",
-    "url": "https://yerevan-city.am/shop/product-details/12452",
-    "key": "Yerevan City|id:12452|590|510"
-   },
    {
     "store": "Yerevan City",
     "title": "Գարեջուր «Կարլսբերգ» Պիլսներ ա/տ 0.33լ",
@@ -9695,8 +9697,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-11T16:32:33.629119+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-11T17:02:55.290078+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
