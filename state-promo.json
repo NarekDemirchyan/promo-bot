@@ -5120,7 +5120,8 @@
    "Yerevan City|id:192327|420|360": "2027-02-09",
    "Yerevan City|id:192326|420|360": "2027-02-09",
    "Yerevan City|id:6888|420|320": "2027-02-09",
-   "Yerevan City|id:15352|420|390": "2027-02-09"
+   "Yerevan City|id:15352|420|390": "2027-02-09",
+   "Yerevan City|id:69659|495|435": "2027-02-10"
   }
  },
  "queues": {
@@ -9715,6 +9716,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1043660.png",
     "url": "https://yerevan-city.am/shop/product-details/15352",
     "key": "Yerevan City|id:15352|420|390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ավոկադո հտ",
+    "old": 495,
+    "new": 435,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1113995.png",
+    "url": "https://yerevan-city.am/shop/product-details/69659",
+    "key": "Yerevan City|id:69659|495|435"
    }
   ]
  },
@@ -9729,7 +9741,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 128,
+ "city_page": 129,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true
