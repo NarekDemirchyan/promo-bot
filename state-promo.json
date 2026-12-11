@@ -5116,23 +5116,12 @@
    "Yerevan City|id:192887|420|250": "2027-02-09",
    "Yerevan City|id:192783|420|250": "2027-02-09",
    "Yerevan City|id:192327|420|360": "2027-02-09",
-   "Yerevan City|id:192326|420|360": "2027-02-09"
+   "Yerevan City|id:192326|420|360": "2027-02-09",
+   "Yerevan City|id:6888|420|320": "2027-02-09"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Զուգարանի թուղթ «Zewa Deluxe Delicate Care» 32 հատ",
-    "old": 6210,
-    "new": 5560,
-    "pct": 10,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/tualetnaya_bumaga/858436/",
-    "unit": "",
-    "key": "SAS|id:858436|6210|5560"
-   },
    {
     "store": "SAS",
     "title": "Չիպս լոլիկի համով «Lays» 40գ",
@@ -9711,12 +9700,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176038.png",
     "url": "https://yerevan-city.am/shop/product-details/192326",
     "key": "Yerevan City|id:192326|420|360"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սննդային թաղանթ «Ֆրեկեն Բոկ» 20մ",
+    "old": 420,
+    "new": 320,
+    "pct": 24,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1020586.png",
+    "url": "https://yerevan-city.am/shop/product-details/6888",
+    "key": "Yerevan City|id:6888|420|320"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-11T22:47:24.864033+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-11T23:07:18.877342+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
