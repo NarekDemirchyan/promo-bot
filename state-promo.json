@@ -5118,23 +5118,12 @@
    "Yerevan City|id:192783|420|250": "2027-02-09",
    "Yerevan City|id:192327|420|360": "2027-02-09",
    "Yerevan City|id:192326|420|360": "2027-02-09",
-   "Yerevan City|id:6888|420|320": "2027-02-09"
+   "Yerevan City|id:6888|420|320": "2027-02-09",
+   "Yerevan City|id:15352|420|390": "2027-02-09"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Չիպս լոլիկի համով «Lays» 40գ",
-    "old": 710,
-    "new": 360,
-    "pct": 49,
-    "until": "21.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/chipsy/763100/",
-    "unit": "",
-    "key": "SAS|id:763100|710|360"
-   },
    {
     "store": "SAS",
     "title": "Երշիկային արտադրանք պիկանտ հում-ապխտած «Բեկոն» 400գ",
@@ -9713,12 +9702,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1020586.png",
     "url": "https://yerevan-city.am/shop/product-details/6888",
     "key": "Yerevan City|id:6888|420|320"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Խտացրած կաթ «Գուստիյար» 0.2% փաթեթ 270գր",
+    "old": 420,
+    "new": 390,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1043660.png",
+    "url": "https://yerevan-city.am/shop/product-details/15352",
+    "key": "Yerevan City|id:15352|420|390"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-11T23:32:41.728519+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-11T23:47:29.469199+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
