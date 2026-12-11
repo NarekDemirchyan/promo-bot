@@ -5088,23 +5088,12 @@
    "Yerevan City|id:181005|450|240": "2027-02-09",
    "Yerevan City|id:180718|450|380": "2027-02-09",
    "Yerevan City|id:191742|440|290": "2027-02-09",
-   "Yerevan City|id:155049|440|390": "2027-02-09"
+   "Yerevan City|id:155049|440|390": "2027-02-09",
+   "Yerevan City|id:7429|440|410": "2027-02-09"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Գունային բալզամ «Тоника №3.68» 150մլ",
-    "old": 1370,
-    "new": 1220,
-    "pct": 11,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/kraski_dlya_volos_ustarelo/974899/",
-    "unit": "",
-    "key": "SAS|id:974899|1370|1220"
-   },
    {
     "store": "SAS",
     "title": "Չիպս կծու «Doritos» 70գ",
@@ -9683,12 +9672,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1154485.png",
     "url": "https://yerevan-city.am/shop/product-details/155049",
     "key": "Yerevan City|id:155049|440|390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հեղուկ օճառ «Նաշ Սադ» կիտրոն 330մլ",
+    "old": 440,
+    "new": 410,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1009506.png",
+    "url": "https://yerevan-city.am/shop/product-details/7429",
+    "key": "Yerevan City|id:7429|440|410"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-11T13:17:32.053745+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-11T13:32:34.805842+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
