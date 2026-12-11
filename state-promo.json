@@ -5066,23 +5066,12 @@
    "Yerevan City|id:27173|490|245": "2027-02-09",
    "Yerevan City|id:14953|490|440": "2027-02-09",
    "Yerevan City|id:132414|480|390": "2027-02-09",
-   "Yerevan City|id:174912|480|450": "2027-02-09"
+   "Yerevan City|id:174912|480|450": "2027-02-09",
+   "Yerevan City|id:13910|480|420": "2027-02-09"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Սերուցք «President» 200գ, յուղայնությունը`23",
-    "old": 1000,
-    "new": 880,
-    "pct": 12,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/329/720/720380121212397.webp",
-    "url": "https://www.sas.am/catalog/slivki_kokteyl/651869/",
-    "unit": "",
-    "key": "SAS|id:651869|1000|880"
-   },
    {
     "store": "SAS",
     "title": "Պատրաստի նախաճաշ «Post Fruity Pebbles» 425գ",
@@ -9661,12 +9650,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168534.png",
     "url": "https://yerevan-city.am/shop/product-details/174912",
     "key": "Yerevan City|id:174912|480|450"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Աղբի պարկեր «Ֆրեկեն Բոկ» 35լ 30հտ",
+    "old": 480,
+    "new": 420,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1035049.png",
+    "url": "https://yerevan-city.am/shop/product-details/13910",
+    "key": "Yerevan City|id:13910|480|420"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-11T06:02:56.492555+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-11T06:20:16.316051+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
