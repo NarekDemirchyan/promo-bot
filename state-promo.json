@@ -5192,23 +5192,12 @@
    "Yerevan City|id:29852|410|350": "2027-02-10",
    "Yerevan City|id:170897|410|320": "2027-02-10",
    "Yerevan City|id:4675|410|360": "2027-02-10",
-   "Yerevan City|id:4774|410|360": "2027-02-10"
+   "Yerevan City|id:4774|410|360": "2027-02-10",
+   "Yerevan City|id:73909|430|330": "2027-02-11"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Օղի «Summum» 0.7լ",
-    "old": 13900,
-    "new": 12500,
-    "pct": 10,
-    "until": "08.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/importnoe/584543/",
-    "unit": "",
-    "key": "SAS|id:584543|13900|12500"
-   },
    {
     "store": "SAS",
     "title": "Ըմպելիք սպիտակուցային վանիլային համով «Parmalat» 500մլ",
@@ -9787,12 +9776,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1017487.png",
     "url": "https://yerevan-city.am/shop/product-details/4774",
     "key": "Yerevan City|id:4774|410|360"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թեյ սև «Լիսմա» 25x1.8գր",
+    "old": 430,
+    "new": 330,
+    "pct": 23,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1116881.png",
+    "url": "https://yerevan-city.am/shop/product-details/73909",
+    "key": "Yerevan City|id:73909|430|330"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-13T00:17:20.854363+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-13T00:32:30.643672+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -9801,7 +9801,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 135,
+ "city_page": 136,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true
