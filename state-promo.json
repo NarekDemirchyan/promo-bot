@@ -5148,23 +5148,12 @@
    "Yerevan City|id:180474|420|325": "2027-02-10",
    "Yerevan City|id:17482|420|370": "2027-02-10",
    "Yerevan City|id:17490|420|370": "2027-02-10",
-   "Yerevan City|id:140893|420|370": "2027-02-10"
+   "Yerevan City|id:140893|420|370": "2027-02-10",
+   "Yerevan City|id:191507|420|250": "2027-02-10"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Կաթ «Parmalat» 1լ, յուղայնությունը`0.5",
-    "old": 1470,
-    "new": 1030,
-    "pct": 30,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/moloko/100453/",
-    "unit": "",
-    "key": "SAS|id:100453|1470|1030"
-   },
    {
     "store": "SAS",
     "title": "Սերուցք «President» 200գ, յուղայնությունը`11",
@@ -9743,12 +9732,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1057282.png",
     "url": "https://yerevan-city.am/shop/product-details/140893",
     "key": "Yerevan City|id:140893|420|370"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տարա ձեթի համար «Բագեր» 500մլ ԲԳ-286",
+    "old": 420,
+    "new": 250,
+    "pct": 40,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175237.png",
+    "url": "https://yerevan-city.am/shop/product-details/191507",
+    "key": "Yerevan City|id:191507|420|250"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-12T09:32:30.076212+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-12T09:47:28.940024+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
