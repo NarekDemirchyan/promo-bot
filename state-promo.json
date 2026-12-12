@@ -2669,7 +2669,8 @@
    "SAS|id:20329|2190|1650": "2027-01-03",
    "SAS|id:575658|1090|970": "2026-12-31",
    "SAS|id:8114|960|810": "2026-12-17",
-   "SAS|id:83291|110|90": "2027-01-03"
+   "SAS|id:83291|110|90": "2027-01-03",
+   "SAS|id:83053|690|590": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -7581,20 +7582,21 @@
     "url": "https://www.sas.am/catalog/rastvorimyy_kofe/83291/",
     "unit": "",
     "key": "SAS|id:83291|110|90"
+   },
+   {
+    "store": "SAS",
+    "title": "Սուրճ աղացած «Կաֆֆա Գոլդ» 100գ",
+    "old": 690,
+    "new": 590,
+    "pct": 14,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/molotyy/83053/",
+    "unit": "",
+    "key": "SAS|id:83053|690|590"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Օդի թարմացուցիչ «Գարդեն» փունջ 300մլ",
-    "old": 520,
-    "new": 420,
-    "pct": 19,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1152487.png",
-    "url": "https://yerevan-city.am/shop/product-details/133089",
-    "key": "Yerevan City|id:133089|520|420"
-   },
    {
     "store": "Yerevan City",
     "title": "Չիպս «Պրիփս» թթվասեր և սոխ 80գր",
@@ -9787,8 +9789,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-12T23:17:29.567974+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-12T23:32:40.381026+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
