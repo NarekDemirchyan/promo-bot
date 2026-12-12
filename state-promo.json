@@ -2666,7 +2666,8 @@
    "SAS|id:125607|890|830": "2027-01-03",
    "SAS|id:129310|880|670": "2027-01-03",
    "SAS|id:75006|920|730": "2027-01-03",
-   "SAS|id:20329|2190|1650": "2027-01-03"
+   "SAS|id:20329|2190|1650": "2027-01-03",
+   "SAS|id:575658|1090|970": "2026-12-31"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -7575,20 +7576,21 @@
     "url": "https://www.sas.am/catalog/batareyka/20329/",
     "unit": "",
     "key": "SAS|id:20329|2190|1650"
+   },
+   {
+    "store": "SAS",
+    "title": "Սիդր խնձորի «Դարգետ» 0.33լ",
+    "old": 1090,
+    "new": 970,
+    "pct": 11,
+    "until": "28.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/848/639/6392203577399753.webp",
+    "url": "https://www.sas.am/catalog/kokteyl_energeticheskiy_napitok/575658/",
+    "unit": "",
+    "key": "SAS|id:575658|1090|970"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Չիպս «Պրիփս» պանիր 80գր",
-    "old": 520,
-    "new": 390,
-    "pct": 25,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1173966.png",
-    "url": "https://yerevan-city.am/shop/product-details/180237",
-    "key": "Yerevan City|id:180237|520|390"
-   },
    {
     "store": "Yerevan City",
     "title": "Օդի թարմացուցիչ «Գարդեն» կանաչ խնձոր 300մլ",
@@ -9781,8 +9783,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-12T21:21:32.893137+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-12T21:47:22.854673+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
