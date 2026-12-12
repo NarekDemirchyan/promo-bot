@@ -5188,23 +5188,12 @@
    "Yerevan City|id:170900|410|320": "2027-02-10",
    "Yerevan City|id:170899|410|320": "2027-02-10",
    "Yerevan City|id:29852|410|350": "2027-02-10",
-   "Yerevan City|id:170897|410|320": "2027-02-10"
+   "Yerevan City|id:170897|410|320": "2027-02-10",
+   "Yerevan City|id:4675|410|360": "2027-02-10"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Անձեռոցիկ խոնավ «Smile Dragon Men» 48 հատ",
-    "old": 890,
-    "new": 760,
-    "pct": 15,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/vetwip_es/858420/",
-    "unit": "",
-    "key": "SAS|id:858420|890|760"
-   },
    {
     "store": "SAS",
     "title": "Պատիճ սուրճի «Lavazza Qualita Oro» 10հատ, 55գ",
@@ -9783,12 +9772,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1164563.png",
     "url": "https://yerevan-city.am/shop/product-details/170897",
     "key": "Yerevan City|id:170897|410|320"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Անձեռոցիկներ «Սիլկ Սոֆթ» երկշերտ 150հտ",
+    "old": 410,
+    "new": 360,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1022671.png",
+    "url": "https://yerevan-city.am/shop/product-details/4675",
+    "key": "Yerevan City|id:4675|410|360"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-12T23:02:52.633841+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-12T23:17:29.567974+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
