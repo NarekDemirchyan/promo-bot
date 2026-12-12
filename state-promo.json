@@ -5164,23 +5164,12 @@
    "Yerevan City|id:173914|420|370": "2027-02-10",
    "Yerevan City|id:68984|420|230": "2027-02-10",
    "Yerevan City|id:292|410|355": "2027-02-10",
-   "Yerevan City|id:194270|410|320": "2027-02-10"
+   "Yerevan City|id:194270|410|320": "2027-02-10",
+   "Yerevan City|id:195103|410|320": "2027-02-10"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Ձեթ արևածաղկի «Luglio» 1լ",
-    "old": 1940,
-    "new": 1550,
-    "pct": 20,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/rastitelnoe/98415/",
-    "unit": "",
-    "key": "SAS|id:98415|1940|1550"
-   },
    {
     "store": "SAS",
     "title": "Հյութ պարունակող ըմպելիք նարնջի «Zuegg Arancia Zero» 1000մլ",
@@ -9759,12 +9748,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178042.png",
     "url": "https://yerevan-city.am/shop/product-details/194270",
     "key": "Yerevan City|id:194270|410|320"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Օճառ «Սեյֆգրդ» լավանդայի բույր 100գր",
+    "old": 410,
+    "new": 320,
+    "pct": 22,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178896.png",
+    "url": "https://yerevan-city.am/shop/product-details/195103",
+    "key": "Yerevan City|id:195103|410|320"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-12T15:02:45.987344+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-12T15:20:11.200734+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
