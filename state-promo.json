@@ -5182,23 +5182,12 @@
    "Yerevan City|id:180476|410|320": "2027-02-10",
    "Yerevan City|id:180475|410|320": "2027-02-10",
    "Yerevan City|id:170901|410|320": "2027-02-10",
-   "Yerevan City|id:170900|410|320": "2027-02-10"
+   "Yerevan City|id:170900|410|320": "2027-02-10",
+   "Yerevan City|id:170899|410|320": "2027-02-10"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Ռոմ «Havana Club Cuban Spiced» 0.7լ",
-    "old": 11400,
-    "new": 10090,
-    "pct": 11,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/rom_i_tekilla/504926/",
-    "unit": "",
-    "key": "SAS|id:504926|11400|10090"
-   },
    {
     "store": "SAS",
     "title": "Սալյամի կտրատած «Simonini» 100գ",
@@ -9777,12 +9766,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1164566.png",
     "url": "https://yerevan-city.am/shop/product-details/170900",
     "key": "Yerevan City|id:170900|410|320"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գազավորված ըմպելիք «ՕԿՖ» հապալաս 350մլ",
+    "old": 410,
+    "new": 320,
+    "pct": 22,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1164565.png",
+    "url": "https://yerevan-city.am/shop/product-details/170899",
+    "key": "Yerevan City|id:170899|410|320"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-12T21:02:52.739514+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-12T21:21:32.893137+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
