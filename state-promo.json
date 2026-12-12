@@ -2651,7 +2651,8 @@
    "SAS|id:112288|3990|3530": "2027-01-21",
    "SAS|id:42920|8450|7150": "2027-01-21",
    "SAS|id:262449|200|180": "2027-01-03",
-   "SAS|id:130428|1570|1340": "2027-01-03"
+   "SAS|id:130428|1570|1340": "2027-01-03",
+   "SAS|id:4304|1090|990": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -7545,20 +7546,21 @@
     "url": "https://www.sas.am/catalog/dlya_polosti_rta/130428/",
     "unit": "",
     "key": "SAS|id:130428|1570|1340"
+   },
+   {
+    "store": "SAS",
+    "title": "Հյութ տոմատի «Յան» 930մլ",
+    "old": 1090,
+    "new": 990,
+    "pct": 9,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/sok/4304/",
+    "unit": "",
+    "key": "SAS|id:4304|1090|990"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Բամբակե սկավառակ «Լեդի Քոթն» 120հտ",
-    "old": 540,
-    "new": 430,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1002459.png",
-    "url": "https://yerevan-city.am/shop/product-details/3693",
-    "key": "Yerevan City|id:3693|540|430"
-   },
    {
     "store": "Yerevan City",
     "title": "Գարեջուր «Ժիգուլի» Բարնոե թ/տ 0.45լ",
@@ -9751,8 +9753,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-12T11:02:58.717944+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-12T11:20:27.462986+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
