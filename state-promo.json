@@ -5156,23 +5156,12 @@
    "Yerevan City|id:191507|420|250": "2027-02-10",
    "Yerevan City|id:174473|420|210": "2027-02-10",
    "Yerevan City|id:15530|420|380": "2027-02-10",
-   "Yerevan City|id:173925|420|370": "2027-02-10"
+   "Yerevan City|id:173925|420|370": "2027-02-10",
+   "Yerevan City|id:173914|420|370": "2027-02-10"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Տոմատի մածուկ «Արտֆուդ» 750գ",
-    "old": 1150,
-    "new": 1040,
-    "pct": 10,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/pasta_tomatnaya/130638/",
-    "unit": "",
-    "key": "SAS|id:130638|1150|1040"
-   },
    {
     "store": "SAS",
     "title": "Անձեռոցիկ «Պապիրուս» 70հատ",
@@ -9751,12 +9740,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167520.png",
     "url": "https://yerevan-city.am/shop/product-details/173925",
     "key": "Yerevan City|id:173925|420|370"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Քսուք-օճառ «Քամեյ» բերգամոտ և սանդալափայտ 85գր",
+    "old": 420,
+    "new": 370,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167509.png",
+    "url": "https://yerevan-city.am/shop/product-details/173914",
+    "key": "Yerevan City|id:173914|420|370"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-12T12:17:55.196444+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-12T12:35:02.600857+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
