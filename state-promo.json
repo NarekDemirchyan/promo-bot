@@ -5190,23 +5190,12 @@
    "Yerevan City|id:170899|410|320": "2027-02-10",
    "Yerevan City|id:29852|410|350": "2027-02-10",
    "Yerevan City|id:170897|410|320": "2027-02-10",
-   "Yerevan City|id:4675|410|360": "2027-02-10"
+   "Yerevan City|id:4675|410|360": "2027-02-10",
+   "Yerevan City|id:4774|410|360": "2027-02-10"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Պատիճ սուրճի «Lavazza Qualita Oro» 10հատ, 55գ",
-    "old": 3110,
-    "new": 2620,
-    "pct": 16,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/414/210/2104551553239299.webp",
-    "url": "https://www.sas.am/catalog/drugoy/851316/",
-    "unit": "",
-    "key": "SAS|id:851316|3110|2620"
-   },
    {
     "store": "SAS",
     "title": "Օղի «Summum» 0.7լ",
@@ -9785,12 +9774,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1022671.png",
     "url": "https://yerevan-city.am/shop/product-details/4675",
     "key": "Yerevan City|id:4675|410|360"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սպիտակեցնող միջոց «Դեսքլոր» 1լ",
+    "old": 410,
+    "new": 360,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1017487.png",
+    "url": "https://yerevan-city.am/shop/product-details/4774",
+    "key": "Yerevan City|id:4774|410|360"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-12T23:32:40.381026+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-12T23:52:12.145644+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -9799,7 +9799,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 134,
+ "city_page": 135,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true
