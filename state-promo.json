@@ -2647,7 +2647,8 @@
    "SAS|id:180081|2290|1750": "2027-01-03",
    "SAS|id:88118|1570|1390": "2027-01-03",
    "SAS|id:7820|890|690": "2027-01-03",
-   "SAS|id:604918|370|350": "2026-12-31"
+   "SAS|id:604918|370|350": "2026-12-31",
+   "SAS|id:112288|3990|3530": "2027-01-21"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -7537,20 +7538,21 @@
     "url": "https://www.sas.am/catalog/armyanskoe/604918/",
     "unit": "",
     "key": "SAS|id:604918|370|350"
+   },
+   {
+    "store": "SAS",
+    "title": "Կոնֆետներ կոկոսի «Raffaello» 200գ",
+    "old": 3990,
+    "new": 3530,
+    "pct": 12,
+    "until": "18.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/konfety_v_upakovke/112288/",
+    "unit": "",
+    "key": "SAS|id:112288|3990|3530"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Հյութ պարունակող ըմպելիք «Մենք» լոլիկ, կծու 0.97լ",
-    "old": 550,
-    "new": 510,
-    "pct": 7,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1042265.png",
-    "url": "https://yerevan-city.am/shop/product-details/18136",
-    "key": "Yerevan City|id:18136|550|510"
-   },
    {
     "store": "Yerevan City",
     "title": "Ծամվող մարմելադ «Հարիբո» Մայամի ֆիզ 85գր",
@@ -9743,8 +9745,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-12T08:32:47.535030+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-12T08:48:41.491132+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
