@@ -5174,23 +5174,12 @@
    "Yerevan City|id:688|410|355": "2027-02-10",
    "Yerevan City|id:1192|410|330": "2027-02-10",
    "Yerevan City|id:1213|410|330": "2027-02-10",
-   "Yerevan City|id:196453|410|295": "2027-02-10"
+   "Yerevan City|id:196453|410|295": "2027-02-10",
+   "Yerevan City|id:180476|410|320": "2027-02-10"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Գինի սպիտակ «Kangun Wineva» 0.75լ",
-    "old": 2090,
-    "new": 1950,
-    "pct": 7,
-    "until": "08.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/armyanskoe_vino/635651/",
-    "unit": "",
-    "key": "SAS|id:635651|2090|1950"
-   },
    {
     "store": "SAS",
     "title": "Շամպուն «Elseve Гиалурон» 250մլ",
@@ -9769,12 +9758,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181557.png",
     "url": "https://yerevan-city.am/shop/product-details/196453",
     "key": "Yerevan City|id:196453|410|295"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գազավորված ըմպելիք «ՕԿՖ» կիվի 350մլ",
+    "old": 410,
+    "new": 320,
+    "pct": 22,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174201.png",
+    "url": "https://yerevan-city.am/shop/product-details/180476",
+    "key": "Yerevan City|id:180476|410|320"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-12T18:17:26.985465+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-12T18:33:00.627447+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
