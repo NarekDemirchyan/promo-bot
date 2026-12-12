@@ -5144,23 +5144,12 @@
    "Yerevan City|id:180472|420|325": "2027-02-10",
    "Yerevan City|id:180473|420|325": "2027-02-10",
    "Yerevan City|id:180474|420|325": "2027-02-10",
-   "Yerevan City|id:17482|420|370": "2027-02-10"
+   "Yerevan City|id:17482|420|370": "2027-02-10",
+   "Yerevan City|id:17490|420|370": "2027-02-10"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Սպագետտի «Barilla № 5» 500գ",
-    "old": 840,
-    "new": 690,
-    "pct": 18,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/198/925/9251183039205317.webp",
-    "url": "https://www.sas.am/catalog/spagetti_kapelini/3268/",
-    "unit": "",
-    "key": "SAS|id:3268|840|690"
-   },
    {
     "store": "SAS",
     "title": "Երշիկային արտադրանք եփած «Բեկոն Բժշկական Ընտանեկան» 320գ",
@@ -9739,12 +9728,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1057280.png",
     "url": "https://yerevan-city.am/shop/product-details/17482",
     "key": "Yerevan City|id:17482|420|370"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Օճառ «Քամեյ» ռոմանտիկ 85գր",
+    "old": 420,
+    "new": 370,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1057277.png",
+    "url": "https://yerevan-city.am/shop/product-details/17490",
+    "key": "Yerevan City|id:17490|420|370"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-12T08:17:31.178812+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-12T08:32:47.535030+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
