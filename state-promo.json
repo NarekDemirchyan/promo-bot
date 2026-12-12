@@ -5158,23 +5158,12 @@
    "Yerevan City|id:174473|420|210": "2027-02-10",
    "Yerevan City|id:15530|420|380": "2027-02-10",
    "Yerevan City|id:173925|420|370": "2027-02-10",
-   "Yerevan City|id:173914|420|370": "2027-02-10"
+   "Yerevan City|id:173914|420|370": "2027-02-10",
+   "Yerevan City|id:68984|420|230": "2027-02-10"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Անձեռոցիկ «Պապիրուս» 70հատ",
-    "old": 540,
-    "new": 450,
-    "pct": 17,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/576/042/0426963021843457.webp",
-    "url": "https://www.sas.am/catalog/salfetki/7693/",
-    "unit": "",
-    "key": "SAS|id:7693|540|450"
-   },
    {
     "store": "SAS",
     "title": "Մակարոն «Barilla Penne Rigate №73» 500գ",
@@ -9753,12 +9742,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167509.png",
     "url": "https://yerevan-city.am/shop/product-details/173914",
     "key": "Yerevan City|id:173914|420|370"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մանկական խոնավ անձեռոցիկներ «Սմարտ» էնիմալս 50հտ",
+    "old": 420,
+    "new": 230,
+    "pct": 45,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1113697.png",
+    "url": "https://yerevan-city.am/shop/product-details/68984",
+    "key": "Yerevan City|id:68984|420|230"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-12T13:02:55.517668+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-12T13:17:24.282644+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
