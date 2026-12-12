@@ -5172,23 +5172,12 @@
    "Yerevan City|id:195103|410|320": "2027-02-10",
    "Yerevan City|id:688|410|355": "2027-02-10",
    "Yerevan City|id:1192|410|330": "2027-02-10",
-   "Yerevan City|id:1213|410|330": "2027-02-10"
+   "Yerevan City|id:1213|410|330": "2027-02-10",
+   "Yerevan City|id:196453|410|295": "2027-02-10"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Գինի սպիտակ «Նարդվան» 0.75լ",
-    "old": 1590,
-    "new": 1490,
-    "pct": 6,
-    "until": "08.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/armyanskoe_vino/792767/",
-    "unit": "",
-    "key": "SAS|id:792767|1590|1490"
-   },
    {
     "store": "SAS",
     "title": "Գինի սպիտակ «Kangun Wineva» 0.75լ",
@@ -9767,12 +9756,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1088160.png",
     "url": "https://yerevan-city.am/shop/product-details/1213",
     "key": "Yerevan City|id:1213|410|330"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Օճառ «Սեյֆգրդ» դասական 100գր",
+    "old": 410,
+    "new": 295,
+    "pct": 28,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181557.png",
+    "url": "https://yerevan-city.am/shop/product-details/196453",
+    "key": "Yerevan City|id:196453|410|295"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-12T17:32:35.425287+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-12T17:50:13.905683+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
