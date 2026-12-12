@@ -5146,23 +5146,12 @@
    "Yerevan City|id:180473|420|325": "2027-02-10",
    "Yerevan City|id:180474|420|325": "2027-02-10",
    "Yerevan City|id:17482|420|370": "2027-02-10",
-   "Yerevan City|id:17490|420|370": "2027-02-10"
+   "Yerevan City|id:17490|420|370": "2027-02-10",
+   "Yerevan City|id:140893|420|370": "2027-02-10"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Երշիկային արտադրանք եփած «Բեկոն Բժշկական Ընտանեկան» 320գ",
-    "old": 1120,
-    "new": 950,
-    "pct": 15,
-    "until": "14.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/357/776/776393681186163.webp",
-    "url": "https://www.sas.am/catalog/varenaya_kolbasa/2811/",
-    "unit": "",
-    "key": "SAS|id:2811|1120|950"
-   },
    {
     "store": "SAS",
     "title": "Կաթ «Parmalat» 1լ, յուղայնությունը`0.5",
@@ -9741,12 +9730,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1057277.png",
     "url": "https://yerevan-city.am/shop/product-details/17490",
     "key": "Yerevan City|id:17490|420|370"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Օճառ «Քամեյ» մեջիքլ սփելլ 85գր",
+    "old": 420,
+    "new": 370,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1057282.png",
+    "url": "https://yerevan-city.am/shop/product-details/140893",
+    "key": "Yerevan City|id:140893|420|370"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-12T08:48:41.491132+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-12T09:04:36.716952+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
