@@ -5184,23 +5184,12 @@
    "Yerevan City|id:180475|410|320": "2027-02-10",
    "Yerevan City|id:170901|410|320": "2027-02-10",
    "Yerevan City|id:170900|410|320": "2027-02-10",
-   "Yerevan City|id:170899|410|320": "2027-02-10"
+   "Yerevan City|id:170899|410|320": "2027-02-10",
+   "Yerevan City|id:29852|410|350": "2027-02-10"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Սալյամի կտրատած «Simonini» 100գ",
-    "old": 1280,
-    "new": 900,
-    "pct": 30,
-    "until": "30.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/myasnaya_narezka/328134/",
-    "unit": "",
-    "key": "SAS|id:328134|1280|900"
-   },
    {
     "store": "SAS",
     "title": "Վաֆլե ձողիկներ մուգ շոկոլադով «Papadopoulos Caprice Dark» 115գ",
@@ -9779,12 +9768,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1164565.png",
     "url": "https://yerevan-city.am/shop/product-details/170899",
     "key": "Yerevan City|id:170899|410|320"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սպունգ սպասքի համար «Աննա Զարադնա» 1հտ ՊՍ-7294",
+    "old": 410,
+    "new": 350,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1090309.png",
+    "url": "https://yerevan-city.am/shop/product-details/29852",
+    "key": "Yerevan City|id:29852|410|350"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-12T21:47:22.854673+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-12T22:02:45.813699+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
