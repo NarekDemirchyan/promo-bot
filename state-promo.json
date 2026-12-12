@@ -5142,23 +5142,12 @@
    "Yerevan City|id:176103|450|310": "2027-02-10",
    "Yerevan City|id:180472|420|325": "2027-02-10",
    "Yerevan City|id:180473|420|325": "2027-02-10",
-   "Yerevan City|id:180474|420|325": "2027-02-10"
+   "Yerevan City|id:180474|420|325": "2027-02-10",
+   "Yerevan City|id:17482|420|370": "2027-02-10"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Խտացրած կաթ «Алексеевское» 360գ, յուղայնությունը` 8.5",
-    "old": 1090,
-    "new": 990,
-    "pct": 9,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/sgushchennoe_moloko/5957/",
-    "unit": "",
-    "key": "SAS|id:5957|1090|990"
-   },
    {
     "store": "SAS",
     "title": "Սպագետտի «Barilla № 5» 500գ",
@@ -9737,12 +9726,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174199.png",
     "url": "https://yerevan-city.am/shop/product-details/180474",
     "key": "Yerevan City|id:180474|420|325"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Օճառ «Քամեյ» թուրինջ 85գր",
+    "old": 420,
+    "new": 370,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1057280.png",
+    "url": "https://yerevan-city.am/shop/product-details/17482",
+    "key": "Yerevan City|id:17482|420|370"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-12T07:33:11.862359+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-12T07:50:23.259900+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
