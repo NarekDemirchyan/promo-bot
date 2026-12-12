@@ -5150,7 +5150,8 @@
    "Yerevan City|id:17482|420|370": "2027-02-10",
    "Yerevan City|id:17490|420|370": "2027-02-10",
    "Yerevan City|id:140893|420|370": "2027-02-10",
-   "Yerevan City|id:191507|420|250": "2027-02-10"
+   "Yerevan City|id:191507|420|250": "2027-02-10",
+   "Yerevan City|id:174473|420|210": "2027-02-10"
   }
  },
  "queues": {
@@ -9745,6 +9746,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175237.png",
     "url": "https://yerevan-city.am/shop/product-details/191507",
     "key": "Yerevan City|id:191507|420|250"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թաս պլաստմասե «Դունյա» քառ. 2.3լ",
+    "old": 420,
+    "new": 210,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168077.png",
+    "url": "https://yerevan-city.am/shop/product-details/174473",
+    "key": "Yerevan City|id:174473|420|210"
    }
   ]
  },
