@@ -5188,18 +5188,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Ադի-բուդի հավի «Мираторг» 200գ",
-    "old": 1210,
-    "new": 1070,
-    "pct": 12,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/848/760/7605814158029594.webp",
-    "url": "https://www.sas.am/catalog/palochki_naggetsy/537763/",
-    "unit": "",
-    "key": "SAS|id:537763|1210|1070"
-   },
-   {
-    "store": "SAS",
     "title": "Ռոմ «Havana Club Cuban Spiced» 0.7լ",
     "old": 11400,
     "new": 10090,
@@ -9791,8 +9779,8 @@
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-12T20:20:36.219261+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-12T20:47:33.011790+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
