@@ -5194,23 +5194,12 @@
    "Yerevan City|id:170897|410|320": "2027-02-10",
    "Yerevan City|id:4675|410|360": "2027-02-10",
    "Yerevan City|id:4774|410|360": "2027-02-10",
-   "Yerevan City|id:73909|430|330": "2027-02-11"
+   "Yerevan City|id:73909|430|330": "2027-02-11",
+   "Yerevan City|id:180174|400|320": "2027-02-11"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Ըմպելիք սպիտակուցային վանիլային համով «Parmalat» 500մլ",
-    "old": 1350,
-    "new": 1050,
-    "pct": 22,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/slivki_kokteyl/832812/",
-    "unit": "",
-    "key": "SAS|id:832812|1350|1050"
-   },
    {
     "store": "SAS",
     "title": "Թխվածքաբլիթ շոկոլադե միջուկով «Lotus Biscoff» 150գ",
@@ -9789,12 +9778,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1116881.png",
     "url": "https://yerevan-city.am/shop/product-details/73909",
     "key": "Yerevan City|id:73909|430|330"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ծովախեցգետնի ձողիկներ «Վիչի» ԿրաբՕԿ 180գր",
+    "old": 400,
+    "new": 320,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1173893.png",
+    "url": "https://yerevan-city.am/shop/product-details/180174",
+    "key": "Yerevan City|id:180174|400|320"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-13T00:47:20.176696+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-13T01:05:24.388378+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
