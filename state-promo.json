@@ -2667,7 +2667,8 @@
    "SAS|id:129310|880|670": "2027-01-03",
    "SAS|id:75006|920|730": "2027-01-03",
    "SAS|id:20329|2190|1650": "2027-01-03",
-   "SAS|id:575658|1090|970": "2026-12-31"
+   "SAS|id:575658|1090|970": "2026-12-31",
+   "SAS|id:8114|960|810": "2026-12-17"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -7577,20 +7578,21 @@
     "url": "https://www.sas.am/catalog/kokteyl_energeticheskiy_napitok/575658/",
     "unit": "",
     "key": "SAS|id:575658|1090|970"
+   },
+   {
+    "store": "SAS",
+    "title": "Թեյ մրգային «Curtis» 20*1.7գ",
+    "old": 960,
+    "new": 810,
+    "pct": 16,
+    "until": "14.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/v_paketakh/8114/",
+    "unit": "",
+    "key": "SAS|id:8114|960|810"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Օդի թարմացուցիչ «Գարդեն» կանաչ խնձոր 300մլ",
-    "old": 520,
-    "new": 420,
-    "pct": 19,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1152486.png",
-    "url": "https://yerevan-city.am/shop/product-details/133088",
-    "key": "Yerevan City|id:133088|520|420"
-   },
    {
     "store": "Yerevan City",
     "title": "Դրաժե «Լակասիտոս» մատիտ 20գր",
@@ -9783,8 +9785,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-12T22:02:45.813699+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-12T22:17:21.031478+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
