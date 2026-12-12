@@ -5202,23 +5202,12 @@
    "Yerevan City|id:180174|400|320": "2027-02-11",
    "Yerevan City|id:175001|395|185": "2027-02-11",
    "Yerevan City|id:8361|395|310": "2027-02-11",
-   "Yerevan City|id:175000|395|185": "2027-02-11"
+   "Yerevan City|id:175000|395|185": "2027-02-11",
+   "Yerevan City|id:86791|395|326": "2027-02-11"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Յոգուրտային արտադրանք ելակի հյութով «Campina Нежный» 100գ, յուղայնությունը` 1.2",
-    "old": 190,
-    "new": 150,
-    "pct": 21,
-    "until": "14.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/yogurt_puding/58959/",
-    "unit": "",
-    "key": "SAS|id:58959|190|150"
-   },
    {
     "store": "SAS",
     "title": "Կաթ առանց լակտոզայի «Lactel» 1000գ, յուղայնությունը՝ 1.5",
@@ -9797,12 +9786,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168624.png",
     "url": "https://yerevan-city.am/shop/product-details/175000",
     "key": "Yerevan City|id:175000|395|185"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մայոնեզ «Պրիմո» դասական 50% 400գր",
+    "old": 395,
+    "new": 326,
+    "pct": 17,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1124627.png",
+    "url": "https://yerevan-city.am/shop/product-details/86791",
+    "key": "Yerevan City|id:86791|395|326"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-13T03:17:27.806205+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-13T03:35:51.820420+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -9811,7 +9811,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 136,
+ "city_page": 137,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true
