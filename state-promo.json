@@ -2673,7 +2673,8 @@
    "SAS|id:83053|690|590": "2027-01-03",
    "SAS|id:135533|730|650": "2026-12-31",
    "SAS|id:4089|830|760": "2027-01-03",
-   "SAS|id:169017|950|790": "2027-01-03"
+   "SAS|id:169017|950|790": "2027-01-03",
+   "SAS|id:950885|2390|2100": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -7589,20 +7590,21 @@
     "url": "https://www.sas.am/catalog/sous/169017/",
     "unit": "",
     "key": "SAS|id:169017|950|790"
+   },
+   {
+    "store": "SAS",
+    "title": "Մազերի կոնդիցիոներ «Dove Amino Serum Damage Expert» 350մլ",
+    "old": 2390,
+    "new": 2100,
+    "pct": 12,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/balzam_dlya_volos/950885/",
+    "unit": "",
+    "key": "SAS|id:950885|2390|2100"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Շոկոլադե սալիկ «Ալպեն գոլդ» Օրեո, բալի համով 85գր",
-    "old": 510,
-    "new": 430,
-    "pct": 16,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181256.png",
-    "url": "https://yerevan-city.am/shop/product-details/196153",
-    "key": "Yerevan City|id:196153|510|430"
-   },
    {
     "store": "Yerevan City",
     "title": "Հյութ պար.ըմպ. «ՕԿՖ» ԻքսՌ էլեկ.ձմեր-կիվի ա/շ 500մլ",
@@ -9795,8 +9797,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-13T01:47:31.311255+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-13T02:02:53.768011+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
