@@ -5138,23 +5138,12 @@
    "Yerevan City|id:6377|490|440": "2027-02-10",
    "Yerevan City|id:6771|480|240": "2027-02-10",
    "Yerevan City|id:176103|450|310": "2027-02-10",
-   "Yerevan City|id:180472|420|325": "2027-02-10"
+   "Yerevan City|id:180472|420|325": "2027-02-10",
+   "Yerevan City|id:180473|420|325": "2027-02-10"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Սննդի փաթեթավորման թաղանթ «Anna Zaradna» 30մ",
-    "old": 660,
-    "new": 570,
-    "pct": 14,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/177/645/6458833720424826.webp",
-    "url": "https://www.sas.am/catalog/plenka_pishchevaya_folga/137423/",
-    "unit": "",
-    "key": "SAS|id:137423|660|570"
-   },
    {
     "store": "SAS",
     "title": "Յոգուրտային արտադրանք ծիրանի և մանգոյի հյութով «Campina Нежный» 100գ, յուղայնությունը` 1.2",
@@ -9733,12 +9722,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174197.png",
     "url": "https://yerevan-city.am/shop/product-details/180472",
     "key": "Yerevan City|id:180472|420|325"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գազավորված ըմպելիք «ՕԿՖ» լայմ 350մլ",
+    "old": 420,
+    "new": 325,
+    "pct": 23,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174198.png",
+    "url": "https://yerevan-city.am/shop/product-details/180473",
+    "key": "Yerevan City|id:180473|420|325"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-12T06:17:20.173788+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-12T06:36:24.819086+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
