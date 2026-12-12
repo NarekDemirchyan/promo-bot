@@ -2642,7 +2642,8 @@
    "SAS|id:28369|11600|9800": "2027-01-11",
    "SAS|id:78698|520|460": "2027-01-21",
    "SAS|id:209452|660|590": "2027-01-21",
-   "SAS|id:32597|19500|18500": "2027-01-11"
+   "SAS|id:32597|19500|18500": "2027-01-11",
+   "SAS|id:520092|160|140": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -5134,7 +5135,8 @@
    "Yerevan City|id:176885|490|340": "2027-02-10",
    "Yerevan City|id:171735|490|245": "2027-02-10",
    "Yerevan City|id:6377|490|440": "2027-02-10",
-   "Yerevan City|id:6771|480|240": "2027-02-10"
+   "Yerevan City|id:6771|480|240": "2027-02-10",
+   "Yerevan City|id:176103|450|310": "2027-02-10"
   }
  },
  "queues": {
@@ -7526,6 +7528,18 @@
     "url": "https://www.sas.am/catalog/importnoe/32597/",
     "unit": "",
     "key": "SAS|id:32597|19500|18500"
+   },
+   {
+    "store": "SAS",
+    "title": "Անձեռոցիկ խոնավ մանկական «Պամա» 15 հատ",
+    "old": 160,
+    "new": 140,
+    "pct": 12,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/podguzniki/520092/",
+    "unit": "",
+    "key": "SAS|id:520092|160|140"
    }
   ],
   "Yerevan City": [
@@ -9717,6 +9731,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1085312.png",
     "url": "https://yerevan-city.am/shop/product-details/6771",
     "key": "Yerevan City|id:6771|480|240"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ավտոմեքենա կոլեկցիոն 1։64 ԲԵ6890-2",
+    "old": 450,
+    "new": 310,
+    "pct": 31,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169745.png",
+    "url": "https://yerevan-city.am/shop/product-details/176103",
+    "key": "Yerevan City|id:176103|450|310"
    }
   ]
  },
@@ -9731,7 +9756,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 133,
+ "city_page": 134,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true
