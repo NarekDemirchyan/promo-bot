@@ -2660,7 +2660,8 @@
    "SAS|id:34592|1350|1160": "2027-01-03",
    "SAS|id:956609|2390|2050": "2027-01-03",
    "SAS|id:897272|960|820": "2027-01-03",
-   "SAS|id:688184|750|650": "2027-01-10"
+   "SAS|id:688184|750|650": "2027-01-10",
+   "SAS|id:188430|2070|1710": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -7563,20 +7564,21 @@
     "url": "https://www.sas.am/catalog/batonchik/688184/",
     "unit": "",
     "key": "SAS|id:688184|750|650"
+   },
+   {
+    "store": "SAS",
+    "title": "Խմոր «Bontier Fillo» 500գ",
+    "old": 2070,
+    "new": 1710,
+    "pct": 17,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/392/232/23219859726895.webp",
+    "url": "https://www.sas.am/catalog/testo/188430/",
+    "unit": "",
+    "key": "SAS|id:188430|2070|1710"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Խյուս «ՖՆ» խնձոր, բանան-տանձ-թխվածք. ա/շ 6 90գր 6ամս. 90գր",
-    "old": 520,
-    "new": 420,
-    "pct": 19,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1141894.png",
-    "url": "https://yerevan-city.am/shop/product-details/110906",
-    "key": "Yerevan City|id:110906|520|420"
-   },
    {
     "store": "Yerevan City",
     "title": "Սպունգ սպասքի համար «Վորտեքս» 5հտ",
@@ -9769,8 +9771,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-12T17:17:28.559084+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-12T17:32:35.425287+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
