@@ -5178,7 +5178,8 @@
    "Yerevan City|id:1213|410|330": "2027-02-10",
    "Yerevan City|id:196453|410|295": "2027-02-10",
    "Yerevan City|id:180476|410|320": "2027-02-10",
-   "Yerevan City|id:180475|410|320": "2027-02-10"
+   "Yerevan City|id:180475|410|320": "2027-02-10",
+   "Yerevan City|id:170901|410|320": "2027-02-10"
   }
  },
  "queues": {
@@ -9773,6 +9774,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174200.png",
     "url": "https://yerevan-city.am/shop/product-details/180475",
     "key": "Yerevan City|id:180475|410|320"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գազավորված ըմպելիք «ՕԿՖ» ձմերուկ 350մլ",
+    "old": 410,
+    "new": 320,
+    "pct": 22,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1164567.png",
+    "url": "https://yerevan-city.am/shop/product-details/170901",
+    "key": "Yerevan City|id:170901|410|320"
    }
   ]
  },
