@@ -5136,23 +5136,12 @@
    "Yerevan City|id:171735|490|245": "2027-02-10",
    "Yerevan City|id:6377|490|440": "2027-02-10",
    "Yerevan City|id:6771|480|240": "2027-02-10",
-   "Yerevan City|id:176103|450|310": "2027-02-10"
+   "Yerevan City|id:176103|450|310": "2027-02-10",
+   "Yerevan City|id:180472|420|325": "2027-02-10"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Թղթե սրբիչ «Էկկա Պրեմիում Դելյուքս» 1 հատ",
-    "old": 1180,
-    "new": 990,
-    "pct": 16,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/bum_polotentsa/262443/",
-    "unit": "",
-    "key": "SAS|id:262443|1180|990"
-   },
    {
     "store": "SAS",
     "title": "Սննդի փաթեթավորման թաղանթ «Anna Zaradna» 30մ",
@@ -9731,12 +9720,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169745.png",
     "url": "https://yerevan-city.am/shop/product-details/176103",
     "key": "Yerevan City|id:176103|450|310"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գազավորված ըմպելիք «ՕԿՖ» բալ 350մլ",
+    "old": 420,
+    "new": 325,
+    "pct": 23,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174197.png",
+    "url": "https://yerevan-city.am/shop/product-details/180472",
+    "key": "Yerevan City|id:180472|420|325"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-12T05:47:27.094937+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-12T06:02:58.745492+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
