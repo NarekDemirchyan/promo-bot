@@ -5186,18 +5186,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Կոնյակ «Վի Ընդ Էմ 3*» 0․5լ",
-    "old": 5690,
-    "new": 5290,
-    "pct": 7,
-    "until": "08.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/145/699/6999861561975757.webp",
-    "url": "https://www.sas.am/catalog/armyanskiy_konyak/552179/",
-    "unit": "",
-    "key": "SAS|id:552179|5690|5290"
-   },
-   {
-    "store": "SAS",
     "title": "Ադի-բուդի հավի «Мираторг» 200գ",
     "old": 1210,
     "new": 1070,
@@ -9789,8 +9777,8 @@
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-12T19:32:43.425269+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-12T20:02:51.427778+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
