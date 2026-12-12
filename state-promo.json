@@ -2645,7 +2645,8 @@
    "SAS|id:32597|19500|18500": "2027-01-11",
    "SAS|id:520092|160|140": "2027-01-03",
    "SAS|id:180081|2290|1750": "2027-01-03",
-   "SAS|id:88118|1570|1390": "2027-01-03"
+   "SAS|id:88118|1570|1390": "2027-01-03",
+   "SAS|id:7820|890|690": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -7533,20 +7534,21 @@
     "url": "https://www.sas.am/catalog/forhebathroom/88118/",
     "unit": "",
     "key": "SAS|id:88118|1570|1390"
+   },
+   {
+    "store": "SAS",
+    "title": "Հյութ խնձորի «Նոյան Պրեմիում» 1լ",
+    "old": 890,
+    "new": 690,
+    "pct": 22,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/150/348/3486733798701416.webp",
+    "url": "https://www.sas.am/catalog/sok/7820/",
+    "unit": "",
+    "key": "SAS|id:7820|890|690"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Նեկտար «Մենք» բալ-խնձոր 0.97լ",
-    "old": 550,
-    "new": 510,
-    "pct": 7,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1082121.png",
-    "url": "https://yerevan-city.am/shop/product-details/15401",
-    "key": "Yerevan City|id:15401|550|510"
-   },
    {
     "store": "Yerevan City",
     "title": "Պաքսիմատ «Ոսկե Ջրաղաց» 350գր",
@@ -9739,8 +9741,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-12T07:17:26.562646+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-12T07:33:11.862359+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
