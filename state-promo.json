@@ -5218,7 +5218,8 @@
    "Yerevan City|id:9939|390|320": "2027-02-11",
    "Yerevan City|id:9972|390|320": "2027-02-11",
    "Yerevan City|id:7317|390|310": "2027-02-11",
-   "Yerevan City|id:13471|390|320": "2027-02-11"
+   "Yerevan City|id:13471|390|320": "2027-02-11",
+   "Yerevan City|id:17626|390|325": "2027-02-11"
   }
  },
  "queues": {
@@ -9813,6 +9814,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1050278.png",
     "url": "https://yerevan-city.am/shop/product-details/13471",
     "key": "Yerevan City|id:13471|390|320"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կվաս «Մոնախ» պ/տ 1լ",
+    "old": 390,
+    "new": 325,
+    "pct": 17,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1090051.png",
+    "url": "https://yerevan-city.am/shop/product-details/17626",
+    "key": "Yerevan City|id:17626|390|325"
    }
   ]
  },
