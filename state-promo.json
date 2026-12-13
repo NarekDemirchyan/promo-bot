@@ -5277,23 +5277,12 @@
    "Yerevan City|id:176034|390|270": "2027-02-11",
    "Yerevan City|id:177725|620|460": "2027-02-12",
    "Yerevan City|id:1728|610|510": "2027-02-12",
-   "Yerevan City|id:96059|610|530": "2027-02-12"
+   "Yerevan City|id:96059|610|530": "2027-02-12",
+   "Yerevan City|id:13609|610|510": "2027-02-12"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Նեկտար կարմիր նարնջի «Յան» 930մլ",
-    "old": 1090,
-    "new": 990,
-    "pct": 9,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/163/731/7310552968931004.webp",
-    "url": "https://www.sas.am/catalog/sok/4298/",
-    "unit": "",
-    "key": "SAS|id:4298|1090|990"
-   },
    {
     "store": "SAS",
     "title": "Շոկոլադե-ընկուզային մածուկ «Nutella» 350գ",
@@ -9860,12 +9849,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1132071.png",
     "url": "https://yerevan-city.am/shop/product-details/96059",
     "key": "Yerevan City|id:96059|610|530"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Եգիպտացորեն քաղցր «Տոպ Սան» 425գր",
+    "old": 610,
+    "new": 510,
+    "pct": 16,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1059167.png",
+    "url": "https://yerevan-city.am/shop/product-details/13609",
+    "key": "Yerevan City|id:13609|610|510"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-14T01:15:34.527887+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-14T01:30:42.618037+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -9874,7 +9874,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 138,
+ "city_page": 139,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true
