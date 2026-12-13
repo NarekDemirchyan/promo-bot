@@ -2693,7 +2693,17 @@
    "SAS|id:98285|6980|5350": "2027-01-03",
    "SAS|id:737047|1580|1390": "2027-01-03",
    "SAS|id:89003|830|750": "2026-12-18",
-   "SAS|id:4525|2890|2550": "2027-01-03"
+   "SAS|id:4525|2890|2550": "2027-01-03",
+   "SAS|id:77398|20520|16600": "2027-01-11",
+   "SAS|id:866788|1460|1190": "2026-12-18",
+   "SAS|id:231667|100|70": "2027-01-03",
+   "SAS|id:82963|90|65": "2027-01-03",
+   "SAS|id:77620|7680|6900": "2027-01-01",
+   "SAS|id:930362|370|330": "2027-01-21",
+   "SAS|id:880941|520|460": "2027-01-21",
+   "SAS|id:858503|640|540": "2027-01-03",
+   "SAS|id:809538|570|320": "2026-12-18",
+   "SAS|id:551746|1220|970": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -7530,20 +7540,129 @@
     "url": "https://www.sas.am/catalog/importnyy_syr/4525/",
     "unit": "",
     "key": "SAS|id:4525|2890|2550"
+   },
+   {
+    "store": "SAS",
+    "title": "Շոկոլադե կոնֆետներ «Lindt»",
+    "old": 20520,
+    "new": 16600,
+    "pct": 19,
+    "until": "08.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/konfety_razvesnye/77398/",
+    "unit": "1 կգ",
+    "key": "SAS|id:77398|20520|16600"
+   },
+   {
+    "store": "SAS",
+    "title": "Շոկոլադե սալիկ պիստակով «Ritter Sport Pistachio» 100գ",
+    "old": 1460,
+    "new": 1190,
+    "pct": 18,
+    "until": "15.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/plitka/866788/",
+    "unit": "",
+    "key": "SAS|id:866788|1460|1190"
+   },
+   {
+    "store": "SAS",
+    "title": "Սրճային ըմպելիք լուծվող «Nescafe Mild» 14.5գ",
+    "old": 100,
+    "new": 70,
+    "pct": 30,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/rastvorimyy_kofe/231667/",
+    "unit": "",
+    "key": "SAS|id:231667|100|70"
+   },
+   {
+    "store": "SAS",
+    "title": "Սուրճ լուծվող «Jacobs Caramel Latte» 12գ",
+    "old": 90,
+    "new": 65,
+    "pct": 28,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/rastvorimyy_kofe/82963/",
+    "unit": "",
+    "key": "SAS|id:82963|90|65"
+   },
+   {
+    "store": "SAS",
+    "title": "Շոկոլադե կոնֆետներ «Золотое суфле»",
+    "old": 7680,
+    "new": 6900,
+    "pct": 10,
+    "until": "29.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/konfety_razvesnye/77620/",
+    "unit": "1 կգ",
+    "key": "SAS|id:77620|7680|6900"
+   },
+   {
+    "store": "SAS",
+    "title": "Վաֆլե բատոն կաթնային միջուկով «Kinder Tronky» 18գ",
+    "old": 370,
+    "new": 330,
+    "pct": 11,
+    "until": "18.01.2027",
+    "img": "https://www.sas.am/upload/Sh/imageCache/344/424/42479956875369.webp",
+    "url": "https://www.sas.am/catalog/batonchik/930362/",
+    "unit": "",
+    "key": "SAS|id:930362|370|330"
+   },
+   {
+    "store": "SAS",
+    "title": "Վաֆլի պնդուկի և կաթնային կրեմով «Kinder Bueno Dark» 43գ",
+    "old": 520,
+    "new": 460,
+    "pct": 12,
+    "until": "18.01.2027",
+    "img": "https://www.sas.am/upload/Sh/imageCache/411/848/84819757217440.webp",
+    "url": "https://www.sas.am/catalog/vafli_vafelnyy_tort/880941/",
+    "unit": "",
+    "key": "SAS|id:880941|520|460"
+   },
+   {
+    "store": "SAS",
+    "title": "Անձեռոցիկ «Tellus Premium» 100 հատ",
+    "old": 640,
+    "new": 540,
+    "pct": 16,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/290/312/3127232877143043.webp",
+    "url": "https://www.sas.am/catalog/salfetki/858503/",
+    "unit": "",
+    "key": "SAS|id:858503|640|540"
+   },
+   {
+    "store": "SAS",
+    "title": "Չորահաց-բրուսկետտա սունկի և կարագի «Krambals Forest Mushrooms & Butte» 70գ",
+    "old": 570,
+    "new": 320,
+    "pct": 44,
+    "until": "15.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/387/119/119809610949267.webp",
+    "url": "https://www.sas.am/catalog/chipsy/809538/",
+    "unit": "",
+    "key": "SAS|id:809538|570|320"
+   },
+   {
+    "store": "SAS",
+    "title": "Սուրճ աղացած «Carte Noire Cezve Extra Fine Grind» 80գ",
+    "old": 1220,
+    "new": 970,
+    "pct": 20,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/407/262/262664975056789.webp",
+    "url": "https://www.sas.am/catalog/molotyy/551746/",
+    "unit": "",
+    "key": "SAS|id:551746|1220|970"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Անձեռոցիկներ «Պապիրուս» եռաշերտ 150հտ",
-    "old": 530,
-    "new": 440,
-    "pct": 17,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1155255.png",
-    "url": "https://yerevan-city.am/shop/product-details/157593",
-    "key": "Yerevan City|id:157593|530|440"
-   },
    {
     "store": "Yerevan City",
     "title": "Կանաչ ոլոռ «Բոնդյուել» Նուրբ 212մլ",
@@ -9736,8 +9855,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-13T19:15:32.279061+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-13T19:35:55.505783+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
