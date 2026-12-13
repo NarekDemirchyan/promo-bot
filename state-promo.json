@@ -5220,23 +5220,12 @@
    "Yerevan City|id:9972|390|320": "2027-02-11",
    "Yerevan City|id:7317|390|310": "2027-02-11",
    "Yerevan City|id:13471|390|320": "2027-02-11",
-   "Yerevan City|id:17626|390|325": "2027-02-11"
+   "Yerevan City|id:17626|390|325": "2027-02-11",
+   "Yerevan City|id:7734|390|310": "2027-02-11"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Մաքրող կրեմ ունիվերսալ «Cif Active Fresh» 500մլ",
-    "old": 1570,
-    "new": 1390,
-    "pct": 11,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/forhebathroom/88096/",
-    "unit": "",
-    "key": "SAS|id:88096|1570|1390"
-   },
    {
     "store": "SAS",
     "title": "Յոգուրտային արտադրանք բալի հյութով «Campina Нежный» 100գ, յուղայնությունը` 1.2",
@@ -9815,12 +9804,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1090051.png",
     "url": "https://yerevan-city.am/shop/product-details/17626",
     "key": "Yerevan City|id:17626|390|325"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Օճառ «Սեյֆգրդ» երիցուկ 90գր",
+    "old": 390,
+    "new": 310,
+    "pct": 21,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1029222.png",
+    "url": "https://yerevan-city.am/shop/product-details/7734",
+    "key": "Yerevan City|id:7734|390|310"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-13T09:02:43.963906+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-13T09:17:21.000317+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
