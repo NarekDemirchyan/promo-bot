@@ -5210,7 +5210,8 @@
    "Yerevan City|id:86791|395|326": "2027-02-11",
    "Yerevan City|id:20658|390|95": "2027-02-11",
    "Yerevan City|id:4731|390|330": "2027-02-11",
-   "Yerevan City|id:714|390|320": "2027-02-11"
+   "Yerevan City|id:714|390|320": "2027-02-11",
+   "Yerevan City|id:9939|390|320": "2027-02-11"
   }
  },
  "queues": {
@@ -9805,6 +9806,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1047722.png",
     "url": "https://yerevan-city.am/shop/product-details/714",
     "key": "Yerevan City|id:714|390|320"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կետչուպ «Արտֆուդ» բուլղարական №2 250մլ",
+    "old": 390,
+    "new": 320,
+    "pct": 18,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1039188.png",
+    "url": "https://yerevan-city.am/shop/product-details/9939",
+    "key": "Yerevan City|id:9939|390|320"
    }
   ]
  },
