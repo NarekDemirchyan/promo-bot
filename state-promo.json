@@ -5228,23 +5228,12 @@
    "Yerevan City|id:7734|390|310": "2027-02-11",
    "Yerevan City|id:9330|390|310": "2027-02-11",
    "Yerevan City|id:12325|390|290": "2027-02-11",
-   "Yerevan City|id:13865|390|360": "2027-02-11"
+   "Yerevan City|id:13865|390|360": "2027-02-11",
+   "Yerevan City|id:18166|390|320": "2027-02-11"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Ձողիկներ ծովախեցգետնի \"Vici\" 220գ",
-    "old": 680,
-    "new": 580,
-    "pct": 15,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/moreprodukt/887961/",
-    "unit": "",
-    "key": "SAS|id:887961|680|580"
-   },
    {
     "store": "SAS",
     "title": "Պատրաստի նախաճաշ «Nestle Nesquik Mix» 225գ",
@@ -9823,12 +9812,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1035080.png",
     "url": "https://yerevan-city.am/shop/product-details/13865",
     "key": "Yerevan City|id:13865|390|360"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կետչուպ «Արտֆուդ» արևելյան №4 250մլ",
+    "old": 390,
+    "new": 320,
+    "pct": 18,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1050570.png",
+    "url": "https://yerevan-city.am/shop/product-details/18166",
+    "key": "Yerevan City|id:18166|390|320"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-13T11:47:36.017474+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-13T12:07:03.255384+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
