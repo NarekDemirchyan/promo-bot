@@ -5216,23 +5216,12 @@
    "Yerevan City|id:714|390|320": "2027-02-11",
    "Yerevan City|id:9939|390|320": "2027-02-11",
    "Yerevan City|id:9972|390|320": "2027-02-11",
-   "Yerevan City|id:7317|390|310": "2027-02-11"
+   "Yerevan City|id:7317|390|310": "2027-02-11",
+   "Yerevan City|id:13471|390|320": "2027-02-11"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Փայլաթիթեղ «Фрекен Бок» 20մ",
-    "old": 1660,
-    "new": 1380,
-    "pct": 17,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/398/792/7921923762691367.webp",
-    "url": "https://www.sas.am/catalog/plenka_pishchevaya_folga/194162/",
-    "unit": "",
-    "key": "SAS|id:194162|1660|1380"
-   },
    {
     "store": "SAS",
     "title": "Ձիթապտուղ սև առանց կորիզ «XL» 400գ",
@@ -9811,12 +9800,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1003229.png",
     "url": "https://yerevan-city.am/shop/product-details/7317",
     "key": "Yerevan City|id:7317|390|310"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կետչուպ «Արտֆուդ» չիլի №1 250մլ",
+    "old": 390,
+    "new": 320,
+    "pct": 18,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1050278.png",
+    "url": "https://yerevan-city.am/shop/product-details/13471",
+    "key": "Yerevan City|id:13471|390|320"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-13T07:47:20.095270+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-13T08:02:40.617354+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
