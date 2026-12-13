@@ -5258,23 +5258,12 @@
    "Yerevan City|id:73809|390|340": "2027-02-11",
    "Yerevan City|id:181328|390|260": "2027-02-11",
    "Yerevan City|id:115828|390|270": "2027-02-11",
-   "Yerevan City|id:178069|390|270": "2027-02-11"
+   "Yerevan City|id:178069|390|270": "2027-02-11",
+   "Yerevan City|id:181329|390|260": "2027-02-11"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Հյութ նարնջի «Յան» 930մլ",
-    "old": 1090,
-    "new": 850,
-    "pct": 22,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/636/995/9952251818283064.webp",
-    "url": "https://www.sas.am/catalog/sok/4294/",
-    "unit": "",
-    "key": "SAS|id:4294|1090|850"
-   },
    {
     "store": "SAS",
     "title": "Շոկոլադե կոնֆետներ «Kinder» 100գ",
@@ -9829,12 +9818,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1171745.png",
     "url": "https://yerevan-city.am/shop/product-details/178069",
     "key": "Yerevan City|id:178069|390|270"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Վերմիշել «Գրանչիտելլի» 450գր",
+    "old": 390,
+    "new": 260,
+    "pct": 33,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175039.png",
+    "url": "https://yerevan-city.am/shop/product-details/181329",
+    "key": "Yerevan City|id:181329|390|260"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-13T20:45:31.055237+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-13T21:00:50.929563+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
