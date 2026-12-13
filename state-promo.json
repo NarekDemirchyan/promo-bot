@@ -5222,7 +5222,8 @@
    "Yerevan City|id:7317|390|310": "2027-02-11",
    "Yerevan City|id:13471|390|320": "2027-02-11",
    "Yerevan City|id:17626|390|325": "2027-02-11",
-   "Yerevan City|id:7734|390|310": "2027-02-11"
+   "Yerevan City|id:7734|390|310": "2027-02-11",
+   "Yerevan City|id:9330|390|310": "2027-02-11"
   }
  },
  "queues": {
@@ -9817,6 +9818,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1029222.png",
     "url": "https://yerevan-city.am/shop/product-details/7734",
     "key": "Yerevan City|id:7734|390|310"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Օճառ «Սեյֆգրդ» հալվե 90գր",
+    "old": 390,
+    "new": 310,
+    "pct": 21,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1029496.png",
+    "url": "https://yerevan-city.am/shop/product-details/9330",
+    "key": "Yerevan City|id:9330|390|310"
    }
   ]
  },
