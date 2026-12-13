@@ -5204,23 +5204,12 @@
    "Yerevan City|id:175001|395|185": "2027-02-11",
    "Yerevan City|id:8361|395|310": "2027-02-11",
    "Yerevan City|id:175000|395|185": "2027-02-11",
-   "Yerevan City|id:86791|395|326": "2027-02-11"
+   "Yerevan City|id:86791|395|326": "2027-02-11",
+   "Yerevan City|id:20658|390|95": "2027-02-11"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Կաթ առանց լակտոզայի «Lactel» 1000գ, յուղայնությունը՝ 1.5",
-    "old": 1490,
-    "new": 1170,
-    "pct": 21,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/moloko/3430/",
-    "unit": "",
-    "key": "SAS|id:3430|1490|1170"
-   },
    {
     "store": "SAS",
     "title": "Երշիկ սալյամի կտրատած «Elpozo Original» 80գ",
@@ -9799,12 +9788,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1124627.png",
     "url": "https://yerevan-city.am/shop/product-details/86791",
     "key": "Yerevan City|id:86791|395|326"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թխվածք բիսքվիթային «Նեսքուիկ» կաթնային 26գր",
+    "old": 390,
+    "new": 95,
+    "pct": 76,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1098496.png",
+    "url": "https://yerevan-city.am/shop/product-details/20658",
+    "key": "Yerevan City|id:20658|390|95"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-13T04:03:06.880298+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-13T04:17:28.476539+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
