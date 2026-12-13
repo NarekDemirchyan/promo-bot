@@ -5224,7 +5224,8 @@
    "Yerevan City|id:13471|390|320": "2027-02-11",
    "Yerevan City|id:17626|390|325": "2027-02-11",
    "Yerevan City|id:7734|390|310": "2027-02-11",
-   "Yerevan City|id:9330|390|310": "2027-02-11"
+   "Yerevan City|id:9330|390|310": "2027-02-11",
+   "Yerevan City|id:12325|390|290": "2027-02-11"
   }
  },
  "queues": {
@@ -9819,6 +9820,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1029496.png",
     "url": "https://yerevan-city.am/shop/product-details/9330",
     "key": "Yerevan City|id:9330|390|310"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կաթնային կոկտեյլ «Բելիյ Գորոդ» ելակ 1.5% 200մլ",
+    "old": 390,
+    "new": 290,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1053022.png",
+    "url": "https://yerevan-city.am/shop/product-details/12325",
+    "key": "Yerevan City|id:12325|390|290"
    }
   ]
  },
