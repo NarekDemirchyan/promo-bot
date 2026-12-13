@@ -2679,7 +2679,8 @@
    "SAS|id:884504|22990|16600": "2027-01-11",
    "SAS|id:874218|1360|1260": "2027-01-03",
    "SAS|id:167226|990|940": "2027-01-08",
-   "SAS|id:920998|2350|2190": "2027-01-11"
+   "SAS|id:920998|2350|2190": "2027-01-11",
+   "SAS|id:799517|910|750": "2027-01-08"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -7601,20 +7602,21 @@
     "url": "https://www.sas.am/catalog/kokteyl_energeticheskiy_napitok/920998/",
     "unit": "",
     "key": "SAS|id:920998|2350|2190"
+   },
+   {
+    "store": "SAS",
+    "title": "Գարեջուր «Վիմպել Պիլսներ» 0.5լ",
+    "old": 910,
+    "new": 750,
+    "pct": 18,
+    "until": "05.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/armyanskoe/799517/",
+    "unit": "",
+    "key": "SAS|id:799517|910|750"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Հյութի բաժակներ «Ռայան» 285մլ 3հտ 3018/3",
-    "old": 520,
-    "new": 320,
-    "pct": 38,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1173957.png",
-    "url": "https://yerevan-city.am/shop/product-details/180228",
-    "key": "Yerevan City|id:180228|520|320"
-   },
    {
     "store": "Yerevan City",
     "title": "Գազավորված ըմպելիք «ՄոլեԿոլա» թ/տ 330մլ",
@@ -9807,8 +9809,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-13T05:32:29.709350+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-13T05:50:42.360841+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
