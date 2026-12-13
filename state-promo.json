@@ -5262,23 +5262,12 @@
    "Yerevan City|id:181329|390|260": "2027-02-11",
    "Yerevan City|id:106211|390|340": "2027-02-11",
    "Yerevan City|id:181331|390|260": "2027-02-11",
-   "Yerevan City|id:178051|390|270": "2027-02-11"
+   "Yerevan City|id:178051|390|270": "2027-02-11",
+   "Yerevan City|id:181343|390|260": "2027-02-11"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Չորահաց-բրուսկետտա ձիթապտղով և ծովի աղով «Krambals Green Olives & Sea Salt» 70գ",
-    "old": 570,
-    "new": 320,
-    "pct": 44,
-    "until": "15.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/chipsy/822914/",
-    "unit": "",
-    "key": "SAS|id:822914|570|320"
-   },
    {
     "store": "SAS",
     "title": "Հյութ խնձորի «Յան» 930մլ",
@@ -9785,12 +9774,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1171733.png",
     "url": "https://yerevan-city.am/shop/product-details/178051",
     "key": "Yerevan City|id:178051|390|270"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մակարոն-կատար «Գրանչիտելլի» 450գր",
+    "old": 390,
+    "new": 260,
+    "pct": 33,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175062.png",
+    "url": "https://yerevan-city.am/shop/product-details/181343",
+    "key": "Yerevan City|id:181343|390|260"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-13T22:45:39.013228+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-13T23:00:52.838642+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
