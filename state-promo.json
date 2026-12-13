@@ -5260,23 +5260,12 @@
    "Yerevan City|id:115828|390|270": "2027-02-11",
    "Yerevan City|id:178069|390|270": "2027-02-11",
    "Yerevan City|id:181329|390|260": "2027-02-11",
-   "Yerevan City|id:106211|390|340": "2027-02-11"
+   "Yerevan City|id:106211|390|340": "2027-02-11",
+   "Yerevan City|id:181331|390|260": "2027-02-11"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Հյութ խնձորի «Campa» 750մլ",
-    "old": 1190,
-    "new": 1130,
-    "pct": 5,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/209/096/096086758675760.webp",
-    "url": "https://www.sas.am/catalog/sok/853729/",
-    "unit": "",
-    "key": "SAS|id:853729|1190|1130"
-   },
    {
     "store": "SAS",
     "title": "Չիպս լայմի և չիլիի «Takis Fuego» 100գ",
@@ -9807,12 +9796,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1139360.png",
     "url": "https://yerevan-city.am/shop/product-details/106211",
     "key": "Yerevan City|id:106211|390|340"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մակարոն-գալար «Գրանչիտելլի» 450գր",
+    "old": 390,
+    "new": 260,
+    "pct": 33,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175051.png",
+    "url": "https://yerevan-city.am/shop/product-details/181331",
+    "key": "Yerevan City|id:181331|390|260"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-13T21:45:32.600427+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-13T22:00:50.637096+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
