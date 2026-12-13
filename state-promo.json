@@ -5212,23 +5212,12 @@
    "Yerevan City|id:20658|390|95": "2027-02-11",
    "Yerevan City|id:4731|390|330": "2027-02-11",
    "Yerevan City|id:714|390|320": "2027-02-11",
-   "Yerevan City|id:9939|390|320": "2027-02-11"
+   "Yerevan City|id:9939|390|320": "2027-02-11",
+   "Yerevan City|id:9972|390|320": "2027-02-11"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Մաստակ-կոնֆետ հատապտղային «Mamba» 70գ",
-    "old": 610,
-    "new": 490,
-    "pct": 20,
-    "until": "15.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/167/225/2258981291701765.webp",
-    "url": "https://www.sas.am/catalog/chewingcandy/777654/",
-    "unit": "",
-    "key": "SAS|id:777654|610|490"
-   },
    {
     "store": "SAS",
     "title": "Կարագ սերուցքային «President» 400գ, յուղայնությունը` 82",
@@ -9807,12 +9796,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1039188.png",
     "url": "https://yerevan-city.am/shop/product-details/9939",
     "key": "Yerevan City|id:9939|390|320"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կետչուպ «Արտֆուդ» դասական №3 250մլ",
+    "old": 390,
+    "new": 320,
+    "pct": 18,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1043432.png",
+    "url": "https://yerevan-city.am/shop/product-details/9972",
+    "key": "Yerevan City|id:9972|390|320"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-13T06:32:37.095127+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-13T06:47:27.744843+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
