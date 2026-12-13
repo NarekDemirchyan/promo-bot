@@ -5279,23 +5279,12 @@
    "Yerevan City|id:1728|610|510": "2027-02-12",
    "Yerevan City|id:96059|610|530": "2027-02-12",
    "Yerevan City|id:13609|610|510": "2027-02-12",
-   "Yerevan City|id:21142|590|490": "2027-02-12"
+   "Yerevan City|id:21142|590|490": "2027-02-12",
+   "Yerevan City|id:21143|590|490": "2027-02-12"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Շոկոլադե կոնֆետներ «Мишка Косолапый»",
-    "old": 7870,
-    "new": 7200,
-    "pct": 9,
-    "until": "29.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/konfety_razvesnye/77635/",
-    "unit": "1 կգ",
-    "key": "SAS|id:77635|7870|7200"
-   },
    {
     "store": "SAS",
     "title": "Միջադիրներ «Libresse Classic Ultra Normal» 9հատ",
@@ -9838,12 +9827,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1088892.png",
     "url": "https://yerevan-city.am/shop/product-details/21142",
     "key": "Yerevan City|id:21142|590|490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գազ.ըմպելիք «Չերնոգոլովկա» թարխուն 1.5լ",
+    "old": 590,
+    "new": 490,
+    "pct": 17,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1088891.png",
+    "url": "https://yerevan-city.am/shop/product-details/21143",
+    "key": "Yerevan City|id:21143|590|490"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-14T02:15:31.969263+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-14T02:30:45.110805+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
