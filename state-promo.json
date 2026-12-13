@@ -5243,23 +5243,12 @@
    "Yerevan City|id:195790|390|250": "2027-02-11",
    "Yerevan City|id:17719|390|290": "2027-02-11",
    "Yerevan City|id:83091|390|320": "2027-02-11",
-   "Yerevan City|id:19823|390|350": "2027-02-11"
+   "Yerevan City|id:19823|390|350": "2027-02-11",
+   "Yerevan City|id:21524|390|320": "2027-02-11"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Կոմպոտ դեղձի «SAS Product» 1լ",
-    "old": 1090,
-    "new": 990,
-    "pct": 9,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/kompot/7024/",
-    "unit": "",
-    "key": "SAS|id:7024|1090|990"
-   },
    {
     "store": "SAS",
     "title": "Կոմպոտ բալի «SAS Product» 1լ",
@@ -9754,12 +9743,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1102697.png",
     "url": "https://yerevan-city.am/shop/product-details/19823",
     "key": "Yerevan City|id:19823|390|350"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գազ.ըմպելիք «Չերնոգոլովկա» դյուշես 1լ",
+    "old": 390,
+    "new": 320,
+    "pct": 18,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1088785.png",
+    "url": "https://yerevan-city.am/shop/product-details/21524",
+    "key": "Yerevan City|id:21524|390|320"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-13T18:00:51.368987+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-13T18:15:32.186520+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
