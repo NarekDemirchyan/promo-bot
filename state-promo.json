@@ -2690,7 +2690,8 @@
    "SAS|id:575659|1090|970": "2026-12-31",
    "SAS|id:154690|310|270": "2027-01-03",
    "SAS|id:130574|4650|4350": "2027-01-21",
-   "SAS|id:98285|6980|5350": "2027-01-03"
+   "SAS|id:98285|6980|5350": "2027-01-03",
+   "SAS|id:737047|1580|1390": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -7623,20 +7624,21 @@
     "url": "https://www.sas.am/catalog/rastitelnoe/98285/",
     "unit": "",
     "key": "SAS|id:98285|6980|5350"
+   },
+   {
+    "store": "SAS",
+    "title": "Շոկոլադե կոնֆետների հավաքածու «Roshen Shooters Whiskey» 150գ",
+    "old": 1580,
+    "new": 1390,
+    "pct": 12,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/426/878/878071990828279.webp",
+    "url": "https://www.sas.am/catalog/nabory_konfet/737047/",
+    "unit": "",
+    "key": "SAS|id:737047|1580|1390"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Շամպինիոն «Տոպ Սան» կտրատած 425մլ",
-    "old": 580,
-    "new": 470,
-    "pct": 19,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1067987.png",
-    "url": "https://yerevan-city.am/shop/product-details/5567",
-    "key": "Yerevan City|id:5567|580|470"
-   },
    {
     "store": "Yerevan City",
     "title": "Էներգ.ըմպելիք «Ռեդ Բուլ» ձմերուկ թ/տ 0.25լ",
@@ -9829,8 +9831,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-13T12:47:25.727067+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-13T13:02:43.631485+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
