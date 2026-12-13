@@ -2681,7 +2681,8 @@
    "SAS|id:167226|990|940": "2027-01-08",
    "SAS|id:920998|2350|2190": "2027-01-11",
    "SAS|id:799517|910|750": "2027-01-08",
-   "SAS|id:799513|910|750": "2027-01-08"
+   "SAS|id:799513|910|750": "2027-01-08",
+   "SAS|id:853726|550|490": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -7605,20 +7606,21 @@
     "url": "https://www.sas.am/catalog/armyanskoe/799513/",
     "unit": "",
     "key": "SAS|id:799513|910|750"
+   },
+   {
+    "store": "SAS",
+    "title": "Նեկտար բալի «Campa» 250մլ",
+    "old": 550,
+    "new": 490,
+    "pct": 11,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/sok/853726/",
+    "unit": "",
+    "key": "SAS|id:853726|550|490"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Հեղուկ օճառ «Ֆլամինգո» վարդ և կաթ 330մլ",
-    "old": 510,
-    "new": 380,
-    "pct": 25,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1113650.png",
-    "url": "https://yerevan-city.am/shop/product-details/68885",
-    "key": "Yerevan City|id:68885|510|380"
-   },
    {
     "store": "Yerevan City",
     "title": "Եգիպտացորեն քաղցր «Բոնդյուել» 170գր",
@@ -9811,8 +9813,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-13T06:47:27.744843+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-13T07:07:34.794958+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
