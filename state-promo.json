@@ -5206,23 +5206,12 @@
    "Yerevan City|id:8361|395|310": "2027-02-11",
    "Yerevan City|id:175000|395|185": "2027-02-11",
    "Yerevan City|id:86791|395|326": "2027-02-11",
-   "Yerevan City|id:20658|390|95": "2027-02-11"
+   "Yerevan City|id:20658|390|95": "2027-02-11",
+   "Yerevan City|id:4731|390|330": "2027-02-11"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Երշիկ սալյամի կտրատած «Elpozo Original» 80գ",
-    "old": 3140,
-    "new": 1570,
-    "pct": 50,
-    "until": "21.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/myasnaya_narezka/489869/",
-    "unit": "",
-    "key": "SAS|id:489869|3140|1570"
-   },
    {
     "store": "SAS",
     "title": "Սուրճ էսպրեսսո հատիկավոր «Lavazza Qualità Rossa» 500գ",
@@ -9801,12 +9790,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1098496.png",
     "url": "https://yerevan-city.am/shop/product-details/20658",
     "key": "Yerevan City|id:20658|390|95"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սփրեդ «Էլնոր» 72.5% 160գր",
+    "old": 390,
+    "new": 330,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1046422.png",
+    "url": "https://yerevan-city.am/shop/product-details/4731",
+    "key": "Yerevan City|id:4731|390|330"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-13T04:33:47.744022+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-13T04:49:49.974215+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
