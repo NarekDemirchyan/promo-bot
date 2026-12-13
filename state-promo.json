@@ -5230,23 +5230,12 @@
    "Yerevan City|id:9330|390|310": "2027-02-11",
    "Yerevan City|id:12325|390|290": "2027-02-11",
    "Yerevan City|id:13865|390|360": "2027-02-11",
-   "Yerevan City|id:18166|390|320": "2027-02-11"
+   "Yerevan City|id:18166|390|320": "2027-02-11",
+   "Yerevan City|id:195792|390|250": "2027-02-11"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Պատրաստի նախաճաշ «Nestle Nesquik Mix» 225գ",
-    "old": 1390,
-    "new": 1150,
-    "pct": 17,
-    "until": "25.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/gotovyy_zavtrak/442429/",
-    "unit": "",
-    "key": "SAS|id:442429|1390|1150"
-   },
    {
     "store": "SAS",
     "title": "Կոպպա կտրտած «Simonini Stagionata» 100գ",
@@ -9825,12 +9814,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1050570.png",
     "url": "https://yerevan-city.am/shop/product-details/18166",
     "key": "Yerevan City|id:18166|390|320"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Անձեռոցիկ աման. «Պերո» Պր.անտառ.3շերտ 33x33 20հտ",
+    "old": 390,
+    "new": 250,
+    "pct": 36,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179720.png",
+    "url": "https://yerevan-city.am/shop/product-details/195792",
+    "key": "Yerevan City|id:195792|390|250"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-13T12:32:47.404599+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-13T12:47:25.727067+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
