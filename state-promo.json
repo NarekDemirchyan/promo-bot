@@ -5214,7 +5214,8 @@
    "Yerevan City|id:4731|390|330": "2027-02-11",
    "Yerevan City|id:714|390|320": "2027-02-11",
    "Yerevan City|id:9939|390|320": "2027-02-11",
-   "Yerevan City|id:9972|390|320": "2027-02-11"
+   "Yerevan City|id:9972|390|320": "2027-02-11",
+   "Yerevan City|id:7317|390|310": "2027-02-11"
   }
  },
  "queues": {
@@ -9809,6 +9810,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1043432.png",
     "url": "https://yerevan-city.am/shop/product-details/9972",
     "key": "Yerevan City|id:9972|390|320"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Օճառ «Սեյֆգրդ» կիտրոն 90գր",
+    "old": 390,
+    "new": 310,
+    "pct": 21,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1003229.png",
+    "url": "https://yerevan-city.am/shop/product-details/7317",
+    "key": "Yerevan City|id:7317|390|310"
    }
   ]
  },
