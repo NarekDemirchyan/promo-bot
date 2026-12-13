@@ -5259,23 +5259,12 @@
    "Yerevan City|id:181328|390|260": "2027-02-11",
    "Yerevan City|id:115828|390|270": "2027-02-11",
    "Yerevan City|id:178069|390|270": "2027-02-11",
-   "Yerevan City|id:181329|390|260": "2027-02-11"
+   "Yerevan City|id:181329|390|260": "2027-02-11",
+   "Yerevan City|id:106211|390|340": "2027-02-11"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Շոկոլադե կոնֆետներ «Kinder» 100գ",
-    "old": 960,
-    "new": 720,
-    "pct": 25,
-    "until": "18.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/konfety_v_upakovke/80401/",
-    "unit": "",
-    "key": "SAS|id:80401|960|720"
-   },
    {
     "store": "SAS",
     "title": "Հյութ խնձորի «Campa» 750մլ",
@@ -9818,12 +9807,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175039.png",
     "url": "https://yerevan-city.am/shop/product-details/181329",
     "key": "Yerevan City|id:181329|390|260"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Լոգանքի սպունգ «Ֆրեկեն Բոկ» Դաբլ Բաբբլ, Օկեան",
+    "old": 390,
+    "new": 340,
+    "pct": 13,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1139360.png",
+    "url": "https://yerevan-city.am/shop/product-details/106211",
+    "key": "Yerevan City|id:106211|390|340"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-13T21:15:31.866617+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-13T21:30:43.464836+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
