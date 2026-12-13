@@ -5244,23 +5244,12 @@
    "Yerevan City|id:17719|390|290": "2027-02-11",
    "Yerevan City|id:83091|390|320": "2027-02-11",
    "Yerevan City|id:19823|390|350": "2027-02-11",
-   "Yerevan City|id:21524|390|320": "2027-02-11"
+   "Yerevan City|id:21524|390|320": "2027-02-11",
+   "Yerevan City|id:73809|390|340": "2027-02-11"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Կոմպոտ բալի «SAS Product» 1լ",
-    "old": 990,
-    "new": 890,
-    "pct": 10,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/343/472/4728421010064575.webp",
-    "url": "https://www.sas.am/catalog/kompot/7019/",
-    "unit": "",
-    "key": "SAS|id:7019|990|890"
-   },
    {
     "store": "SAS",
     "title": "Թեյ սև «Greenfield Spring Melody» 25*1.5գ",
@@ -9743,12 +9732,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1088785.png",
     "url": "https://yerevan-city.am/shop/product-details/21524",
     "key": "Yerevan City|id:21524|390|320"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թխվածքաբլիթ «Ռոշեն» Լովիտա, ազնվամորի 135գր",
+    "old": 390,
+    "new": 340,
+    "pct": 13,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1116791.png",
+    "url": "https://yerevan-city.am/shop/product-details/73809",
+    "key": "Yerevan City|id:73809|390|340"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-13T18:30:52.630583+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-13T18:45:31.822859+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -9757,7 +9757,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 137,
+ "city_page": 138,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true
