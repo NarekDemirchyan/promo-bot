@@ -29,6 +29,10 @@
     ժամանակավոր՝ SAS-ինը մինչև ակցիայի ավարտն ու +3 օր, մնացածը՝ 60 օր։
     Դրանից հետո բոտը մոռանում է, ու նոր ակցիայի դեպքում ապրանքը նորից
     կհրապարակվի։
+22. SAS-ի կայքը կարդացվում է միայն երբ հերթում ազատ տեղ կա (առնվազն 10)։
+    Նախկինում ամեն 15 րոպեն մեկ կարդում էր 45 էջ, ինչը շատ է, ու r.jina.ai-ը
+    կարող էր արգելափակել (401)։ Եթե ունես Jina-ի բանալի, գրիր այն GitHub-ի
+    secret-ում JINA_API_KEY անունով, բոտը կօգտագործի այն։
 21. Մեկանգամյա մաքրում. SAS-ի հին հերթը զրոյանում է և նորից լցվում է
     նոր կանոններով (կշռով ու կրկնակների կանոնը հերթի վրա էլ է գործում)։
 """
@@ -56,6 +60,8 @@ YE = timezone(timedelta(hours=4))
 STEP_MIN = 14
 PUB_FROM, PUB_TO = 0, 24
 QUEUE_CAP = 200
+SAS_MIN_ROOM = 10
+JINA_KEY = os.environ.get("JINA_API_KEY", "")
 SEEN_KEEP = 20000
 MEMORY_DAYS = 60
 MEMORY_MAX_DAYS = 370
@@ -137,9 +143,11 @@ TAGS = re.compile(r"<[^>]+>")
 SPACES = re.compile(r"\s+")
 
 def fetch(url):
-    r = requests.get(JINA + url, timeout=120,
-                     headers={"User-Agent": HDRS["User-Agent"],
-                              "Accept-Language": HDRS["Accept-Language"]})
+    h = {"User-Agent": HDRS["User-Agent"],
+         "Accept-Language": HDRS["Accept-Language"]}
+    if JINA_KEY:
+        h["Authorization"] = "Bearer " + JINA_KEY
+    r = requests.get(JINA + url, timeout=120, headers=h)
     r.raise_for_status()
     return r.text
 
@@ -898,6 +906,11 @@ def main():
                 print("    [debug] առաջինը՝ %s"
                       % json.dumps(d["list"][0], ensure_ascii=False)[:600])
         else:
+            free = QUEUE_CAP - len(st["queues"].get(store, []))
+            if free < SAS_MIN_ROOM:
+                print("%s: հերթը գրեթե լիքն է (ազատ տեղ %d), կայքը չի կարդացվում"
+                      % (store, free))
+                continue
             items = fetch_all(store, url)
         if DRY:
             for it in items[:5]:
