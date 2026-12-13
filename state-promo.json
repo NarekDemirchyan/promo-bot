@@ -5272,18 +5272,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Պանիր կաթնաշոռային սերուցքային «Bonfesto» 140գ",
-    "old": 980,
-    "new": 820,
-    "pct": 16,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/156/921/9218333441983492.webp",
-    "url": "https://www.sas.am/catalog/importnyy_syr/869722/",
-    "unit": "",
-    "key": "SAS|id:869722|980|820"
-   },
-   {
-    "store": "SAS",
     "title": "Քացախ խնձորի «Արտֆուդ» 470մլ",
     "old": 520,
     "new": 450,
@@ -9779,8 +9767,8 @@
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-13T23:45:32.489245+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-14T00:15:34.091916+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
