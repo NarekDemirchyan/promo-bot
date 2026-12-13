@@ -5257,7 +5257,8 @@
    "Yerevan City|id:21524|390|320": "2027-02-11",
    "Yerevan City|id:73809|390|340": "2027-02-11",
    "Yerevan City|id:181328|390|260": "2027-02-11",
-   "Yerevan City|id:115828|390|270": "2027-02-11"
+   "Yerevan City|id:115828|390|270": "2027-02-11",
+   "Yerevan City|id:178069|390|270": "2027-02-11"
   }
  },
  "queues": {
@@ -9840,6 +9841,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1145945.png",
     "url": "https://yerevan-city.am/shop/product-details/115828",
     "key": "Yerevan City|id:115828|390|270"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ատրճանակ 8248Ա",
+    "old": 390,
+    "new": 270,
+    "pct": 31,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1171745.png",
+    "url": "https://yerevan-city.am/shop/product-details/178069",
+    "key": "Yerevan City|id:178069|390|270"
    }
   ]
  },
