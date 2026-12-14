@@ -5363,23 +5363,12 @@
    "Yerevan City|id:92631|590|490": "2027-02-12",
    "Yerevan City|id:196112|590|440": "2027-02-12",
    "Yerevan City|id:57501|580|460": "2027-02-12",
-   "Yerevan City|id:167669|580|440": "2027-02-12"
+   "Yerevan City|id:167669|580|440": "2027-02-12",
+   "Yerevan City|id:196785|550|410": "2027-02-12"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Սոուս նապոլետանա համեմունքներով «Barilla Napoletana» 400մլ",
-    "old": 2060,
-    "new": 1590,
-    "pct": 23,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/sous/4372/",
-    "unit": "",
-    "key": "SAS|id:4372|2060|1590"
-   },
    {
     "store": "SAS",
     "title": "Խտացրած կաթ եփած «Алексеевское» 360գ , յուղայնությունը` 8.5",
@@ -9874,12 +9863,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1162948.png",
     "url": "https://yerevan-city.am/shop/product-details/167669",
     "key": "Yerevan City|id:167669|580|440"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ. փափ. «Զանգակ» կարմիր-սպիտակ 9սմ",
+    "old": 550,
+    "new": 410,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182031.png",
+    "url": "https://yerevan-city.am/shop/product-details/196785",
+    "key": "Yerevan City|id:196785|550|410"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-14T23:15:39.131182+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-14T23:30:44.420843+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
