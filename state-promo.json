@@ -5356,7 +5356,8 @@
    "Yerevan City|id:195915|590|175": "2027-02-12",
    "Yerevan City|id:92629|590|490": "2027-02-12",
    "Yerevan City|id:195903|590|175": "2027-02-12",
-   "Yerevan City|id:195912|590|175": "2027-02-12"
+   "Yerevan City|id:195912|590|175": "2027-02-12",
+   "Yerevan City|id:196777|590|440": "2027-02-12"
   }
  },
  "queues": {
@@ -9939,6 +9940,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1180705.png",
     "url": "https://yerevan-city.am/shop/product-details/195912",
     "key": "Yerevan City|id:195912|590|175"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա փայլ 20սմ",
+    "old": 590,
+    "new": 440,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182028.png",
+    "url": "https://yerevan-city.am/shop/product-details/196777",
+    "key": "Yerevan City|id:196777|590|440"
    }
   ]
  },
