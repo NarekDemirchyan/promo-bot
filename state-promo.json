@@ -5283,23 +5283,12 @@
    "Yerevan City|id:21143|590|490": "2027-02-12",
    "Yerevan City|id:21165|590|490": "2027-02-12",
    "Yerevan City|id:173094|590|370": "2027-02-12",
-   "Yerevan City|id:192198|590|295": "2027-02-12"
+   "Yerevan City|id:192198|590|295": "2027-02-12",
+   "Yerevan City|id:14221|590|350": "2027-02-12"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Սերուցք հարած «President» 241մլ, յուղայնությունը` 20",
-    "old": 1850,
-    "new": 1390,
-    "pct": 25,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/slivki_kokteyl/165303/",
-    "unit": "",
-    "key": "SAS|id:165303|1850|1390"
-   },
    {
     "store": "SAS",
     "title": "Լիմոնադ տանձի «Natakhtari» 0.5լ",
@@ -9794,12 +9783,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175929.png",
     "url": "https://yerevan-city.am/shop/product-details/192198",
     "key": "Yerevan City|id:192198|590|295"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պայուսակ-տոպրակ «Սիթի Արմենիա» 44х20х40սմ",
+    "old": 590,
+    "new": 350,
+    "pct": 41,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1079517.png",
+    "url": "https://yerevan-city.am/shop/product-details/14221",
+    "key": "Yerevan City|id:14221|590|350"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-14T04:15:32.844821+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-14T04:30:53.876957+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
