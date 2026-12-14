@@ -5322,23 +5322,12 @@
    "Yerevan City|id:175407|590|440": "2027-02-12",
    "Yerevan City|id:176045|590|410": "2027-02-12",
    "Yerevan City|id:176353|590|410": "2027-02-12",
-   "Yerevan City|id:178061|590|410": "2027-02-12"
+   "Yerevan City|id:178061|590|410": "2027-02-12",
+   "Yerevan City|id:195904|590|175": "2027-02-12"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Նեկտար բալի «Նոյան Պրեմիում» 1լ",
-    "old": 890,
-    "new": 820,
-    "pct": 8,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/sok/166910/",
-    "unit": "",
-    "key": "SAS|id:166910|890|820"
-   },
    {
     "store": "SAS",
     "title": "Հյութ նարնջի «Նոյան Պրեմիում» 1լ",
@@ -9845,12 +9834,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1171737.png",
     "url": "https://yerevan-city.am/shop/product-details/178061",
     "key": "Yerevan City|id:178061|590|410"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Գունդ» շագանակ.8սմ 1հտ",
+    "old": 590,
+    "new": 175,
+    "pct": 70,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1180697.png",
+    "url": "https://yerevan-city.am/shop/product-details/195904",
+    "key": "Yerevan City|id:195904|590|175"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-14T14:00:58.524342+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-14T14:15:35.116479+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
