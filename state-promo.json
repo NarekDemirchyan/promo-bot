@@ -5284,23 +5284,12 @@
    "Yerevan City|id:21165|590|490": "2027-02-12",
    "Yerevan City|id:173094|590|370": "2027-02-12",
    "Yerevan City|id:192198|590|295": "2027-02-12",
-   "Yerevan City|id:14221|590|350": "2027-02-12"
+   "Yerevan City|id:14221|590|350": "2027-02-12",
+   "Yerevan City|id:158264|590|445": "2027-02-12"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Լիմոնադ տանձի «Natakhtari» 0.5լ",
-    "old": 580,
-    "new": 490,
-    "pct": 16,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/osvezhayushchiy_napitok/93277/",
-    "unit": "",
-    "key": "SAS|id:93277|580|490"
-   },
    {
     "store": "SAS",
     "title": "Շոկոլադե կոնֆետներ «Рот-Фронт Птичье Молоко»",
@@ -9783,12 +9772,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1079517.png",
     "url": "https://yerevan-city.am/shop/product-details/14221",
     "key": "Yerevan City|id:14221|590|350"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մարինացված վարունգ «Երևան Սիթի» 3-6սմ 370մլ",
+    "old": 590,
+    "new": 445,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1155897.png",
+    "url": "https://yerevan-city.am/shop/product-details/158264",
+    "key": "Yerevan City|id:158264|590|445"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-14T04:45:31.886164+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-14T05:00:52.350078+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
