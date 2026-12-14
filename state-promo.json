@@ -5342,7 +5342,8 @@
    "Yerevan City|id:195539|590|440": "2027-02-12",
    "Yerevan City|id:195901|590|440": "2027-02-12",
    "Yerevan City|id:92630|590|490": "2027-02-12",
-   "Yerevan City|id:92632|590|490": "2027-02-12"
+   "Yerevan City|id:92632|590|490": "2027-02-12",
+   "Yerevan City|id:195915|590|175": "2027-02-12"
   }
  },
  "queues": {
@@ -7667,17 +7668,6 @@
   "Yerevan City": [
    {
     "store": "Yerevan City",
-    "title": "Լոգանքի սպունգ «Ֆինո» Լագունա",
-    "old": 510,
-    "new": 320,
-    "pct": 37,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1086698.png",
-    "url": "https://yerevan-city.am/shop/product-details/9987",
-    "key": "Yerevan City|id:9987|510|320"
-   },
-   {
-    "store": "Yerevan City",
     "title": "Շոկ.սալիկ «Ռոշեն» ծակոտկեն, մուգ կաթնային 85գր",
     "old": 490,
     "new": 430,
@@ -9853,12 +9843,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1129537.png",
     "url": "https://yerevan-city.am/shop/product-details/92632",
     "key": "Yerevan City|id:92632|590|490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Գունդ» բուրգ.8սմ 1հտ",
+    "old": 590,
+    "new": 175,
+    "pct": 70,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1180710.png",
+    "url": "https://yerevan-city.am/shop/product-details/195915",
+    "key": "Yerevan City|id:195915|590|175"
    }
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-14T18:45:46.597608+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-14T19:00:58.876957+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
