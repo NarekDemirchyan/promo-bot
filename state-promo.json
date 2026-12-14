@@ -5344,23 +5344,12 @@
    "Yerevan City|id:92630|590|490": "2027-02-12",
    "Yerevan City|id:92632|590|490": "2027-02-12",
    "Yerevan City|id:195915|590|175": "2027-02-12",
-   "Yerevan City|id:92629|590|490": "2027-02-12"
+   "Yerevan City|id:92629|590|490": "2027-02-12",
+   "Yerevan City|id:195903|590|175": "2027-02-12"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Ատամի մածուկ «Splat Биокальций» 130г",
-    "old": 1570,
-    "new": 1340,
-    "pct": 15,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/489/516/51676325803836.webp",
-    "url": "https://www.sas.am/catalog/dlya_polosti_rta/130419/",
-    "unit": "",
-    "key": "SAS|id:130419|1570|1340"
-   },
    {
     "store": "SAS",
     "title": "Ձեթ ավոկադոյի «Pietro Coricelli» 500մլ",
@@ -9843,12 +9832,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1129534.png",
     "url": "https://yerevan-city.am/shop/product-details/92629",
     "key": "Yerevan City|id:92629|590|490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Գունդ» շագանակ.8սմ 1հտ",
+    "old": 590,
+    "new": 175,
+    "pct": 70,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1180695.png",
+    "url": "https://yerevan-city.am/shop/product-details/195903",
+    "key": "Yerevan City|id:195903|590|175"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-14T19:30:46.902727+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-14T19:45:42.697128+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
