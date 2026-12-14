@@ -5358,23 +5358,12 @@
    "Yerevan City|id:195903|590|175": "2027-02-12",
    "Yerevan City|id:195912|590|175": "2027-02-12",
    "Yerevan City|id:196777|590|440": "2027-02-12",
-   "Yerevan City|id:196213|590|440": "2027-02-12"
+   "Yerevan City|id:196213|590|440": "2027-02-12",
+   "Yerevan City|id:195909|590|175": "2027-02-12"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Թեյ կանաչ «Richard Royal Strawberry & Aloe Vera» 25*1.32գ",
-    "old": 960,
-    "new": 810,
-    "pct": 16,
-    "until": "14.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/332/168/1684613157096266.webp",
-    "url": "https://www.sas.am/catalog/v_paketakh/479587/",
-    "unit": "",
-    "key": "SAS|id:479587|960|810"
-   },
    {
     "store": "SAS",
     "title": "Պելմենի «Բեկոն» 450գ",
@@ -7743,17 +7732,6 @@
   "Yerevan City": [
    {
     "store": "Yerevan City",
-    "title": "Սննդային թաղանթ «Ալյուֆիքս» 20մ",
-    "old": 490,
-    "new": 350,
-    "pct": 29,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1173407.png",
-    "url": "https://yerevan-city.am/shop/product-details/179688",
-    "key": "Yerevan City|id:179688|490|350"
-   },
-   {
-    "store": "Yerevan City",
     "title": "Ըմպ.յոգուրտ «Բ.Կրինկա» վայրի ելակ ա/շ 1.5% 430գր",
     "old": 490,
     "new": 245,
@@ -9929,12 +9907,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181323.png",
     "url": "https://yerevan-city.am/shop/product-details/196213",
     "key": "Yerevan City|id:196213|590|440"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Գունդ» կանաչ 8սմ 1հտ",
+    "old": 590,
+    "new": 175,
+    "pct": 70,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1180704.png",
+    "url": "https://yerevan-city.am/shop/product-details/195909",
+    "key": "Yerevan City|id:195909|590|175"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-14T21:15:34.952625+04:00",
+ "last_publish": "2026-12-14T21:30:44.566965+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
