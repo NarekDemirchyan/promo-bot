@@ -5323,23 +5323,12 @@
    "Yerevan City|id:176045|590|410": "2027-02-12",
    "Yerevan City|id:176353|590|410": "2027-02-12",
    "Yerevan City|id:178061|590|410": "2027-02-12",
-   "Yerevan City|id:195904|590|175": "2027-02-12"
+   "Yerevan City|id:195904|590|175": "2027-02-12",
+   "Yerevan City|id:195905|590|440": "2027-02-12"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Հյութ նարնջի «Նոյան Պրեմիում» 1լ",
-    "old": 920,
-    "new": 820,
-    "pct": 11,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/sok/166907/",
-    "unit": "",
-    "key": "SAS|id:166907|920|820"
-   },
    {
     "store": "SAS",
     "title": "Հյութ պարունակող ըմպելիք մասուրի «Մենք» 0.97լ",
@@ -9834,12 +9823,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1180697.png",
     "url": "https://yerevan-city.am/shop/product-details/195904",
     "key": "Yerevan City|id:195904|590|175"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Գունդ» շագան.8սմ 1հտ",
+    "old": 590,
+    "new": 440,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1180698.png",
+    "url": "https://yerevan-city.am/shop/product-details/195905",
+    "key": "Yerevan City|id:195905|590|440"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-14T14:30:45.258094+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-14T14:45:35.266401+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
