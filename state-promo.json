@@ -5378,23 +5378,12 @@
    "Yerevan City|id:195913|590|175": "2027-02-13",
    "Yerevan City|id:18044|590|495": "2027-02-13",
    "Yerevan City|id:195914|590|175": "2027-02-13",
-   "Yerevan City|id:196040|590|440": "2027-02-13"
+   "Yerevan City|id:196040|590|440": "2027-02-13",
+   "Yerevan City|id:197379|590|440": "2027-02-13"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Միջադիրներ «Always Classic Super» 16 հատ",
-    "old": 1720,
-    "new": 1360,
-    "pct": 21,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/dlya_intimnoy_gigieny2/936751/",
-    "unit": "",
-    "key": "SAS|id:936751|1720|1360"
-   },
    {
     "store": "SAS",
     "title": "Կարամելային կոնֆետներ պնդուկով «Toffifee» 125գ",
@@ -9949,12 +9938,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181127.png",
     "url": "https://yerevan-city.am/shop/product-details/196040",
     "key": "Yerevan City|id:196040|590|440"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ. «Գունդ» բուրգ.թավշյա 8սմ 1հտ0126196",
+    "old": 590,
+    "new": 440,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182632.png",
+    "url": "https://yerevan-city.am/shop/product-details/197379",
+    "key": "Yerevan City|id:197379|590|440"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-15T01:30:46.282911+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-15T01:45:33.993721+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
