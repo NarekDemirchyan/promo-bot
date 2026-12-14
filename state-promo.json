@@ -5285,23 +5285,12 @@
    "Yerevan City|id:173094|590|370": "2027-02-12",
    "Yerevan City|id:192198|590|295": "2027-02-12",
    "Yerevan City|id:14221|590|350": "2027-02-12",
-   "Yerevan City|id:158264|590|445": "2027-02-12"
+   "Yerevan City|id:158264|590|445": "2027-02-12",
+   "Yerevan City|id:23690|590|440": "2027-02-12"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Շոկոլադե կոնֆետներ «Рот-Фронт Птичье Молоко»",
-    "old": 5070,
-    "new": 4600,
-    "pct": 9,
-    "until": "29.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/310/218/2187261909031755.webp",
-    "url": "https://www.sas.am/catalog/konfety_razvesnye/77669/",
-    "unit": "1 կգ",
-    "key": "SAS|id:77669|5070|4600"
-   },
    {
     "store": "SAS",
     "title": "Օղի «Marani Imported» 700մլ",
@@ -9772,12 +9761,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1155897.png",
     "url": "https://yerevan-city.am/shop/product-details/158264",
     "key": "Yerevan City|id:158264|590|445"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառ փայտե տակդիրով 33սմ",
+    "old": 590,
+    "new": 440,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1084041.png",
+    "url": "https://yerevan-city.am/shop/product-details/23690",
+    "key": "Yerevan City|id:23690|590|440"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-14T05:15:38.906545+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-14T05:30:44.978496+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
