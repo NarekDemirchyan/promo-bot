@@ -5341,23 +5341,12 @@
    "Yerevan City|id:195902|590|175": "2027-02-12",
    "Yerevan City|id:195539|590|440": "2027-02-12",
    "Yerevan City|id:195901|590|440": "2027-02-12",
-   "Yerevan City|id:92630|590|490": "2027-02-12"
+   "Yerevan City|id:92630|590|490": "2027-02-12",
+   "Yerevan City|id:92632|590|490": "2027-02-12"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Թեյ սև «Ahmad English Breakfast Tea» 25*2գ",
-    "old": 1090,
-    "new": 790,
-    "pct": 28,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/v_paketakh/197952/",
-    "unit": "",
-    "key": "SAS|id:197952|1090|790"
-   },
    {
     "store": "SAS",
     "title": "Մակարոն «Barilla Fettucce №208» 400գ",
@@ -9876,12 +9865,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1129535.png",
     "url": "https://yerevan-city.am/shop/product-details/92630",
     "key": "Yerevan City|id:92630|590|490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սառնաշաքար «Հոլլս» Սութերս, ելակ 45գր",
+    "old": 590,
+    "new": 490,
+    "pct": 17,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1129537.png",
+    "url": "https://yerevan-city.am/shop/product-details/92632",
+    "key": "Yerevan City|id:92632|590|490"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-14T18:15:40.923322+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-14T18:31:00.455766+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
