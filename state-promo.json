@@ -5324,23 +5324,12 @@
    "Yerevan City|id:176353|590|410": "2027-02-12",
    "Yerevan City|id:178061|590|410": "2027-02-12",
    "Yerevan City|id:195904|590|175": "2027-02-12",
-   "Yerevan City|id:195905|590|440": "2027-02-12"
+   "Yerevan City|id:195905|590|440": "2027-02-12",
+   "Yerevan City|id:195908|590|175": "2027-02-12"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Հյութ պարունակող ըմպելիք մասուրի «Մենք» 0.97լ",
-    "old": 640,
-    "new": 590,
-    "pct": 8,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/267/536/5362203517594115.webp",
-    "url": "https://www.sas.am/catalog/sok/166842/",
-    "unit": "",
-    "key": "SAS|id:166842|640|590"
-   },
    {
     "store": "SAS",
     "title": "Ջեմ մրգային «St. Dalfour» 284գ",
@@ -9823,12 +9812,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1180698.png",
     "url": "https://yerevan-city.am/shop/product-details/195905",
     "key": "Yerevan City|id:195905|590|440"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Գունդ» վարդ.8սմ 1հտ",
+    "old": 590,
+    "new": 175,
+    "pct": 70,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1180703.png",
+    "url": "https://yerevan-city.am/shop/product-details/195908",
+    "key": "Yerevan City|id:195908|590|175"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-14T15:00:55.234453+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-14T15:15:34.092210+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
