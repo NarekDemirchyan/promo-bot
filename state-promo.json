@@ -5345,23 +5345,12 @@
    "Yerevan City|id:92632|590|490": "2027-02-12",
    "Yerevan City|id:195915|590|175": "2027-02-12",
    "Yerevan City|id:92629|590|490": "2027-02-12",
-   "Yerevan City|id:195903|590|175": "2027-02-12"
+   "Yerevan City|id:195903|590|175": "2027-02-12",
+   "Yerevan City|id:195912|590|175": "2027-02-12"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Ձեթ ավոկադոյի «Pietro Coricelli» 500մլ",
-    "old": 6290,
-    "new": 5890,
-    "pct": 6,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/rastitelnoe/832623/",
-    "unit": "",
-    "key": "SAS|id:832623|6290|5890"
-   },
    {
     "store": "SAS",
     "title": "Թխվածքաբլիթ բրաունի «Bergen» 128գ",
@@ -9832,12 +9821,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1180695.png",
     "url": "https://yerevan-city.am/shop/product-details/195903",
     "key": "Yerevan City|id:195903|590|175"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Գունդ» նարնջ.8սմ 1հտ",
+    "old": 590,
+    "new": 175,
+    "pct": 70,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1180705.png",
+    "url": "https://yerevan-city.am/shop/product-details/195912",
+    "key": "Yerevan City|id:195912|590|175"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-14T20:00:58.511801+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-14T20:15:33.663186+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
