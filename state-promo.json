@@ -5362,23 +5362,12 @@
    "Yerevan City|id:195909|590|175": "2027-02-12",
    "Yerevan City|id:92631|590|490": "2027-02-12",
    "Yerevan City|id:196112|590|440": "2027-02-12",
-   "Yerevan City|id:57501|580|460": "2027-02-12"
+   "Yerevan City|id:57501|580|460": "2027-02-12",
+   "Yerevan City|id:167669|580|440": "2027-02-12"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Շոկոլադե կոնֆետներ «Бабаевский Белочка»",
-    "old": 8570,
-    "new": 7800,
-    "pct": 9,
-    "until": "29.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/konfety_razvesnye/77618/",
-    "unit": "1 կգ",
-    "key": "SAS|id:77618|8570|7800"
-   },
    {
     "store": "SAS",
     "title": "Սոուս նապոլետանա համեմունքներով «Barilla Napoletana» 400մլ",
@@ -9885,12 +9874,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1110519.png",
     "url": "https://yerevan-city.am/shop/product-details/57501",
     "key": "Yerevan City|id:57501|580|460"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ալյուր «Գարնեց» վարսակի 400գր",
+    "old": 580,
+    "new": 440,
+    "pct": 24,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1162948.png",
+    "url": "https://yerevan-city.am/shop/product-details/167669",
+    "key": "Yerevan City|id:167669|580|440"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-14T22:45:32.088046+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-14T23:00:53.126651+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -9899,7 +9899,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 143,
+ "city_page": 144,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true
