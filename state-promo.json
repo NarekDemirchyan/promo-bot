@@ -2753,7 +2753,17 @@
    "SAS|id:95668|400|360": "2027-01-03",
    "SAS|id:83296|2590|1750": "2027-01-03",
    "SAS|id:77641|7680|6900": "2027-01-01",
-   "SAS|id:25253|4590|3880": "2027-01-03"
+   "SAS|id:25253|4590|3880": "2027-01-03",
+   "SAS|id:4308|1090|850": "2027-01-03",
+   "SAS|id:983093|2790|2180": "2027-01-03",
+   "SAS|id:983092|2890|2270": "2027-01-03",
+   "SAS|id:983091|2520|1970": "2027-01-03",
+   "SAS|id:983090|2650|2070": "2027-01-03",
+   "SAS|id:983087|2380|1860": "2027-01-03",
+   "SAS|id:980552|390|370": "2027-01-03",
+   "SAS|id:980551|1120|1050": "2027-01-03",
+   "SAS|id:980550|390|370": "2027-01-03",
+   "SAS|id:980549|390|370": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -5365,23 +5375,12 @@
    "Yerevan City|id:57501|580|460": "2027-02-12",
    "Yerevan City|id:167669|580|440": "2027-02-12",
    "Yerevan City|id:196785|550|410": "2027-02-12",
-   "Yerevan City|id:195913|590|175": "2027-02-13"
+   "Yerevan City|id:195913|590|175": "2027-02-13",
+   "Yerevan City|id:18044|590|495": "2027-02-13"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Կոմպոտ սերկևիլի «Արտֆուդ» 1լ",
-    "old": 1050,
-    "new": 930,
-    "pct": 11,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/868/007/007611067791812.webp",
-    "url": "https://www.sas.am/catalog/kompot/75104/",
-    "unit": "",
-    "key": "SAS|id:75104|1050|930"
-   },
    {
     "store": "SAS",
     "title": "Բալզամ «Elseve Ультра Прочность» 300մլ",
@@ -7649,20 +7648,129 @@
     "url": "https://www.sas.am/catalog/tualetnaya_bumaga/25253/",
     "unit": "",
     "key": "SAS|id:25253|4590|3880"
+   },
+   {
+    "store": "SAS",
+    "title": "Նեկտար կանաչ նարնջի և լայմի «Յան» 930մլ",
+    "old": 1090,
+    "new": 850,
+    "pct": 22,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/sok/4308/",
+    "unit": "",
+    "key": "SAS|id:4308|1090|850"
+   },
+   {
+    "store": "SAS",
+    "title": "Ձիթապտուղ կանաչ կորիզով «Latrovalis Greek» 810գ",
+    "old": 2790,
+    "new": 2180,
+    "pct": 22,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/s_kostochkoy/983093/",
+    "unit": "",
+    "key": "SAS|id:983093|2790|2180"
+   },
+   {
+    "store": "SAS",
+    "title": "Ձիթապտուղ կանաչ առանց կորիզ «Latrovalis Greek» 810գ",
+    "old": 2890,
+    "new": 2270,
+    "pct": 21,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/139/517/5177801282269118.webp",
+    "url": "https://www.sas.am/catalog/bez_kostochek/983092/",
+    "unit": "",
+    "key": "SAS|id:983092|2890|2270"
+   },
+   {
+    "store": "SAS",
+    "title": "Ձիթապտուղ սև կորիզով «Latrovalis Greek» 810գ",
+    "old": 2520,
+    "new": 1970,
+    "pct": 22,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/273/617/6171473426538414.webp",
+    "url": "https://www.sas.am/catalog/s_kostochkoy/983091/",
+    "unit": "",
+    "key": "SAS|id:983091|2520|1970"
+   },
+   {
+    "store": "SAS",
+    "title": "Ձիթապտուղ սև առանց կորիզ «Latrovalis Greek» 810գ",
+    "old": 2650,
+    "new": 2070,
+    "pct": 22,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/179/216/2166552991383034.webp",
+    "url": "https://www.sas.am/catalog/bez_kostochek/983090/",
+    "unit": "",
+    "key": "SAS|id:983090|2650|2070"
+   },
+   {
+    "store": "SAS",
+    "title": "Ձիթապտուղ կանաչ կորիզով «Latrovalis Greek» 810գ",
+    "old": 2380,
+    "new": 1860,
+    "pct": 22,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/406/840/840441455161326.webp",
+    "url": "https://www.sas.am/catalog/s_kostochkoy/983087/",
+    "unit": "",
+    "key": "SAS|id:983087|2380|1860"
+   },
+   {
+    "store": "SAS",
+    "title": "Օճառ «Safeguard Нежное Молочко» 100գ",
+    "old": 390,
+    "new": 370,
+    "pct": 5,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/253/237/237447703945194.webp",
+    "url": "https://www.sas.am/catalog/mylo_ustarelo/980552/",
+    "unit": "",
+    "key": "SAS|id:980552|390|370"
+   },
+   {
+    "store": "SAS",
+    "title": "Օճառ «Safeguard Классик» 3*100գ",
+    "old": 1120,
+    "new": 1050,
+    "pct": 6,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/523/558/558121749451601.webp",
+    "url": "https://www.sas.am/catalog/mylo_ustarelo/980551/",
+    "unit": "",
+    "key": "SAS|id:980551|1120|1050"
+   },
+   {
+    "store": "SAS",
+    "title": "Օճառ «Safeguard Классик» 100գ",
+    "old": 390,
+    "new": 370,
+    "pct": 5,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/131/529/5296353265661796.webp",
+    "url": "https://www.sas.am/catalog/mylo_ustarelo/980550/",
+    "unit": "",
+    "key": "SAS|id:980550|390|370"
+   },
+   {
+    "store": "SAS",
+    "title": "Օճառ «Safeguard Нежное Лаванда» 100գ",
+    "old": 390,
+    "new": 370,
+    "pct": 5,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/279/665/66574997767005.webp",
+    "url": "https://www.sas.am/catalog/mylo_ustarelo/980549/",
+    "unit": "",
+    "key": "SAS|id:980549|390|370"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Կիտրոն կգ",
-    "old": 525,
-    "new": 455,
-    "pct": 13,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1042422.png",
-    "url": "https://yerevan-city.am/shop/product-details/4456",
-    "key": "Yerevan City|id:4456|525|455"
-   },
    {
     "store": "Yerevan City",
     "title": "Գազավորված ըմպելիք «Նատախտարի» խաղող ա/տ 0.5լ",
@@ -9840,12 +9948,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1180707.png",
     "url": "https://yerevan-city.am/shop/product-details/195913",
     "key": "Yerevan City|id:195913|590|175"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շոկոլադե ձվիկ «Կինդեր» անակնկալ 20գր",
+    "old": 590,
+    "new": 495,
+    "pct": 16,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1042261.png",
+    "url": "https://yerevan-city.am/shop/product-details/18044",
+    "key": "Yerevan City|id:18044|590|495"
    }
   ]
  },
  "seeded": true,
  "rr": 1,
- "last_publish": "2026-12-15T00:15:37.710508+04:00",
+ "last_publish": "2026-12-15T00:36:05.528100+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
