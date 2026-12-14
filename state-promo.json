@@ -5381,23 +5381,12 @@
    "Yerevan City|id:196040|590|440": "2027-02-13",
    "Yerevan City|id:197379|590|440": "2027-02-13",
    "Yerevan City|id:197382|590|440": "2027-02-13",
-   "Yerevan City|id:16475|570|480": "2027-02-13"
+   "Yerevan City|id:16475|570|480": "2027-02-13",
+   "Yerevan City|id:2913|550|495": "2027-02-13"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Կակաոյի փոշի «Россия Российский» 100գ",
-    "old": 1050,
-    "new": 930,
-    "pct": 11,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/kakao/59963/",
-    "unit": "",
-    "key": "SAS|id:59963|1050|930"
-   },
    {
     "store": "SAS",
     "title": "Ըմպելիք նարնջի, գազարի, կիտրոնի «Zuegg Intenso ACE» 1000մլ",
@@ -9916,12 +9905,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1066234.png",
     "url": "https://yerevan-city.am/shop/product-details/16475",
     "key": "Yerevan City|id:16475|570|480"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Նեկտար «Մենք» խնձոր 0.97լ",
+    "old": 550,
+    "new": 495,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1054769.png",
+    "url": "https://yerevan-city.am/shop/product-details/2913",
+    "key": "Yerevan City|id:2913|550|495"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-15T03:00:54.207719+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-15T03:15:32.636906+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
