@@ -5320,23 +5320,12 @@
    "Yerevan City|id:175341|590|440": "2027-02-12",
    "Yerevan City|id:175342|590|440": "2027-02-12",
    "Yerevan City|id:175407|590|440": "2027-02-12",
-   "Yerevan City|id:176045|590|410": "2027-02-12"
+   "Yerevan City|id:176045|590|410": "2027-02-12",
+   "Yerevan City|id:176353|590|410": "2027-02-12"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Վարտիք - տակդիրներ «Libero N5» 10-14 կգ, 20 հատ",
-    "old": 5870,
-    "new": 4870,
-    "pct": 17,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/154/123/1235571701911503.webp",
-    "url": "https://www.sas.am/catalog/podguzniki/190983/",
-    "unit": "",
-    "key": "SAS|id:190983|5870|4870"
-   },
    {
     "store": "SAS",
     "title": "Հյութ թուրինջի «Յան» 930մլ",
@@ -9867,12 +9856,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169671.png",
     "url": "https://yerevan-city.am/shop/product-details/176045",
     "key": "Yerevan City|id:176045|590|410"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Չխկչխկան խաղալիք-ձող, գնդերով Հ9001-5Ց",
+    "old": 590,
+    "new": 410,
+    "pct": 31,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169984.png",
+    "url": "https://yerevan-city.am/shop/product-details/176353",
+    "key": "Yerevan City|id:176353|590|410"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-14T13:00:56.817585+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-14T13:15:40.250619+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
