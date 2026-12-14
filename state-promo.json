@@ -5357,23 +5357,12 @@
    "Yerevan City|id:92629|590|490": "2027-02-12",
    "Yerevan City|id:195903|590|175": "2027-02-12",
    "Yerevan City|id:195912|590|175": "2027-02-12",
-   "Yerevan City|id:196777|590|440": "2027-02-12"
+   "Yerevan City|id:196777|590|440": "2027-02-12",
+   "Yerevan City|id:196213|590|440": "2027-02-12"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Պանիր հալած «Valio Gouda» 400գ",
-    "old": 2430,
-    "new": 1980,
-    "pct": 19,
-    "until": "14.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/importnyy_syr/665663/",
-    "unit": "",
-    "key": "SAS|id:665663|2430|1980"
-   },
    {
     "store": "SAS",
     "title": "Թեյ կանաչ «Richard Royal Strawberry & Aloe Vera» 25*1.32գ",
@@ -7754,17 +7743,6 @@
   "Yerevan City": [
    {
     "store": "Yerevan City",
-    "title": "Կետչուպ «Արտֆուդ» դասական №3 400մլ",
-    "old": 490,
-    "new": 410,
-    "pct": 16,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1038733.png",
-    "url": "https://yerevan-city.am/shop/product-details/2342",
-    "key": "Yerevan City|id:2342|490|410"
-   },
-   {
-    "store": "Yerevan City",
     "title": "Սննդային թաղանթ «Ալյուֆիքս» 20մ",
     "old": 490,
     "new": 350,
@@ -9940,12 +9918,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182028.png",
     "url": "https://yerevan-city.am/shop/product-details/196777",
     "key": "Yerevan City|id:196777|590|440"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Գագաթ» Աստղ, փայլերով 19սմ",
+    "old": 590,
+    "new": 440,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181323.png",
+    "url": "https://yerevan-city.am/shop/product-details/196213",
+    "key": "Yerevan City|id:196213|590|440"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-14T21:00:55.973394+04:00",
+ "last_publish": "2026-12-14T21:15:34.952625+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
