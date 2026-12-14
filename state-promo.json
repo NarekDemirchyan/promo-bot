@@ -5338,23 +5338,12 @@
    "Yerevan City|id:195908|590|175": "2027-02-12",
    "Yerevan City|id:195859|590|440": "2027-02-12",
    "Yerevan City|id:195538|590|440": "2027-02-12",
-   "Yerevan City|id:195902|590|175": "2027-02-12"
+   "Yerevan City|id:195902|590|175": "2027-02-12",
+   "Yerevan City|id:195539|590|440": "2027-02-12"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Շոկոլադե կոնֆետներ «Roshen Candy Nut»",
-    "old": 2800,
-    "new": 2600,
-    "pct": 7,
-    "until": "06.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/konfety_razvesnye/77435/",
-    "unit": "1 կգ",
-    "key": "SAS|id:77435|2800|2600"
-   },
    {
     "store": "SAS",
     "title": "Գինի կարմիր «Թին Արենի» 750մլ",
@@ -9909,12 +9898,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1180693.png",
     "url": "https://yerevan-city.am/shop/product-details/195902",
     "key": "Yerevan City|id:195902|590|175"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառ պլաստմասե, լույսով, թավշյա 14սմ",
+    "old": 590,
+    "new": 440,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179349.png",
+    "url": "https://yerevan-city.am/shop/product-details/195539",
+    "key": "Yerevan City|id:195539|590|440"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-14T16:45:37.552992+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-14T17:00:57.238587+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
