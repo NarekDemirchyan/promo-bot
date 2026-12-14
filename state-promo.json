@@ -5304,18 +5304,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Օղի «Marani Imported» 700մլ",
-    "old": 4900,
-    "new": 3750,
-    "pct": 23,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/armyanskoe_vodka/962890/",
-    "unit": "",
-    "key": "SAS|id:962890|4900|3750"
-   },
-   {
-    "store": "SAS",
     "title": "Խրթխրթան հացեր տարեկանի «Finn Crisp Original» 200գ",
     "old": 1690,
     "new": 1430,
@@ -9907,8 +9895,8 @@
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-14T05:51:18.755442+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-14T06:15:31.540510+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
