@@ -5318,23 +5318,12 @@
    "Yerevan City|id:195907|590|440": "2027-02-12",
    "Yerevan City|id:195906|590|175": "2027-02-12",
    "Yerevan City|id:175341|590|440": "2027-02-12",
-   "Yerevan City|id:175342|590|440": "2027-02-12"
+   "Yerevan City|id:175342|590|440": "2027-02-12",
+   "Yerevan City|id:175407|590|440": "2027-02-12"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Շամպուն « Elseve Ультра Прочность» 400մլ",
-    "old": 2370,
-    "new": 2250,
-    "pct": 5,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/dlya_volos2/203331/",
-    "unit": "",
-    "key": "SAS|id:203331|2370|2250"
-   },
    {
     "store": "SAS",
     "title": "Շամպուն «Clear Men» 180մլ",
@@ -9889,12 +9878,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168959.png",
     "url": "https://yerevan-city.am/shop/product-details/175342",
     "key": "Yerevan City|id:175342|590|440"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Գագաթ» կարմիր 28սմ",
+    "old": 590,
+    "new": 440,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169036.png",
+    "url": "https://yerevan-city.am/shop/product-details/175407",
+    "key": "Yerevan City|id:175407|590|440"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-14T12:00:51.888955+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-14T12:15:32.982233+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
