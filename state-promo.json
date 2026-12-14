@@ -5297,23 +5297,12 @@
    "Yerevan City|id:14221|590|350": "2027-02-12",
    "Yerevan City|id:158264|590|445": "2027-02-12",
    "Yerevan City|id:23690|590|440": "2027-02-12",
-   "Yerevan City|id:89377|590|541": "2027-02-12"
+   "Yerevan City|id:89377|590|541": "2027-02-12",
+   "Yerevan City|id:28144|590|440": "2027-02-12"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Խրթխրթան հացեր տարեկանի «Finn Crisp Original» 200գ",
-    "old": 1690,
-    "new": 1430,
-    "pct": 15,
-    "until": "21.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/khlebtsy/195850/",
-    "unit": "",
-    "key": "SAS|id:195850|1690|1430"
-   },
    {
     "store": "SAS",
     "title": "Զուգարանի թուղթ «Zemma Плюс» 4 հատ",
@@ -9880,12 +9869,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1126803.png",
     "url": "https://yerevan-city.am/shop/product-details/89377",
     "key": "Yerevan City|id:89377|590|541"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա զարդարանք «Ժապավեն» փայլերով 12սմ 2հտ",
+    "old": 590,
+    "new": 440,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1103930.png",
+    "url": "https://yerevan-city.am/shop/product-details/28144",
+    "key": "Yerevan City|id:28144|590|440"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-14T06:30:41.028232+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-14T06:45:41.101966+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
