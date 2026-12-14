@@ -5361,23 +5361,12 @@
    "Yerevan City|id:196213|590|440": "2027-02-12",
    "Yerevan City|id:195909|590|175": "2027-02-12",
    "Yerevan City|id:92631|590|490": "2027-02-12",
-   "Yerevan City|id:196112|590|440": "2027-02-12"
+   "Yerevan City|id:196112|590|440": "2027-02-12",
+   "Yerevan City|id:57501|580|460": "2027-02-12"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Ձեթ արևածաղկի «Pietro Copricelli» 1լ",
-    "old": 3650,
-    "new": 3390,
-    "pct": 7,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/rastitelnoe/98422/",
-    "unit": "",
-    "key": "SAS|id:98422|3650|3390"
-   },
    {
     "store": "SAS",
     "title": "Շոկոլադե կոնֆետներ «Бабаевский Белочка»",
@@ -9896,12 +9885,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181199.png",
     "url": "https://yerevan-city.am/shop/product-details/196112",
     "key": "Yerevan City|id:196112|590|440"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Միջադիրներ «Լիբրես» դասական, ռեգուլար+ 9հտ",
+    "old": 580,
+    "new": 460,
+    "pct": 21,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1110519.png",
+    "url": "https://yerevan-city.am/shop/product-details/57501",
+    "key": "Yerevan City|id:57501|580|460"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-14T22:15:32.764438+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-14T22:30:52.402222+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
