@@ -5360,23 +5360,12 @@
    "Yerevan City|id:196777|590|440": "2027-02-12",
    "Yerevan City|id:196213|590|440": "2027-02-12",
    "Yerevan City|id:195909|590|175": "2027-02-12",
-   "Yerevan City|id:92631|590|490": "2027-02-12"
+   "Yerevan City|id:92631|590|490": "2027-02-12",
+   "Yerevan City|id:196112|590|440": "2027-02-12"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Ձեթ եգիպտացորենի «Luglio» 1լ",
-    "old": 2040,
-    "new": 1490,
-    "pct": 27,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/428/327/327023257995451.webp",
-    "url": "https://www.sas.am/catalog/rastitelnoe/98056/",
-    "unit": "",
-    "key": "SAS|id:98056|2040|1490"
-   },
    {
     "store": "SAS",
     "title": "Ձեթ արևածաղկի «Pietro Copricelli» 1լ",
@@ -9907,12 +9896,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1129536.png",
     "url": "https://yerevan-city.am/shop/product-details/92631",
     "key": "Yerevan City|id:92631|590|490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Գագաթ» ոսկեգույն 28սմ",
+    "old": 590,
+    "new": 440,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181199.png",
+    "url": "https://yerevan-city.am/shop/product-details/196112",
+    "key": "Yerevan City|id:196112|590|440"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-14T21:45:36.518086+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-14T22:00:53.841254+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
