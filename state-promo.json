@@ -5340,23 +5340,12 @@
    "Yerevan City|id:195538|590|440": "2027-02-12",
    "Yerevan City|id:195902|590|175": "2027-02-12",
    "Yerevan City|id:195539|590|440": "2027-02-12",
-   "Yerevan City|id:195901|590|440": "2027-02-12"
+   "Yerevan City|id:195901|590|440": "2027-02-12",
+   "Yerevan City|id:92630|590|490": "2027-02-12"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Գինի սպիտակ «Թին Ոսկեհատ & Կանգուն» 750մլ",
-    "old": 6290,
-    "new": 3890,
-    "pct": 38,
-    "until": "08.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/168/785/7858921763974304.webp",
-    "url": "https://www.sas.am/catalog/armyanskoe_vino/945673/",
-    "unit": "",
-    "key": "SAS|id:945673|6290|3890"
-   },
    {
     "store": "SAS",
     "title": "Թեյ սև «Ahmad English Breakfast Tea» 25*2գ",
@@ -9887,12 +9876,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1180691.png",
     "url": "https://yerevan-city.am/shop/product-details/195901",
     "key": "Yerevan City|id:195901|590|440"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սառնաշաքար «Հոլլս» Սութերս, մեղր և կիտրոն 45գր",
+    "old": 590,
+    "new": 490,
+    "pct": 17,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1129535.png",
+    "url": "https://yerevan-city.am/shop/product-details/92630",
+    "key": "Yerevan City|id:92630|590|490"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-14T17:45:36.535146+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-14T18:00:56.555433+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
