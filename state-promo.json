@@ -5364,23 +5364,12 @@
    "Yerevan City|id:196112|590|440": "2027-02-12",
    "Yerevan City|id:57501|580|460": "2027-02-12",
    "Yerevan City|id:167669|580|440": "2027-02-12",
-   "Yerevan City|id:196785|550|410": "2027-02-12"
+   "Yerevan City|id:196785|550|410": "2027-02-12",
+   "Yerevan City|id:195913|590|175": "2027-02-13"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Խտացրած կաթ եփած «Алексеевское» 360գ , յուղայնությունը` 8.5",
-    "old": 1090,
-    "new": 990,
-    "pct": 9,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/sgushchennoe_moloko/5956/",
-    "unit": "",
-    "key": "SAS|id:5956|1090|990"
-   },
    {
     "store": "SAS",
     "title": "Հյութ պարունակող ըմպելիք մուլտիվիտամին «Rauch Bravo» 1լ",
@@ -9863,12 +9852,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182031.png",
     "url": "https://yerevan-city.am/shop/product-details/196785",
     "key": "Yerevan City|id:196785|550|410"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Գունդ» բուրգ.8սմ 1հտ",
+    "old": 590,
+    "new": 175,
+    "pct": 70,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1180707.png",
+    "url": "https://yerevan-city.am/shop/product-details/195913",
+    "key": "Yerevan City|id:195913|590|175"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-14T23:45:35.482304+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-15T00:00:54.541794+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
