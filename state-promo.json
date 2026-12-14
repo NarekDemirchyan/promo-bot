@@ -5316,7 +5316,8 @@
    "Yerevan City|id:175339|590|440": "2027-02-12",
    "Yerevan City|id:175340|590|440": "2027-02-12",
    "Yerevan City|id:195907|590|440": "2027-02-12",
-   "Yerevan City|id:195906|590|175": "2027-02-12"
+   "Yerevan City|id:195906|590|175": "2027-02-12",
+   "Yerevan City|id:175341|590|440": "2027-02-12"
   }
  },
  "queues": {
@@ -9911,6 +9912,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1180699.png",
     "url": "https://yerevan-city.am/shop/product-details/195906",
     "key": "Yerevan City|id:195906|590|175"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Կաղին» կարմիր 2հտ",
+    "old": 590,
+    "new": 440,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168958.png",
+    "url": "https://yerevan-city.am/shop/product-details/175341",
+    "key": "Yerevan City|id:175341|590|440"
    }
   ]
  },
