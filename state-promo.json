@@ -5303,23 +5303,12 @@
    "Yerevan City|id:173917|590|410": "2027-02-12",
    "Yerevan City|id:193823|590|295": "2027-02-12",
    "Yerevan City|id:192854|590|490": "2027-02-12",
-   "Yerevan City|id:175339|590|440": "2027-02-12"
+   "Yerevan City|id:175339|590|440": "2027-02-12",
+   "Yerevan City|id:175340|590|440": "2027-02-12"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Գինի կարմիր «Matsu El Recio» 750մլ",
-    "old": 10700,
-    "new": 9700,
-    "pct": 9,
-    "until": "08.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/import_vino/855585/",
-    "unit": "",
-    "key": "SAS|id:855585|10700|9700"
-   },
    {
     "store": "SAS",
     "title": "Գինի կարմիր «Matsu El Picaro» 750մլ",
@@ -9814,12 +9803,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168956.png",
     "url": "https://yerevan-city.am/shop/product-details/175339",
     "key": "Yerevan City|id:175339|590|440"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Կոն» պղնձագույն 2հտ",
+    "old": 590,
+    "new": 440,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168957.png",
+    "url": "https://yerevan-city.am/shop/product-details/175340",
+    "key": "Yerevan City|id:175340|590|440"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-14T09:15:31.534851+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-14T09:30:46.930493+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
