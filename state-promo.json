@@ -5321,23 +5321,12 @@
    "Yerevan City|id:175342|590|440": "2027-02-12",
    "Yerevan City|id:175407|590|440": "2027-02-12",
    "Yerevan City|id:176045|590|410": "2027-02-12",
-   "Yerevan City|id:176353|590|410": "2027-02-12"
+   "Yerevan City|id:176353|590|410": "2027-02-12",
+   "Yerevan City|id:178061|590|410": "2027-02-12"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Հյութ թուրինջի «Յան» 930մլ",
-    "old": 1090,
-    "new": 990,
-    "pct": 9,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/749/986/9863893545264729.webp",
-    "url": "https://www.sas.am/catalog/sok/167499/",
-    "unit": "",
-    "key": "SAS|id:167499|1090|990"
-   },
    {
     "store": "SAS",
     "title": "Նեկտար բալի «Նոյան Պրեմիում» 1լ",
@@ -9856,12 +9845,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169984.png",
     "url": "https://yerevan-city.am/shop/product-details/176353",
     "key": "Yerevan City|id:176353|590|410"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ատրճանակ սպունգանման փամփուշտներով ՍՑ-24",
+    "old": 590,
+    "new": 410,
+    "pct": 31,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1171737.png",
+    "url": "https://yerevan-city.am/shop/product-details/178061",
+    "key": "Yerevan City|id:178061|590|410"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-14T13:30:53.536383+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-14T13:45:35.772348+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -9870,7 +9870,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 140,
+ "city_page": 141,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true
