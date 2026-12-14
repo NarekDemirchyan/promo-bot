@@ -5336,23 +5336,12 @@
    "Yerevan City|id:195904|590|175": "2027-02-12",
    "Yerevan City|id:195905|590|440": "2027-02-12",
    "Yerevan City|id:195908|590|175": "2027-02-12",
-   "Yerevan City|id:195859|590|440": "2027-02-12"
+   "Yerevan City|id:195859|590|440": "2027-02-12",
+   "Yerevan City|id:195538|590|440": "2027-02-12"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Թեյ կանաչ «Curtis Strawberry Mojito» 20×1.7գ",
-    "old": 960,
-    "new": 810,
-    "pct": 16,
-    "until": "14.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/v_paketakh/197834/",
-    "unit": "",
-    "key": "SAS|id:197834|960|810"
-   },
    {
     "store": "SAS",
     "title": "Խտացրած կաթ «Алексеевское» 650գ, յուղայնությունը` 8.5",
@@ -7745,17 +7734,6 @@
   "Yerevan City": [
    {
     "store": "Yerevan City",
-    "title": "Վաֆլի «Սլադոնեժ» սերուցքային կրեմով 270գր",
-    "old": 510,
-    "new": 440,
-    "pct": 14,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1082364.png",
-    "url": "https://yerevan-city.am/shop/product-details/8146",
-    "key": "Yerevan City|id:8146|510|440"
-   },
-   {
-    "store": "Yerevan City",
     "title": "Վաֆլի «Սլադոնեժ» եփած խտացրած կաթով 270գր",
     "old": 510,
     "new": 450,
@@ -9931,12 +9909,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1180367.png",
     "url": "https://yerevan-city.am/shop/product-details/195859",
     "key": "Yerevan City|id:195859|590|440"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառ պլաստմասե, լույսով, փայլերով 15սմ",
+    "old": 590,
+    "new": 440,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179348.png",
+    "url": "https://yerevan-city.am/shop/product-details/195538",
+    "key": "Yerevan City|id:195538|590|440"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-14T15:50:37.117730+04:00",
+ "last_publish": "2026-12-14T16:15:33.754239+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
