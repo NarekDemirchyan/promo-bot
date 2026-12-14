@@ -5319,23 +5319,12 @@
    "Yerevan City|id:195906|590|175": "2027-02-12",
    "Yerevan City|id:175341|590|440": "2027-02-12",
    "Yerevan City|id:175342|590|440": "2027-02-12",
-   "Yerevan City|id:175407|590|440": "2027-02-12"
+   "Yerevan City|id:175407|590|440": "2027-02-12",
+   "Yerevan City|id:176045|590|410": "2027-02-12"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Շամպուն «Clear Men» 180մլ",
-    "old": 1730,
-    "new": 1540,
-    "pct": 11,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/dlya_volos2/203076/",
-    "unit": "",
-    "key": "SAS|id:203076|1730|1540"
-   },
    {
     "store": "SAS",
     "title": "Վարտիք - տակդիրներ «Libero N5» 10-14 կգ, 20 հատ",
@@ -9878,12 +9867,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169036.png",
     "url": "https://yerevan-city.am/shop/product-details/175407",
     "key": "Yerevan City|id:175407|590|440"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ավտոմեքենա մանկական 4488Կ",
+    "old": 590,
+    "new": 410,
+    "pct": 31,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169671.png",
+    "url": "https://yerevan-city.am/shop/product-details/176045",
+    "key": "Yerevan City|id:176045|590|410"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-14T12:30:45.696402+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-14T12:45:33.298572+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
