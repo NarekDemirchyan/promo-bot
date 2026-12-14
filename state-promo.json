@@ -5317,23 +5317,12 @@
    "Yerevan City|id:175340|590|440": "2027-02-12",
    "Yerevan City|id:195907|590|440": "2027-02-12",
    "Yerevan City|id:195906|590|175": "2027-02-12",
-   "Yerevan City|id:175341|590|440": "2027-02-12"
+   "Yerevan City|id:175341|590|440": "2027-02-12",
+   "Yerevan City|id:175342|590|440": "2027-02-12"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Կոկտեյլ կաթնային «Danone Растишка» 210մլ Ելակ",
-    "old": 550,
-    "new": 370,
-    "pct": 33,
-    "until": "28.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/805/227/2279161873500834.webp",
-    "url": "https://www.sas.am/catalog/slivki_kokteyl/228564/",
-    "unit": "",
-    "key": "SAS|id:228564|550|370"
-   },
    {
     "store": "SAS",
     "title": "Շամպուն « Elseve Ультра Прочность» 400մլ",
@@ -9900,12 +9889,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168958.png",
     "url": "https://yerevan-city.am/shop/product-details/175341",
     "key": "Yerevan City|id:175341|590|440"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Կաղին» պղնձագույն 2հտ",
+    "old": 590,
+    "new": 440,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168959.png",
+    "url": "https://yerevan-city.am/shop/product-details/175342",
+    "key": "Yerevan City|id:175342|590|440"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-14T11:30:43.741591+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-14T11:45:40.526414+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
