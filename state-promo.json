@@ -2743,7 +2743,17 @@
    "SAS|id:152012|450|420": "2027-01-03",
    "SAS|id:25254|5790|5050": "2027-01-03",
    "SAS|id:906565|1120|970": "2027-01-08",
-   "SAS|id:874231|1360|1260": "2027-01-03"
+   "SAS|id:874231|1360|1260": "2027-01-03",
+   "SAS|id:165287|3750|2580": "2027-01-03",
+   "SAS|id:77604|7410|6800": "2027-01-01",
+   "SAS|id:4306|1090|990": "2027-01-03",
+   "SAS|id:901153|3400|2900": "2027-01-11",
+   "SAS|id:851301|3320|2620": "2027-01-03",
+   "SAS|id:679966|980|840": "2027-01-03",
+   "SAS|id:95668|400|360": "2027-01-03",
+   "SAS|id:83296|2590|1750": "2027-01-03",
+   "SAS|id:77641|7680|6900": "2027-01-01",
+   "SAS|id:25253|4590|3880": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -5353,18 +5363,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Թխվածքաբլիթ բրաունի «Bergen» 128գ",
-    "old": 1150,
-    "new": 1050,
-    "pct": 9,
-    "until": "15.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/pechene_pryaniki/822814/",
-    "unit": "",
-    "key": "SAS|id:822814|1150|1050"
-   },
-   {
-    "store": "SAS",
     "title": "Պանիր հալած «Valio Gouda» 400գ",
     "old": 2430,
     "new": 1980,
@@ -7630,20 +7628,129 @@
     "url": "https://www.sas.am/catalog/sok/874231/",
     "unit": "",
     "key": "SAS|id:874231|1360|1260"
+   },
+   {
+    "store": "SAS",
+    "title": "Սերուցք հարելու համար «Parmalat Chef» 0.5լ, յուղայնությունը՝ 35",
+    "old": 3750,
+    "new": 2580,
+    "pct": 31,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/slivki_kokteyl/165287/",
+    "unit": "",
+    "key": "SAS|id:165287|3750|2580"
+   },
+   {
+    "store": "SAS",
+    "title": "Շոկոլադե կոնֆետներ «Вечерний Звон»",
+    "old": 7410,
+    "new": 6800,
+    "pct": 8,
+    "until": "29.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/konfety_razvesnye/77604/",
+    "unit": "1 կգ",
+    "key": "SAS|id:77604|7410|6800"
+   },
+   {
+    "store": "SAS",
+    "title": "Հյութ մասուրի «Յան» 930մլ",
+    "old": 1090,
+    "new": 990,
+    "pct": 9,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/sok/4306/",
+    "unit": "",
+    "key": "SAS|id:4306|1090|990"
+   },
+   {
+    "store": "SAS",
+    "title": "Գինի սպիտակ «Southern Ocean Sauvignon Blanc» 0.75լ",
+    "old": 3400,
+    "new": 2900,
+    "pct": 15,
+    "until": "08.01.2027",
+    "img": "https://www.sas.am/upload/Sh/imageCache/132/107/107579112848780.webp",
+    "url": "https://www.sas.am/catalog/import_vino/901153/",
+    "unit": "",
+    "key": "SAS|id:901153|3400|2900"
+   },
+   {
+    "store": "SAS",
+    "title": "Պատիճ սուրճի «Lavazza Espresso Maestro Lungo» 10հատ, 56գ",
+    "old": 3320,
+    "new": 2620,
+    "pct": 21,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/162/781/7817742836671427.webp",
+    "url": "https://www.sas.am/catalog/drugoy/851301/",
+    "unit": "",
+    "key": "SAS|id:851301|3320|2620"
+   },
+   {
+    "store": "SAS",
+    "title": "Կակաոյի փոշի «Կաֆֆա» 100գ",
+    "old": 980,
+    "new": 840,
+    "pct": 14,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/363/284/2841683176527679.webp",
+    "url": "https://www.sas.am/catalog/kakao/679966/",
+    "unit": "",
+    "key": "SAS|id:679966|980|840"
+   },
+   {
+    "store": "SAS",
+    "title": "Մայոնեզ ձիթապտղի «Слобода Оливковый» 200մլ",
+    "old": 400,
+    "new": 360,
+    "pct": 10,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/mayonez/95668/",
+    "unit": "",
+    "key": "SAS|id:95668|400|360"
+   },
+   {
+    "store": "SAS",
+    "title": "Սուրճ լուծվող «Nescafe Gold» 75գ",
+    "old": 2590,
+    "new": 1750,
+    "pct": 32,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/rastvorimyy_kofe/83296/",
+    "unit": "",
+    "key": "SAS|id:83296|2590|1750"
+   },
+   {
+    "store": "SAS",
+    "title": "Շոկոլադե կոնֆետներ «Ореховая Роща»",
+    "old": 7680,
+    "new": 6900,
+    "pct": 10,
+    "until": "29.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/konfety_razvesnye/77641/",
+    "unit": "1 կգ",
+    "key": "SAS|id:77641|7680|6900"
+   },
+   {
+    "store": "SAS",
+    "title": "Զուգարանի թուղթ «Selpak Super Soft» 12հատ",
+    "old": 4590,
+    "new": 3880,
+    "pct": 15,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/tualetnaya_bumaga/25253/",
+    "unit": "",
+    "key": "SAS|id:25253|4590|3880"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Շոկոլադե սալիկ «Ալպեն Գոլդ» կաթնային շոկոլադ 80գր",
-    "old": 510,
-    "new": 430,
-    "pct": 16,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1032938.png",
-    "url": "https://yerevan-city.am/shop/product-details/15578",
-    "key": "Yerevan City|id:15578|510|430"
-   },
    {
     "store": "Yerevan City",
     "title": "Յուղաթուղթ «Աննա Զարադնա» 30սմ 6մ",
@@ -9837,7 +9944,7 @@
  },
  "seeded": true,
  "rr": 1,
- "last_publish": "2026-12-14T20:15:33.663186+04:00",
+ "last_publish": "2026-12-14T20:35:18.205049+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
