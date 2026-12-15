@@ -5457,23 +5457,12 @@
    "Yerevan City|id:112589|510|370": "2027-02-13",
    "Yerevan City|id:112599|510|370": "2027-02-13",
    "Yerevan City|id:112598|510|370": "2027-02-13",
-   "Yerevan City|id:112593|510|370": "2027-02-13"
+   "Yerevan City|id:112593|510|370": "2027-02-13",
+   "Yerevan City|id:112592|510|370": "2027-02-13"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Չիր սալորի «Gourmet Lab» 200գ",
-    "old": 1570,
-    "new": 1420,
-    "pct": 10,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/115/937/9370692172961569.webp",
-    "url": "https://www.sas.am/catalog/driedfruitsraisin/597407/",
-    "unit": "",
-    "key": "SAS|id:597407|1570|1420"
-   },
    {
     "store": "SAS",
     "title": "Չիր դեղձի «Gourmet Lab» 200գ",
@@ -10040,12 +10029,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1143050.png",
     "url": "https://yerevan-city.am/shop/product-details/112593",
     "key": "Yerevan City|id:112593|510|370"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պղպեղ 4 տեսակի «Կոտանի» հատիկավոր 20գր",
+    "old": 510,
+    "new": 370,
+    "pct": 27,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1143049.png",
+    "url": "https://yerevan-city.am/shop/product-details/112592",
+    "key": "Yerevan City|id:112592|510|370"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-15T20:00:54.021419+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-15T20:15:34.278363+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
