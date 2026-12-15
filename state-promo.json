@@ -5439,23 +5439,12 @@
    "Yerevan City|id:100930|550|410": "2027-02-13",
    "Yerevan City|id:31996|550|410": "2027-02-13",
    "Yerevan City|id:196952|550|410": "2027-02-13",
-   "Yerevan City|id:196979|550|410": "2027-02-13"
+   "Yerevan City|id:196979|550|410": "2027-02-13",
+   "Yerevan City|id:173336|540|460": "2027-02-13"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Ձեթ ձիթապտղի «Luglio Extra Virgin» 500մլ",
-    "old": 3890,
-    "new": 2790,
-    "pct": 28,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/291/119/1196102314091516.webp",
-    "url": "https://www.sas.am/catalog/rastitelnoe/98284/",
-    "unit": "",
-    "key": "SAS|id:98284|3890|2790"
-   },
    {
     "store": "SAS",
     "title": "Մայոնեզ ձիթապտղի «Слобода Оливковый» 400մլ",
@@ -9998,12 +9987,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182228.png",
     "url": "https://yerevan-city.am/shop/product-details/196979",
     "key": "Yerevan City|id:196979|550|410"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մանկական լվացքի փոշի «Տեո Բեբե» հալվե 300գր",
+    "old": 540,
+    "new": 460,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1166937.png",
+    "url": "https://yerevan-city.am/shop/product-details/173336",
+    "key": "Yerevan City|id:173336|540|460"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-15T15:30:43.801530+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-15T15:45:33.089591+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
