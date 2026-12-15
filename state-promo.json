@@ -5403,23 +5403,12 @@
    "Yerevan City|id:15399|550|495": "2027-02-13",
    "Yerevan City|id:195541|550|410": "2027-02-13",
    "Yerevan City|id:195542|550|410": "2027-02-13",
-   "Yerevan City|id:196487|550|410": "2027-02-13"
+   "Yerevan City|id:196487|550|410": "2027-02-13",
+   "Yerevan City|id:196790|550|410": "2027-02-13"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Հակաքրտինքային միջոց-գել «Old Spice Cold Spice» 70մլ",
-    "old": 3440,
-    "new": 2990,
-    "pct": 13,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/246/760/7601402178972640.webp",
-    "url": "https://www.sas.am/catalog/antiperspirantt/936633/",
-    "unit": "",
-    "key": "SAS|id:936633|3440|2990"
-   },
    {
     "store": "SAS",
     "title": "Նեկտար բազմամրգային «Նոյան Պրեմիում» 1լ",
@@ -9914,12 +9903,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181604.png",
     "url": "https://yerevan-city.am/shop/product-details/196487",
     "key": "Yerevan City|id:196487|550|410"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ. փափ. «Գլխարկ» կարմիր-սպիտակ 12սմ",
+    "old": 550,
+    "new": 410,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182032.png",
+    "url": "https://yerevan-city.am/shop/product-details/196790",
+    "key": "Yerevan City|id:196790|550|410"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-15T07:15:34.292692+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-15T07:30:45.824983+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
