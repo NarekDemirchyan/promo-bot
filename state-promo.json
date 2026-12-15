@@ -5422,23 +5422,12 @@
    "Yerevan City|id:196854|550|410": "2027-02-13",
    "Yerevan City|id:101090|550|410": "2027-02-13",
    "Yerevan City|id:196880|550|410": "2027-02-13",
-   "Yerevan City|id:101086|550|410": "2027-02-13"
+   "Yerevan City|id:101086|550|410": "2027-02-13",
+   "Yerevan City|id:196881|550|410": "2027-02-13"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Սուրճ հատիկավոր «Lavazza Qualita Oro» 500գ",
-    "old": 11400,
-    "new": 9050,
-    "pct": 21,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/molotyy/83085/",
-    "unit": "",
-    "key": "SAS|id:83085|11400|9050"
-   },
    {
     "store": "SAS",
     "title": "Շոկոլադե կոնֆետներ «Красный Октябрь Аленка»",
@@ -9945,12 +9934,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1135974.png",
     "url": "https://yerevan-city.am/shop/product-details/101086",
     "key": "Yerevan City|id:101086|550|410"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ. «Եղնիկ» ոսկեգույն, փայլերով",
+    "old": 550,
+    "new": 410,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182131.png",
+    "url": "https://yerevan-city.am/shop/product-details/196881",
+    "key": "Yerevan City|id:196881|550|410"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-15T12:01:01.052721+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-15T12:15:43.816769+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
