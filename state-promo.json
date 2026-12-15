@@ -5464,7 +5464,8 @@
    "Yerevan City|id:112633|510|370": "2027-02-13",
    "Yerevan City|id:112591|510|370": "2027-02-13",
    "Yerevan City|id:112605|510|370": "2027-02-13",
-   "Yerevan City|id:112630|510|370": "2027-02-13"
+   "Yerevan City|id:112630|510|370": "2027-02-13",
+   "Yerevan City|id:161367|490|365": "2027-02-13"
   }
  },
  "queues": {
@@ -7765,17 +7766,6 @@
   "Yerevan City": [
    {
     "store": "Yerevan City",
-    "title": "Կետչուպ «Դոբրայա Խոզյայկա» տոմատի 300գր",
-    "old": 450,
-    "new": 225,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1135984.png",
-    "url": "https://yerevan-city.am/shop/product-details/101095",
-    "key": "Yerevan City|id:101095|450|225"
-   },
-   {
-    "store": "Yerevan City",
     "title": "Անձեռոցիկ ունիվ. «Վիլեդա» Միկրոֆայբեր 39.5x36.5ս",
     "old": 450,
     "new": 370,
@@ -9951,12 +9941,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1143086.png",
     "url": "https://yerevan-city.am/shop/product-details/112630",
     "key": "Yerevan City|id:112630|510|370"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառ լույսով, փայտե տակդիրով 22սմ",
+    "old": 490,
+    "new": 365,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1158985.png",
+    "url": "https://yerevan-city.am/shop/product-details/161367",
+    "key": "Yerevan City|id:161367|490|365"
    }
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-15T23:15:34.333869+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-15T23:30:43.206762+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
