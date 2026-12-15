@@ -5418,23 +5418,12 @@
    "Yerevan City|id:196792|550|410": "2027-02-13",
    "Yerevan City|id:196794|550|410": "2027-02-13",
    "Yerevan City|id:196795|550|410": "2027-02-13",
-   "Yerevan City|id:196796|550|410": "2027-02-13"
+   "Yerevan City|id:196796|550|410": "2027-02-13",
+   "Yerevan City|id:196854|550|410": "2027-02-13"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Նեկտար մանգոյի «Sandora» 1լ",
-    "old": 990,
-    "new": 940,
-    "pct": 5,
-    "until": "05.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/414/445/445717918050057.webp",
-    "url": "https://www.sas.am/catalog/sok/167217/",
-    "unit": "",
-    "key": "SAS|id:167217|990|940"
-   },
    {
     "store": "SAS",
     "title": "Վարտիք -տակդիրներ «Merries XL» 12-22կգ, 38հատ",
@@ -9989,12 +9978,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182038.png",
     "url": "https://yerevan-city.am/shop/product-details/196796",
     "key": "Yerevan City|id:196796|550|410"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ. «Գլխարկ» կտ.կարմիր-սպիտակ 11սմ",
+    "old": 550,
+    "new": 410,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182099.png",
+    "url": "https://yerevan-city.am/shop/product-details/196854",
+    "key": "Yerevan City|id:196854|550|410"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-15T10:01:05.579232+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-15T10:15:31.443973+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
