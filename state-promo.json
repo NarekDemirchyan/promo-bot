@@ -5462,23 +5462,12 @@
    "Yerevan City|id:112604|510|370": "2027-02-13",
    "Yerevan City|id:112613|510|370": "2027-02-13",
    "Yerevan City|id:112633|510|370": "2027-02-13",
-   "Yerevan City|id:112591|510|370": "2027-02-13"
+   "Yerevan City|id:112591|510|370": "2027-02-13",
+   "Yerevan City|id:112605|510|370": "2027-02-13"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Լվացքի փոշի գունավոր «Tide Absolute» 400գ",
-    "old": 630,
-    "new": 570,
-    "pct": 10,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/stiralnyy_poroshok/143211/",
-    "unit": "",
-    "key": "SAS|id:143211|630|570"
-   },
    {
     "store": "SAS",
     "title": "Ձեթ ձիթապտղի «Pietro Coricelli Extra Virgin» 1լ",
@@ -9985,12 +9974,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1143048.png",
     "url": "https://yerevan-city.am/shop/product-details/112591",
     "key": "Yerevan City|id:112591|510|370"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Իտալական խոտաբույսեր «Կոտանի» 14գր",
+    "old": 510,
+    "new": 370,
+    "pct": 27,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1143062.png",
+    "url": "https://yerevan-city.am/shop/product-details/112605",
+    "key": "Yerevan City|id:112605|510|370"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-15T22:30:44.212594+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-15T22:45:42.847479+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
