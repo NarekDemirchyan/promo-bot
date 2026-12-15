@@ -5399,23 +5399,12 @@
    "Yerevan City|id:196953|550|410": "2027-02-13",
    "Yerevan City|id:18136|550|495": "2027-02-13",
    "Yerevan City|id:195487|550|410": "2027-02-13",
-   "Yerevan City|id:195540|550|410": "2027-02-13"
+   "Yerevan City|id:195540|550|410": "2027-02-13",
+   "Yerevan City|id:15399|550|495": "2027-02-13"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Ձիթապտուղ սև կտրտած «XL» 400գ",
-    "old": 880,
-    "new": 820,
-    "pct": 7,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/drugie_olivki/125609/",
-    "unit": "",
-    "key": "SAS|id:125609|880|820"
-   },
    {
     "store": "SAS",
     "title": "Անձեռոցիկ խոնավ հակաբակտերիալ «Smile Antibacterial» 100 հատ",
@@ -9958,12 +9947,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179350.png",
     "url": "https://yerevan-city.am/shop/product-details/195540",
     "key": "Yerevan City|id:195540|550|410"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Նեկտար «Մենք» Նարինջ 0.97լ",
+    "old": 550,
+    "new": 495,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1082122.png",
+    "url": "https://yerevan-city.am/shop/product-details/15399",
+    "key": "Yerevan City|id:15399|550|495"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-15T05:45:34.867772+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-15T06:01:03.421187+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
