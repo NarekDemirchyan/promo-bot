@@ -5484,18 +5484,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Սուրճ լուծվող «Nescafe Gold» 95գ",
-    "old": 3870,
-    "new": 2320,
-    "pct": 40,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/305/909/9095734239981597.webp",
-    "url": "https://www.sas.am/catalog/rastvorimyy_kofe/83303/",
-    "unit": "",
-    "key": "SAS|id:83303|3870|2320"
-   },
-   {
-    "store": "SAS",
     "title": "Մածուն «Դիլի» 850գ, յուղայնությունը՝ 3.2",
     "old": 1120,
     "new": 920,
@@ -10087,8 +10075,8 @@
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-16T00:04:02.470577+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-16T00:30:46.301495+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
