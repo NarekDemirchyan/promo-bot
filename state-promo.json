@@ -2773,7 +2773,17 @@
    "SAS|id:770080|2990|1495": "2027-01-01",
    "SAS|id:770073|2990|1495": "2027-01-01",
    "SAS|id:770044|2990|1495": "2027-01-01",
-   "SAS|id:770043|2990|1495": "2027-01-01"
+   "SAS|id:770043|2990|1495": "2027-01-01",
+   "SAS|id:653668|870|680": "2027-01-03",
+   "SAS|id:532766|2470|2190": "2027-01-03",
+   "SAS|id:384601|530|420": "2027-01-11",
+   "SAS|id:332191|6270|5550": "2027-01-11",
+   "SAS|id:246624|660|580": "2027-01-03",
+   "SAS|id:166443|1340|1170": "2027-01-03",
+   "SAS|id:63477|950|830": "2027-01-03",
+   "SAS|id:7380|6690|5340": "2027-01-03",
+   "SAS|id:6107|6890|4850": "2026-12-24",
+   "SAS|id:3081|100|70": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -7690,20 +7700,129 @@
     "url": "https://www.sas.am/catalog/zhevatelnaya_rezinka/770043/",
     "unit": "",
     "key": "SAS|id:770043|2990|1495"
+   },
+   {
+    "store": "SAS",
+    "title": "Նեկտար բանանի «Սիյա» 0,95լ",
+    "old": 870,
+    "new": 680,
+    "pct": 22,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/946/752/7528451465945382.webp",
+    "url": "https://www.sas.am/catalog/sok/653668/",
+    "unit": "",
+    "key": "SAS|id:653668|870|680"
+   },
+   {
+    "store": "SAS",
+    "title": "Ջեմ մանգոյի և արքայախնձորի «St. Dalfour» 284գ",
+    "old": 2470,
+    "new": 2190,
+    "pct": 11,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/538/409/4097161459569241.webp",
+    "url": "https://www.sas.am/catalog/dzhem/532766/",
+    "unit": "",
+    "key": "SAS|id:532766|2470|2190"
+   },
+   {
+    "store": "SAS",
+    "title": "Չիպս պանրի «Happy Crisp» 75գ",
+    "old": 530,
+    "new": 420,
+    "pct": 21,
+    "until": "08.01.2027",
+    "img": "https://www.sas.am/upload/Sh/imageCache/383/704/7045671102217840.webp",
+    "url": "https://www.sas.am/catalog/chipsy/384601/",
+    "unit": "",
+    "key": "SAS|id:384601|530|420"
+   },
+   {
+    "store": "SAS",
+    "title": "Գինի սպիտակ «Կարաս Մուսկատ» 0.75լ",
+    "old": 6270,
+    "new": 5550,
+    "pct": 11,
+    "until": "08.01.2027",
+    "img": "https://www.sas.am/upload/Sh/imageCache/137/424/424174738259875.webp",
+    "url": "https://www.sas.am/catalog/armyanskoe_vino/332191/",
+    "unit": "",
+    "key": "SAS|id:332191|6270|5550"
+   },
+   {
+    "store": "SAS",
+    "title": "Բամբակյա փայտիկներ «Zeta» 300 հատ",
+    "old": 660,
+    "new": 580,
+    "pct": 12,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/193/528/5288214266894192.webp",
+    "url": "https://www.sas.am/catalog/vatnye_izdeliya2/246624/",
+    "unit": "",
+    "key": "SAS|id:246624|660|580"
+   },
+   {
+    "store": "SAS",
+    "title": "Հյութ արքայախնձորի «Rauch Happy Day» 1լ",
+    "old": 1340,
+    "new": 1170,
+    "pct": 13,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/sok/166443/",
+    "unit": "",
+    "key": "SAS|id:166443|1340|1170"
+   },
+   {
+    "store": "SAS",
+    "title": "Կետչուպ գրիլի և խորովածի համար «Heinz Гриль Шашлык» 320գ",
+    "old": 950,
+    "new": 830,
+    "pct": 13,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/ketchup_tomatnyy_sous/63477/",
+    "unit": "",
+    "key": "SAS|id:63477|950|830"
+   },
+   {
+    "store": "SAS",
+    "title": "Շոկոլադե կոնֆետների հավաքածու «Մարկ Սևունի Ավանգարդ» 280գ",
+    "old": 6690,
+    "new": 5340,
+    "pct": 20,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/nabory_konfet/7380/",
+    "unit": "",
+    "key": "SAS|id:7380|6690|5340"
+   },
+   {
+    "store": "SAS",
+    "title": "Պանիր չեդեր «Mlekovita Cheddar»",
+    "old": 6890,
+    "new": 4850,
+    "pct": 30,
+    "until": "21.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/importnyy_syr/6107/",
+    "unit": "1 կգ",
+    "key": "SAS|id:6107|6890|4850"
+   },
+   {
+    "store": "SAS",
+    "title": "Սրճային ըմպելիք լուծվող «Nescafe Classic» 13գ",
+    "old": 100,
+    "new": 70,
+    "pct": 30,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/rastvorimyy_kofe/3081/",
+    "unit": "",
+    "key": "SAS|id:3081|100|70"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Կետչուպ «Արտֆուդ» արևելյան №4 400մլ",
-    "old": 490,
-    "new": 410,
-    "pct": 16,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1051740.png",
-    "url": "https://yerevan-city.am/shop/product-details/17798",
-    "key": "Yerevan City|id:17798|490|410"
-   },
    {
     "store": "Yerevan City",
     "title": "Սառը թեյ «Սանտալ» դեղձ թ/տ 0.33լ",
@@ -9896,8 +10015,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-15T08:30:44.255653+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-15T08:50:44.319406+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
