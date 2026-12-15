@@ -5421,23 +5421,12 @@
    "Yerevan City|id:196796|550|410": "2027-02-13",
    "Yerevan City|id:196854|550|410": "2027-02-13",
    "Yerevan City|id:101090|550|410": "2027-02-13",
-   "Yerevan City|id:196880|550|410": "2027-02-13"
+   "Yerevan City|id:196880|550|410": "2027-02-13",
+   "Yerevan City|id:101086|550|410": "2027-02-13"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Պաղպաղակ վանիլային «Haagen-Dazs» 70գ",
-    "old": 1690,
-    "new": 850,
-    "pct": 50,
-    "until": "21.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/133/354/3549141197788306.webp",
-    "url": "https://www.sas.am/catalog/import_morozenoe/101261/",
-    "unit": "",
-    "key": "SAS|id:101261|1690|850"
-   },
    {
     "store": "SAS",
     "title": "Սուրճ հատիկավոր «Lavazza Qualita Oro» 500գ",
@@ -9956,12 +9945,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182130.png",
     "url": "https://yerevan-city.am/shop/product-details/196880",
     "key": "Yerevan City|id:196880|550|410"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա զարդարանք փայտիկով «Ծաղիկ» կարմիր",
+    "old": 550,
+    "new": 410,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1135974.png",
+    "url": "https://yerevan-city.am/shop/product-details/101086",
+    "key": "Yerevan City|id:101086|550|410"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-15T11:30:43.913839+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-15T11:45:32.850087+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
