@@ -5404,23 +5404,12 @@
    "Yerevan City|id:195541|550|410": "2027-02-13",
    "Yerevan City|id:195542|550|410": "2027-02-13",
    "Yerevan City|id:196487|550|410": "2027-02-13",
-   "Yerevan City|id:196790|550|410": "2027-02-13"
+   "Yerevan City|id:196790|550|410": "2027-02-13",
+   "Yerevan City|id:196792|550|410": "2027-02-13"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Նեկտար բազմամրգային «Նոյան Պրեմիում» 1լ",
-    "old": 890,
-    "new": 820,
-    "pct": 8,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/sok/166914/",
-    "unit": "",
-    "key": "SAS|id:166914|890|820"
-   },
    {
     "store": "SAS",
     "title": "Կարագ սերուցքային «Elle & Vire» 200գ, յուղայնությունը՝ 82",
@@ -9903,12 +9892,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182032.png",
     "url": "https://yerevan-city.am/shop/product-details/196790",
     "key": "Yerevan City|id:196790|550|410"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ. «Ճտքակոշիկ» կտ.կարմիր-սպիտակ 11սմ",
+    "old": 550,
+    "new": 410,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182034.png",
+    "url": "https://yerevan-city.am/shop/product-details/196792",
+    "key": "Yerevan City|id:196792|550|410"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-15T07:45:34.332512+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-15T08:00:53.060412+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
