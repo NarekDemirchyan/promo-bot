@@ -2763,7 +2763,17 @@
    "SAS|id:980552|390|370": "2027-01-03",
    "SAS|id:980551|1120|1050": "2027-01-03",
    "SAS|id:980550|390|370": "2027-01-03",
-   "SAS|id:980549|390|370": "2027-01-03"
+   "SAS|id:980549|390|370": "2027-01-03",
+   "SAS|id:3383|1520|1330": "2027-01-03",
+   "SAS|id:930363|450|390": "2027-01-21",
+   "SAS|id:931734|680|630": "2027-01-08",
+   "SAS|id:913225|920|770": "2027-01-03",
+   "SAS|id:853731|1190|1130": "2027-01-03",
+   "SAS|id:853727|1190|1130": "2027-01-03",
+   "SAS|id:770080|2990|1495": "2027-01-01",
+   "SAS|id:770073|2990|1495": "2027-01-01",
+   "SAS|id:770044|2990|1495": "2027-01-01",
+   "SAS|id:770043|2990|1495": "2027-01-01"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -5385,23 +5395,12 @@
    "Yerevan City|id:2913|550|495": "2027-02-13",
    "Yerevan City|id:3305|550|495": "2027-02-13",
    "Yerevan City|id:174291|550|410": "2027-02-13",
-   "Yerevan City|id:100929|550|410": "2027-02-13"
+   "Yerevan City|id:100929|550|410": "2027-02-13",
+   "Yerevan City|id:196953|550|410": "2027-02-13"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Շամպուն «Elseve Сила Сргинина» 250մլ",
-    "old": 1670,
-    "new": 1580,
-    "pct": 5,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/148/207/2077891749031919.webp",
-    "url": "https://www.sas.am/catalog/dlya_volos2/203330/",
-    "unit": "",
-    "key": "SAS|id:203330|1670|1580"
-   },
    {
     "store": "SAS",
     "title": "Զուգարանի մաքրող միջոց «Sanfor WC Special Black» 750գ",
@@ -7669,20 +7668,129 @@
     "url": "https://www.sas.am/catalog/mylo_ustarelo/980549/",
     "unit": "",
     "key": "SAS|id:980549|390|370"
+   },
+   {
+    "store": "SAS",
+    "title": "Կարագ սերուցքային «Valio» 200գ, յուղայնությունը` 82",
+    "old": 1520,
+    "new": 1330,
+    "pct": 12,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/slivochnoe_maslo/3383/",
+    "unit": "",
+    "key": "SAS|id:3383|1520|1330"
+   },
+   {
+    "store": "SAS",
+    "title": "Վաֆլե բատոն կաթնային միջուկով «Kinder Tris» 20գ",
+    "old": 450,
+    "new": 390,
+    "pct": 13,
+    "until": "18.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/batonchik/930363/",
+    "unit": "",
+    "key": "SAS|id:930363|450|390"
+   },
+   {
+    "store": "SAS",
+    "title": "Գարեջրային ըմպելիք մանգոյի և մարակույայի «Жигули Барное Манго Маракуйя» 0.45լ",
+    "old": 680,
+    "new": 630,
+    "pct": 7,
+    "until": "05.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/importnoe_pivo/931734/",
+    "unit": "",
+    "key": "SAS|id:931734|680|630"
+   },
+   {
+    "store": "SAS",
+    "title": "Աղանդեր սպիտակուցային վանիլի և հապալասի համով «Valio Profeel Vanilla & Blueberry» 175գ",
+    "old": 920,
+    "new": 770,
+    "pct": 16,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/yogurt_puding/913225/",
+    "unit": "",
+    "key": "SAS|id:913225|920|770"
+   },
+   {
+    "store": "SAS",
+    "title": "Հյութ կարմիր նարնջի «Campa» 750մլ",
+    "old": 1190,
+    "new": 1130,
+    "pct": 5,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/sok/853731/",
+    "unit": "",
+    "key": "SAS|id:853731|1190|1130"
+   },
+   {
+    "store": "SAS",
+    "title": "Նեկտար բալի «Campa» 750մլ",
+    "old": 1190,
+    "new": 1130,
+    "pct": 5,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/sok/853727/",
+    "unit": "",
+    "key": "SAS|id:853727|1190|1130"
+   },
+   {
+    "store": "SAS",
+    "title": "Մաստակ բաբլի «Pur» 77գ",
+    "old": 2990,
+    "new": 1495,
+    "pct": 50,
+    "until": "29.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/zhevatelnaya_rezinka/770080/",
+    "unit": "",
+    "key": "SAS|id:770080|2990|1495"
+   },
+   {
+    "store": "SAS",
+    "title": "Մաստակ մրգային «Pur» 81գ",
+    "old": 2990,
+    "new": 1495,
+    "pct": 50,
+    "until": "29.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/zhevatelnaya_rezinka/770073/",
+    "unit": "",
+    "key": "SAS|id:770073|2990|1495"
+   },
+   {
+    "store": "SAS",
+    "title": "Մաստակ անանուխի «Pur» 77գ",
+    "old": 2990,
+    "new": 1495,
+    "pct": 50,
+    "until": "29.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/zhevatelnaya_rezinka/770044/",
+    "unit": "",
+    "key": "SAS|id:770044|2990|1495"
+   },
+   {
+    "store": "SAS",
+    "title": "Մաստակ մրգային «Pur» 81գ",
+    "old": 2990,
+    "new": 1495,
+    "pct": 50,
+    "until": "29.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/zhevatelnaya_rezinka/770043/",
+    "unit": "",
+    "key": "SAS|id:770043|2990|1495"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Մակարոն-խխունջ «Շեբեկինսկիե» №193 450գր",
-    "old": 490,
-    "new": 390,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1083876.png",
-    "url": "https://yerevan-city.am/shop/product-details/4736",
-    "key": "Yerevan City|id:4736|490|390"
-   },
    {
     "store": "Yerevan City",
     "title": "Մակարոն-գալար «Շեբեկինսկիե» №366 450գր",
@@ -9860,12 +9968,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1135819.png",
     "url": "https://yerevan-city.am/shop/product-details/100929",
     "key": "Yerevan City|id:100929|550|410"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ. «Ռուսալկա» կարմիր, փայլերով",
+    "old": 550,
+    "new": 410,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182202.png",
+    "url": "https://yerevan-city.am/shop/product-details/196953",
+    "key": "Yerevan City|id:196953|550|410"
    }
   ]
  },
  "seeded": true,
  "rr": 1,
- "last_publish": "2026-12-15T04:30:42.776116+04:00",
+ "last_publish": "2026-12-15T04:50:34.717958+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
