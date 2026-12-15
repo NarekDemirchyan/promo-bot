@@ -5458,23 +5458,12 @@
    "Yerevan City|id:112599|510|370": "2027-02-13",
    "Yerevan City|id:112598|510|370": "2027-02-13",
    "Yerevan City|id:112593|510|370": "2027-02-13",
-   "Yerevan City|id:112592|510|370": "2027-02-13"
+   "Yerevan City|id:112592|510|370": "2027-02-13",
+   "Yerevan City|id:112604|510|370": "2027-02-13"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Չիր դեղձի «Gourmet Lab» 200գ",
-    "old": 1920,
-    "new": 1730,
-    "pct": 10,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/driedfruitsraisin/597406/",
-    "unit": "",
-    "key": "SAS|id:597406|1920|1730"
-   },
    {
     "store": "SAS",
     "title": "Թուրմ ալկոհոլային «Mamont Blood» 0.5լ",
@@ -10029,12 +10018,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1143049.png",
     "url": "https://yerevan-city.am/shop/product-details/112592",
     "key": "Yerevan City|id:112592|510|370"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Դափնու տերև «Կոտանի» 5գր",
+    "old": 510,
+    "new": 370,
+    "pct": 27,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1143060.png",
+    "url": "https://yerevan-city.am/shop/product-details/112604",
+    "key": "Yerevan City|id:112604|510|370"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-15T20:30:45.155376+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-15T20:45:35.132440+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
