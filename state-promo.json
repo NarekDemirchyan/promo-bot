@@ -5442,23 +5442,12 @@
    "Yerevan City|id:196979|550|410": "2027-02-13",
    "Yerevan City|id:173336|540|460": "2027-02-13",
    "Yerevan City|id:174197|540|370": "2027-02-13",
-   "Yerevan City|id:174199|540|370": "2027-02-13"
+   "Yerevan City|id:174199|540|370": "2027-02-13",
+   "Yerevan City|id:9034|520|460": "2027-02-13"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Պանիր բրի «Ile de France Charmidor» 150գ",
-    "old": 2350,
-    "new": 1960,
-    "pct": 17,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/importnyy_syr/179686/",
-    "unit": "",
-    "key": "SAS|id:179686|2350|1960"
-   },
    {
     "store": "SAS",
     "title": "Հյութ նարնջի «Campa» 250մլ",
@@ -9965,12 +9954,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167795.png",
     "url": "https://yerevan-city.am/shop/product-details/174199",
     "key": "Yerevan City|id:174199|540|370"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Եգիպտացորեն քաղցր «Լուտիկ» 340գր",
+    "old": 520,
+    "new": 460,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1047810.png",
+    "url": "https://yerevan-city.am/shop/product-details/9034",
+    "key": "Yerevan City|id:9034|520|460"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-15T17:15:37.169417+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-15T17:30:44.648917+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
