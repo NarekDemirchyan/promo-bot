@@ -5444,23 +5444,12 @@
    "Yerevan City|id:174197|540|370": "2027-02-13",
    "Yerevan City|id:174199|540|370": "2027-02-13",
    "Yerevan City|id:9034|520|460": "2027-02-13",
-   "Yerevan City|id:112589|510|370": "2027-02-13"
+   "Yerevan City|id:112589|510|370": "2027-02-13",
+   "Yerevan City|id:112599|510|370": "2027-02-13"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Նեկտար մանգոյի «Նոյան Պրեմիում» 1լ",
-    "old": 890,
-    "new": 820,
-    "pct": 8,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/sok/166913/",
-    "unit": "",
-    "key": "SAS|id:166913|890|820"
-   },
    {
     "store": "SAS",
     "title": "Հյութ դեղձի և մանգոյի «Santal Plus» 250մլ",
@@ -9943,12 +9932,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1143046.png",
     "url": "https://yerevan-city.am/shop/product-details/112589",
     "key": "Yerevan City|id:112589|510|370"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պապրիկա «Կոտանի» քաղցր, աղացած 25գր",
+    "old": 510,
+    "new": 370,
+    "pct": 27,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1143055.png",
+    "url": "https://yerevan-city.am/shop/product-details/112599",
+    "key": "Yerevan City|id:112599|510|370"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-15T18:15:37.727608+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-15T18:30:45.047879+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
