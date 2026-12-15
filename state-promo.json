@@ -5464,18 +5464,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Ըմպելիք թույլ ալկոհոլային թուրինջի «Оболонь Смак Оболонь Джин Грейпфрут» 0.33լ",
-    "old": 640,
-    "new": 590,
-    "pct": 8,
-    "until": "05.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/kokteyl_energeticheskiy_napitok/906555/",
-    "unit": "",
-    "key": "SAS|id:906555|640|590"
-   },
-   {
-    "store": "SAS",
     "title": "Չիր սալորի «Gourmet Lab» 200գ",
     "old": 1570,
     "new": 1420,
@@ -10067,8 +10055,8 @@
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-15T19:21:05.510363+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-15T19:45:37.753904+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
