@@ -5441,23 +5441,12 @@
    "Yerevan City|id:196952|550|410": "2027-02-13",
    "Yerevan City|id:196979|550|410": "2027-02-13",
    "Yerevan City|id:173336|540|460": "2027-02-13",
-   "Yerevan City|id:174197|540|370": "2027-02-13"
+   "Yerevan City|id:174197|540|370": "2027-02-13",
+   "Yerevan City|id:174199|540|370": "2027-02-13"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Խավիար սմբուկի «Gourmet LAB» 350գ",
-    "old": 1190,
-    "new": 1050,
-    "pct": 12,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/184/202/2028471038629393.webp",
-    "url": "https://www.sas.am/catalog/baklazhan/596130/",
-    "unit": "",
-    "key": "SAS|id:596130|1190|1050"
-   },
    {
     "store": "SAS",
     "title": "Պանիր բրի «Ile de France Charmidor» 150գ",
@@ -9976,12 +9965,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167793.png",
     "url": "https://yerevan-city.am/shop/product-details/174197",
     "key": "Yerevan City|id:174197|540|370"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սլայմ «Արջուկ» փայլերով Գ8942",
+    "old": 540,
+    "new": 370,
+    "pct": 31,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167795.png",
+    "url": "https://yerevan-city.am/shop/product-details/174199",
+    "key": "Yerevan City|id:174199|540|370"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-15T16:45:38.443511+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-15T17:00:57.934667+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
