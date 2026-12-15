@@ -5445,23 +5445,12 @@
    "Yerevan City|id:174199|540|370": "2027-02-13",
    "Yerevan City|id:9034|520|460": "2027-02-13",
    "Yerevan City|id:112589|510|370": "2027-02-13",
-   "Yerevan City|id:112599|510|370": "2027-02-13"
+   "Yerevan City|id:112599|510|370": "2027-02-13",
+   "Yerevan City|id:112598|510|370": "2027-02-13"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Հյութ դեղձի և մանգոյի «Santal Plus» 250մլ",
-    "old": 790,
-    "new": 690,
-    "pct": 13,
-    "until": "25.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/sok/4280/",
-    "unit": "",
-    "key": "SAS|id:4280|790|690"
-   },
    {
     "store": "SAS",
     "title": "Ըմպելիք թույլ ալկոհոլային թուրինջի «Оболонь Смак Оболонь Джин Грейпфрут» 0.33լ",
@@ -9932,12 +9921,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1143055.png",
     "url": "https://yerevan-city.am/shop/product-details/112599",
     "key": "Yerevan City|id:112599|510|370"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պապրիկա «Կոտանի» ապխտած, աղացած 25գր",
+    "old": 510,
+    "new": 370,
+    "pct": 27,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1143054.png",
+    "url": "https://yerevan-city.am/shop/product-details/112598",
+    "key": "Yerevan City|id:112598|510|370"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-15T18:45:34.170528+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-15T19:00:53.614723+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
