@@ -5465,23 +5465,12 @@
    "Yerevan City|id:112591|510|370": "2027-02-13",
    "Yerevan City|id:112605|510|370": "2027-02-13",
    "Yerevan City|id:112630|510|370": "2027-02-13",
-   "Yerevan City|id:161367|490|365": "2027-02-13"
+   "Yerevan City|id:161367|490|365": "2027-02-13",
+   "Yerevan City|id:196956|490|365": "2027-02-13"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Լիմոնադ թարխունի «Natakhtari» 0.5լ",
-    "old": 580,
-    "new": 490,
-    "pct": 16,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/osvezhayushchiy_napitok/93281/",
-    "unit": "",
-    "key": "SAS|id:93281|580|490"
-   },
    {
     "store": "SAS",
     "title": "Սուրճ լուծվող «Nescafe Gold» 95գ",
@@ -9952,12 +9941,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1158985.png",
     "url": "https://yerevan-city.am/shop/product-details/161367",
     "key": "Yerevan City|id:161367|490|365"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Սիրտ» ոսկեգույն 10սմ",
+    "old": 490,
+    "new": 365,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182205.png",
+    "url": "https://yerevan-city.am/shop/product-details/196956",
+    "key": "Yerevan City|id:196956|490|365"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-15T23:30:43.206762+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-15T23:45:32.891273+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
