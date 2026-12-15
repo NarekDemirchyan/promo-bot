@@ -5400,23 +5400,12 @@
    "Yerevan City|id:18136|550|495": "2027-02-13",
    "Yerevan City|id:195487|550|410": "2027-02-13",
    "Yerevan City|id:195540|550|410": "2027-02-13",
-   "Yerevan City|id:15399|550|495": "2027-02-13"
+   "Yerevan City|id:15399|550|495": "2027-02-13",
+   "Yerevan City|id:195541|550|410": "2027-02-13"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Կարագ սերուցքային «Elle & Vire» 250գ, յուղայնությունը` 82",
-    "old": 3150,
-    "new": 2450,
-    "pct": 22,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/165/995/995049418961316.webp",
-    "url": "https://www.sas.am/catalog/slivochnoe_maslo/97777/",
-    "unit": "",
-    "key": "SAS|id:97777|3150|2450"
-   },
    {
     "store": "SAS",
     "title": "Էներգետիկ գազավորված ըմպելիք պաստեղի «Flash Up Marshmallow» 0.45լ",
@@ -7749,17 +7738,6 @@
   "Yerevan City": [
    {
     "store": "Yerevan City",
-    "title": "Մակարոն-ժապավեն «Շեբեկինսկիե» №400 350գր",
-    "old": 490,
-    "new": 390,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1083884.png",
-    "url": "https://yerevan-city.am/shop/product-details/6180",
-    "key": "Yerevan City|id:6180|490|390"
-   },
-   {
-    "store": "Yerevan City",
     "title": "Կաթնային կոկտեյլ «Նեսքուիկ» բանան 2% 200մլ",
     "old": 490,
     "new": 390,
@@ -9935,12 +9913,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1082122.png",
     "url": "https://yerevan-city.am/shop/product-details/15399",
     "key": "Yerevan City|id:15399|550|495"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Կոն» սպիտակ-ոսկեգույն 14սմ",
+    "old": 550,
+    "new": 410,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179351.png",
+    "url": "https://yerevan-city.am/shop/product-details/195541",
+    "key": "Yerevan City|id:195541|550|410"
    }
   ]
  },
  "seeded": true,
  "rr": 1,
- "last_publish": "2026-12-15T06:15:37.141096+04:00",
+ "last_publish": "2026-12-15T06:30:47.702829+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
