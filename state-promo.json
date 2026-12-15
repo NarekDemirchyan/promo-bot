@@ -5390,18 +5390,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Քացախ գինու «De Nigris Organic» 500մլ",
-    "old": 1840,
-    "new": 1590,
-    "pct": 14,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/uksus/816979/",
-    "unit": "",
-    "key": "SAS|id:816979|1840|1590"
-   },
-   {
-    "store": "SAS",
     "title": "Անձեռոցիկ «Պամա Գաբբանա» 100 հատ",
     "old": 870,
     "new": 690,
@@ -7708,17 +7696,6 @@
   "Yerevan City": [
    {
     "store": "Yerevan City",
-    "title": "Վերմիշել «Շեբեկինսկիե» №111 450գր",
-    "old": 490,
-    "new": 390,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1083873.png",
-    "url": "https://yerevan-city.am/shop/product-details/4620",
-    "key": "Yerevan City|id:4620|490|390"
-   },
-   {
-    "store": "Yerevan City",
     "title": "Մակարոն-աստղիկներ «Շեբեկինսկիե» №190 450գր",
     "old": 490,
     "new": 390,
@@ -9910,7 +9887,7 @@
  },
  "seeded": true,
  "rr": 1,
- "last_publish": "2026-12-15T03:45:35.687136+04:00",
+ "last_publish": "2026-12-15T04:00:57.524659+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
