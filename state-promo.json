@@ -5405,23 +5405,12 @@
    "Yerevan City|id:195542|550|410": "2027-02-13",
    "Yerevan City|id:196487|550|410": "2027-02-13",
    "Yerevan City|id:196790|550|410": "2027-02-13",
-   "Yerevan City|id:196792|550|410": "2027-02-13"
+   "Yerevan City|id:196792|550|410": "2027-02-13",
+   "Yerevan City|id:196794|550|410": "2027-02-13"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Կարագ սերուցքային «Elle & Vire» 200գ, յուղայնությունը՝ 82",
-    "old": 2490,
-    "new": 1920,
-    "pct": 23,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/360/351/3513533294759920.webp",
-    "url": "https://www.sas.am/catalog/slivochnoe_maslo/97772/",
-    "unit": "",
-    "key": "SAS|id:97772|2490|1920"
-   },
    {
     "store": "SAS",
     "title": "Շոկոլադե հալվա «РотФронт»",
@@ -9892,12 +9881,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182034.png",
     "url": "https://yerevan-city.am/shop/product-details/196792",
     "key": "Yerevan City|id:196792|550|410"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ.փափ. «Ճտքակոշիկ» կարմիր-սպիտակ 10սմ",
+    "old": 550,
+    "new": 410,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182036.png",
+    "url": "https://yerevan-city.am/shop/product-details/196794",
+    "key": "Yerevan City|id:196794|550|410"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-15T08:15:35.767515+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-15T08:30:44.255653+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
