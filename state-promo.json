@@ -5438,23 +5438,12 @@
    "Yerevan City|id:196951|550|410": "2027-02-13",
    "Yerevan City|id:100930|550|410": "2027-02-13",
    "Yerevan City|id:31996|550|410": "2027-02-13",
-   "Yerevan City|id:196952|550|410": "2027-02-13"
+   "Yerevan City|id:196952|550|410": "2027-02-13",
+   "Yerevan City|id:196979|550|410": "2027-02-13"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Հյութ նռան «Sunich Pomegranate» 1լ",
-    "old": 860,
-    "new": 690,
-    "pct": 20,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/sok/925705/",
-    "unit": "",
-    "key": "SAS|id:925705|860|690"
-   },
    {
     "store": "SAS",
     "title": "Ձեթ ձիթապտղի «Luglio Extra Virgin» 500մլ",
@@ -10009,12 +9998,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182201.png",
     "url": "https://yerevan-city.am/shop/product-details/196952",
     "key": "Yerevan City|id:196952|550|410"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա զարդարանք թավշյա 6.3x270սմ ՔՍՑ-4",
+    "old": 550,
+    "new": 410,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182228.png",
+    "url": "https://yerevan-city.am/shop/product-details/196979",
+    "key": "Yerevan City|id:196979|550|410"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-15T15:00:58.135582+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-15T15:15:43.825779+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10023,7 +10023,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 147,
+ "city_page": 148,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true
