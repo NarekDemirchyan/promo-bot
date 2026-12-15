@@ -5459,23 +5459,12 @@
    "Yerevan City|id:112598|510|370": "2027-02-13",
    "Yerevan City|id:112593|510|370": "2027-02-13",
    "Yerevan City|id:112592|510|370": "2027-02-13",
-   "Yerevan City|id:112604|510|370": "2027-02-13"
+   "Yerevan City|id:112604|510|370": "2027-02-13",
+   "Yerevan City|id:112613|510|370": "2027-02-13"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Թուրմ ալկոհոլային «Mamont Blood» 0.5լ",
-    "old": 17900,
-    "new": 13990,
-    "pct": 22,
-    "until": "08.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/107/369/3699601463959995.webp",
-    "url": "https://www.sas.am/catalog/importnoe/884506/",
-    "unit": "",
-    "key": "SAS|id:884506|17900|13990"
-   },
    {
     "store": "SAS",
     "title": "Պանիր հալած «President Мааздам» 200գ",
@@ -10018,12 +10007,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1143060.png",
     "url": "https://yerevan-city.am/shop/product-details/112604",
     "key": "Yerevan City|id:112604|510|370"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Օրեգանո «Կոտանի» 8գր",
+    "old": 510,
+    "new": 370,
+    "pct": 27,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1143069.png",
+    "url": "https://yerevan-city.am/shop/product-details/112613",
+    "key": "Yerevan City|id:112613|510|370"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-15T21:00:59.090828+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-15T21:15:33.047731+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
