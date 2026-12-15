@@ -5424,18 +5424,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Շոկոլադե հալվա «РотФронт»",
-    "old": 5470,
-    "new": 4950,
-    "pct": 10,
-    "until": "29.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/vostochnye_sladosti_sladosti/77682/",
-    "unit": "1 կգ",
-    "key": "SAS|id:77682|5470|4950"
-   },
-   {
-    "store": "SAS",
     "title": "Թեյ կանաչ «Ahmad Tea» 25*2գ",
     "old": 710,
     "new": 550,
@@ -10027,8 +10015,8 @@
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-15T08:50:44.319406+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-15T09:15:33.156427+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
