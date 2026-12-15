@@ -2793,7 +2793,17 @@
    "SAS|id:602906|19900|13900": "2026-12-24",
    "SAS|id:602901|19900|13900": "2026-12-24",
    "SAS|id:596133|1790|1590": "2027-01-03",
-   "SAS|id:554739|9990|8970": "2027-01-10"
+   "SAS|id:554739|9990|8970": "2027-01-10",
+   "SAS|id:486698|2690|2090": "2027-01-03",
+   "SAS|id:83284|2350|1470": "2027-01-03",
+   "SAS|id:837559|1250|1090": "2026-12-24",
+   "SAS|id:130436|1570|1340": "2027-01-03",
+   "SAS|id:3384|3760|3390": "2027-01-03",
+   "SAS|id:3075|2890|2250": "2027-01-03",
+   "SAS|id:938680|1940|1570": "2027-01-03",
+   "SAS|id:938116|3120|1890": "2027-01-03",
+   "SAS|id:870185|1350|1130": "2027-01-03",
+   "SAS|id:629015|21900|15850": "2027-01-11"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -7730,20 +7740,129 @@
     "url": "https://www.sas.am/catalog/nabory_konfet/554739/",
     "unit": "",
     "key": "SAS|id:554739|9990|8970"
+   },
+   {
+    "store": "SAS",
+    "title": "Սոուս պեստո «Barilla Basilico Pistacchio» 190գ",
+    "old": 2690,
+    "new": 2090,
+    "pct": 22,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/894/007/0072452319258416.webp",
+    "url": "https://www.sas.am/catalog/sous/486698/",
+    "unit": "",
+    "key": "SAS|id:486698|2690|2090"
+   },
+   {
+    "store": "SAS",
+    "title": "Սուրճ լուծվող «Nescafe Gold» 47.5գ",
+    "old": 2350,
+    "new": 1470,
+    "pct": 37,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/330/949/9497411133003388.webp",
+    "url": "https://www.sas.am/catalog/rastvorimyy_kofe/83284/",
+    "unit": "",
+    "key": "SAS|id:83284|2350|1470"
+   },
+   {
+    "store": "SAS",
+    "title": "Գրանոլա «Aха Premium» 330գ",
+    "old": 1250,
+    "new": 1090,
+    "pct": 13,
+    "until": "21.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/kasha_myusli/837559/",
+    "unit": "",
+    "key": "SAS|id:837559|1250|1090"
+   },
+   {
+    "store": "SAS",
+    "title": "Ատամի մածուկ «Splat Ультракомплекс» 130գ",
+    "old": 1570,
+    "new": 1340,
+    "pct": 15,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/dlya_polosti_rta/130436/",
+    "unit": "",
+    "key": "SAS|id:130436|1570|1340"
+   },
+   {
+    "store": "SAS",
+    "title": "Կարագ սերուցքային «Valio» 500գ, յուղայնությունը` 82",
+    "old": 3760,
+    "new": 3390,
+    "pct": 10,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/344/540/540301707198823.webp",
+    "url": "https://www.sas.am/catalog/slivochnoe_maslo/3384/",
+    "unit": "",
+    "key": "SAS|id:3384|3760|3390"
+   },
+   {
+    "store": "SAS",
+    "title": "Սուրճ լուծվող «Nescafe Classic» 130գ",
+    "old": 2890,
+    "new": 2250,
+    "pct": 22,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/rastvorimyy_kofe/3075/",
+    "unit": "",
+    "key": "SAS|id:3075|2890|2250"
+   },
+   {
+    "store": "SAS",
+    "title": "Հակաքրտինքային աէրոզոլային միջոց «Nivea Men Black & White Invisible Epic Night» 150մլ",
+    "old": 1940,
+    "new": 1570,
+    "pct": 19,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/antiperspirantt/938680/",
+    "unit": "",
+    "key": "SAS|id:938680|1940|1570"
+   },
+   {
+    "store": "SAS",
+    "title": "Պատիճ սուրճի «L'OR Espresso Colombia Andes» 10 հատ, 52գ",
+    "old": 3120,
+    "new": 1890,
+    "pct": 39,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/drugoy/938116/",
+    "unit": "",
+    "key": "SAS|id:938116|3120|1890"
+   },
+   {
+    "store": "SAS",
+    "title": "Մանանեխ հատիկավոր «Covinor» 350գ",
+    "old": 1350,
+    "new": 1130,
+    "pct": 16,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/gorchitsa_khren_chaman/870185/",
+    "unit": "",
+    "key": "SAS|id:870185|1350|1130"
+   },
+   {
+    "store": "SAS",
+    "title": "Օղի «Mamont» 0.7լ",
+    "old": 21900,
+    "new": 15850,
+    "pct": 28,
+    "until": "08.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/importnoe/629015/",
+    "unit": "",
+    "key": "SAS|id:629015|21900|15850"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Թեյի բաժակ նախշերով 1հտ",
-    "old": 490,
-    "new": 270,
-    "pct": 45,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1083261.png",
-    "url": "https://yerevan-city.am/shop/product-details/25275",
-    "key": "Yerevan City|id:25275|490|270"
-   },
    {
     "store": "Yerevan City",
     "title": "Պիալա կերամիկական, սպիտակ 15սմ 1հտ",
@@ -9936,8 +10055,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-15T19:00:53.614723+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-15T19:21:05.510363+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
