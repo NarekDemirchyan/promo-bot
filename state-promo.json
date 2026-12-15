@@ -5417,23 +5417,12 @@
    "Yerevan City|id:196790|550|410": "2027-02-13",
    "Yerevan City|id:196792|550|410": "2027-02-13",
    "Yerevan City|id:196794|550|410": "2027-02-13",
-   "Yerevan City|id:196795|550|410": "2027-02-13"
+   "Yerevan City|id:196795|550|410": "2027-02-13",
+   "Yerevan City|id:196796|550|410": "2027-02-13"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Թեյ կանաչ «Ahmad Tea» 25*2գ",
-    "old": 710,
-    "new": 550,
-    "pct": 23,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/305/221/2210781756365952.webp",
-    "url": "https://www.sas.am/catalog/v_paketakh/198014/",
-    "unit": "",
-    "key": "SAS|id:198014|710|550"
-   },
    {
     "store": "SAS",
     "title": "Նեկտար մանգոյի «Sandora» 1լ",
@@ -10000,12 +9989,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182037.png",
     "url": "https://yerevan-city.am/shop/product-details/196795",
     "key": "Yerevan City|id:196795|550|410"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ. փափ. «Ձեռնոց» կարմիր-սպիտակ 13սմ",
+    "old": 550,
+    "new": 410,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182038.png",
+    "url": "https://yerevan-city.am/shop/product-details/196796",
+    "key": "Yerevan City|id:196796|550|410"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-15T09:30:43.982641+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-15T09:45:32.202761+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
