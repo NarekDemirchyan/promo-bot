@@ -2844,7 +2844,17 @@
    "SAS|id:787183|5870|4490": "2027-01-11",
    "SAS|id:759185|2300|1890": "2027-01-03",
    "SAS|id:691059|1990|1230": "2027-01-01",
-   "SAS|id:532761|2470|1890": "2027-01-03"
+   "SAS|id:532761|2470|1890": "2027-01-03",
+   "SAS|id:863265|1090|870": "2027-01-03",
+   "SAS|id:625209|1620|1270": "2027-01-03",
+   "SAS|id:198062|3790|3490": "2027-01-03",
+   "SAS|id:4299|1090|990": "2027-01-03",
+   "SAS|id:642985|950|670": "2027-01-10",
+   "SAS|id:596129|1350|1190": "2027-01-03",
+   "SAS|id:532756|2470|2190": "2027-01-03",
+   "SAS|id:426577|630|520": "2027-01-17",
+   "SAS|id:196212|920|850": "2026-12-28",
+   "SAS|id:77499|10200|9400": "2027-01-01"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -5548,23 +5558,12 @@
    "Yerevan City|id:50914|520|390": "2027-02-14",
    "Yerevan City|id:11761|510|480": "2027-02-14",
    "Yerevan City|id:112624|510|370": "2027-02-14",
-   "Yerevan City|id:96033|510|360": "2027-02-14"
+   "Yerevan City|id:96033|510|360": "2027-02-14",
+   "Yerevan City|id:17295|510|395": "2027-02-14"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Ամենօրյա միջադիրներ «Discreet DEO» 20հատ",
-    "old": 1050,
-    "new": 960,
-    "pct": 9,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/406/994/9949011987050370.webp",
-    "url": "https://www.sas.am/catalog/dlya_intimnoy_gigieny2/145111/",
-    "unit": "",
-    "key": "SAS|id:145111|1050|960"
-   },
    {
     "store": "SAS",
     "title": "Կակաոյով ըմպելիք լուծվող «Nestle Nesquik Plus» 420գ",
@@ -7832,6 +7831,126 @@
     "url": "https://www.sas.am/catalog/dzhem/532761/",
     "unit": "",
     "key": "SAS|id:532761|2470|1890"
+   },
+   {
+    "store": "SAS",
+    "title": "Պանիր բուրրատա «Երեմյան Փրոդաքթս» 100գ",
+    "old": 1090,
+    "new": 870,
+    "pct": 20,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/599/393/3939502940157294.webp",
+    "url": "https://www.sas.am/catalog/armyanskiy_syr/863265/",
+    "unit": "",
+    "key": "SAS|id:863265|1090|870"
+   },
+   {
+    "store": "SAS",
+    "title": "Պանիր ստրաչատելլա «Երեմյան Փրոդաքթս» 200գ",
+    "old": 1620,
+    "new": 1270,
+    "pct": 22,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/615/399/3997561667497675.webp",
+    "url": "https://www.sas.am/catalog/armyanskiy_syr/625209/",
+    "unit": "",
+    "key": "SAS|id:625209|1620|1270"
+   },
+   {
+    "store": "SAS",
+    "title": "Թեյ սև «Althaus Earl Grey Classic» 15*2.75գ",
+    "old": 3790,
+    "new": 3490,
+    "pct": 8,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/398/250/2505191109962939.webp",
+    "url": "https://www.sas.am/catalog/v_paketakh/198062/",
+    "unit": "",
+    "key": "SAS|id:198062|3790|3490"
+   },
+   {
+    "store": "SAS",
+    "title": "Հյութ մանգոյի «Յան» 930մլ",
+    "old": 1090,
+    "new": 990,
+    "pct": 9,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/265/650/6502201541123869.webp",
+    "url": "https://www.sas.am/catalog/sok/4299/",
+    "unit": "",
+    "key": "SAS|id:4299|1090|990"
+   },
+   {
+    "store": "SAS",
+    "title": "Թխվածքաբլիթ սպիտակուցային բրաունիով «Fitness Shock Brownie» 50գ",
+    "old": 950,
+    "new": 670,
+    "pct": 29,
+    "until": "07.01.2027",
+    "img": "https://www.sas.am/upload/Sh/imageCache/145/751/7510833342804343.webp",
+    "url": "https://www.sas.am/catalog/sladosti_i_deserty/642985/",
+    "unit": "",
+    "key": "SAS|id:642985|950|670"
+   },
+   {
+    "store": "SAS",
+    "title": "Աջիկա «Gourmet LAB» 350գ",
+    "old": 1350,
+    "new": 1190,
+    "pct": 12,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/150/636/6369028917921.webp",
+    "url": "https://www.sas.am/catalog/baklazhan/596129/",
+    "unit": "",
+    "key": "SAS|id:596129|1350|1190"
+   },
+   {
+    "store": "SAS",
+    "title": "Ջեմ հապալասի «St. Dalfour» 284գ",
+    "old": 2470,
+    "new": 2190,
+    "pct": 11,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/327/813/8132683330385679.webp",
+    "url": "https://www.sas.am/catalog/dzhem/532756/",
+    "unit": "",
+    "key": "SAS|id:532756|2470|2190"
+   },
+   {
+    "store": "SAS",
+    "title": "Թեյ սև «Curtis Very Berry» 20*1.7գ",
+    "old": 630,
+    "new": 520,
+    "pct": 17,
+    "until": "14.01.2027",
+    "img": "https://www.sas.am/upload/Sh/imageCache/289/408/4089603785958678.webp",
+    "url": "https://www.sas.am/catalog/v_paketakh/426577/",
+    "unit": "",
+    "key": "SAS|id:426577|630|520"
+   },
+   {
+    "store": "SAS",
+    "title": "Պատրաստի նախաճաշ «Nestle Хрутка» 210գ",
+    "old": 920,
+    "new": 850,
+    "pct": 8,
+    "until": "25.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/318/527/5277714137875617.webp",
+    "url": "https://www.sas.am/catalog/gotovyy_zavtrak/196212/",
+    "unit": "",
+    "key": "SAS|id:196212|920|850"
+   },
+   {
+    "store": "SAS",
+    "title": "Շոկոլադե կոնֆետներ «Sorini»",
+    "old": 10200,
+    "new": 9400,
+    "pct": 8,
+    "until": "29.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/308/040/040843673046701.webp",
+    "url": "https://www.sas.am/catalog/konfety_razvesnye/77499/",
+    "unit": "1 կգ",
+    "key": "SAS|id:77499|10200|9400"
    }
   ],
   "Yerevan City": [
@@ -10023,12 +10142,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1132046.png",
     "url": "https://yerevan-city.am/shop/product-details/96033",
     "key": "Yerevan City|id:96033|510|360"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շոկ.սալիկ «Ալպեն Գոլդ» կաթ.շոկ-անտ.ընկույզ 80գր",
+    "old": 510,
+    "new": 395,
+    "pct": 23,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1038724.png",
+    "url": "https://yerevan-city.am/shop/product-details/17295",
+    "key": "Yerevan City|id:17295|510|395"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-16T20:16:22.113872+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-16T20:39:35.352183+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
