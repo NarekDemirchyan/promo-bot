@@ -5518,23 +5518,12 @@
    "Yerevan City|id:73298|550|480": "2027-02-14",
    "Yerevan City|id:51210|550|380": "2027-02-14",
    "Yerevan City|id:51211|550|380": "2027-02-14",
-   "Yerevan City|id:174683|550|390": "2027-02-14"
+   "Yerevan City|id:174683|550|390": "2027-02-14",
+   "Yerevan City|id:6587|550|495": "2027-02-14"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Նրբերշիկ գրիլի «Greisinger Grillparty» 450գ",
-    "old": 4990,
-    "new": 4350,
-    "pct": 13,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/839/604/6044203830468797.webp",
-    "url": "https://www.sas.am/catalog/sosiski_sordelki/168502/",
-    "unit": "",
-    "key": "SAS|id:168502|4990|4350"
-   },
    {
     "store": "SAS",
     "title": "Շոկոլադե ձվիկ «Kinder Surprise» 20գ",
@@ -10089,12 +10078,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168282.png",
     "url": "https://yerevan-city.am/shop/product-details/174683",
     "key": "Yerevan City|id:174683|550|390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Նեկտար «Մենք» մուլտիֆրուտ 0.97լ",
+    "old": 550,
+    "new": 495,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1052121.png",
+    "url": "https://yerevan-city.am/shop/product-details/6587",
+    "key": "Yerevan City|id:6587|550|495"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-16T10:00:53.106067+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-16T10:15:33.787587+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
