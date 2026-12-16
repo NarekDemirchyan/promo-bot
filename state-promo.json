@@ -5563,23 +5563,12 @@
    "Yerevan City|id:12086|510|480": "2027-02-14",
    "Yerevan City|id:12812|510|440": "2027-02-14",
    "Yerevan City|id:112634|510|370": "2027-02-14",
-   "Yerevan City|id:16226|510|395": "2027-02-14"
+   "Yerevan City|id:16226|510|395": "2027-02-14",
+   "Yerevan City|id:112646|510|370": "2027-02-14"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Սպիտակուցային բատոն պանակոտայով և կոլագենով «Fitness Shock Hi protein» 40գ",
-    "old": 750,
-    "new": 650,
-    "pct": 13,
-    "until": "07.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/336/672/67238112078251.webp",
-    "url": "https://www.sas.am/catalog/batonchik/688184/",
-    "unit": "",
-    "key": "SAS|id:688184|750|650"
-   },
    {
     "store": "SAS",
     "title": "Խմոր «Bontier Fillo» 500գ",
@@ -10098,12 +10087,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1042085.png",
     "url": "https://yerevan-city.am/shop/product-details/16226",
     "key": "Yerevan City|id:16226|510|395"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Վանիլային շաքար «Կոտանի» 10գր",
+    "old": 510,
+    "new": 370,
+    "pct": 27,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1143101.png",
+    "url": "https://yerevan-city.am/shop/product-details/112646",
+    "key": "Yerevan City|id:112646|510|370"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-16T23:01:02.103744+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-16T23:15:32.973251+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
