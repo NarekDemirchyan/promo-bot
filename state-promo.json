@@ -5542,7 +5542,8 @@
    "Yerevan City|id:101092|550|410": "2027-02-14",
    "Yerevan City|id:108041|550|510": "2027-02-14",
    "Yerevan City|id:108042|550|510": "2027-02-14",
-   "Yerevan City|id:117262|550|390": "2027-02-14"
+   "Yerevan City|id:117262|550|390": "2027-02-14",
+   "Yerevan City|id:172348|550|390": "2027-02-14"
   }
  },
  "queues": {
@@ -10065,6 +10066,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1147217.png",
     "url": "https://yerevan-city.am/shop/product-details/117262",
     "key": "Yerevan City|id:117262|550|390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ձեռնոց «Ֆինո» Ստանդարտ Ս 1զույգ",
+    "old": 550,
+    "new": 390,
+    "pct": 29,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1165828.png",
+    "url": "https://yerevan-city.am/shop/product-details/172348",
+    "key": "Yerevan City|id:172348|550|390"
    }
   ]
  },
@@ -10079,7 +10091,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 154,
+ "city_page": 155,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true
