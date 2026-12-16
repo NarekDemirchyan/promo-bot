@@ -20,9 +20,11 @@
     քմահաճույքը նկարի վրա չազդեն (խմիչքների դեպքը)։
 16. Կշռով ապրանքները (կգ) հրապարակվում են. գինը 1 կգ-ի համար է
     ու մակագրության մեջ գրվում է «/ 1 կգ»։
-17. Նույն անունով ու նույն գներով, բայց տարբեր համարով ապրանքները (օրինակ՝
-    «Merci»-ի տարբեր տեսակները) հրապարակվում են ԱՌԱՆՁԻՆ, քանի որ դրանք
-    տարբեր ապրանքներ են։
+17. Նույն տեսակի ապրանքները (նույն խանութ, նույն ապրանքի տեսակ, նույն
+    ապրանքանիշ, նույն հին ու նոր գին, նույն ավարտի ամսաթիվ) հրապարակվում են
+    ՄԵԿ գրառման մեջ՝ իրար տակ (մինչև 6 ապրանք)։ Նույն անունով մի քանի
+    ապրանքը գրվում է մեկ անգամ՝ «(3 տեսակ)» նշումով։ Նկարը առաջին
+    ապրանքինն է, կոճակը մնում է։
 18. Սահմանները մեծացված են, որ SAS-ի ամբողջ ցուցակը (990+) կարդացվի։
 19. Փուչիկների բաժինը (/catalog/ballon/) նույնպես չի հրապարակվում։
 20. Բոտի հիշողությունն այլևս չի լցվում. ամեն ապրանք հիշվում է
@@ -61,6 +63,7 @@ STEP_MIN = 14
 PUB_FROM, PUB_TO = 0, 24
 QUEUE_CAP = 200
 SAS_MIN_ROOM = 10
+GROUP_MAX = 6
 JINA_KEY = os.environ.get("JINA_API_KEY", "")
 SEEN_KEEP = 20000
 MEMORY_DAYS = 60
@@ -139,6 +142,7 @@ MONTHS = {"հունվար": 1, "փետրվար": 2, "մարտ": 3, "ապրիլ":
           "հունիս": 6, "հուլիս": 7, "օգոստոս": 8, "սեպտեմբեր": 9,
           "հոկտեմբեր": 10, "նոյեմբեր": 11, "դեկտեմբեր": 12}
 CARD_DATE = re.compile(r"(\d{1,2})\s+([Ա-Ֆա-ֆև]{3,12})\s+(\d{4})")
+QUOTED = re.compile(r"«([^»]+)»")
 TAGS = re.compile(r"<[^>]+>")
 SPACES = re.compile(r"\s+")
 
@@ -749,25 +753,90 @@ def caption(it):
         text += "\nՄինչև՝ %s" % it["until"]
     return text
 
+def gkey(it):
+    """Խմբավորման բանալի. խանութ, գներ, չափ, ապրանքի տեսակ (անվան առաջին
+    բառը) և ապրանքանիշ («...»-ի մեջ առաջին բառը)։ Եթե “ապրանքանիշ” չկա՝ None։"""
+    t = it.get("title") or ""
+    m = QUOTED.search(t)
+    if not m:
+        return None
+    brand = (m.group(1).strip().split(" ") or [""])[0].lower()
+    kind = (t.split(" ") or [""])[0].lower()
+    if not brand or not kind:
+        return None
+    return (it.get("store"), it.get("old"), it.get("new"),
+            it.get("unit") or "", kind, brand)
+
+def group_with(it, q, st, store, now):
+    """Հերթից վերցնում է `it`-ին նման ապրանքները (նույն ամսաթվով) մեկ գրառման
+    համար և հանում է դրանք հերթից։"""
+    k = gkey(it)
+    if not k:
+        return []
+    out = []
+    for x in list(q):
+        if len(out) >= GROUP_MAX - 1:
+            break
+        if gkey(x) != k:
+            continue
+        if not x.get("until"):
+            x["until"] = card_until(x)
+            if x["until"]:
+                remember(st["seen"].setdefault(store, {}), x, now)
+        if (x.get("until") or "") != (it.get("until") or ""):
+            continue
+        q.remove(x)
+        out.append(x)
+    return out
+
+def caption_group(items):
+    """Մեկ գրառում մի քանի ապրանքի համար՝ անունները իրար տակ, ապա ընդհանուր
+    գինը և ժամկետը։"""
+    first = items[0]
+    counts = {}
+    for m in items:
+        t = clean_title(m["title"])[:110]
+        counts[t] = counts.get(t, 0) + 1
+    lines = ["<b>%s</b>" % escape(first["store"])]
+    for t, n in counts.items():
+        lines.append(escape(t) + (" (%d տեսակ)" % n if n > 1 else ""))
+    unit = " / %s" % first["unit"] if first.get("unit") else ""
+    lines.append("%s%s ֏%s %s ֏%s (-%s%%)" % (
+        S_OPEN, money(first["old"]), S_CLOSE, money(first["new"]),
+        escape(unit), first["pct"]))
+    if first.get("until"):
+        lines.append("Մինչև՝ %s" % first["until"])
+    return "\n".join(lines)
+
 def plain_text(text):
     return (text.replace("<b>", "").replace("</b>", "")
             .replace(S_OPEN, "").replace(S_CLOSE, ""))
 
-def send(it):
+def send(items):
+    if isinstance(items, dict):
+        items = [items]
+    it = items[0]
     if not it.get("until"):
         it["until"] = card_until(it)
-    text = caption(it)
-    cands = photo_candidates(it)
+    text = caption(it) if len(items) == 1 else caption_group(items)
+    data, name, cands = b"", "photo.jpg", []
+    # Նկարը առաջին ապրանքինն է. եթե չգտնվեց՝ փորձվում է հաջորդը (մինչև 3-ը)։
+    for m in items[:3]:
+        c = photo_candidates(m)
+        if not cands:
+            cands = c
+        try:
+            d, n = best_photo(m, c)
+        except Exception as e:
+            print("լուսանկարի սխալ: %s" % e)
+            d, n = b"", "photo.jpg"
+        if d:
+            data, name, cands = d, n, c
+            break
     if DRY:
-        data, name = best_photo(it, cands)
         print("[DRY] " + plain_text(text).replace("\n", " | ")
               + " | նկար՝ %s (%d ԿԲ)" % (name, len(data) // 1024))
         return True
-    try:
-        data, _ = best_photo(it, cands)
-    except Exception as e:
-        print("լուսանկարի սխալ: %s" % e)
-        data = b""
     if data:
         r = requests.post(API + "sendPhoto",
                           data={"chat_id": CHANNEL, "caption": text,
@@ -830,8 +899,11 @@ def publish(st):
         if expired(it, now):
             print("Ակցիան վերջացել է՝ %s (%s)" % (it["title"][:40], it["until"]))
             continue
+        group = [it] + group_with(it, q, st, name, now)
+        if len(group) > 1:
+            print("Խումբ՝ %d ապրանք մեկ գրառման մեջ" % len(group))
         try:
-            ok = send(it)
+            ok = send(group)
         except Exception as e:
             print("ուղարկելու բացառություն: %s" % e)
             ok = False
@@ -839,7 +911,7 @@ def publish(st):
             st["rr"] = (idx + 1) % len(names)
             st["last_publish"] = now.isoformat()
         else:
-            q.insert(0, it)
+            q[0:0] = group
             st["queues"][name] = q
         return
     print("Կայքերում նոր բան չկա. բոլոր հերթերը դատարկ են")
