@@ -5566,23 +5566,17 @@
    "Yerevan City|id:16226|510|395": "2027-02-14",
    "Yerevan City|id:112646|510|370": "2027-02-14",
    "Yerevan City|id:15578|510|395": "2027-02-14",
-   "Yerevan City|id:13587|540|440": "2027-02-15"
+   "Yerevan City|id:13587|540|440": "2027-02-15",
+   "Yerevan City|id:13665|540|450": "2027-02-15",
+   "Yerevan City|id:177881|540|390": "2027-02-15",
+   "Yerevan City|id:177882|540|390": "2027-02-15",
+   "Yerevan City|id:177883|540|390": "2027-02-15",
+   "Yerevan City|id:177884|540|390": "2027-02-15",
+   "Yerevan City|id:177885|540|390": "2027-02-15"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Ձիթապտուղ կանաչ առանց կորիզ «Art Oliva XL» 410գ",
-    "old": 890,
-    "new": 830,
-    "pct": 7,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/bez_kostochek/125607/",
-    "unit": "",
-    "key": "SAS|id:125607|890|830"
-   },
    {
     "store": "SAS",
     "title": "Աղբի տոպրակներ «Фрекен Бок» 60լ",
@@ -10010,12 +10004,78 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1059168.png",
     "url": "https://yerevan-city.am/shop/product-details/13587",
     "key": "Yerevan City|id:13587|540|440"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կաթ պարունակող մթերք «ՄարիՄոլոկո» 8.5% թ/տ 380գր",
+    "old": 540,
+    "new": 450,
+    "pct": 17,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1097692.png",
+    "url": "https://yerevan-city.am/shop/product-details/13665",
+    "key": "Yerevan City|id:13665|540|450"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սրբիչ ձեռքի «Ռոյալ Հոմ» բեժ 30x50սմ",
+    "old": 540,
+    "new": 390,
+    "pct": 28,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1171556.png",
+    "url": "https://yerevan-city.am/shop/product-details/177881",
+    "key": "Yerevan City|id:177881|540|390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սրբիչ ձեռքի «Ռոյալ Հոմ» սպիտակ 30x50սմ",
+    "old": 540,
+    "new": 390,
+    "pct": 28,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1171557.png",
+    "url": "https://yerevan-city.am/shop/product-details/177882",
+    "key": "Yerevan City|id:177882|540|390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սրբիչ ձեռքի «Ռոյալ Հոմ» կանաչ 30x50սմ",
+    "old": 540,
+    "new": 390,
+    "pct": 28,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1171558.png",
+    "url": "https://yerevan-city.am/shop/product-details/177883",
+    "key": "Yerevan City|id:177883|540|390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սրբիչ ձեռքի «Ռոյալ Հոմ» մոխրագույն 30x50սմ",
+    "old": 540,
+    "new": 390,
+    "pct": 28,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1171559.png",
+    "url": "https://yerevan-city.am/shop/product-details/177884",
+    "key": "Yerevan City|id:177884|540|390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սրբիչ ձեռքի «Ռոյալ Հոմ» տրյուֆել 30x50սմ",
+    "old": 540,
+    "new": 390,
+    "pct": 28,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1171560.png",
+    "url": "https://yerevan-city.am/shop/product-details/177885",
+    "key": "Yerevan City|id:177885|540|390"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-17T00:30:45.050112+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-17T00:45:43.362009+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10024,7 +10084,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 157,
+ "city_page": 158,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true
