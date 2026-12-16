@@ -5523,23 +5523,12 @@
    "Yerevan City|id:15401|550|495": "2027-02-14",
    "Yerevan City|id:133517|550|460": "2027-02-14",
    "Yerevan City|id:24162|550|410": "2027-02-14",
-   "Yerevan City|id:108033|550|510": "2027-02-14"
+   "Yerevan City|id:108033|550|510": "2027-02-14",
+   "Yerevan City|id:174013|550|470": "2027-02-14"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Շոկոլադե ձվիկ «Kinder Surprise» 20գ",
-    "old": 660,
-    "new": 590,
-    "pct": 11,
-    "until": "18.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/konfety_v_upakovke/209452/",
-    "unit": "",
-    "key": "SAS|id:209452|660|590"
-   },
    {
     "store": "SAS",
     "title": "Օղի «Stolichnaya Elit» 0.5լ",
@@ -10034,12 +10023,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1140821.png",
     "url": "https://yerevan-city.am/shop/product-details/108033",
     "key": "Yerevan City|id:108033|550|510"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սոուս «Սլոբոդա» կեսար 200մլ",
+    "old": 550,
+    "new": 470,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167611.png",
+    "url": "https://yerevan-city.am/shop/product-details/174013",
+    "key": "Yerevan City|id:174013|550|470"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-16T12:15:32.146697+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-16T12:32:26.827902+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
