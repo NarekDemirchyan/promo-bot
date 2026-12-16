@@ -5587,23 +5587,12 @@
    "Yerevan City|id:2942|510|480": "2027-02-15",
    "Yerevan City|id:3159|510|395": "2027-02-15",
    "Yerevan City|id:4967|510|480": "2027-02-15",
-   "Yerevan City|id:7409|510|360": "2027-02-15"
+   "Yerevan City|id:7409|510|360": "2027-02-15",
+   "Yerevan City|id:15552|510|390": "2027-02-15"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Սուրճ լուծվող «Nescafe Gold» 2գ",
-    "old": 110,
-    "new": 90,
-    "pct": 18,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/rastvorimyy_kofe/83291/",
-    "unit": "",
-    "key": "SAS|id:83291|110|90"
-   },
    {
     "store": "SAS",
     "title": "Սուրճ աղացած «Կաֆֆա Գոլդ» 100գ",
@@ -10122,12 +10111,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1009409.png",
     "url": "https://yerevan-city.am/shop/product-details/7409",
     "key": "Yerevan City|id:7409|510|360"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սոյայի սոուս «Չայն Կվո» 150մլ",
+    "old": 510,
+    "new": 390,
+    "pct": 24,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1045383.png",
+    "url": "https://yerevan-city.am/shop/product-details/15552",
+    "key": "Yerevan City|id:15552|510|390"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-17T03:30:53.742534+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-17T03:45:35.093760+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10136,7 +10136,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 159,
+ "city_page": 160,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true
