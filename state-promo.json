@@ -5502,23 +5502,12 @@
    "Yerevan City|id:197061|590|295": "2027-02-14",
    "Yerevan City|id:192395|590|410": "2027-02-14",
    "Yerevan City|id:17126|575|480": "2027-02-14",
-   "Yerevan City|id:55758|570|490": "2027-02-14"
+   "Yerevan City|id:55758|570|490": "2027-02-14",
+   "Yerevan City|id:55765|570|490": "2027-02-14"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Ձեթ արևածաղկի «Olitalia» 1լ",
-    "old": 2470,
-    "new": 1830,
-    "pct": 26,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/rastitelnoe/3375/",
-    "unit": "",
-    "key": "SAS|id:3375|2470|1830"
-   },
    {
     "store": "SAS",
     "title": "Շոկոլադե կոնֆետների հավաքածու «Lindt Lindor» 137գ",
@@ -10025,12 +10014,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1109538.png",
     "url": "https://yerevan-city.am/shop/product-details/55758",
     "key": "Yerevan City|id:55758|570|490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ծամվող մարմելադ «Տրոլլի» թթու սպագետի, խնձոր 100գր",
+    "old": 570,
+    "new": 490,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1109541.png",
+    "url": "https://yerevan-city.am/shop/product-details/55765",
+    "key": "Yerevan City|id:55765|570|490"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-16T07:00:52.008272+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-16T07:15:40.960912+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
