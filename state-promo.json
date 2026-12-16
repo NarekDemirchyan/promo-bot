@@ -5504,23 +5504,12 @@
    "Yerevan City|id:17126|575|480": "2027-02-14",
    "Yerevan City|id:55758|570|490": "2027-02-14",
    "Yerevan City|id:55765|570|490": "2027-02-14",
-   "Yerevan City|id:14876|555|495": "2027-02-14"
+   "Yerevan City|id:14876|555|495": "2027-02-14",
+   "Yerevan City|id:73298|550|480": "2027-02-14"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Գինի սպիտակ «Մինաս» 0.75լ",
-    "old": 6490,
-    "new": 5490,
-    "pct": 15,
-    "until": "08.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/armyanskoe_vino/602869/",
-    "unit": "",
-    "key": "SAS|id:602869|6490|5490"
-   },
    {
     "store": "SAS",
     "title": "Երշիկ եփած ապխտած «Բեկոն Բոգատիր»",
@@ -10003,12 +9992,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1034818.png",
     "url": "https://yerevan-city.am/shop/product-details/14876",
     "key": "Yerevan City|id:14876|555|495"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ծամվող մարմելադ «Հարիբո» Պիկո-Բալլա 85գր",
+    "old": 550,
+    "new": 480,
+    "pct": 13,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1116469.png",
+    "url": "https://yerevan-city.am/shop/product-details/73298",
+    "key": "Yerevan City|id:73298|550|480"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-16T08:00:56.143830+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-16T08:15:34.472111+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10017,7 +10017,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 152,
+ "city_page": 153,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true
