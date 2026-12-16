@@ -5565,23 +5565,12 @@
    "Yerevan City|id:112634|510|370": "2027-02-14",
    "Yerevan City|id:16226|510|395": "2027-02-14",
    "Yerevan City|id:112646|510|370": "2027-02-14",
-   "Yerevan City|id:15578|510|395": "2027-02-14"
+   "Yerevan City|id:15578|510|395": "2027-02-14",
+   "Yerevan City|id:13587|540|440": "2027-02-15"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Լվացքի փոշի ունիվերսալ «Savex Parfum Lock» 1.2կգ",
-    "old": 1850,
-    "new": 1530,
-    "pct": 17,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/288/278/2785563181770221.webp",
-    "url": "https://www.sas.am/catalog/stiralnyy_poroshok/143181/",
-    "unit": "",
-    "key": "SAS|id:143181|1850|1530"
-   },
    {
     "store": "SAS",
     "title": "Ձիթապտուղ կանաչ առանց կորիզ «Art Oliva XL» 410գ",
@@ -10076,12 +10065,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1032938.png",
     "url": "https://yerevan-city.am/shop/product-details/15578",
     "key": "Yerevan City|id:15578|510|395"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կանաչ ոլոռ «Տոպ Սան» 400գր",
+    "old": 540,
+    "new": 440,
+    "pct": 19,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1059168.png",
+    "url": "https://yerevan-city.am/shop/product-details/13587",
+    "key": "Yerevan City|id:13587|540|440"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-17T00:00:54.166902+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-17T00:15:36.227544+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
