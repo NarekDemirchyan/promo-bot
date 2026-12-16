@@ -5517,23 +5517,12 @@
    "Yerevan City|id:14876|555|495": "2027-02-14",
    "Yerevan City|id:73298|550|480": "2027-02-14",
    "Yerevan City|id:51210|550|380": "2027-02-14",
-   "Yerevan City|id:51211|550|380": "2027-02-14"
+   "Yerevan City|id:51211|550|380": "2027-02-14",
+   "Yerevan City|id:174683|550|390": "2027-02-14"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Թեյ սև «Ahmad English Breakfast» 100գ",
-    "old": 1150,
-    "new": 890,
-    "pct": 23,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/listovoy/197947/",
-    "unit": "",
-    "key": "SAS|id:197947|1150|890"
-   },
    {
     "store": "SAS",
     "title": "Նրբերշիկ գրիլի «Greisinger Grillparty» 450գ",
@@ -10100,12 +10089,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1101409.png",
     "url": "https://yerevan-city.am/shop/product-details/51211",
     "key": "Yerevan City|id:51211|550|380"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ձեռնոց «Ֆինո» Ստանդարտ Մ 1զույգ",
+    "old": 550,
+    "new": 390,
+    "pct": 29,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168282.png",
+    "url": "https://yerevan-city.am/shop/product-details/174683",
+    "key": "Yerevan City|id:174683|550|390"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-16T09:30:48.746157+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-16T09:45:32.508673+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
