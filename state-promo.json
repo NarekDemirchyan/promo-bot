@@ -5584,23 +5584,12 @@
    "Yerevan City|id:177884|540|390": "2027-02-15",
    "Yerevan City|id:177885|540|390": "2027-02-15",
    "Yerevan City|id:1435|510|480": "2027-02-15",
-   "Yerevan City|id:2942|510|480": "2027-02-15"
+   "Yerevan City|id:2942|510|480": "2027-02-15",
+   "Yerevan City|id:3159|510|395": "2027-02-15"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Էլեկտրական մարտկոց «Duracell AA 1.5V» 4 հատ",
-    "old": 2190,
-    "new": 1650,
-    "pct": 25,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/273/423/423890722404526.webp",
-    "url": "https://www.sas.am/catalog/batareyka/20329/",
-    "unit": "",
-    "key": "SAS|id:20329|2190|1650"
-   },
    {
     "store": "SAS",
     "title": "Սիդր խնձորի «Դարգետ» 0.33լ",
@@ -10167,12 +10156,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1052466.png",
     "url": "https://yerevan-city.am/shop/product-details/2942",
     "key": "Yerevan City|id:2942|510|480"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շոկ.սալիկ «Ալպեն Գոլդ» կաթ.շոկ.անտ.ընկ-չամիչ 80գր",
+    "old": 510,
+    "new": 395,
+    "pct": 23,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1054723.png",
+    "url": "https://yerevan-city.am/shop/product-details/3159",
+    "key": "Yerevan City|id:3159|510|395"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-17T02:15:34.469366+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-17T02:30:43.324776+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
