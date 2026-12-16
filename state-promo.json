@@ -5499,23 +5499,12 @@
    "Yerevan City|id:114137|590|440": "2027-02-14",
    "Yerevan City|id:161350|590|340": "2027-02-14",
    "Yerevan City|id:196052|590|440": "2027-02-14",
-   "Yerevan City|id:197061|590|295": "2027-02-14"
+   "Yerevan City|id:197061|590|295": "2027-02-14",
+   "Yerevan City|id:192395|590|410": "2027-02-14"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Յոգուրտ ելակով և մասուրով «Parmalat» 130գ, յուղայնությունը՝ 3",
-    "old": 630,
-    "new": 460,
-    "pct": 27,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/818/606/6067183454405953.webp",
-    "url": "https://www.sas.am/catalog/yogurt_puding/390900/",
-    "unit": "",
-    "key": "SAS|id:390900|630|460"
-   },
    {
     "store": "SAS",
     "title": "Սարդելկա «Բեկոն»",
@@ -10058,12 +10047,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182320.png",
     "url": "https://yerevan-city.am/shop/product-details/197061",
     "key": "Yerevan City|id:197061|590|295"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ափսե «ԼաՕպալա» Կոսմո 27սմ 1հտ",
+    "old": 590,
+    "new": 410,
+    "pct": 31,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176124.png",
+    "url": "https://yerevan-city.am/shop/product-details/192395",
+    "key": "Yerevan City|id:192395|590|410"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-16T05:45:35.491988+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-16T06:01:06.045389+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10072,7 +10072,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 151,
+ "city_page": 152,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true
