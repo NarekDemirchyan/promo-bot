@@ -2813,7 +2813,17 @@
    "SAS|id:957864|2420|1490": "2026-12-24",
    "SAS|id:956608|1290|1150": "2027-01-03",
    "SAS|id:956583|1370|1160": "2027-01-03",
-   "SAS|id:956467|29900|25170": "2027-01-03"
+   "SAS|id:956467|29900|25170": "2027-01-03",
+   "SAS|id:532763|2470|2190": "2027-01-03",
+   "SAS|id:532757|2470|1890": "2027-01-03",
+   "SAS|id:335397|6890|4850": "2026-12-24",
+   "SAS|id:837562|1250|1090": "2026-12-24",
+   "SAS|id:166902|890|820": "2027-01-03",
+   "SAS|id:103731|990|870": "2027-01-03",
+   "SAS|id:956466|29300|24650": "2027-01-03",
+   "SAS|id:956465|34500|29190": "2027-01-03",
+   "SAS|id:954756|1160|1050": "2027-01-03",
+   "SAS|id:953665|1650|1320": "2027-01-31"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -5486,23 +5496,12 @@
    "Yerevan City|id:196488|690|515": "2027-02-14",
    "Yerevan City|id:196489|690|515": "2027-02-14",
    "Yerevan City|id:196490|690|515": "2027-02-14",
-   "Yerevan City|id:114137|590|440": "2027-02-14"
+   "Yerevan City|id:114137|590|440": "2027-02-14",
+   "Yerevan City|id:161350|590|340": "2027-02-14"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Մայոնեզ պրովանսալ «Слобода Провансаль» 400մլ",
-    "old": 760,
-    "new": 690,
-    "pct": 9,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/127/439/4399341202930053.webp",
-    "url": "https://www.sas.am/catalog/mayonez/95673/",
-    "unit": "",
-    "key": "SAS|id:95673|760|690"
-   },
    {
     "store": "SAS",
     "title": "Սուրճ լուծվող «Jacobs Monarch» 220գ",
@@ -7770,6 +7769,126 @@
     "url": "https://www.sas.am/catalog/rom_i_tekilla/956467/",
     "unit": "",
     "key": "SAS|id:956467|29900|25170"
+   },
+   {
+    "store": "SAS",
+    "title": "Ջեմ ազնվամորու և նռան «St. Dalfour» 284գ",
+    "old": 2470,
+    "new": 2190,
+    "pct": 11,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/dzhem/532763/",
+    "unit": "",
+    "key": "SAS|id:532763|2470|2190"
+   },
+   {
+    "store": "SAS",
+    "title": "Ջեմ հապալասի և լոռամրգի «St. Dalfour» 284գ",
+    "old": 2470,
+    "new": 1890,
+    "pct": 23,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/dzhem/532757/",
+    "unit": "",
+    "key": "SAS|id:532757|2470|1890"
+   },
+   {
+    "store": "SAS",
+    "title": "Պանիր մաազդամ «Mazdamer Mlekovita»",
+    "old": 6890,
+    "new": 4850,
+    "pct": 30,
+    "until": "21.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/importnyy_syr/335397/",
+    "unit": "1 կգ",
+    "key": "SAS|id:335397|6890|4850"
+   },
+   {
+    "store": "SAS",
+    "title": "Գրանոլա «Aха Premium» 330գ",
+    "old": 1250,
+    "new": 1090,
+    "pct": 13,
+    "until": "21.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/kasha_myusli/837562/",
+    "unit": "",
+    "key": "SAS|id:837562|1250|1090"
+   },
+   {
+    "store": "SAS",
+    "title": "Նեկտար բանանի «Նոյան Պրեմիում» 1լ",
+    "old": 890,
+    "new": 820,
+    "pct": 8,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/sok/166902/",
+    "unit": "",
+    "key": "SAS|id:166902|890|820"
+   },
+   {
+    "store": "SAS",
+    "title": "Հեղուկ օճառ «Teo Mystic Ylang Ylang» 400մլ",
+    "old": 990,
+    "new": 870,
+    "pct": 12,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/liqsoup/103731/",
+    "unit": "",
+    "key": "SAS|id:103731|990|870"
+   },
+   {
+    "store": "SAS",
+    "title": "Տեկիլա «Gran Orendain Blanco» 700մլ",
+    "old": 29300,
+    "new": 24650,
+    "pct": 16,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/rom_i_tekilla/956466/",
+    "unit": "",
+    "key": "SAS|id:956466|29300|24650"
+   },
+   {
+    "store": "SAS",
+    "title": "Տեկիլա «Gran Orendain Anejo» 700մլ",
+    "old": 34500,
+    "new": 29190,
+    "pct": 15,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/rom_i_tekilla/956465/",
+    "unit": "",
+    "key": "SAS|id:956465|34500|29190"
+   },
+   {
+    "store": "SAS",
+    "title": "Ատամի թել «Lacalut» 35մ",
+    "old": 1160,
+    "new": 1050,
+    "pct": 9,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/zubachistka_nit_dlya_zubov/954756/",
+    "unit": "",
+    "key": "SAS|id:954756|1160|1050"
+   },
+   {
+    "store": "SAS",
+    "title": "Աղանդեր կաթնային դեղձի «Humana Milk Minis Peach» 4*100գ",
+    "old": 1650,
+    "new": 1320,
+    "pct": 20,
+    "until": "28.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/kasha_detskoe_pitanie/953665/",
+    "unit": "",
+    "key": "SAS|id:953665|1650|1320"
    }
   ],
   "Yerevan City": [
@@ -9961,12 +10080,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1144447.png",
     "url": "https://yerevan-city.am/shop/product-details/114137",
     "key": "Yerevan City|id:114137|590|440"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Չորահաց «7 դեյս» սունկ և սերուցք 80գր",
+    "old": 590,
+    "new": 340,
+    "pct": 42,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1158989.png",
+    "url": "https://yerevan-city.am/shop/product-details/161350",
+    "key": "Yerevan City|id:161350|590|340"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-16T04:00:55.019590+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-16T04:20:57.940212+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
