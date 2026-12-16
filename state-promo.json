@@ -5501,23 +5501,12 @@
    "Yerevan City|id:196052|590|440": "2027-02-14",
    "Yerevan City|id:197061|590|295": "2027-02-14",
    "Yerevan City|id:192395|590|410": "2027-02-14",
-   "Yerevan City|id:17126|575|480": "2027-02-14"
+   "Yerevan City|id:17126|575|480": "2027-02-14",
+   "Yerevan City|id:55758|570|490": "2027-02-14"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Հյութ արևադարձային մրգերի «Յան» 930մլ",
-    "old": 1090,
-    "new": 850,
-    "pct": 22,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/sok/4300/",
-    "unit": "",
-    "key": "SAS|id:4300|1090|850"
-   },
    {
     "store": "SAS",
     "title": "Ձեթ արևածաղկի «Olitalia» 1լ",
@@ -10036,12 +10025,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1099232.png",
     "url": "https://yerevan-city.am/shop/product-details/17126",
     "key": "Yerevan City|id:17126|575|480"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ծամվող մարմելադ «Տրոլլի» թթու սպագետի, ելակ 100գր",
+    "old": 570,
+    "new": 490,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1109538.png",
+    "url": "https://yerevan-city.am/shop/product-details/55758",
+    "key": "Yerevan City|id:55758|570|490"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-16T06:30:56.067290+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-16T06:45:40.005396+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
