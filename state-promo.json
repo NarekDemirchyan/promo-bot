@@ -5541,23 +5541,12 @@
    "Yerevan City|id:24163|550|410": "2027-02-14",
    "Yerevan City|id:101092|550|410": "2027-02-14",
    "Yerevan City|id:108041|550|510": "2027-02-14",
-   "Yerevan City|id:108042|550|510": "2027-02-14"
+   "Yerevan City|id:108042|550|510": "2027-02-14",
+   "Yerevan City|id:117262|550|390": "2027-02-14"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Կոնֆետներ կոկոսի «Raffaello» 500գ",
-    "old": 8450,
-    "new": 7150,
-    "pct": 15,
-    "until": "18.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/konfety_v_upakovke/42920/",
-    "unit": "",
-    "key": "SAS|id:42920|8450|7150"
-   },
    {
     "store": "SAS",
     "title": "Անձեռոցիկ խոնավ հակաբակտերիալ «Էկկա Մեդիքալ» 15 հատ",
@@ -10076,12 +10065,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1140830.png",
     "url": "https://yerevan-city.am/shop/product-details/108042",
     "key": "Yerevan City|id:108042|550|510"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կրեկեր «Լյուբատովո» կարպեր 300գր",
+    "old": 550,
+    "new": 390,
+    "pct": 29,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1147217.png",
+    "url": "https://yerevan-city.am/shop/product-details/117262",
+    "key": "Yerevan City|id:117262|550|390"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-16T16:45:33.363219+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-16T17:00:58.146768+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10090,7 +10090,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 153,
+ "city_page": 154,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true
