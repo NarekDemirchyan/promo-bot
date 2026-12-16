@@ -5561,23 +5561,12 @@
    "Yerevan City|id:96033|510|360": "2027-02-14",
    "Yerevan City|id:17295|510|395": "2027-02-14",
    "Yerevan City|id:12086|510|480": "2027-02-14",
-   "Yerevan City|id:12812|510|440": "2027-02-14"
+   "Yerevan City|id:12812|510|440": "2027-02-14",
+   "Yerevan City|id:112634|510|370": "2027-02-14"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Սինդրիկ մարինացված «Անուշ» 700գ",
-    "old": 2390,
-    "new": 2050,
-    "pct": 14,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/drugie_ovoschnye_konservy/956609/",
-    "unit": "",
-    "key": "SAS|id:956609|2390|2050"
-   },
    {
     "store": "SAS",
     "title": "Պանիր կաթնաշոռային խոտաբույսերով «President» 140գ",
@@ -10120,12 +10109,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1078672.png",
     "url": "https://yerevan-city.am/shop/product-details/12812",
     "key": "Yerevan City|id:12812|510|440"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Համեմունք խոզի մսի համար «Կոտանի» 30գր",
+    "old": 510,
+    "new": 370,
+    "pct": 27,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1143090.png",
+    "url": "https://yerevan-city.am/shop/product-details/112634",
+    "key": "Yerevan City|id:112634|510|370"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-16T22:00:54.285564+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-16T22:15:35.736675+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
