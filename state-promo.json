@@ -5560,23 +5560,12 @@
    "Yerevan City|id:112624|510|370": "2027-02-14",
    "Yerevan City|id:96033|510|360": "2027-02-14",
    "Yerevan City|id:17295|510|395": "2027-02-14",
-   "Yerevan City|id:12086|510|480": "2027-02-14"
+   "Yerevan City|id:12086|510|480": "2027-02-14",
+   "Yerevan City|id:12812|510|440": "2027-02-14"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Լոգանքի կրեմ-գել «Le Petit Marseillais» 250մլ",
-    "old": 1350,
-    "new": 1160,
-    "pct": 14,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/649/329/32912490549984.webp",
-    "url": "https://www.sas.am/catalog/showergell/34592/",
-    "unit": "",
-    "key": "SAS|id:34592|1350|1160"
-   },
    {
     "store": "SAS",
     "title": "Սինդրիկ մարինացված «Անուշ» 700գ",
@@ -10131,12 +10120,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1051613.png",
     "url": "https://yerevan-city.am/shop/product-details/12086",
     "key": "Yerevan City|id:12086|510|480"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շոկոլադե սալիկ «Ալպեն Գոլդ» մուգ շոկոլադ 80գր",
+    "old": 510,
+    "new": 440,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1078672.png",
+    "url": "https://yerevan-city.am/shop/product-details/12812",
+    "key": "Yerevan City|id:12812|510|440"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-16T21:30:46.627472+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-16T21:46:01.463297+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
