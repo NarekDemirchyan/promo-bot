@@ -5540,23 +5540,12 @@
    "Yerevan City|id:172349|550|390": "2027-02-14",
    "Yerevan City|id:24163|550|410": "2027-02-14",
    "Yerevan City|id:101092|550|410": "2027-02-14",
-   "Yerevan City|id:108041|550|510": "2027-02-14"
+   "Yerevan City|id:108041|550|510": "2027-02-14",
+   "Yerevan City|id:108042|550|510": "2027-02-14"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Կոնֆետներ կոկոսի «Raffaello» 200գ",
-    "old": 3990,
-    "new": 3530,
-    "pct": 12,
-    "until": "18.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/konfety_v_upakovke/112288/",
-    "unit": "",
-    "key": "SAS|id:112288|3990|3530"
-   },
    {
     "store": "SAS",
     "title": "Կոնֆետներ կոկոսի «Raffaello» 500գ",
@@ -10087,12 +10076,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1140829.png",
     "url": "https://yerevan-city.am/shop/product-details/108041",
     "key": "Yerevan City|id:108041|550|510"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Չիպս «Լեյս» քաղցր պղպեղ 70գր",
+    "old": 550,
+    "new": 510,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1140830.png",
+    "url": "https://yerevan-city.am/shop/product-details/108042",
+    "key": "Yerevan City|id:108042|550|510"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-16T16:15:33.621685+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-16T16:30:43.045468+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
