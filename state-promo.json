@@ -5543,23 +5543,12 @@
    "Yerevan City|id:108041|550|510": "2027-02-14",
    "Yerevan City|id:108042|550|510": "2027-02-14",
    "Yerevan City|id:117262|550|390": "2027-02-14",
-   "Yerevan City|id:172348|550|390": "2027-02-14"
+   "Yerevan City|id:172348|550|390": "2027-02-14",
+   "Yerevan City|id:50914|520|390": "2027-02-14"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Ատամի մածուկ «Splat Лечебные Травы» 130գ",
-    "old": 1570,
-    "new": 1340,
-    "pct": 15,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/dlya_polosti_rta/130428/",
-    "unit": "",
-    "key": "SAS|id:130428|1570|1340"
-   },
    {
     "store": "SAS",
     "title": "Հյութ տոմատի «Յան» 930մլ",
@@ -10054,12 +10043,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1165828.png",
     "url": "https://yerevan-city.am/shop/product-details/172348",
     "key": "Yerevan City|id:172348|550|390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ծամվող մարմելադ «Հարիբո» Գոլդբիրս 80գր",
+    "old": 520,
+    "new": 390,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1101483.png",
+    "url": "https://yerevan-city.am/shop/product-details/50914",
+    "key": "Yerevan City|id:50914|520|390"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-16T18:00:59.681652+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-16T18:15:34.856412+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10068,7 +10068,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 155,
+ "city_page": 156,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true
