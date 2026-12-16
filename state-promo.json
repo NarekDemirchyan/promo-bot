@@ -5503,23 +5503,12 @@
    "Yerevan City|id:192395|590|410": "2027-02-14",
    "Yerevan City|id:17126|575|480": "2027-02-14",
    "Yerevan City|id:55758|570|490": "2027-02-14",
-   "Yerevan City|id:55765|570|490": "2027-02-14"
+   "Yerevan City|id:55765|570|490": "2027-02-14",
+   "Yerevan City|id:14876|555|495": "2027-02-14"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Շոկոլադե կոնֆետների հավաքածու «Lindt Lindor» 137գ",
-    "old": 3990,
-    "new": 2670,
-    "pct": 33,
-    "until": "10.03.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/211/153/1538191204850636.webp",
-    "url": "https://www.sas.am/catalog/nabory_konfet/626069/",
-    "unit": "",
-    "key": "SAS|id:626069|3990|2670"
-   },
    {
     "store": "SAS",
     "title": "Գինի սպիտակ «Մինաս» 0.75լ",
@@ -10014,12 +10003,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1109541.png",
     "url": "https://yerevan-city.am/shop/product-details/55765",
     "key": "Yerevan City|id:55765|570|490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մանդարին կգ",
+    "old": 555,
+    "new": 495,
+    "pct": 11,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1034818.png",
+    "url": "https://yerevan-city.am/shop/product-details/14876",
+    "key": "Yerevan City|id:14876|555|495"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-16T07:30:42.793141+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-16T07:45:42.357198+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
