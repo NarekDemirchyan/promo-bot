@@ -5497,23 +5497,12 @@
    "Yerevan City|id:196489|690|515": "2027-02-14",
    "Yerevan City|id:196490|690|515": "2027-02-14",
    "Yerevan City|id:114137|590|440": "2027-02-14",
-   "Yerevan City|id:161350|590|340": "2027-02-14"
+   "Yerevan City|id:161350|590|340": "2027-02-14",
+   "Yerevan City|id:196052|590|440": "2027-02-14"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Սուրճ լուծվող «Jacobs Monarch» 220գ",
-    "old": 6990,
-    "new": 4950,
-    "pct": 29,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/rastvorimyy_kofe/658141/",
-    "unit": "",
-    "key": "SAS|id:658141|6990|4950"
-   },
    {
     "store": "SAS",
     "title": "Փրփրուն գինի «Martini Asti» 0.75լ",
@@ -10080,12 +10069,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1158989.png",
     "url": "https://yerevan-city.am/shop/product-details/161350",
     "key": "Yerevan City|id:161350|590|340"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա զարդ. «Ծաղիկ» բորդո, թավշյա 14սմ 2հտ",
+    "old": 590,
+    "new": 440,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181159.png",
+    "url": "https://yerevan-city.am/shop/product-details/196052",
+    "key": "Yerevan City|id:196052|590|440"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-16T04:45:32.124229+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-16T05:00:54.513691+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
