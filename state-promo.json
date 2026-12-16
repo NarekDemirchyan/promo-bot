@@ -5538,23 +5538,12 @@
    "Yerevan City|id:108035|550|510": "2027-02-14",
    "Yerevan City|id:108036|550|510": "2027-02-14",
    "Yerevan City|id:172349|550|390": "2027-02-14",
-   "Yerevan City|id:24163|550|410": "2027-02-14"
+   "Yerevan City|id:24163|550|410": "2027-02-14",
+   "Yerevan City|id:101092|550|410": "2027-02-14"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Հյութ խնձորի «Նոյան Պրեմիում» 1լ",
-    "old": 890,
-    "new": 690,
-    "pct": 22,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/150/348/3486733798701416.webp",
-    "url": "https://www.sas.am/catalog/sok/7820/",
-    "unit": "",
-    "key": "SAS|id:7820|890|690"
-   },
    {
     "store": "SAS",
     "title": "Գարեջուր «Գյումրի Գոլդ» 0.25լ",
@@ -10109,12 +10098,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1030572.png",
     "url": "https://yerevan-city.am/shop/product-details/24163",
     "key": "Yerevan City|id:24163|550|410"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա զարդարանք փայտիկով «Ծաղիկ» շամպայն",
+    "old": 550,
+    "new": 410,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1135981.png",
+    "url": "https://yerevan-city.am/shop/product-details/101092",
+    "key": "Yerevan City|id:101092|550|410"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-16T15:15:42.821578+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-16T15:30:43.246098+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
