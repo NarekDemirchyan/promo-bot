@@ -2854,7 +2854,17 @@
    "SAS|id:532756|2470|2190": "2027-01-03",
    "SAS|id:426577|630|520": "2027-01-17",
    "SAS|id:196212|920|850": "2026-12-28",
-   "SAS|id:77499|10200|9400": "2027-01-01"
+   "SAS|id:77499|10200|9400": "2027-01-01",
+   "SAS|id:122030|7950|3970": "2027-01-18",
+   "SAS|id:119490|3950|1970": "2027-01-18",
+   "SAS|id:83087|5450|4290": "2027-01-03",
+   "SAS|id:626866|370|340": "2027-01-08",
+   "SAS|id:379934|660|560": "2027-01-03",
+   "SAS|id:195039|1870|1660": "2027-01-03",
+   "SAS|id:145233|790|580": "2027-01-03",
+   "SAS|id:81487|4690|4290": "2027-01-11",
+   "SAS|id:4682|910|720": "2027-01-03",
+   "SAS|id:981680|790|690": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -5573,23 +5583,12 @@
    "Yerevan City|id:177883|540|390": "2027-02-15",
    "Yerevan City|id:177884|540|390": "2027-02-15",
    "Yerevan City|id:177885|540|390": "2027-02-15",
-   "Yerevan City|id:1435|510|480": "2027-02-15"
+   "Yerevan City|id:1435|510|480": "2027-02-15",
+   "Yerevan City|id:2942|510|480": "2027-02-15"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Կոմպոտ սերկևիլի «Սիփան» 1լ",
-    "old": 920,
-    "new": 730,
-    "pct": 21,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/301/197/197292965291803.webp",
-    "url": "https://www.sas.am/catalog/kompot/75006/",
-    "unit": "",
-    "key": "SAS|id:75006|920|730"
-   },
    {
     "store": "SAS",
     "title": "Էլեկտրական մարտկոց «Duracell AA 1.5V» 4 հատ",
@@ -7857,6 +7856,126 @@
     "url": "https://www.sas.am/catalog/konfety_razvesnye/77499/",
     "unit": "1 կգ",
     "key": "SAS|id:77499|10200|9400"
+   },
+   {
+    "store": "SAS",
+    "title": "Ամանորյա խաղալիք 1 տուփ - 12 փունջ (1փունջ՝ 12հատ)",
+    "old": 7950,
+    "new": 3970,
+    "pct": 50,
+    "until": "15.01.2027",
+    "img": "https://www.sas.am/upload/Sh/imageCache/848/619/6190963539553183.webp",
+    "url": "https://www.sas.am/catalog/elochnye_igrushki/122030/",
+    "unit": "",
+    "key": "SAS|id:122030|7950|3970"
+   },
+   {
+    "store": "SAS",
+    "title": "Ամանորյա խաղալիք 6 հատ",
+    "old": 3950,
+    "new": 1970,
+    "pct": 50,
+    "until": "15.01.2027",
+    "img": "https://www.sas.am/upload/Sh/imageCache/213/722/722800651974739.webp",
+    "url": "https://www.sas.am/catalog/elochnye_igrushki/119490/",
+    "unit": "",
+    "key": "SAS|id:119490|3950|1970"
+   },
+   {
+    "store": "SAS",
+    "title": "Սուրճ էսպրեսսո աղացած «Lavazza Qualità Rossa» 250գ",
+    "old": 5450,
+    "new": 4290,
+    "pct": 21,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/molotyy/83087/",
+    "unit": "",
+    "key": "SAS|id:83087|5450|4290"
+   },
+   {
+    "store": "SAS",
+    "title": "Էներգետիկ գազավորված ըմպելիք բաբլի «Flash Up» 0.45լ",
+    "old": 370,
+    "new": 340,
+    "pct": 8,
+    "until": "05.01.2027",
+    "img": "https://www.sas.am/upload/Sh/imageCache/171/253/2536784085555760.webp",
+    "url": "https://www.sas.am/catalog/kokteyl_energeticheskiy_napitok/626866/",
+    "unit": "",
+    "key": "SAS|id:626866|370|340"
+   },
+   {
+    "store": "SAS",
+    "title": "Անձեռոցիկ «Պապիրուս» 130հատ",
+    "old": 660,
+    "new": 560,
+    "pct": 15,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/213/004/004220219435107.webp",
+    "url": "https://www.sas.am/catalog/salfetki/379934/",
+    "unit": "",
+    "key": "SAS|id:379934|660|560"
+   },
+   {
+    "store": "SAS",
+    "title": "Ղանձիլ մարինացված «Արտֆուդ» 720գ",
+    "old": 1870,
+    "new": 1660,
+    "pct": 11,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/164/665/6657932061380906.webp",
+    "url": "https://www.sas.am/catalog/baklazhan/195039/",
+    "unit": "",
+    "key": "SAS|id:195039|1870|1660"
+   },
+   {
+    "store": "SAS",
+    "title": "Ամենօրյա միջադիրներ «Libresse Natural Care Normal» 20հատ",
+    "old": 790,
+    "new": 580,
+    "pct": 27,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/328/745/7451233775936085.webp",
+    "url": "https://www.sas.am/catalog/dlya_intimnoy_gigieny2/145233/",
+    "unit": "",
+    "key": "SAS|id:145233|790|580"
+   },
+   {
+    "store": "SAS",
+    "title": "Կոնյակ «Նոյ Առասպել» 0.5լ",
+    "old": 4690,
+    "new": 4290,
+    "pct": 9,
+    "until": "08.01.2027",
+    "img": "https://www.sas.am/upload/Sh/imageCache/375/922/9228483411988789.webp",
+    "url": "https://www.sas.am/catalog/armyanskiy_konyak/81487/",
+    "unit": "",
+    "key": "SAS|id:81487|4690|4290"
+   },
+   {
+    "store": "SAS",
+    "title": "Թեյ սև «Richard Royal Tea» 25*2գ",
+    "old": 910,
+    "new": 720,
+    "pct": 21,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/314/968/9683131195308089.webp",
+    "url": "https://www.sas.am/catalog/v_paketakh/4682/",
+    "unit": "",
+    "key": "SAS|id:4682|910|720"
+   },
+   {
+    "store": "SAS",
+    "title": "Եգիպտացորեն «Արտֆուդ» 460գ",
+    "old": 790,
+    "new": 690,
+    "pct": 13,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/800/838/8384651837992975.webp",
+    "url": "https://www.sas.am/catalog/goroshek/981680/",
+    "unit": "",
+    "key": "SAS|id:981680|790|690"
    }
   ],
   "Yerevan City": [
@@ -10048,12 +10167,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1054238.png",
     "url": "https://yerevan-city.am/shop/product-details/1435",
     "key": "Yerevan City|id:1435|510|480"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գազավորված ըմպելիք «Նատախտարի» կիտրոն ա/տ 0.5լ",
+    "old": 510,
+    "new": 480,
+    "pct": 6,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1052466.png",
+    "url": "https://yerevan-city.am/shop/product-details/2942",
+    "key": "Yerevan City|id:2942|510|480"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-17T01:31:16.371377+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-17T01:50:39.368106+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
