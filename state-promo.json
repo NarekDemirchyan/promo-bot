@@ -5525,23 +5525,12 @@
    "Yerevan City|id:24162|550|410": "2027-02-14",
    "Yerevan City|id:108033|550|510": "2027-02-14",
    "Yerevan City|id:174013|550|470": "2027-02-14",
-   "Yerevan City|id:108035|550|510": "2027-02-14"
+   "Yerevan City|id:108035|550|510": "2027-02-14",
+   "Yerevan City|id:108036|550|510": "2027-02-14"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Անձեռոցիկ խոնավ մանկական «Պամա» 15 հատ",
-    "old": 160,
-    "new": 140,
-    "pct": 12,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/podguzniki/520092/",
-    "unit": "",
-    "key": "SAS|id:520092|160|140"
-   },
    {
     "store": "SAS",
     "title": "Պանիր բրինզա «President» 250գ",
@@ -10012,12 +10001,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1140823.png",
     "url": "https://yerevan-city.am/shop/product-details/108035",
     "key": "Yerevan City|id:108035|550|510"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Չիպս «Լեյս» թթվասեր և կանաչի 70գր",
+    "old": 550,
+    "new": 510,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1140824.png",
+    "url": "https://yerevan-city.am/shop/product-details/108036",
+    "key": "Yerevan City|id:108036|550|510"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-16T13:30:45.401778+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-16T13:45:42.779935+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
