@@ -5545,23 +5545,12 @@
    "Yerevan City|id:117262|550|390": "2027-02-14",
    "Yerevan City|id:172348|550|390": "2027-02-14",
    "Yerevan City|id:50914|520|390": "2027-02-14",
-   "Yerevan City|id:11761|510|480": "2027-02-14"
+   "Yerevan City|id:11761|510|480": "2027-02-14",
+   "Yerevan City|id:112624|510|370": "2027-02-14"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Լոլիկ սեփական հյութի մեջ «Անուշ» 710գ",
-    "old": 1130,
-    "new": 950,
-    "pct": 16,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/958/052/052406459711474.webp",
-    "url": "https://www.sas.am/catalog/baklazhan/956555/",
-    "unit": "",
-    "key": "SAS|id:956555|1130|950"
-   },
    {
     "store": "SAS",
     "title": "Հյութ պարունակող ըմպելիք մասուրի «Noyan Premium» 1լ",
@@ -10032,12 +10021,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1038524.png",
     "url": "https://yerevan-city.am/shop/product-details/11761",
     "key": "Yerevan City|id:11761|510|480"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սխտորի փոշի «Կոտանի» 28գր",
+    "old": 510,
+    "new": 370,
+    "pct": 27,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1143080.png",
+    "url": "https://yerevan-city.am/shop/product-details/112624",
+    "key": "Yerevan City|id:112624|510|370"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-16T19:01:24.561443+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-16T19:15:36.086406+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
