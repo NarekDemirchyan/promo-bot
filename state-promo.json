@@ -5649,7 +5649,10 @@
    "Yerevan City|id:195495|490|365": "2027-02-16",
    "Yerevan City|id:195497|490|365": "2027-02-16",
    "Yerevan City|id:195498|490|365": "2027-02-16",
-   "Yerevan City|id:195517|490|365": "2027-02-16"
+   "Yerevan City|id:195517|490|365": "2027-02-16",
+   "Yerevan City|id:161543|490|390": "2027-02-16",
+   "Yerevan City|id:159300|490|390": "2027-02-16",
+   "Yerevan City|id:94363|490|310": "2027-02-16"
   }
  },
  "queues": {
@@ -10222,6 +10225,39 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179317.png",
     "url": "https://yerevan-city.am/shop/product-details/195517",
     "key": "Yerevan City|id:195517|490|365"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գազավորված ըմպելիք «Պեպսի» թ/տ 330մլ",
+    "old": 490,
+    "new": 390,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1159193.png",
+    "url": "https://yerevan-city.am/shop/product-details/161543",
+    "key": "Yerevan City|id:161543|490|390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գազավորված ըմպելիք «Սպրայտ» թ/տ 0.33լ",
+    "old": 490,
+    "new": 390,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1156963.png",
+    "url": "https://yerevan-city.am/shop/product-details/159300",
+    "key": "Yerevan City|id:159300|490|390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կեֆիր «Մինսկայա մարկա» 3.2% 900գր",
+    "old": 490,
+    "new": 310,
+    "pct": 37,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1131080.png",
+    "url": "https://yerevan-city.am/shop/product-details/94363",
+    "key": "Yerevan City|id:94363|490|310"
    }
   ]
  },
