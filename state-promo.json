@@ -5647,7 +5647,8 @@
    "Yerevan City|id:9200|490|440": "2027-02-15",
    "Yerevan City|id:9697|490|420": "2027-02-15",
    "Yerevan City|id:76572|490|365": "2027-02-15",
-   "Yerevan City|id:100913|490|365": "2027-02-15"
+   "Yerevan City|id:100913|490|365": "2027-02-15",
+   "Yerevan City|id:48420|490|390": "2027-02-15"
   }
  },
  "queues": {
@@ -10242,6 +10243,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1135806.png",
     "url": "https://yerevan-city.am/shop/product-details/100913",
     "key": "Yerevan City|id:100913|490|365"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գազավորված ըմպելիք «Ֆանտա» ելակ և կիվի թ/տ 330մլ",
+    "old": 490,
+    "new": 390,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1105901.png",
+    "url": "https://yerevan-city.am/shop/product-details/48420",
+    "key": "Yerevan City|id:48420|490|390"
    }
   ]
  },
