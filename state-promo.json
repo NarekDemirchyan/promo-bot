@@ -5637,23 +5637,13 @@
    "Yerevan City|id:195493|490|365": "2027-02-16",
    "Yerevan City|id:195494|490|365": "2027-02-16",
    "Yerevan City|id:195495|490|365": "2027-02-16",
-   "Yerevan City|id:195497|490|365": "2027-02-16"
+   "Yerevan City|id:195497|490|365": "2027-02-16",
+   "Yerevan City|id:195498|490|365": "2027-02-16",
+   "Yerevan City|id:195517|490|365": "2027-02-16"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Լոգարանը մաքրող միջոց «Grass Gloss Акрил» 600մլ",
-    "old": 1750,
-    "new": 1590,
-    "pct": 9,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/dlya_santekhniki/970353/",
-    "unit": "",
-    "key": "SAS|id:970353|1750|1590"
-   },
    {
     "store": "SAS",
     "title": "Մաքրող միջոց ունիվերսալ «Grass Суперпена» 600մլ",
@@ -10113,12 +10103,34 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179305.png",
     "url": "https://yerevan-city.am/shop/product-details/195497",
     "key": "Yerevan City|id:195497|490|365"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Նվերի տուփեր» կարմիր, թավշյա",
+    "old": 490,
+    "new": 365,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179307.png",
+    "url": "https://yerevan-city.am/shop/product-details/195498",
+    "key": "Yerevan City|id:195498|490|365"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ. «Ճտքակոշիկ» սպիտակ, փուլերով 7սմ",
+    "old": 490,
+    "new": 365,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179317.png",
+    "url": "https://yerevan-city.am/shop/product-details/195517",
+    "key": "Yerevan City|id:195517|490|365"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-18T03:01:00.314763+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-18T03:15:36.654789+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
