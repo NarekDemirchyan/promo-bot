@@ -5642,18 +5642,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Ձեթ ձիթապտղի «Luglio Extra VIrgin» 1լ",
-    "old": 6980,
-    "new": 5350,
-    "pct": 23,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/231/388/388752467109552.webp",
-    "url": "https://www.sas.am/catalog/rastitelnoe/98285/",
-    "unit": "",
-    "key": "SAS|id:98285|6980|5350"
-   },
-   {
-    "store": "SAS",
     "title": "Շոկոլադե կոնֆետների հավաքածու «Roshen Shooters Whiskey» 150գ",
     "old": 1580,
     "new": 1390,
@@ -10138,8 +10126,8 @@
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-17T13:45:33.743319+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-17T14:00:58.220196+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10148,7 +10136,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 161,
+ "city_page": 162,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true
