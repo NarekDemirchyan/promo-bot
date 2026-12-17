@@ -5668,23 +5668,12 @@
    "Yerevan City|id:195521|490|365": "2027-02-15",
    "Yerevan City|id:195863|490|365": "2027-02-15",
    "Yerevan City|id:196712|490|365": "2027-02-15",
-   "Yerevan City|id:195492|490|365": "2027-02-15"
+   "Yerevan City|id:195492|490|365": "2027-02-15",
+   "Yerevan City|id:195491|490|365": "2027-02-15"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Սուրճ աղացած «Carte Noire Cezve Extra Fine Grind» 80գ",
-    "old": 1220,
-    "new": 970,
-    "pct": 20,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/407/262/262664975056789.webp",
-    "url": "https://www.sas.am/catalog/molotyy/551746/",
-    "unit": "",
-    "key": "SAS|id:551746|1220|970"
-   },
    {
     "store": "SAS",
     "title": "Զուգարանի թուղթ «Selpak» 8հատ",
@@ -10239,12 +10228,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179300.png",
     "url": "https://yerevan-city.am/shop/product-details/195492",
     "key": "Yerevan City|id:195492|490|365"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ. «Պայուսակ» կարմիր, թավշյա 8սմ",
+    "old": 490,
+    "new": 365,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179299.png",
+    "url": "https://yerevan-city.am/shop/product-details/195491",
+    "key": "Yerevan City|id:195491|490|365"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-17T20:15:36.984072+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-17T20:30:45.845659+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
