@@ -5607,23 +5607,13 @@
    "Yerevan City|id:11245|490|390": "2027-02-15",
    "Yerevan City|id:11259|490|390": "2027-02-15",
    "Yerevan City|id:11279|490|390": "2027-02-15",
-   "Yerevan City|id:19590|490|390": "2027-02-15"
+   "Yerevan City|id:19590|490|390": "2027-02-15",
+   "Yerevan City|id:117616|490|380": "2027-02-15",
+   "Yerevan City|id:117620|490|380": "2027-02-15"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Օղի «Mamont Northman Limited Edition» 0.7լ",
-    "old": 22990,
-    "new": 16600,
-    "pct": 28,
-    "until": "08.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/769/658/658499988063031.webp",
-    "url": "https://www.sas.am/catalog/importnoe/884504/",
-    "unit": "",
-    "key": "SAS|id:884504|22990|16600"
-   },
    {
     "store": "SAS",
     "title": "Ըմպելիք խնձորի և կիվիի «Zuegg Intenso Kiwi Mela» 1000մլ",
@@ -10155,12 +10145,34 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1082516.png",
     "url": "https://yerevan-city.am/shop/product-details/19590",
     "key": "Yerevan City|id:19590|490|390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Նաչոս «Պապա Նաչոս» պանիր 75գր",
+    "old": 490,
+    "new": 380,
+    "pct": 22,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1147544.png",
+    "url": "https://yerevan-city.am/shop/product-details/117616",
+    "key": "Yerevan City|id:117616|490|380"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Նաչոս «Պապա Նաչոս» սալսա սոուս 75գր",
+    "old": 490,
+    "new": 380,
+    "pct": 22,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1147548.png",
+    "url": "https://yerevan-city.am/shop/product-details/117620",
+    "key": "Yerevan City|id:117620|490|380"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-17T07:15:38.415993+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-17T07:30:55.772718+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
