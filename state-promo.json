@@ -5589,23 +5589,12 @@
    "Yerevan City|id:4967|510|480": "2027-02-15",
    "Yerevan City|id:7409|510|360": "2027-02-15",
    "Yerevan City|id:15552|510|390": "2027-02-15",
-   "Yerevan City|id:17008|490|430": "2027-02-15"
+   "Yerevan City|id:17008|490|430": "2027-02-15",
+   "Yerevan City|id:197872|490|390": "2027-02-15"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Գարեջուր «Դարգետ Վեյզեն» 0.33լ",
-    "old": 730,
-    "new": 650,
-    "pct": 11,
-    "until": "28.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/999/466/466529520920143.webp",
-    "url": "https://www.sas.am/catalog/armyanskoe/135533/",
-    "unit": "",
-    "key": "SAS|id:135533|730|650"
-   },
    {
     "store": "SAS",
     "title": "Խտացրած կաթ «Рогачевъ» 380գ, յուղայնությունը` 8.5",
@@ -10100,12 +10089,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1053153.png",
     "url": "https://yerevan-city.am/shop/product-details/17008",
     "key": "Yerevan City|id:17008|490|430"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գազավորված ըմպելիք «Պեպսի» կիտրոն թ/տ 330մլ",
+    "old": 490,
+    "new": 390,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183126.png",
+    "url": "https://yerevan-city.am/shop/product-details/197872",
+    "key": "Yerevan City|id:197872|490|390"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-17T04:30:43.360956+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-17T04:45:38.399422+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
