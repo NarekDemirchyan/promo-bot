@@ -5625,7 +5625,10 @@
    "Yerevan City|id:159360|490|350": "2027-02-15",
    "Yerevan City|id:192621|490|390": "2027-02-15",
    "Yerevan City|id:196151|490|350": "2027-02-15",
-   "Yerevan City|id:17663|490|410": "2027-02-15"
+   "Yerevan City|id:17663|490|410": "2027-02-15",
+   "Yerevan City|id:196481|490|365": "2027-02-15",
+   "Yerevan City|id:196215|490|365": "2027-02-15",
+   "Yerevan City|id:196046|490|365": "2027-02-15"
   }
  },
  "queues": {
@@ -10198,6 +10201,39 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1051808.png",
     "url": "https://yerevan-city.am/shop/product-details/17663",
     "key": "Yerevan City|id:17663|490|410"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ. «Թռչուն» արծաթագույն, փայլերով 19սմ",
+    "old": 490,
+    "new": 365,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181598.png",
+    "url": "https://yerevan-city.am/shop/product-details/196481",
+    "key": "Yerevan City|id:196481|490|365"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք փափուկ «Թզուկ» ոտքերով 21սմ",
+    "old": 490,
+    "new": 365,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181325.png",
+    "url": "https://yerevan-city.am/shop/product-details/196215",
+    "key": "Yerevan City|id:196215|490|365"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք փափուկ «Ձ.Պապ/Ձնեմարդ» գլուխ",
+    "old": 490,
+    "new": 365,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181153.png",
+    "url": "https://yerevan-city.am/shop/product-details/196046",
+    "key": "Yerevan City|id:196046|490|365"
    }
   ]
  },
