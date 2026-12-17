@@ -5588,23 +5588,12 @@
    "Yerevan City|id:3159|510|395": "2027-02-15",
    "Yerevan City|id:4967|510|480": "2027-02-15",
    "Yerevan City|id:7409|510|360": "2027-02-15",
-   "Yerevan City|id:15552|510|390": "2027-02-15"
+   "Yerevan City|id:15552|510|390": "2027-02-15",
+   "Yerevan City|id:17008|490|430": "2027-02-15"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Սուրճ աղացած «Կաֆֆա Գոլդ» 100գ",
-    "old": 690,
-    "new": 590,
-    "pct": 14,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/molotyy/83053/",
-    "unit": "",
-    "key": "SAS|id:83053|690|590"
-   },
    {
     "store": "SAS",
     "title": "Գարեջուր «Դարգետ Վեյզեն» 0.33լ",
@@ -10111,12 +10100,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1045383.png",
     "url": "https://yerevan-city.am/shop/product-details/15552",
     "key": "Yerevan City|id:15552|510|390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Աղի ձողիկներ «Կրոկո» 100գր",
+    "old": 490,
+    "new": 430,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1053153.png",
+    "url": "https://yerevan-city.am/shop/product-details/17008",
+    "key": "Yerevan City|id:17008|490|430"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-17T04:01:01.866987+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-17T04:15:34.191221+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
