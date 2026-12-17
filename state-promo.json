@@ -5660,18 +5660,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Շոկոլադե կոնֆետներ «Золотое суфле»",
-    "old": 7680,
-    "new": 6900,
-    "pct": 10,
-    "until": "29.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/konfety_razvesnye/77620/",
-    "unit": "1 կգ",
-    "key": "SAS|id:77620|7680|6900"
-   },
-   {
-    "store": "SAS",
     "title": "Վաֆլե բատոն կաթնային միջուկով «Kinder Tronky» 18գ",
     "old": 370,
     "new": 330,
@@ -10168,8 +10156,8 @@
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-17T17:45:34.931569+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-17T18:00:54.139260+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10178,7 +10166,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 162,
+ "city_page": 163,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true
