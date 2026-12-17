@@ -7988,33 +7988,11 @@
   "Yerevan City": [
    {
     "store": "Yerevan City",
-    "title": "Կետչուպ «Արտֆուդ» պիկնիկ №5 250մլ",
-    "old": 390,
-    "new": 320,
-    "pct": 18,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1047722.png",
-    "url": "https://yerevan-city.am/shop/product-details/714",
-    "key": "Yerevan City|id:714|390|320"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կետչուպ «Արտֆուդ» բուլղարական №2 250մլ",
-    "old": 390,
-    "new": 320,
-    "pct": 18,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1039188.png",
-    "url": "https://yerevan-city.am/shop/product-details/9939",
-    "key": "Yerevan City|id:9939|390|320"
-   },
-   {
-    "store": "Yerevan City",
     "title": "Կետչուպ «Արտֆուդ» դասական №3 250մլ",
     "old": 390,
     "new": 320,
     "pct": 18,
-    "until": "",
+    "until": "07.01.2027",
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1043432.png",
     "url": "https://yerevan-city.am/shop/product-details/9972",
     "key": "Yerevan City|id:9972|390|320"
@@ -8036,7 +8014,7 @@
     "old": 390,
     "new": 320,
     "pct": 18,
-    "until": "",
+    "until": "07.01.2027",
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1050278.png",
     "url": "https://yerevan-city.am/shop/product-details/13471",
     "key": "Yerevan City|id:13471|390|320"
@@ -8095,17 +8073,6 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1035080.png",
     "url": "https://yerevan-city.am/shop/product-details/13865",
     "key": "Yerevan City|id:13865|390|360"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կետչուպ «Արտֆուդ» արևելյան №4 250մլ",
-    "old": 390,
-    "new": 320,
-    "pct": 18,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1050570.png",
-    "url": "https://yerevan-city.am/shop/product-details/18166",
-    "key": "Yerevan City|id:18166|390|320"
    },
    {
     "store": "Yerevan City",
@@ -8194,17 +8161,6 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1092931.png",
     "url": "https://yerevan-city.am/shop/product-details/17719",
     "key": "Yerevan City|id:17719|390|290"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կետչուպ «Արտֆուդ» իտալական №7 250մլ",
-    "old": 390,
-    "new": 320,
-    "pct": 18,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1112264.png",
-    "url": "https://yerevan-city.am/shop/product-details/83091",
-    "key": "Yerevan City|id:83091|390|320"
    },
    {
     "store": "Yerevan City",
@@ -10189,8 +10145,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-17T06:30:52.212803+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-17T06:45:34.953055+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
