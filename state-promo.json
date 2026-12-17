@@ -2904,7 +2904,18 @@
    "SAS|id:118055|1970|980": "2027-01-18",
    "SAS|id:117794|1550|770": "2027-01-18",
    "SAS|id:122090|890|440": "2027-01-18",
-   "SAS|id:122088|890|440": "2027-01-18"
+   "SAS|id:122088|890|440": "2027-01-18",
+   "SAS|id:122087|890|440": "2027-01-18",
+   "SAS|id:122086|890|440": "2027-01-18",
+   "SAS|id:81115|25900|19900": "2027-01-03",
+   "SAS|id:41721|790|390": "2027-01-18",
+   "SAS|id:202768|38840|33840": "2027-01-03",
+   "SAS|id:202774|43990|37990": "2027-01-03",
+   "SAS|id:93026|17780|15650": "2027-01-03",
+   "SAS|id:975264|1750|870": "2027-01-18",
+   "SAS|id:975071|5950|2970": "2027-01-18",
+   "SAS|id:669502|530|260": "2027-01-18",
+   "SAS|id:669490|530|260": "2027-01-18"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -7949,20 +7960,141 @@
     "url": "https://www.sas.am/catalog/elochnye_igrushki/122088/",
     "unit": "",
     "key": "SAS|id:122088|890|440"
+   },
+   {
+    "store": "SAS",
+    "title": "Ամանորյա խաղալիք 1 փունջ",
+    "old": 890,
+    "new": 440,
+    "pct": 51,
+    "until": "15.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/elochnye_igrushki/122087/",
+    "unit": "",
+    "key": "SAS|id:122087|890|440"
+   },
+   {
+    "store": "SAS",
+    "title": "Ամանորյա խաղալիք 1 փունջ",
+    "old": 890,
+    "new": 440,
+    "pct": 51,
+    "until": "15.01.2027",
+    "img": "https://www.sas.am/upload/Sh/imageCache/204/896/8969663434149068.webp",
+    "url": "https://www.sas.am/catalog/elochnye_igrushki/122086/",
+    "unit": "",
+    "key": "SAS|id:122086|890|440"
+   },
+   {
+    "store": "SAS",
+    "title": "Կոնյակ «Hennessy VS» 0.7լ",
+    "old": 25900,
+    "new": 19900,
+    "pct": 23,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/importnyy_konyak_brendi/81115/",
+    "unit": "",
+    "key": "SAS|id:81115|25900|19900"
+   },
+   {
+    "store": "SAS",
+    "title": "Տոնածառի խաղալիքի ամրակ 40 հատ",
+    "old": 790,
+    "new": 390,
+    "pct": 51,
+    "until": "15.01.2027",
+    "img": "https://www.sas.am/upload/Sh/imageCache/388/175/1756861447004532.webp",
+    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/41721/",
+    "unit": "",
+    "key": "SAS|id:41721|790|390"
+   },
+   {
+    "store": "SAS",
+    "title": "Շամպայն «Moet & Chandon Brut Impérial» 0.75լ",
+    "old": 38840,
+    "new": 33840,
+    "pct": 13,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/158/344/344218913167501.webp",
+    "url": "https://www.sas.am/catalog/shampanskoe_igristoe_vino/202768/",
+    "unit": "",
+    "key": "SAS|id:202768|38840|33840"
+   },
+   {
+    "store": "SAS",
+    "title": "Շամպայն «Moet & Chandon Rose Impérial Brut» 0.75լ",
+    "old": 43990,
+    "new": 37990,
+    "pct": 14,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/169/106/106658189791619.webp",
+    "url": "https://www.sas.am/catalog/shampanskoe_igristoe_vino/202774/",
+    "unit": "",
+    "key": "SAS|id:202774|43990|37990"
+   },
+   {
+    "store": "SAS",
+    "title": "Լիկյոր «Sheridan's» 0.7լ",
+    "old": 17780,
+    "new": 15650,
+    "pct": 12,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/liker/93026/",
+    "unit": "",
+    "key": "SAS|id:93026|17780|15650"
+   },
+   {
+    "store": "SAS",
+    "title": "Ամանորյա հուշանվեր 1 հատ",
+    "old": 1750,
+    "new": 870,
+    "pct": 50,
+    "until": "15.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/975264/",
+    "unit": "",
+    "key": "SAS|id:975264|1750|870"
+   },
+   {
+    "store": "SAS",
+    "title": "Գալստյան օրացույց 1 հատ",
+    "old": 5950,
+    "new": 2970,
+    "pct": 50,
+    "until": "15.01.2027",
+    "img": "https://www.sas.am/upload/Sh/imageCache/219/333/3334093112520216.webp",
+    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/975071/",
+    "unit": "",
+    "key": "SAS|id:975071|5950|2970"
+   },
+   {
+    "store": "SAS",
+    "title": "Ամանորյա գլխազարդ 1 հատ",
+    "old": 530,
+    "new": 260,
+    "pct": 51,
+    "until": "15.01.2027",
+    "img": "https://www.sas.am/upload/Sh/imageCache/950/036/0364553571782493.webp",
+    "url": "https://www.sas.am/catalog/novogodniy_naryad/669502/",
+    "unit": "",
+    "key": "SAS|id:669502|530|260"
+   },
+   {
+    "store": "SAS",
+    "title": "Ամանորյա գլխազարդ 1 հատ",
+    "old": 530,
+    "new": 260,
+    "pct": 51,
+    "until": "15.01.2027",
+    "img": "https://www.sas.am/upload/Sh/imageCache/211/259/2590781644243506.webp",
+    "url": "https://www.sas.am/catalog/novogodniy_naryad/669490/",
+    "unit": "",
+    "key": "SAS|id:669490|530|260"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Ավոկադո «Հասս» հտ",
-    "old": 590,
-    "new": 541,
-    "pct": 8,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1126803.png",
-    "url": "https://yerevan-city.am/shop/product-details/89377",
-    "key": "Yerevan City|id:89377|590|541"
-   },
    {
     "store": "Yerevan City",
     "title": "Ամանորյա զարդարանք «Ժապավեն» փայլերով 12սմ 2հտ",
@@ -10155,8 +10287,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-17T23:30:55.950808+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-17T23:51:25.763805+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
