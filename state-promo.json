@@ -5634,23 +5634,12 @@
    "Yerevan City|id:57662|490|390": "2027-02-15",
    "Yerevan City|id:170803|490|390": "2027-02-15",
    "Yerevan City|id:8860|490|390": "2027-02-15",
-   "Yerevan City|id:9200|490|440": "2027-02-15"
+   "Yerevan City|id:9200|490|440": "2027-02-15",
+   "Yerevan City|id:9697|490|420": "2027-02-15"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Շոկոլադե-ընկուզային մածուկ «Nutella» 630գ",
-    "old": 4650,
-    "new": 4350,
-    "pct": 6,
-    "until": "18.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/krem/130574/",
-    "unit": "",
-    "key": "SAS|id:130574|4650|4350"
-   },
    {
     "store": "SAS",
     "title": "Ձեթ ձիթապտղի «Luglio Extra VIrgin» 1լ",
@@ -10145,12 +10134,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1043261.png",
     "url": "https://yerevan-city.am/shop/product-details/9200",
     "key": "Yerevan City|id:9200|490|440"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պահածոյացված սիսեռ «Արտֆուդ» բնական, աղի 375գր",
+    "old": 490,
+    "new": 420,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1089236.png",
+    "url": "https://yerevan-city.am/shop/product-details/9697",
+    "key": "Yerevan City|id:9697|490|420"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-17T13:15:33.615946+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-17T13:30:49.242924+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
