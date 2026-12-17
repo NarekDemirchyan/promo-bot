@@ -5682,18 +5682,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Օդը թարմացնող սարք և բուրավետ սփրեյ «Air Wick»",
-    "old": 5150,
-    "new": 4730,
-    "pct": 8,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/osvezhiteli/972207/",
-    "unit": "",
-    "key": "SAS|id:972207|5150|4730"
-   },
-   {
-    "store": "SAS",
     "title": "Էլեկտրական մարտկոց «Eveready Gold Alkaline AA» 4հատ",
     "old": 1190,
     "new": 930,
@@ -10178,8 +10166,8 @@
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-17T22:45:47.403224+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-17T23:00:51.455550+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10188,7 +10176,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 163,
+ "city_page": 164,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true
