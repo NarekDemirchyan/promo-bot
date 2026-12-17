@@ -5669,23 +5669,14 @@
    "Yerevan City|id:195863|490|365": "2027-02-15",
    "Yerevan City|id:196712|490|365": "2027-02-15",
    "Yerevan City|id:195492|490|365": "2027-02-15",
-   "Yerevan City|id:195491|490|365": "2027-02-15"
+   "Yerevan City|id:195491|490|365": "2027-02-15",
+   "Yerevan City|id:101824|490|365": "2027-02-15",
+   "Yerevan City|id:128873|490|365": "2027-02-15",
+   "Yerevan City|id:174698|490|365": "2027-02-15"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Զուգարանի թուղթ «Selpak» 8հատ",
-    "old": 2990,
-    "new": 2650,
-    "pct": 11,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/tualetnaya_bumaga/25262/",
-    "unit": "",
-    "key": "SAS|id:25262|2990|2650"
-   },
    {
     "store": "SAS",
     "title": "Գարեջուր «Жигули Барное Экстра» 0.43լ",
@@ -10206,12 +10197,45 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179299.png",
     "url": "https://yerevan-city.am/shop/product-details/195491",
     "key": "Yerevan City|id:195491|490|365"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Զանգակ» 9հտ",
+    "old": 490,
+    "new": 365,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1136715.png",
+    "url": "https://yerevan-city.am/shop/product-details/101824",
+    "key": "Yerevan City|id:101824|490|365"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Պեգաս կառքով» մարգարտե 1հտ",
+    "old": 490,
+    "new": 365,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1148688.png",
+    "url": "https://yerevan-city.am/shop/product-details/128873",
+    "key": "Yerevan City|id:128873|490|365"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Ձի ճոճաթոռով» արծաթափայլ",
+    "old": 490,
+    "new": 365,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168302.png",
+    "url": "https://yerevan-city.am/shop/product-details/174698",
+    "key": "Yerevan City|id:174698|490|365"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-17T20:45:43.092636+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-17T21:01:18.268353+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
