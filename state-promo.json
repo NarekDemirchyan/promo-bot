@@ -5633,23 +5633,12 @@
    "Yerevan City|id:196044|490|365": "2027-02-15",
    "Yerevan City|id:57662|490|390": "2027-02-15",
    "Yerevan City|id:170803|490|390": "2027-02-15",
-   "Yerevan City|id:8860|490|390": "2027-02-15"
+   "Yerevan City|id:8860|490|390": "2027-02-15",
+   "Yerevan City|id:9200|490|440": "2027-02-15"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Դիմահարդարումը մաքրող խոնավ անձեռոցիկներ «Novita» 15 հատ",
-    "old": 310,
-    "new": 270,
-    "pct": 13,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/vetwip_es/154690/",
-    "unit": "",
-    "key": "SAS|id:154690|310|270"
-   },
    {
     "store": "SAS",
     "title": "Շոկոլադե-ընկուզային մածուկ «Nutella» 630գ",
@@ -10156,12 +10145,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1050092.png",
     "url": "https://yerevan-city.am/shop/product-details/8860",
     "key": "Yerevan City|id:8860|490|390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Նեկտար «Ֆրուտա» արևադարձային մրգեր 0.95լ",
+    "old": 490,
+    "new": 440,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1043261.png",
+    "url": "https://yerevan-city.am/shop/product-details/9200",
+    "key": "Yerevan City|id:9200|490|440"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-17T12:45:34.886664+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-17T13:01:00.468327+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
