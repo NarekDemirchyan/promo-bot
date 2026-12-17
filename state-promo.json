@@ -5631,7 +5631,8 @@
    "Yerevan City|id:175681|490|365": "2027-02-15",
    "Yerevan City|id:195524|490|365": "2027-02-15",
    "Yerevan City|id:166112|490|390": "2027-02-15",
-   "Yerevan City|id:165985|490|390": "2027-02-15"
+   "Yerevan City|id:165985|490|390": "2027-02-15",
+   "Yerevan City|id:198035|510|480": "2027-02-16"
   }
  },
  "queues": {
@@ -8004,17 +8005,6 @@
   "Yerevan City": [
    {
     "store": "Yerevan City",
-    "title": "Ամանորյա զարդարանք «Ժապավեն» փայլերով 12սմ 2հտ",
-    "old": 590,
-    "new": 440,
-    "pct": 25,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1103930.png",
-    "url": "https://yerevan-city.am/shop/product-details/28144",
-    "key": "Yerevan City|id:28144|590|440"
-   },
-   {
-    "store": "Yerevan City",
     "title": "Ստեպլեր «Օֆիս Սփեյս» №24/6 ՍՏ309_1869ԲԿ",
     "old": 590,
     "new": 290,
@@ -10190,12 +10180,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1161674.png",
     "url": "https://yerevan-city.am/shop/product-details/165985",
     "key": "Yerevan City|id:165985|490|390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գազավորված ըմպելիք «Նատախտարի» ֆեյխոա ա/տ 0.5լ",
+    "old": 510,
+    "new": 480,
+    "pct": 6,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183458.png",
+    "url": "https://yerevan-city.am/shop/product-details/198035",
+    "key": "Yerevan City|id:198035|510|480"
    }
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-18T00:15:37.768216+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-18T00:30:45.396948+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
