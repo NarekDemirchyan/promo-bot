@@ -5650,23 +5650,12 @@
    "Yerevan City|id:100913|490|365": "2027-02-15",
    "Yerevan City|id:48420|490|390": "2027-02-15",
    "Yerevan City|id:27047|490|390": "2027-02-15",
-   "Yerevan City|id:100914|490|365": "2027-02-15"
+   "Yerevan City|id:100914|490|365": "2027-02-15",
+   "Yerevan City|id:27091|490|390": "2027-02-15"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Շոկոլադե սալիկ պիստակով «Ritter Sport Pistachio» 100գ",
-    "old": 1460,
-    "new": 1190,
-    "pct": 18,
-    "until": "15.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/plitka/866788/",
-    "unit": "",
-    "key": "SAS|id:866788|1460|1190"
-   },
    {
     "store": "SAS",
     "title": "Սրճային ըմպելիք լուծվող «Nescafe Mild» 14.5գ",
@@ -8023,17 +8012,6 @@
   "Yerevan City": [
    {
     "store": "Yerevan City",
-    "title": "Մակարոն-գալար «Գրանչիտելլի» 450գր",
-    "old": 390,
-    "new": 260,
-    "pct": 33,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175051.png",
-    "url": "https://yerevan-city.am/shop/product-details/181331",
-    "key": "Yerevan City|id:181331|390|260"
-   },
-   {
-    "store": "Yerevan City",
     "title": "Ավտոմեքենա+ինքնաթիռ մանկական 578-20",
     "old": 390,
     "new": 270,
@@ -10209,12 +10187,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1135807.png",
     "url": "https://yerevan-city.am/shop/product-details/100914",
     "key": "Yerevan City|id:100914|490|365"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գազավորված ըմպելիք «Կոկա Կոլա» Զերո թ/տ 330մլ",
+    "old": 490,
+    "new": 390,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1053413.png",
+    "url": "https://yerevan-city.am/shop/product-details/27091",
+    "key": "Yerevan City|id:27091|490|390"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-17T16:30:44.826720+04:00",
+ "last_publish": "2026-12-17T16:45:35.970928+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
