@@ -5674,23 +5674,12 @@
    "Yerevan City|id:128873|490|365": "2027-02-15",
    "Yerevan City|id:174698|490|365": "2027-02-15",
    "Yerevan City|id:195490|490|365": "2027-02-15",
-   "Yerevan City|id:175681|490|365": "2027-02-15"
+   "Yerevan City|id:175681|490|365": "2027-02-15",
+   "Yerevan City|id:195524|490|365": "2027-02-15"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Լոլիկ մարինացված կծու պղպեղով «Անուշ» 700գ",
-    "old": 1050,
-    "new": 930,
-    "pct": 11,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/baklazhan/974611/",
-    "unit": "",
-    "key": "SAS|id:974611|1050|930"
-   },
    {
     "store": "SAS",
     "title": "Օդը թարմացնող սարք և բուրավետ սփրեյ «Air Wick»",
@@ -10185,12 +10174,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169302.png",
     "url": "https://yerevan-city.am/shop/product-details/175681",
     "key": "Yerevan City|id:175681|490|365"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Ձեռնոց» կանաչ, թավշյա 12սմ",
+    "old": 490,
+    "new": 365,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179324.png",
+    "url": "https://yerevan-city.am/shop/product-details/195524",
+    "key": "Yerevan City|id:195524|490|365"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-17T22:15:32.147996+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-17T22:30:43.464330+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
