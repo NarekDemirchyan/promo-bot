@@ -5651,23 +5651,12 @@
    "Yerevan City|id:48420|490|390": "2027-02-15",
    "Yerevan City|id:27047|490|390": "2027-02-15",
    "Yerevan City|id:100914|490|365": "2027-02-15",
-   "Yerevan City|id:27091|490|390": "2027-02-15"
+   "Yerevan City|id:27091|490|390": "2027-02-15",
+   "Yerevan City|id:195520|490|365": "2027-02-15"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Սրճային ըմպելիք լուծվող «Nescafe Mild» 14.5գ",
-    "old": 100,
-    "new": 70,
-    "pct": 30,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/rastvorimyy_kofe/231667/",
-    "unit": "",
-    "key": "SAS|id:231667|100|70"
-   },
    {
     "store": "SAS",
     "title": "Սուրճ լուծվող «Jacobs Caramel Latte» 12գ",
@@ -6687,18 +6676,6 @@
     "url": "https://www.sas.am/catalog/importnyy_syr/6107/",
     "unit": "1 կգ",
     "key": "SAS|id:6107|6890|4850"
-   },
-   {
-    "store": "SAS",
-    "title": "Սրճային ըմպելիք լուծվող «Nescafe Classic» 13գ",
-    "old": 100,
-    "new": 70,
-    "pct": 30,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/rastvorimyy_kofe/3081/",
-    "unit": "",
-    "key": "SAS|id:3081|100|70"
    },
    {
     "store": "SAS",
@@ -10198,12 +10175,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1053413.png",
     "url": "https://yerevan-city.am/shop/product-details/27091",
     "key": "Yerevan City|id:27091|490|390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ. «Չմուշկներ» շամպայն, փուլերով 9սմ",
+    "old": 490,
+    "new": 365,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179320.png",
+    "url": "https://yerevan-city.am/shop/product-details/195520",
+    "key": "Yerevan City|id:195520|490|365"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-17T16:45:35.970928+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-17T17:01:17.386078+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
