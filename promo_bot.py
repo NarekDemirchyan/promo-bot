@@ -31,6 +31,11 @@
     ժամանակավոր՝ SAS-ինը մինչև ակցիայի ավարտն ու +3 օր, մնացածը՝ 60 օր։
     Դրանից հետո բոտը մոռանում է, ու նոր ակցիայի դեպքում ապրանքը նորից
     կհրապարակվի։
+23. SAS-ի նկարները. ապրանքի էջը նախ բացվում է ուղիղ, իսկ եթե SAS-ը
+    արգելափակի («We are temporarily closed»)՝ r.jina.ai-ով։ Վերցվում է էջի
+    հիմնական նկարը (og:image / iblock), վերցվում է առաջին բավարար մեծը
+    (կողմը ≥ 400 px), ոչ թե ամենամեծը, որ ուրիշ ապրանքի նկար չընտրվի։
+    Փոքր պատկերը (ցուցակի մանրապատկերը) վերջին տարբերակն է։
 22. SAS-ի կայքը կարդացվում է միայն երբ հերթում ազատ տեղ կա (առնվազն 10)։
     Նախկինում ամեն 15 րոպեն մեկ կարդում էր 45 էջ, ինչը շատ է, ու r.jina.ai-ը
     կարող էր արգելափակել (401)։ Եթե ունես Jina-ի բանալի, գրիր այն GitHub-ի
@@ -64,6 +69,7 @@ PUB_FROM, PUB_TO = 0, 24
 QUEUE_CAP = 200
 SAS_MIN_ROOM = 10
 GROUP_MAX = 6
+PHOTO_GOOD_SIDE = 400
 JINA_KEY = os.environ.get("JINA_API_KEY", "")
 SEEN_KEEP = 20000
 MEMORY_DAYS = 60
@@ -82,7 +88,7 @@ PHOTO_MAX_BYTES = 9 * 1024 * 1024
 PHOTO_MAX_SIDE = 10000
 
 SKIP_IMG = ("logo", "18-plus", "flags/", "icon", "banner", "banniere", "svg",
-            "sprite", "placeholder", "no-photo", "nophoto")
+            "sprite", "placeholder", "no-photo", "nophoto", "markup-images")
 
 FLOWER_URL = re.compile(r"/catalog/(?:sasexclusiveflowers|flowers|milaniroses|"
                         r"milani|milancomp|milanbalon|mona|monaflowers|myrose|"
@@ -143,6 +149,9 @@ MONTHS = {"հունվար": 1, "փետրվար": 2, "մարտ": 3, "ապրիլ":
           "հոկտեմբեր": 10, "նոյեմբեր": 11, "դեկտեմբեր": 12}
 CARD_DATE = re.compile(r"(\d{1,2})\s+([Ա-Ֆա-ֆև]{3,12})\s+(\d{4})")
 QUOTED = re.compile(r"«([^»]+)»")
+SAS_IMG = re.compile(
+    r"""(?:https?://(?:www\.)?sas\.am)?/upload/[^\s)\]"'<>]*?iblock/[^\s)\]"'<>]+?\.(?:png|jpe?g|webp)""",
+    re.I)
 TAGS = re.compile(r"<[^>]+>")
 SPACES = re.compile(r"\s+")
 
@@ -573,11 +582,49 @@ def fetch_all(store, url):
     print("%s: ցուցակը կարդացվեց՝ %d դիրք" % (store, len(items)))
     return items[:PAGE_LIMIT]
 
+def sas_urls(text):
+    """SAS-ի էջի հիմնական նկարները՝ og:image, ապա iblock-ի նկարները (էջի կարգով)։"""
+    text = text or ""
+    out = []
+    m = OG.search(text) or OG2.search(text)
+    if m:
+        out.append(m.group(1))
+    for u in SAS_IMG.findall(text):
+        if u not in out:
+            out.append(u)
+    return out[:4]
+
+def sas_page_images(page):
+    """SAS-ի ապրանքի էջի նկարները։ Նախ ուղիղ, ապա (եթե չստացվեց) r.jina.ai-ով։"""
+    html = ""
+    try:
+        r = requests.get(page, timeout=45, headers=HDRS)
+        if r.ok:
+            html = r.text
+    except Exception as e:
+        print("SAS քարտ: %s" % e)
+    urls = sas_urls(html)
+    if urls:
+        return urls
+    why = "արգելափակված" if "temporarily closed" in (html or "") else "նկար չկա"
+    print("SAS քարտ: ուղիղ էջից նկար չգտնվեց (%s), փորձ՝ r.jina.ai-ով" % why)
+    try:
+        urls = sas_urls(fetch(page))
+    except Exception as e:
+        print("SAS քարտ (ընթերցիչ): %s" % e)
+        urls = []
+    if not urls:
+        print("SAS քարտ: էջից նկար չգտնվեց, կմնա ցուցակի նկարը (եթե կա)")
+    return urls
+
 def card_images(it):
     urls = []
     page = it.get("url") or it.get("page") or ""
     if "/upload/" in page:
         urls.append(page)
+        page = ""
+    if page and it.get("store") == "SAS":
+        urls.extend(sas_page_images(page))
         page = ""
     if page:
         html = ""
@@ -680,6 +727,8 @@ def expired(it, now=None):
 def best_photo(it, cands=None):
     cands = cands if cands is not None else photo_candidates(it)
     best, best_url, best_d = b"", "", (0, 0)
+    prefer_first = it.get("store") == "SAS"
+    done = False
     for group in (cands[:3], cands[3:]):
         for u in group:
             try:
@@ -695,7 +744,13 @@ def best_photo(it, cands=None):
                 continue
             if d[0] * d[1] > best_d[0] * best_d[1]:
                 best, best_url, best_d = r.content, u, d
-        if best:
+            if prefer_first and min(d) >= PHOTO_GOOD_SIDE:
+                # SAS. առաջին բավարար մեծ նկարը (էջի հիմնականը) ընտրվում է,
+                # ամենամեծը չի փնտրվում՝ որ ուրիշ ապրանքի նկար չընտրվի։
+                best, best_url, best_d = r.content, u, d
+                done = True
+                break
+        if done or best:
             break
     if not best:
         print("հարմար լուսանկար չգտնվեց")
