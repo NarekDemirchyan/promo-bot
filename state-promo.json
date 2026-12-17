@@ -5609,23 +5609,14 @@
    "Yerevan City|id:11279|490|390": "2027-02-15",
    "Yerevan City|id:19590|490|390": "2027-02-15",
    "Yerevan City|id:117616|490|380": "2027-02-15",
-   "Yerevan City|id:117620|490|380": "2027-02-15"
+   "Yerevan City|id:117620|490|380": "2027-02-15",
+   "Yerevan City|id:117622|490|380": "2027-02-15",
+   "Yerevan City|id:117623|490|380": "2027-02-15",
+   "Yerevan City|id:159360|490|350": "2027-02-15"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Ըմպելիք խնձորի և կիվիի «Zuegg Intenso Kiwi Mela» 1000մլ",
-    "old": 1360,
-    "new": 1260,
-    "pct": 7,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/sok/874218/",
-    "unit": "",
-    "key": "SAS|id:874218|1360|1260"
-   },
    {
     "store": "SAS",
     "title": "Նեկտար դեղձի «Sandora» 0.97լ",
@@ -6393,18 +6384,6 @@
     "url": "https://www.sas.am/catalog/importnoe_pivo/906565/",
     "unit": "",
     "key": "SAS|id:906565|1120|970"
-   },
-   {
-    "store": "SAS",
-    "title": "Ըմպելիք կարմիր նարնջի «Zuegg Intenso Arancia Rossa» 1000մլ",
-    "old": 1360,
-    "new": 1260,
-    "pct": 7,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/414/646/6467641077474001.webp",
-    "url": "https://www.sas.am/catalog/sok/874231/",
-    "unit": "",
-    "key": "SAS|id:874231|1360|1260"
    },
    {
     "store": "SAS",
@@ -10134,12 +10113,45 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1147548.png",
     "url": "https://yerevan-city.am/shop/product-details/117620",
     "key": "Yerevan City|id:117620|490|380"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Նաչոս «Պապա Նաչոս» թթվասեր և սոխ 75գր",
+    "old": 490,
+    "new": 380,
+    "pct": 22,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1147550.png",
+    "url": "https://yerevan-city.am/shop/product-details/117622",
+    "key": "Yerevan City|id:117622|490|380"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Նաչոս «Պապա Նաչոս» թթու-քաղցր չիլի սուուս 75գր",
+    "old": 490,
+    "new": 380,
+    "pct": 22,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1147551.png",
+    "url": "https://yerevan-city.am/shop/product-details/117623",
+    "key": "Yerevan City|id:117623|490|380"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թխվածքաբլիթ «Յուբիլեյնոյե» ավանդական 224գր",
+    "old": 490,
+    "new": 350,
+    "pct": 29,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1157020.png",
+    "url": "https://yerevan-city.am/shop/product-details/159360",
+    "key": "Yerevan City|id:159360|490|350"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-17T07:45:51.143650+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-17T08:00:53.635947+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10148,7 +10160,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 160,
+ "city_page": 161,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true
