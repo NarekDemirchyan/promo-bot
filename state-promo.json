@@ -5674,18 +5674,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Անձեռոցիկ «Tellus Premium» 100 հատ",
-    "old": 640,
-    "new": 540,
-    "pct": 16,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/290/312/3127232877143043.webp",
-    "url": "https://www.sas.am/catalog/salfetki/858503/",
-    "unit": "",
-    "key": "SAS|id:858503|640|540"
-   },
-   {
-    "store": "SAS",
     "title": "Չորահաց-բրուսկետտա սունկի և կարագի «Krambals Forest Mushrooms & Butte» 70գ",
     "old": 570,
     "new": 320,
@@ -10277,8 +10265,8 @@
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-17T19:23:04.462539+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-17T19:45:38.244011+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
