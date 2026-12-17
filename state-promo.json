@@ -5636,23 +5636,12 @@
    "Yerevan City|id:8860|490|390": "2027-02-15",
    "Yerevan City|id:9200|490|440": "2027-02-15",
    "Yerevan City|id:9697|490|420": "2027-02-15",
-   "Yerevan City|id:76572|490|365": "2027-02-15"
+   "Yerevan City|id:76572|490|365": "2027-02-15",
+   "Yerevan City|id:100913|490|365": "2027-02-15"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Շոկոլադե կոնֆետների հավաքածու «Roshen Shooters Whiskey» 150գ",
-    "old": 1580,
-    "new": 1390,
-    "pct": 12,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/426/878/878071990828279.webp",
-    "url": "https://www.sas.am/catalog/nabory_konfet/737047/",
-    "unit": "",
-    "key": "SAS|id:737047|1580|1390"
-   },
    {
     "store": "SAS",
     "title": "Սպիտակաձավար «Makfa» 700գ",
@@ -10123,12 +10112,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1119076.png",
     "url": "https://yerevan-city.am/shop/product-details/76572",
     "key": "Yerevan City|id:76572|490|365"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Նվերի տուփ» կարմ.փայլերով 6սմ",
+    "old": 490,
+    "new": 365,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1135806.png",
+    "url": "https://yerevan-city.am/shop/product-details/100913",
+    "key": "Yerevan City|id:100913|490|365"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-17T14:15:42.940596+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-17T14:30:46.712775+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
