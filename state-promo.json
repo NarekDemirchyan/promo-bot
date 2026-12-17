@@ -5638,42 +5638,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Լիթումային մարտկոց «Eveready 2032 3V» 2 հատ",
-    "old": 670,
-    "new": 530,
-    "pct": 21,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/batareyka/972200/",
-    "unit": "",
-    "key": "SAS|id:972200|670|530"
-   },
-   {
-    "store": "SAS",
-    "title": "Լիթումային մարտկոց «Eveready 2025 3V» 2 հատ",
-    "old": 670,
-    "new": 530,
-    "pct": 21,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/batareyka/972199/",
-    "unit": "",
-    "key": "SAS|id:972199|670|530"
-   },
-   {
-    "store": "SAS",
-    "title": "Լիթումային մարտկոց «Eveready 2016 3V» 2 հատ",
-    "old": 670,
-    "new": 530,
-    "pct": 21,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/887/673/6732222158442112.webp",
-    "url": "https://www.sas.am/catalog/batareyka/972198/",
-    "unit": "",
-    "key": "SAS|id:972198|670|530"
-   },
-   {
-    "store": "SAS",
     "title": "Զովացուցիչ գազավորված ըմպելիք կիտրոնի և անանուխի «Sanpellegrino Naturali» 330մլ",
     "old": 690,
     "new": 630,
@@ -10230,8 +10194,8 @@
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-17T23:51:25.763805+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-18T00:15:37.768216+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10240,7 +10204,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 165,
+ "city_page": 166,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true
