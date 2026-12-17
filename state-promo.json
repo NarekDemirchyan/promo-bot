@@ -5655,18 +5655,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Պանիր բրի «Ile de France» 125գ",
-    "old": 2890,
-    "new": 2550,
-    "pct": 12,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/397/159/159150711055477.webp",
-    "url": "https://www.sas.am/catalog/importnyy_syr/4525/",
-    "unit": "",
-    "key": "SAS|id:4525|2890|2550"
-   },
-   {
-    "store": "SAS",
     "title": "Շոկոլադե կոնֆետներ «Lindt»",
     "old": 20520,
     "new": 16600,
@@ -10235,8 +10223,8 @@
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-17T15:15:36.571936+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-17T15:31:03.596776+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
