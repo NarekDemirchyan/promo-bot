@@ -5602,7 +5602,8 @@
    "Yerevan City|id:17008|490|430": "2027-02-15",
    "Yerevan City|id:197872|490|390": "2027-02-15",
    "Yerevan City|id:5813|490|390": "2027-02-15",
-   "Yerevan City|id:5828|490|390": "2027-02-15"
+   "Yerevan City|id:5828|490|390": "2027-02-15",
+   "Yerevan City|id:2695|490|460": "2027-02-15"
   }
  },
  "queues": {
@@ -10197,6 +10198,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1082515.png",
     "url": "https://yerevan-city.am/shop/product-details/5828",
     "key": "Yerevan City|id:5828|490|390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ալյուր «Բաղրամյան» 2կգ",
+    "old": 490,
+    "new": 460,
+    "pct": 6,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1041585.png",
+    "url": "https://yerevan-city.am/shop/product-details/2695",
+    "key": "Yerevan City|id:2695|490|460"
    }
   ]
  },
