@@ -2894,7 +2894,17 @@
    "SAS|id:122036|7950|3970": "2027-01-18",
    "SAS|id:122035|7950|3970": "2027-01-18",
    "SAS|id:122034|7950|3970": "2027-01-18",
-   "SAS|id:122033|7950|3970": "2027-01-18"
+   "SAS|id:122033|7950|3970": "2027-01-18",
+   "SAS|id:118050|1970|980": "2027-01-18",
+   "SAS|id:122029|7950|3970": "2027-01-18",
+   "SAS|id:122028|7950|3970": "2027-01-18",
+   "SAS|id:122026|7950|3970": "2027-01-18",
+   "SAS|id:119511|7950|3970": "2027-01-18",
+   "SAS|id:119472|1970|980": "2027-01-18",
+   "SAS|id:118055|1970|980": "2027-01-18",
+   "SAS|id:117794|1550|770": "2027-01-18",
+   "SAS|id:122090|890|440": "2027-01-18",
+   "SAS|id:122088|890|440": "2027-01-18"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -7940,20 +7950,129 @@
     "url": "https://www.sas.am/catalog/elochnye_igrushki/122033/",
     "unit": "",
     "key": "SAS|id:122033|7950|3970"
+   },
+   {
+    "store": "SAS",
+    "title": "Ամանորյա խաղալիք 6 հատ",
+    "old": 1970,
+    "new": 980,
+    "pct": 50,
+    "until": "15.01.2027",
+    "img": "https://www.sas.am/upload/Sh/imageCache/400/924/9248452981047408.webp",
+    "url": "https://www.sas.am/catalog/elochnye_igrushki/118050/",
+    "unit": "",
+    "key": "SAS|id:118050|1970|980"
+   },
+   {
+    "store": "SAS",
+    "title": "Ամանորյա խաղալիք 1 տուփ - 12 փունջ (1փունջ՝ 12հատ)",
+    "old": 7950,
+    "new": 3970,
+    "pct": 50,
+    "until": "15.01.2027",
+    "img": "https://www.sas.am/upload/Sh/imageCache/323/537/5378793696591171.webp",
+    "url": "https://www.sas.am/catalog/elochnye_igrushki/122029/",
+    "unit": "",
+    "key": "SAS|id:122029|7950|3970"
+   },
+   {
+    "store": "SAS",
+    "title": "Ամանորյա խաղալիք 1 տուփ - 12 փունջ (1փունջ՝ 12հատ)",
+    "old": 7950,
+    "new": 3970,
+    "pct": 50,
+    "until": "15.01.2027",
+    "img": "https://www.sas.am/upload/Sh/imageCache/214/035/0352464250037037.webp",
+    "url": "https://www.sas.am/catalog/elochnye_igrushki/122028/",
+    "unit": "",
+    "key": "SAS|id:122028|7950|3970"
+   },
+   {
+    "store": "SAS",
+    "title": "Ամանորյա խաղալիք 12 փունջ (1փունջ՝ 12հատ)",
+    "old": 7950,
+    "new": 3970,
+    "pct": 50,
+    "until": "15.01.2027",
+    "img": "https://www.sas.am/upload/Sh/imageCache/260/380/380841275849012.webp",
+    "url": "https://www.sas.am/catalog/elochnye_igrushki/122026/",
+    "unit": "",
+    "key": "SAS|id:122026|7950|3970"
+   },
+   {
+    "store": "SAS",
+    "title": "Ամանորյա խաղալիք 1 տուփ - 12 փունջ (1փունջ՝ 12հատ)",
+    "old": 7950,
+    "new": 3970,
+    "pct": 50,
+    "until": "15.01.2027",
+    "img": "https://www.sas.am/upload/Sh/imageCache/395/801/8012911637387189.webp",
+    "url": "https://www.sas.am/catalog/elochnye_igrushki/119511/",
+    "unit": "",
+    "key": "SAS|id:119511|7950|3970"
+   },
+   {
+    "store": "SAS",
+    "title": "Ամանորյա խաղալիք 6 հատ",
+    "old": 1970,
+    "new": 980,
+    "pct": 50,
+    "until": "15.01.2027",
+    "img": "https://www.sas.am/upload/Sh/imageCache/182/655/655462438853169.webp",
+    "url": "https://www.sas.am/catalog/elochnye_igrushki/119472/",
+    "unit": "",
+    "key": "SAS|id:119472|1970|980"
+   },
+   {
+    "store": "SAS",
+    "title": "Ամանորյա խաղալիք 6հատ",
+    "old": 1970,
+    "new": 980,
+    "pct": 50,
+    "until": "15.01.2027",
+    "img": "https://www.sas.am/upload/Sh/imageCache/219/193/1939964239397250.webp",
+    "url": "https://www.sas.am/catalog/elochnye_igrushki/118055/",
+    "unit": "",
+    "key": "SAS|id:118055|1970|980"
+   },
+   {
+    "store": "SAS",
+    "title": "Ամանորյա խաղալիք 1 հատ",
+    "old": 1550,
+    "new": 770,
+    "pct": 50,
+    "until": "15.01.2027",
+    "img": "https://www.sas.am/upload/Sh/imageCache/124/097/0970461624765955.webp",
+    "url": "https://www.sas.am/catalog/elochnye_igrushki/117794/",
+    "unit": "",
+    "key": "SAS|id:117794|1550|770"
+   },
+   {
+    "store": "SAS",
+    "title": "Ամանորյա խաղալիք 1 փունջ",
+    "old": 890,
+    "new": 440,
+    "pct": 51,
+    "until": "15.01.2027",
+    "img": "https://www.sas.am/upload/Sh/imageCache/400/699/699344800919208.webp",
+    "url": "https://www.sas.am/catalog/elochnye_igrushki/122090/",
+    "unit": "",
+    "key": "SAS|id:122090|890|440"
+   },
+   {
+    "store": "SAS",
+    "title": "Ամանորյա խաղալիք 1 փունջ",
+    "old": 890,
+    "new": 440,
+    "pct": 51,
+    "until": "15.01.2027",
+    "img": "https://www.sas.am/upload/Sh/imageCache/332/338/3387322361903612.webp",
+    "url": "https://www.sas.am/catalog/elochnye_igrushki/122088/",
+    "unit": "",
+    "key": "SAS|id:122088|890|440"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Մարտկոց «Դյուրասելլ» ԴԼ/ՑՌ2032 3Վ 1հտ",
-    "old": 610,
-    "new": 510,
-    "pct": 16,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1060336.png",
-    "url": "https://yerevan-city.am/shop/product-details/1728",
-    "key": "Yerevan City|id:1728|610|510"
-   },
    {
     "store": "Yerevan City",
     "title": "Խտացրած կաթ «Գուստիյար» 0.2% թ/տ 370գր",
@@ -10146,8 +10265,8 @@
   ]
  },
  "seeded": true,
- "rr": 1,
- "last_publish": "2026-12-17T19:00:59.839647+04:00",
+ "rr": 0,
+ "last_publish": "2026-12-17T19:23:04.462539+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
