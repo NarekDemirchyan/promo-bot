@@ -5591,23 +5591,12 @@
    "Yerevan City|id:15552|510|390": "2027-02-15",
    "Yerevan City|id:17008|490|430": "2027-02-15",
    "Yerevan City|id:197872|490|390": "2027-02-15",
-   "Yerevan City|id:5813|490|390": "2027-02-15"
+   "Yerevan City|id:5813|490|390": "2027-02-15",
+   "Yerevan City|id:5828|490|390": "2027-02-15"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Սոուս խորովածի «Heinz Барбекью» 200գ",
-    "old": 950,
-    "new": 790,
-    "pct": 17,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/sous/169017/",
-    "unit": "",
-    "key": "SAS|id:169017|950|790"
-   },
    {
     "store": "SAS",
     "title": "Մազերի կոնդիցիոներ «Dove Amino Serum Damage Expert» 350մլ",
@@ -10078,12 +10067,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1082513.png",
     "url": "https://yerevan-city.am/shop/product-details/5813",
     "key": "Yerevan City|id:5813|490|390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սոուս «Մախեև» պանրի 200գր",
+    "old": 490,
+    "new": 390,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1082515.png",
+    "url": "https://yerevan-city.am/shop/product-details/5828",
+    "key": "Yerevan City|id:5828|490|390"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-17T05:30:45.299464+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-17T05:45:38.418059+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
