@@ -5603,23 +5603,15 @@
    "Yerevan City|id:197872|490|390": "2027-02-15",
    "Yerevan City|id:5813|490|390": "2027-02-15",
    "Yerevan City|id:5828|490|390": "2027-02-15",
-   "Yerevan City|id:2695|490|460": "2027-02-15"
+   "Yerevan City|id:2695|490|460": "2027-02-15",
+   "Yerevan City|id:11245|490|390": "2027-02-15",
+   "Yerevan City|id:11259|490|390": "2027-02-15",
+   "Yerevan City|id:11279|490|390": "2027-02-15",
+   "Yerevan City|id:19590|490|390": "2027-02-15"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Սոուս սրիրաչա կծու «Real Thai Sriracha Hot Chilli Garlic» 250մլ",
-    "old": 1250,
-    "new": 1100,
-    "pct": 12,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/265/595/595999696899668.webp",
-    "url": "https://www.sas.am/catalog/sous/885127/",
-    "unit": "",
-    "key": "SAS|id:885127|1250|1100"
-   },
    {
     "store": "SAS",
     "title": "Օղի «Mamont Northman Limited Edition» 0.7լ",
@@ -10141,12 +10133,56 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1041585.png",
     "url": "https://yerevan-city.am/shop/product-details/2695",
     "key": "Yerevan City|id:2695|490|460"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Համեմունք հեղուկ «Չիմ Չիմ» ֆունչոզայի համար 60գր",
+    "old": 490,
+    "new": 390,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1087264.png",
+    "url": "https://yerevan-city.am/shop/product-details/11245",
+    "key": "Yerevan City|id:11245|490|390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Համեմունք հեղուկ «Չիմ Չիմ» գազ.կոր.աղց․կծու 60գր",
+    "old": 490,
+    "new": 390,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1087263.png",
+    "url": "https://yerevan-city.am/shop/product-details/11259",
+    "key": "Yerevan City|id:11259|490|390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Համեմունք հեղուկ «Չիմ Չիմ» գազ.կոր.աղց․60գր",
+    "old": 490,
+    "new": 390,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1087262.png",
+    "url": "https://yerevan-city.am/shop/product-details/11279",
+    "key": "Yerevan City|id:11279|490|390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մայոնեզի սոուս «Մախեև» սերուցքային, սխտորով 200գր",
+    "old": 490,
+    "new": 390,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1082516.png",
+    "url": "https://yerevan-city.am/shop/product-details/19590",
+    "key": "Yerevan City|id:19590|490|390"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-17T06:45:34.953055+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-17T07:00:54.064938+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
