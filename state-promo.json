@@ -5649,7 +5649,8 @@
    "Yerevan City|id:76572|490|365": "2027-02-15",
    "Yerevan City|id:100913|490|365": "2027-02-15",
    "Yerevan City|id:48420|490|390": "2027-02-15",
-   "Yerevan City|id:27047|490|390": "2027-02-15"
+   "Yerevan City|id:27047|490|390": "2027-02-15",
+   "Yerevan City|id:100914|490|365": "2027-02-15"
   }
  },
  "queues": {
@@ -10220,6 +10221,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1045892.png",
     "url": "https://yerevan-city.am/shop/product-details/27047",
     "key": "Yerevan City|id:27047|490|390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Նվերի տուփ» ոսկ.փայլերով 6սմ",
+    "old": 490,
+    "new": 365,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1135807.png",
+    "url": "https://yerevan-city.am/shop/product-details/100914",
+    "key": "Yerevan City|id:100914|490|365"
    }
   ]
  },
