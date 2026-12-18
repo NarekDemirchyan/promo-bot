@@ -5687,23 +5687,13 @@
    "Yerevan City|id:108718|475|355": "2027-02-16",
    "Yerevan City|id:116581|475|355": "2027-02-16",
    "Yerevan City|id:116582|475|355": "2027-02-16",
-   "Yerevan City|id:116583|475|355": "2027-02-16"
+   "Yerevan City|id:116583|475|355": "2027-02-16",
+   "Yerevan City|id:116585|475|355": "2027-02-16",
+   "Yerevan City|id:11552|470|405": "2027-02-16"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Լոռամիրգ սառեցված «Планета Витаминов» 250գ",
-    "old": 2070,
-    "new": 1680,
-    "pct": 19,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/frukty_ovoshchi_yagody/589209/",
-    "unit": "",
-    "key": "SAS|id:589209|2070|1680"
-   },
    {
     "store": "SAS",
     "title": "Սուրճ լուծվող «Nescafe Classic Crema» 190գ",
@@ -10223,12 +10213,34 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1146722.png",
     "url": "https://yerevan-city.am/shop/product-details/116583",
     "key": "Yerevan City|id:116583|475|355"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կաթնաշոռիկ «Էպիկա» տանձ-վանիլ-ըն.8%130գր",
+    "old": 475,
+    "new": 355,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1146724.png",
+    "url": "https://yerevan-city.am/shop/product-details/116585",
+    "key": "Yerevan City|id:116585|475|355"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ծամվող մարմելադ «Տրոլլի» Սուր Գլուվորմս 100գր",
+    "old": 470,
+    "new": 405,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1091877.png",
+    "url": "https://yerevan-city.am/shop/product-details/11552",
+    "key": "Yerevan City|id:11552|470|405"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-18T10:45:49.705259+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-18T11:00:57.302466+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
