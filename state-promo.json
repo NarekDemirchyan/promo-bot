@@ -5818,7 +5818,15 @@
    "Yerevan City|id:196414|390|195": "2027-02-17",
    "Yerevan City|id:196214|390|290": "2027-02-17",
    "Yerevan City|id:196212|390|290": "2027-02-17",
-   "Yerevan City|id:196149|390|290": "2027-02-17"
+   "Yerevan City|id:196149|390|290": "2027-02-17",
+   "Yerevan City|id:2352|390|290": "2027-02-17",
+   "Yerevan City|id:114851|390|330": "2027-02-17",
+   "Yerevan City|id:163018|390|250": "2027-02-17",
+   "Yerevan City|id:163021|390|250": "2027-02-17",
+   "Yerevan City|id:163022|390|250": "2027-02-17",
+   "Yerevan City|id:163023|390|250": "2027-02-17",
+   "Yerevan City|id:163025|390|250": "2027-02-17",
+   "Yerevan City|id:170520|390|330": "2027-02-17"
   }
  },
  "queues": {
@@ -10074,6 +10082,94 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181229.png",
     "url": "https://yerevan-city.am/shop/product-details/196149",
     "key": "Yerevan City|id:196149|390|290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կաթնային կոկտեյլ «Բելիյ Գորոդ» հապալաս 1.5% 200մլ",
+    "old": 390,
+    "new": 290,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1084652.png",
+    "url": "https://yerevan-city.am/shop/product-details/2352",
+    "key": "Yerevan City|id:2352|390|290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Լապշա «Դոշիրակ» Չան Ռամյոն, տավարի միս, կծու120գ",
+    "old": 390,
+    "new": 330,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1144990.png",
+    "url": "https://yerevan-city.am/shop/product-details/114851",
+    "key": "Yerevan City|id:114851|390|330"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Անձեռոցիկ աման. «Պերո» Պր. եղևնի 3շերտ 33x33 20հտ",
+    "old": 390,
+    "new": 250,
+    "pct": 36,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1160665.png",
+    "url": "https://yerevan-city.am/shop/product-details/163018",
+    "key": "Yerevan City|id:163018|390|250"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Անձեռոցիկ աման. «Պերո» Պր.ձ.քաղ.3շերտ 33x33 20հտ",
+    "old": 390,
+    "new": 250,
+    "pct": 36,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1160668.png",
+    "url": "https://yerevan-city.am/shop/product-details/163021",
+    "key": "Yerevan City|id:163021|390|250"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Անձեռոցիկ աման. «Պերո» Պր.Սբ.պահ.3շերտ 33x33 20հտ",
+    "old": 390,
+    "new": 250,
+    "pct": 36,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1160669.png",
+    "url": "https://yerevan-city.am/shop/product-details/163022",
+    "key": "Yerevan City|id:163022|390|250"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Անձեռոցիկ աման. «Պերո» Պր.սպ.ձմ.3շերտ 33x33 20հտ",
+    "old": 390,
+    "new": 250,
+    "pct": 36,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1160670.png",
+    "url": "https://yerevan-city.am/shop/product-details/163023",
+    "key": "Yerevan City|id:163023|390|250"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Անձեռոցիկ աման. «Պերո» Պր.տոն.եղ.3շերտ 33x33 20հտ",
+    "old": 390,
+    "new": 250,
+    "pct": 36,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1160672.png",
+    "url": "https://yerevan-city.am/shop/product-details/163025",
+    "key": "Yerevan City|id:163025|390|250"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Նեկտար «Մոյ» խնձոր-բալ 0.95լ",
+    "old": 390,
+    "new": 330,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1164235.png",
+    "url": "https://yerevan-city.am/shop/product-details/170520",
+    "key": "Yerevan City|id:170520|390|330"
    }
   ]
  },
@@ -10088,7 +10184,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 181,
+ "city_page": 182,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true
