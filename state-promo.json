@@ -5660,7 +5660,10 @@
    "Yerevan City|id:196043|490|365": "2027-02-16",
    "Yerevan City|id:196483|490|365": "2027-02-16",
    "Yerevan City|id:196486|490|365": "2027-02-16",
-   "Yerevan City|id:90126|490|360": "2027-02-16"
+   "Yerevan City|id:90126|490|360": "2027-02-16",
+   "Yerevan City|id:78428|490|245": "2027-02-16",
+   "Yerevan City|id:66627|490|390": "2027-02-16",
+   "Yerevan City|id:48421|490|390": "2027-02-16"
   }
  },
  "queues": {
@@ -10174,6 +10177,39 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1127318.png",
     "url": "https://yerevan-city.am/shop/product-details/90126",
     "key": "Yerevan City|id:90126|490|360"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Յոգուրտ «Բ.Կրինկա» Զվոնկա արքայախնձ-մանգո2%310գր",
+    "old": 490,
+    "new": 245,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1120734.png",
+    "url": "https://yerevan-city.am/shop/product-details/78428",
+    "key": "Yerevan City|id:78428|490|245"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գազավորված ըմպելիք «Կոկա Կոլա» բալ թ/տ 330մլ",
+    "old": 490,
+    "new": 390,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1112478.png",
+    "url": "https://yerevan-city.am/shop/product-details/66627",
+    "key": "Yerevan City|id:66627|490|390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գազավորված ըմպելիք «Ֆանտա» էկզոտիկ թ/տ 330մլ",
+    "old": 490,
+    "new": 390,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1105900.png",
+    "url": "https://yerevan-city.am/shop/product-details/48421",
+    "key": "Yerevan City|id:48421|490|390"
    }
   ]
  },
@@ -10188,7 +10224,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 170,
+ "city_page": 171,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true
