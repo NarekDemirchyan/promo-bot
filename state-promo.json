@@ -5733,131 +5733,12 @@
    "Yerevan City|id:174065|450|335": "2027-02-16",
    "Yerevan City|id:174062|450|335": "2027-02-16",
    "Yerevan City|id:74689|450|335": "2027-02-16",
-   "Yerevan City|id:161304|450|335": "2027-02-16"
+   "Yerevan City|id:161304|450|335": "2027-02-16",
+   "Yerevan City|id:174833|450|395": "2027-02-16"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Ձիթապտուղ սև կորիզով «Latrovalis Greek» 810գ",
-    "old": 2520,
-    "new": 1970,
-    "pct": 22,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/273/617/6171473426538414.webp",
-    "url": "https://www.sas.am/catalog/s_kostochkoy/983091/",
-    "unit": "",
-    "key": "SAS|id:983091|2520|1970"
-   },
-   {
-    "store": "SAS",
-    "title": "Ձիթապտուղ սև առանց կորիզ «Latrovalis Greek» 810գ",
-    "old": 2650,
-    "new": 2070,
-    "pct": 22,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/179/216/2166552991383034.webp",
-    "url": "https://www.sas.am/catalog/bez_kostochek/983090/",
-    "unit": "",
-    "key": "SAS|id:983090|2650|2070"
-   },
-   {
-    "store": "SAS",
-    "title": "Ձիթապտուղ կանաչ կորիզով «Latrovalis Greek» 810գ",
-    "old": 2380,
-    "new": 1860,
-    "pct": 22,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/406/840/840441455161326.webp",
-    "url": "https://www.sas.am/catalog/s_kostochkoy/983087/",
-    "unit": "",
-    "key": "SAS|id:983087|2380|1860"
-   },
-   {
-    "store": "SAS",
-    "title": "Օճառ «Safeguard Нежное Молочко» 100գ",
-    "old": 390,
-    "new": 370,
-    "pct": 5,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/253/237/237447703945194.webp",
-    "url": "https://www.sas.am/catalog/mylo_ustarelo/980552/",
-    "unit": "",
-    "key": "SAS|id:980552|390|370"
-   },
-   {
-    "store": "SAS",
-    "title": "Օճառ «Safeguard Классик» 3*100գ",
-    "old": 1120,
-    "new": 1050,
-    "pct": 6,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/523/558/558121749451601.webp",
-    "url": "https://www.sas.am/catalog/mylo_ustarelo/980551/",
-    "unit": "",
-    "key": "SAS|id:980551|1120|1050"
-   },
-   {
-    "store": "SAS",
-    "title": "Օճառ «Safeguard Классик» 100գ",
-    "old": 390,
-    "new": 370,
-    "pct": 5,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/131/529/5296353265661796.webp",
-    "url": "https://www.sas.am/catalog/mylo_ustarelo/980550/",
-    "unit": "",
-    "key": "SAS|id:980550|390|370"
-   },
-   {
-    "store": "SAS",
-    "title": "Օճառ «Safeguard Нежное Лаванда» 100գ",
-    "old": 390,
-    "new": 370,
-    "pct": 5,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/279/665/66574997767005.webp",
-    "url": "https://www.sas.am/catalog/mylo_ustarelo/980549/",
-    "unit": "",
-    "key": "SAS|id:980549|390|370"
-   },
-   {
-    "store": "SAS",
-    "title": "Կարագ սերուցքային «Valio» 200գ, յուղայնությունը` 82",
-    "old": 1520,
-    "new": 1330,
-    "pct": 12,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/slivochnoe_maslo/3383/",
-    "unit": "",
-    "key": "SAS|id:3383|1520|1330"
-   },
-   {
-    "store": "SAS",
-    "title": "Վաֆլե բատոն կաթնային միջուկով «Kinder Tris» 20գ",
-    "old": 450,
-    "new": 390,
-    "pct": 13,
-    "until": "18.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/batonchik/930363/",
-    "unit": "",
-    "key": "SAS|id:930363|450|390"
-   },
-   {
-    "store": "SAS",
-    "title": "Գարեջրային ըմպելիք մանգոյի և մարակույայի «Жигули Барное Манго Маракуйя» 0.45լ",
-    "old": 680,
-    "new": 630,
-    "pct": 7,
-    "until": "05.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/importnoe_pivo/931734/",
-    "unit": "",
-    "key": "SAS|id:931734|680|630"
-   },
    {
     "store": "SAS",
     "title": "Աղանդեր սպիտակուցային վանիլի և հապալասի համով «Valio Profeel Vanilla & Blueberry» 175գ",
@@ -10112,12 +9993,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1158921.png",
     "url": "https://yerevan-city.am/shop/product-details/161304",
     "key": "Yerevan City|id:161304|450|335"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կաթ պարուն-թթվասեր.մթերք «Թամարա» Միլ Մար18%300գր",
+    "old": 450,
+    "new": 395,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168442.png",
+    "url": "https://yerevan-city.am/shop/product-details/174833",
+    "key": "Yerevan City|id:174833|450|395"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-18T18:15:40.729414+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-18T18:45:41.962043+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
