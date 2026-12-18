@@ -5746,7 +5746,12 @@
    "Yerevan City|id:34011|450|370": "2027-02-16",
    "Yerevan City|id:56911|450|370": "2027-02-16",
    "Yerevan City|id:111238|440|360": "2027-02-16",
-   "Yerevan City|id:885|440|360": "2027-02-16"
+   "Yerevan City|id:885|440|360": "2027-02-16",
+   "Yerevan City|id:7497|420|360": "2027-02-16",
+   "Yerevan City|id:8358|420|360": "2027-02-16",
+   "Yerevan City|id:17418|420|360": "2027-02-16",
+   "Yerevan City|id:17704|420|360": "2027-02-16",
+   "Yerevan City|id:105986|420|260": "2027-02-16"
   }
  },
  "queues": {
@@ -9808,6 +9813,61 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1052076.png",
     "url": "https://yerevan-city.am/shop/product-details/885",
     "key": "Yerevan City|id:885|440|360"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կրեկեր «Կրոկո» աղի 100գր",
+    "old": 420,
+    "new": 360,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1052638.png",
+    "url": "https://yerevan-city.am/shop/product-details/7497",
+    "key": "Yerevan City|id:7497|420|360"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կրեկեր «Կրոկո» պանիր 100գր",
+    "old": 420,
+    "new": 360,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1050892.png",
+    "url": "https://yerevan-city.am/shop/product-details/8358",
+    "key": "Yerevan City|id:8358|420|360"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կրեկեր «Կրոկո» պիցցա 100գր",
+    "old": 420,
+    "new": 360,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1051686.png",
+    "url": "https://yerevan-city.am/shop/product-details/17418",
+    "key": "Yerevan City|id:17418|420|360"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կրեկեր «Կրոկո» խոզապուխտ 100գր",
+    "old": 420,
+    "new": 360,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1040703.png",
+    "url": "https://yerevan-city.am/shop/product-details/17704",
+    "key": "Yerevan City|id:17704|420|360"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Անձեռոցիկներ «Վինդա» 4Դ Դելյուքս, եռաշերտ 100հտ",
+    "old": 420,
+    "new": 260,
+    "pct": 38,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1139194.png",
+    "url": "https://yerevan-city.am/shop/product-details/105986",
+    "key": "Yerevan City|id:105986|420|260"
    }
   ]
  },
@@ -9822,7 +9882,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 177,
+ "city_page": 178,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true
