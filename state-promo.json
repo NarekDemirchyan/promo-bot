@@ -5667,23 +5667,13 @@
    "Yerevan City|id:5142|480|350": "2027-02-16",
    "Yerevan City|id:5635|480|350": "2027-02-16",
    "Yerevan City|id:8070|480|350": "2027-02-16",
-   "Yerevan City|id:29600|480|390": "2027-02-16"
+   "Yerevan City|id:29600|480|390": "2027-02-16",
+   "Yerevan City|id:16976|475|355": "2027-02-16",
+   "Yerevan City|id:33925|475|355": "2027-02-16"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Կոնյակ «Տիգրան Մեծ 10*» 700մլ",
-    "old": 21000,
-    "new": 17700,
-    "pct": 16,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/armyanskiy_konyak/962880/",
-    "unit": "",
-    "key": "SAS|id:962880|21000|17700"
-   },
    {
     "store": "SAS",
     "title": "Շոկոլադե կոնֆետների հավաքածու «Abtey Cognac» 220գ",
@@ -10155,12 +10145,34 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1004942.png",
     "url": "https://yerevan-city.am/shop/product-details/29600",
     "key": "Yerevan City|id:29600|480|390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Յոգուրտ «Էպիկա» դեղձ, մարակույա 4.8% 130գր",
+    "old": 475,
+    "new": 355,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1099104.png",
+    "url": "https://yerevan-city.am/shop/product-details/16976",
+    "key": "Yerevan City|id:16976|475|355"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Յոգուրտ «Էպիկա» ելակ 4.8% 130գր",
+    "old": 475,
+    "new": 355,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1063313.png",
+    "url": "https://yerevan-city.am/shop/product-details/33925",
+    "key": "Yerevan City|id:33925|475|355"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-18T07:30:50.810726+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-18T07:45:38.580995+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
