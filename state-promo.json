@@ -5744,7 +5744,9 @@
    "Yerevan City|id:174071|450|335": "2027-02-16",
    "Yerevan City|id:11083|450|370": "2027-02-16",
    "Yerevan City|id:34011|450|370": "2027-02-16",
-   "Yerevan City|id:56911|450|370": "2027-02-16"
+   "Yerevan City|id:56911|450|370": "2027-02-16",
+   "Yerevan City|id:111238|440|360": "2027-02-16",
+   "Yerevan City|id:885|440|360": "2027-02-16"
   }
  },
  "queues": {
@@ -9784,6 +9786,28 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1063650.png",
     "url": "https://yerevan-city.am/shop/product-details/56911",
     "key": "Yerevan City|id:56911|450|370"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Դրաժե «Գրանդ Քենդի» Սալյուտ, փքեցված եգիպտ. 90գր",
+    "old": 440,
+    "new": 360,
+    "pct": 18,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1142178.png",
+    "url": "https://yerevan-city.am/shop/product-details/111238",
+    "key": "Yerevan City|id:111238|440|360"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ծովախեցգետնի ձողիկներ «Էկոնոմ Մարկետ» 200գր",
+    "old": 440,
+    "new": 360,
+    "pct": 18,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1052076.png",
+    "url": "https://yerevan-city.am/shop/product-details/885",
+    "key": "Yerevan City|id:885|440|360"
    }
   ]
  },
@@ -9798,7 +9822,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 176,
+ "city_page": 177,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true
