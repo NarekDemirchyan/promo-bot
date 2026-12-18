@@ -5734,7 +5734,14 @@
    "Yerevan City|id:174062|450|335": "2027-02-16",
    "Yerevan City|id:74689|450|335": "2027-02-16",
    "Yerevan City|id:161304|450|335": "2027-02-16",
-   "Yerevan City|id:174833|450|395": "2027-02-16"
+   "Yerevan City|id:174833|450|395": "2027-02-16",
+   "Yerevan City|id:173617|450|335": "2027-02-16",
+   "Yerevan City|id:173733|450|335": "2027-02-16",
+   "Yerevan City|id:174060|450|335": "2027-02-16",
+   "Yerevan City|id:174061|450|335": "2027-02-16",
+   "Yerevan City|id:174066|450|335": "2027-02-16",
+   "Yerevan City|id:174069|450|335": "2027-02-16",
+   "Yerevan City|id:174071|450|335": "2027-02-16"
   }
  },
  "queues": {
@@ -9894,6 +9901,83 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168442.png",
     "url": "https://yerevan-city.am/shop/product-details/174833",
     "key": "Yerevan City|id:174833|450|395"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ձմեռ Պապի գլխարկ պատկերներով",
+    "old": 450,
+    "new": 335,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167137.png",
+    "url": "https://yerevan-city.am/shop/product-details/173617",
+    "key": "Yerevan City|id:173617|450|335"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Եզրակ ամանորյա «Տոնածառ» զսպանակով",
+    "old": 450,
+    "new": 335,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167330.png",
+    "url": "https://yerevan-city.am/shop/product-details/173733",
+    "key": "Yerevan City|id:173733|450|335"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ. «Եղնիկ» բորդո, թավշյա",
+    "old": 450,
+    "new": 335,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167660.png",
+    "url": "https://yerevan-city.am/shop/product-details/174060",
+    "key": "Yerevan City|id:174060|450|335"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ. «Զանգակ» բորդո, թավշյա",
+    "old": 450,
+    "new": 335,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167661.png",
+    "url": "https://yerevan-city.am/shop/product-details/174061",
+    "key": "Yerevan City|id:174061|450|335"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ. «Կոն» բորդո, թավշյա",
+    "old": 450,
+    "new": 335,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167666.png",
+    "url": "https://yerevan-city.am/shop/product-details/174066",
+    "key": "Yerevan City|id:174066|450|335"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ. «Աստղ» բորդո, թավշյա",
+    "old": 450,
+    "new": 335,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167669.png",
+    "url": "https://yerevan-city.am/shop/product-details/174069",
+    "key": "Yerevan City|id:174069|450|335"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ. «Գունդ» բորդո, թավշյա",
+    "old": 450,
+    "new": 335,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167671.png",
+    "url": "https://yerevan-city.am/shop/product-details/174071",
+    "key": "Yerevan City|id:174071|450|335"
    }
   ]
  },
@@ -9908,7 +9992,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 175,
+ "city_page": 176,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true
