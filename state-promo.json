@@ -5704,23 +5704,12 @@
    "Yerevan City|id:11189|470|370": "2027-02-16",
    "Yerevan City|id:179512|460|370": "2027-02-16",
    "Yerevan City|id:197285|460|390": "2027-02-16",
-   "Yerevan City|id:106961|460|330": "2027-02-16"
+   "Yerevan City|id:106961|460|330": "2027-02-16",
+   "Yerevan City|id:179141|475|355": "2027-02-16"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Զուգարանի թուղթ «Selpak Super Soft» 16 հատ",
-    "old": 5790,
-    "new": 5050,
-    "pct": 13,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/tualetnaya_bumaga/25254/",
-    "unit": "",
-    "key": "SAS|id:25254|5790|5050"
-   },
    {
     "store": "SAS",
     "title": "Գարեջուր «Volfas Engelman Blanc Wheat Ale» 0.568լ",
@@ -10287,12 +10276,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1139938.png",
     "url": "https://yerevan-city.am/shop/product-details/106961",
     "key": "Yerevan City|id:106961|460|330"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Յոգուրտ հունական «Էպիկա» ա/շ 2.5% 130գր",
+    "old": 475,
+    "new": 355,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1172847.png",
+    "url": "https://yerevan-city.am/shop/product-details/179141",
+    "key": "Yerevan City|id:179141|475|355"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-18T14:01:06.954641+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-18T14:15:55.569604+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
