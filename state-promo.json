@@ -5706,23 +5706,14 @@
    "Yerevan City|id:197285|460|390": "2027-02-16",
    "Yerevan City|id:106961|460|330": "2027-02-16",
    "Yerevan City|id:179141|475|355": "2027-02-16",
-   "Yerevan City|id:197286|460|390": "2027-02-16"
+   "Yerevan City|id:197286|460|390": "2027-02-16",
+   "Yerevan City|id:8867|460|320": "2027-02-16",
+   "Yerevan City|id:9685|460|350": "2027-02-16",
+   "Yerevan City|id:13046|460|370": "2027-02-16"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Սերուցք հարելու համար «Parmalat Chef» 0.5լ, յուղայնությունը՝ 35",
-    "old": 3750,
-    "new": 2580,
-    "pct": 31,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/slivki_kokteyl/165287/",
-    "unit": "",
-    "key": "SAS|id:165287|3750|2580"
-   },
    {
     "store": "SAS",
     "title": "Շոկոլադե կոնֆետներ «Вечерний Звон»",
@@ -10243,12 +10234,45 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182541.png",
     "url": "https://yerevan-city.am/shop/product-details/197286",
     "key": "Yerevan City|id:197286|460|390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թխվածքաբլիթ «Օրեո» Օրիգինալ, կրեմի միջուկով 95գր",
+    "old": 460,
+    "new": 320,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1084988.png",
+    "url": "https://yerevan-city.am/shop/product-details/8867",
+    "key": "Yerevan City|id:8867|460|320"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Բամբակե փայտիկներ «Լեդի Քոթն» (փաթեթ) 300հտ",
+    "old": 460,
+    "new": 350,
+    "pct": 24,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1010665.png",
+    "url": "https://yerevan-city.am/shop/product-details/9685",
+    "key": "Yerevan City|id:9685|460|350"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ալյուր «Գարնեց» տարեկանի, ամբողջահատիկ 500գր",
+    "old": 460,
+    "new": 370,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1075513.png",
+    "url": "https://yerevan-city.am/shop/product-details/13046",
+    "key": "Yerevan City|id:13046|460|370"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-18T15:01:04.384019+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-18T15:15:39.827551+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
