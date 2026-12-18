@@ -5698,18 +5698,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Թեյ մրգային «Curtis» 20*1.7գ",
-    "old": 630,
-    "new": 520,
-    "pct": 17,
-    "until": "14.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/v_paketakh/235848/",
-    "unit": "",
-    "key": "SAS|id:235848|630|520"
-   },
-   {
-    "store": "SAS",
     "title": "Անձեռոցիկ խոնավ հակաբակտերիալ «Պամա Հակաբակտերիալ» 15 հատ",
     "old": 160,
     "new": 140,
@@ -7015,18 +7003,6 @@
     "url": "https://www.sas.am/catalog/dzhem/532756/",
     "unit": "",
     "key": "SAS|id:532756|2470|2190"
-   },
-   {
-    "store": "SAS",
-    "title": "Թեյ սև «Curtis Very Berry» 20*1.7գ",
-    "old": 630,
-    "new": 520,
-    "pct": 17,
-    "until": "14.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/289/408/4089603785958678.webp",
-    "url": "https://www.sas.am/catalog/v_paketakh/426577/",
-    "unit": "",
-    "key": "SAS|id:426577|630|520"
    },
    {
     "store": "SAS",
@@ -10229,8 +10205,8 @@
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-18T11:45:36.739596+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-18T12:00:58.499219+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
