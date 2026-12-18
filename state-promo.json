@@ -5666,23 +5666,12 @@
    "Yerevan City|id:48421|490|390": "2027-02-16",
    "Yerevan City|id:5142|480|350": "2027-02-16",
    "Yerevan City|id:5635|480|350": "2027-02-16",
-   "Yerevan City|id:8070|480|350": "2027-02-16"
+   "Yerevan City|id:8070|480|350": "2027-02-16",
+   "Yerevan City|id:29600|480|390": "2027-02-16"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Կոնյակ «Տիգրան Մեծ 15*» 700մլ",
-    "old": 29900,
-    "new": 25500,
-    "pct": 15,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/armyanskiy_konyak/962881/",
-    "unit": "",
-    "key": "SAS|id:962881|29900|25500"
-   },
    {
     "store": "SAS",
     "title": "Կոնյակ «Տիգրան Մեծ 10*» 700մլ",
@@ -10177,12 +10166,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1041851.png",
     "url": "https://yerevan-city.am/shop/product-details/8070",
     "key": "Yerevan City|id:8070|480|350"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Լաթ մանրաթելային «Պանդա» 1հտ",
+    "old": 480,
+    "new": 390,
+    "pct": 19,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1004942.png",
+    "url": "https://yerevan-city.am/shop/product-details/29600",
+    "key": "Yerevan City|id:29600|480|390"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-18T07:01:06.284514+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-18T07:15:34.653076+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
