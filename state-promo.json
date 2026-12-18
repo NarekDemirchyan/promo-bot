@@ -5690,7 +5690,8 @@
    "Yerevan City|id:116583|475|355": "2027-02-16",
    "Yerevan City|id:116585|475|355": "2027-02-16",
    "Yerevan City|id:11552|470|405": "2027-02-16",
-   "Yerevan City|id:13199|470|420": "2027-02-16"
+   "Yerevan City|id:13199|470|420": "2027-02-16",
+   "Yerevan City|id:11189|470|370": "2027-02-16"
   }
  },
  "queues": {
@@ -10213,6 +10214,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1040554.png",
     "url": "https://yerevan-city.am/shop/product-details/13199",
     "key": "Yerevan City|id:13199|470|420"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հանքային ջուր «Նաբեղլավի» պ/տ 1լ",
+    "old": 470,
+    "new": 370,
+    "pct": 21,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1045837.png",
+    "url": "https://yerevan-city.am/shop/product-details/11189",
+    "key": "Yerevan City|id:11189|470|370"
    }
   ]
  },
