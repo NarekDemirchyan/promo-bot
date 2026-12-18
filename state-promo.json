@@ -5658,23 +5658,12 @@
    "Yerevan City|id:196041|490|365": "2027-02-16",
    "Yerevan City|id:196042|490|365": "2027-02-16",
    "Yerevan City|id:196043|490|365": "2027-02-16",
-   "Yerevan City|id:196483|490|365": "2027-02-16"
+   "Yerevan City|id:196483|490|365": "2027-02-16",
+   "Yerevan City|id:196486|490|365": "2027-02-16"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Սպասք լվացող մեքենայի պատիճներ «Grass Azelit» 100 հատ",
-    "old": 9490,
-    "new": 8730,
-    "pct": 8,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/dishwasherdetergent/970331/",
-    "unit": "",
-    "key": "SAS|id:970331|9490|8730"
-   },
    {
     "store": "SAS",
     "title": "Հակաքրտինքային աէրոզոլային միջոց «Deonica Smart Control Clear Aqua» 75մլ",
@@ -10229,12 +10218,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181600.png",
     "url": "https://yerevan-city.am/shop/product-details/196483",
     "key": "Yerevan City|id:196483|490|365"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ. «Սիրամարգ» շամպայն, փայլերով 22սմ",
+    "old": 490,
+    "new": 365,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181603.png",
+    "url": "https://yerevan-city.am/shop/product-details/196486",
+    "key": "Yerevan City|id:196486|490|365"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-18T04:45:39.950520+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-18T05:00:55.955351+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
