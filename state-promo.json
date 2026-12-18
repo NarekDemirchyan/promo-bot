@@ -5714,7 +5714,17 @@
    "Yerevan City|id:65214|460|330": "2027-02-16",
    "Yerevan City|id:12875|460|390": "2027-02-16",
    "Yerevan City|id:12924|460|390": "2027-02-16",
-   "Yerevan City|id:177534|460|390": "2027-02-16"
+   "Yerevan City|id:177534|460|390": "2027-02-16",
+   "Yerevan City|id:198382|450|280": "2027-02-16",
+   "Yerevan City|id:196559|450|345": "2027-02-16",
+   "Yerevan City|id:196053|450|335": "2027-02-16",
+   "Yerevan City|id:196036|450|335": "2027-02-16",
+   "Yerevan City|id:195529|450|335": "2027-02-16",
+   "Yerevan City|id:195513|450|335": "2027-02-16",
+   "Yerevan City|id:195511|450|335": "2027-02-16",
+   "Yerevan City|id:195510|450|335": "2027-02-16",
+   "Yerevan City|id:195509|450|335": "2027-02-16",
+   "Yerevan City|id:195508|450|335": "2027-02-16"
   }
  },
  "queues": {
@@ -10114,6 +10124,116 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1171193.png",
     "url": "https://yerevan-city.am/shop/product-details/177534",
     "key": "Yerevan City|id:177534|460|390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ծաղկաման «Կավեհ» Ֆլեքսի 8x16սմ",
+    "old": 450,
+    "new": 280,
+    "pct": 38,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1184553.png",
+    "url": "https://yerevan-city.am/shop/product-details/198382",
+    "key": "Yerevan City|id:198382|450|280"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պահածոյացված սիսեռ «Ֆրաու Մարտա» ա/շ 310գր",
+    "old": 450,
+    "new": 345,
+    "pct": 23,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181668.png",
+    "url": "https://yerevan-city.am/shop/product-details/196559",
+    "key": "Yerevan City|id:196559|450|345"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա զարդ. «Ժապավեն» թավշյա, փայլ. 8.5սմ 4հտ",
+    "old": 450,
+    "new": 335,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181160.png",
+    "url": "https://yerevan-city.am/shop/product-details/196053",
+    "key": "Yerevan City|id:196053|450|335"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Թռչուն» սպիտակ, փայլերով 3հտ",
+    "old": 450,
+    "new": 335,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181125.png",
+    "url": "https://yerevan-city.am/shop/product-details/196036",
+    "key": "Yerevan City|id:196036|450|335"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ. «Սիրտ» բորդո, թավշյա",
+    "old": 450,
+    "new": 335,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179329.png",
+    "url": "https://yerevan-city.am/shop/product-details/195529",
+    "key": "Yerevan City|id:195529|450|335"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ. «Չմուշկ» բորդո, թավշյա",
+    "old": 450,
+    "new": 335,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179313.png",
+    "url": "https://yerevan-city.am/shop/product-details/195513",
+    "key": "Yerevan City|id:195513|450|335"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ. «Գունդ» աստղ, բորդո, թավշյա",
+    "old": 450,
+    "new": 335,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179311.png",
+    "url": "https://yerevan-city.am/shop/product-details/195511",
+    "key": "Yerevan City|id:195511|450|335"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ. «Փաթիլ» բորդո, թավշյա",
+    "old": 450,
+    "new": 335,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179310.png",
+    "url": "https://yerevan-city.am/shop/product-details/195510",
+    "key": "Yerevan City|id:195510|450|335"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ. «Տոնածառ» 2շերտ, բորդո, թավշյա",
+    "old": 450,
+    "new": 335,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179309.png",
+    "url": "https://yerevan-city.am/shop/product-details/195509",
+    "key": "Yerevan City|id:195509|450|335"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ. «Հրեշտակ» բորդո, թավշյա",
+    "old": 450,
+    "new": 335,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179308.png",
+    "url": "https://yerevan-city.am/shop/product-details/195508",
+    "key": "Yerevan City|id:195508|450|335"
    }
   ]
  },
