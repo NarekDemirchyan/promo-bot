@@ -5808,7 +5808,9 @@
    "Yerevan City|id:20660|390|250": "2027-02-16",
    "Yerevan City|id:174711|390|290": "2027-02-16",
    "Yerevan City|id:172207|390|250": "2027-02-16",
-   "Yerevan City|id:180262|390|290": "2027-02-16"
+   "Yerevan City|id:180262|390|290": "2027-02-16",
+   "Yerevan City|id:194366|440|290": "2027-02-17",
+   "Yerevan City|id:10889|440|290": "2027-02-17"
   }
  },
  "queues": {
@@ -10184,6 +10186,28 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1173983.png",
     "url": "https://yerevan-city.am/shop/product-details/180262",
     "key": "Yerevan City|id:180262|390|290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գազ.ըմպելիք «Չերնոգոլովկա» կովկ.նուռ ա/տ 0.5լ",
+    "old": 440,
+    "new": 290,
+    "pct": 34,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178141.png",
+    "url": "https://yerevan-city.am/shop/product-details/194366",
+    "key": "Yerevan City|id:194366|440|290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գազ.ըմպելիք «Չերնոգոլովկա» Կրյուշոն ա/տ 0.5լ",
+    "old": 440,
+    "new": 290,
+    "pct": 34,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1089486.png",
+    "url": "https://yerevan-city.am/shop/product-details/10889",
+    "key": "Yerevan City|id:10889|440|290"
    }
   ]
  },
@@ -10198,7 +10222,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 179,
+ "city_page": 180,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true
