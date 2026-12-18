@@ -5670,18 +5670,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Լվացքի կոնդիցիոներ «Savex Soft Romantic» 800մլ",
-    "old": 1440,
-    "new": 1220,
-    "pct": 15,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/opolaskivatel_konditsioner_kontsentrat/657129/",
-    "unit": "",
-    "key": "SAS|id:657129|1440|1220"
-   },
-   {
-    "store": "SAS",
     "title": "Շոկոլադե սալիկ պնդուկով «Ritter Sport Цельный Лесной Орех» 100գ",
     "old": 1570,
     "new": 1190,
@@ -10214,8 +10202,8 @@
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-18T05:45:38.926132+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-18T06:00:59.941933+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10224,7 +10212,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 171,
+ "city_page": 172,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true
