@@ -5684,23 +5684,14 @@
    "Yerevan City|id:49093|475|355": "2027-02-16",
    "Yerevan City|id:84003|475|355": "2027-02-16",
    "Yerevan City|id:90353|470|380": "2027-02-16",
-   "Yerevan City|id:108718|475|355": "2027-02-16"
+   "Yerevan City|id:108718|475|355": "2027-02-16",
+   "Yerevan City|id:116581|475|355": "2027-02-16",
+   "Yerevan City|id:116582|475|355": "2027-02-16",
+   "Yerevan City|id:116583|475|355": "2027-02-16"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Թեյ սև «Althaus Earl Grey Classic Organic» 20*1.75գ",
-    "old": 2370,
-    "new": 2230,
-    "pct": 6,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/400/698/6984931077947191.webp",
-    "url": "https://www.sas.am/catalog/v_paketakh/911408/",
-    "unit": "",
-    "key": "SAS|id:911408|2370|2230"
-   },
    {
     "store": "SAS",
     "title": "Լոռամիրգ սառեցված «Планета Витаминов» 250գ",
@@ -10221,12 +10212,45 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1141453.png",
     "url": "https://yerevan-city.am/shop/product-details/108718",
     "key": "Yerevan City|id:108718|475|355"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կաթնաշոռիկ «Էպիկա» բանան-ընկ.7.6% 130գր",
+    "old": 475,
+    "new": 355,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1146720.png",
+    "url": "https://yerevan-city.am/shop/product-details/116581",
+    "key": "Yerevan City|id:116581|475|355"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կաթնաշոռիկ «Էպիկա» բալ-շոկոլադ 8.1% 130գր",
+    "old": 475,
+    "new": 355,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1146721.png",
+    "url": "https://yerevan-city.am/shop/product-details/116582",
+    "key": "Yerevan City|id:116582|475|355"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կաթնաշոռիկ «Էպիկա» ազնվամորի-մասկ.7.7% 130գր",
+    "old": 475,
+    "new": 355,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1146722.png",
+    "url": "https://yerevan-city.am/shop/product-details/116583",
+    "key": "Yerevan City|id:116583|475|355"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-18T10:15:37.087438+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-18T10:30:51.039495+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
