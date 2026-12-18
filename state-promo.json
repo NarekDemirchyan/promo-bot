@@ -5691,23 +5691,12 @@
    "Yerevan City|id:116585|475|355": "2027-02-16",
    "Yerevan City|id:11552|470|405": "2027-02-16",
    "Yerevan City|id:13199|470|420": "2027-02-16",
-   "Yerevan City|id:11189|470|370": "2027-02-16"
+   "Yerevan City|id:11189|470|370": "2027-02-16",
+   "Yerevan City|id:179512|460|370": "2027-02-16"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Անձեռոցիկ խոնավ հակաբակտերիալ «Պամա Հակաբակտերիալ» 15 հատ",
-    "old": 160,
-    "new": 140,
-    "pct": 12,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/vetwip_es/227140/",
-    "unit": "",
-    "key": "SAS|id:227140|160|140"
-   },
    {
     "store": "SAS",
     "title": "Շուշան մարինացված «Արտֆուդ» 720գ",
@@ -10190,12 +10179,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1045837.png",
     "url": "https://yerevan-city.am/shop/product-details/11189",
     "key": "Yerevan City|id:11189|470|370"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ծամվող մարմելադ «Մամբա» հատապտուղ.խառնուրդ 70գր",
+    "old": 460,
+    "new": 370,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1173225.png",
+    "url": "https://yerevan-city.am/shop/product-details/179512",
+    "key": "Yerevan City|id:179512|460|370"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-18T12:15:32.025348+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-18T12:30:43.009599+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
