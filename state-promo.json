@@ -5659,18 +5659,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Մաքրող միջոց ունիվերսալ «Grass Суперпена» 600մլ",
-    "old": 1560,
-    "new": 1450,
-    "pct": 7,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/dlya_santekhniki/970346/",
-    "unit": "",
-    "key": "SAS|id:970346|1560|1450"
-   },
-   {
-    "store": "SAS",
     "title": "Յուղը մաքրող միջոց «Grass Azelit Pro» 600մլ",
     "old": 2150,
     "new": 1630,
@@ -10262,8 +10250,8 @@
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-18T03:37:07.699306+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-18T04:01:14.740045+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
