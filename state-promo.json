@@ -5826,131 +5826,13 @@
    "Yerevan City|id:163022|390|250": "2027-02-17",
    "Yerevan City|id:163023|390|250": "2027-02-17",
    "Yerevan City|id:163025|390|250": "2027-02-17",
-   "Yerevan City|id:170520|390|330": "2027-02-17"
+   "Yerevan City|id:170520|390|330": "2027-02-17",
+   "Yerevan City|id:170524|390|330": "2027-02-17",
+   "Yerevan City|id:170525|390|330": "2027-02-17"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Հեղուկ օճառ «Teo Mystic Ylang Ylang» 400մլ",
-    "old": 990,
-    "new": 870,
-    "pct": 12,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/liqsoup/103731/",
-    "unit": "",
-    "key": "SAS|id:103731|990|870"
-   },
-   {
-    "store": "SAS",
-    "title": "Տեկիլա «Gran Orendain Blanco» 700մլ",
-    "old": 29300,
-    "new": 24650,
-    "pct": 16,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/rom_i_tekilla/956466/",
-    "unit": "",
-    "key": "SAS|id:956466|29300|24650"
-   },
-   {
-    "store": "SAS",
-    "title": "Տեկիլա «Gran Orendain Anejo» 700մլ",
-    "old": 34500,
-    "new": 29190,
-    "pct": 15,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/rom_i_tekilla/956465/",
-    "unit": "",
-    "key": "SAS|id:956465|34500|29190"
-   },
-   {
-    "store": "SAS",
-    "title": "Ատամի թել «Lacalut» 35մ",
-    "old": 1160,
-    "new": 1050,
-    "pct": 9,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/zubachistka_nit_dlya_zubov/954756/",
-    "unit": "",
-    "key": "SAS|id:954756|1160|1050"
-   },
-   {
-    "store": "SAS",
-    "title": "Աղանդեր կաթնային դեղձի «Humana Milk Minis Peach» 4*100գ",
-    "old": 1650,
-    "new": 1320,
-    "pct": 20,
-    "until": "28.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/kasha_detskoe_pitanie/953665/",
-    "unit": "",
-    "key": "SAS|id:953665|1650|1320"
-   },
-   {
-    "store": "SAS",
-    "title": "Մարմնի կրեմ «Nivea Crеme» 150մլ",
-    "old": 2260,
-    "new": 2090,
-    "pct": 8,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/220/735/7350394039700307.webp",
-    "url": "https://www.sas.am/catalog/vse_dlya_ukhoda_za_telom_ustarelo/87248/",
-    "unit": "",
-    "key": "SAS|id:87248|2260|2090"
-   },
-   {
-    "store": "SAS",
-    "title": "Աղանդեր կաթնային բանանի «Humana Milk Minis Banana» 4*100գ",
-    "old": 1650,
-    "new": 1320,
-    "pct": 20,
-    "until": "28.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/kasha_detskoe_pitanie/953664/",
-    "unit": "",
-    "key": "SAS|id:953664|1650|1320"
-   },
-   {
-    "store": "SAS",
-    "title": "Մազերի դիմակ «Elseve Роскошь 6 Mасел» 300մլ",
-    "old": 3950,
-    "new": 3390,
-    "pct": 14,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/maska_konditsioner_dlya_volos/952947/",
-    "unit": "",
-    "key": "SAS|id:952947|3950|3390"
-   },
-   {
-    "store": "SAS",
-    "title": "Բալզամ «Elseve Роскошь 6 Mасел» 300մլ",
-    "old": 2650,
-    "new": 2250,
-    "pct": 15,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/balzam_dlya_volos/952939/",
-    "unit": "",
-    "key": "SAS|id:952939|2650|2250"
-   },
-   {
-    "store": "SAS",
-    "title": "Տեկիլա «Gran Diamante Reposado» 750ml",
-    "old": 39400,
-    "new": 37400,
-    "pct": 5,
-    "until": "08.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/rom_i_tekilla/952018/",
-    "unit": "",
-    "key": "SAS|id:952018|39400|37400"
-   },
    {
     "store": "SAS",
     "title": "Տեկիլա «Gran Diamante Extra Anejo» 750ml",
@@ -10170,12 +10052,34 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1164235.png",
     "url": "https://yerevan-city.am/shop/product-details/170520",
     "key": "Yerevan City|id:170520|390|330"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Նեկտար «Մոյ» խնձոր 0.95լ",
+    "old": 390,
+    "new": 330,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1164240.png",
+    "url": "https://yerevan-city.am/shop/product-details/170524",
+    "key": "Yerevan City|id:170524|390|330"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Նեկտար «Մոյ» մուլտիֆրուտ 0.95լ",
+    "old": 390,
+    "new": 330,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1164241.png",
+    "url": "https://yerevan-city.am/shop/product-details/170525",
+    "key": "Yerevan City|id:170525|390|330"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-19T02:15:37.773582+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-19T02:45:55.117340+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
