@@ -5828,7 +5828,17 @@
    "Yerevan City|id:163025|390|250": "2027-02-17",
    "Yerevan City|id:170520|390|330": "2027-02-17",
    "Yerevan City|id:170524|390|330": "2027-02-17",
-   "Yerevan City|id:170525|390|330": "2027-02-17"
+   "Yerevan City|id:170525|390|330": "2027-02-17",
+   "Yerevan City|id:194474|390|290": "2027-02-17",
+   "Yerevan City|id:175691|390|330": "2027-02-17",
+   "Yerevan City|id:173473|390|310": "2027-02-17",
+   "Yerevan City|id:180208|390|290": "2027-02-17",
+   "Yerevan City|id:23717|390|290": "2027-02-17",
+   "Yerevan City|id:162592|390|250": "2027-02-17",
+   "Yerevan City|id:24058|390|290": "2027-02-17",
+   "Yerevan City|id:194468|390|290": "2027-02-17",
+   "Yerevan City|id:173472|390|310": "2027-02-17",
+   "Yerevan City|id:128600|390|290": "2027-02-17"
   }
  },
  "queues": {
@@ -9964,6 +9974,116 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1164241.png",
     "url": "https://yerevan-city.am/shop/product-details/170525",
     "key": "Yerevan City|id:170525|390|330"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ըմպելիք «Ֆանտոլա» տրոպիկ դրայվ, կոկ.կտոր.320մլ",
+    "old": 390,
+    "new": 290,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178250.png",
+    "url": "https://yerevan-city.am/shop/product-details/194474",
+    "key": "Yerevan City|id:194474|390|290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Լոբի «Պրոմկոնսերվի» կարմիր, հյութում 400գր",
+    "old": 390,
+    "new": 330,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169313.png",
+    "url": "https://yerevan-city.am/shop/product-details/175691",
+    "key": "Yerevan City|id:175691|390|330"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Չորահաց բորոդինյան «Մր.Կատտո» 75գր",
+    "old": 390,
+    "new": 310,
+    "pct": 21,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167049.png",
+    "url": "https://yerevan-city.am/shop/product-details/173473",
+    "key": "Yerevan City|id:173473|390|310"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մակարոն-խխունջ «Ագրո-Ալյանս» 450գր",
+    "old": 390,
+    "new": 290,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1173937.png",
+    "url": "https://yerevan-city.am/shop/product-details/180208",
+    "key": "Yerevan City|id:180208|390|290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա ցուցանակ «Մերրի Քրիսթմաս» կախովի",
+    "old": 390,
+    "new": 290,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1058809.png",
+    "url": "https://yerevan-city.am/shop/product-details/23717",
+    "key": "Yerevan City|id:23717|390|290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Դանակ ձկան թեփուկները մաքրելու համար Ա224",
+    "old": 390,
+    "new": 250,
+    "pct": 36,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1160251.png",
+    "url": "https://yerevan-city.am/shop/product-details/162592",
+    "key": "Yerevan City|id:162592|390|250"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա զարդարանք «Տարվա խորհրդանիշ» 38x50սմ",
+    "old": 390,
+    "new": 290,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1058813.png",
+    "url": "https://yerevan-city.am/shop/product-details/24058",
+    "key": "Yerevan City|id:24058|390|290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գազ.ըմպելիք «Չերնոգոլովկա» Մոխ.լայմ-ան. թ/տ 0.45լ",
+    "old": 390,
+    "new": 290,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178174.png",
+    "url": "https://yerevan-city.am/shop/product-details/194468",
+    "key": "Yerevan City|id:194468|390|290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Չորահաց վարսակի «Մր.Կատտո» Ֆիտնես, հացահատ. 68գր",
+    "old": 390,
+    "new": 310,
+    "pct": 21,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167048.png",
+    "url": "https://yerevan-city.am/shop/product-details/173472",
+    "key": "Yerevan City|id:173472|390|310"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա զարդարանք «Պատկեր» ԼՀ42-3126Ա",
+    "old": 390,
+    "new": 290,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1148403.png",
+    "url": "https://yerevan-city.am/shop/product-details/128600",
+    "key": "Yerevan City|id:128600|390|290"
    }
   ]
  },
