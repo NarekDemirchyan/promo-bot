@@ -5754,7 +5754,17 @@
    "Yerevan City|id:105986|420|260": "2027-02-16",
    "Yerevan City|id:196453|410|320": "2027-02-16",
    "Yerevan City|id:1189|410|320": "2027-02-16",
-   "Yerevan City|id:1192|410|320": "2027-02-16"
+   "Yerevan City|id:1192|410|320": "2027-02-16",
+   "Yerevan City|id:196102|410|320": "2027-02-16",
+   "Yerevan City|id:92080|410|320": "2027-02-16",
+   "Yerevan City|id:90121|410|320": "2027-02-16",
+   "Yerevan City|id:1221|410|320": "2027-02-16",
+   "Yerevan City|id:1217|410|320": "2027-02-16",
+   "Yerevan City|id:1213|410|320": "2027-02-16",
+   "Yerevan City|id:175001|395|95": "2027-02-16",
+   "Yerevan City|id:175000|395|95": "2027-02-16",
+   "Yerevan City|id:51388|395|310": "2027-02-16",
+   "Yerevan City|id:51387|395|310": "2027-02-16"
   }
  },
  "queues": {
@@ -9674,6 +9684,116 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1088154.png",
     "url": "https://yerevan-city.am/shop/product-details/1192",
     "key": "Yerevan City|id:1192|410|320"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թուղթ թխուկի համար «Ամիգո» 38х42սմ, 10շերտ",
+    "old": 410,
+    "new": 320,
+    "pct": 22,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181211.png",
+    "url": "https://yerevan-city.am/shop/product-details/196102",
+    "key": "Yerevan City|id:196102|410|320"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կետչուպ «Մախեև» կրասնոդարյան 300գր",
+    "old": 410,
+    "new": 320,
+    "pct": 22,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1128997.png",
+    "url": "https://yerevan-city.am/shop/product-details/92080",
+    "key": "Yerevan City|id:92080|410|320"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Բրինձ երկար «Օտ Գուրմանա» 450գր",
+    "old": 410,
+    "new": 320,
+    "pct": 22,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1127313.png",
+    "url": "https://yerevan-city.am/shop/product-details/90121",
+    "key": "Yerevan City|id:90121|410|320"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կետչուպ «Մախեև» չիլի 300գր",
+    "old": 410,
+    "new": 320,
+    "pct": 22,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1088157.png",
+    "url": "https://yerevan-city.am/shop/product-details/1221",
+    "key": "Yerevan City|id:1221|410|320"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կետչուպ «Մախեև» տոմատի 300գր",
+    "old": 410,
+    "new": 320,
+    "pct": 22,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1088158.png",
+    "url": "https://yerevan-city.am/shop/product-details/1217",
+    "key": "Yerevan City|id:1217|410|320"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կետչուպ «Մախեև» խորովածի 300գր",
+    "old": 410,
+    "new": 320,
+    "pct": 22,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1088160.png",
+    "url": "https://yerevan-city.am/shop/product-details/1213",
+    "key": "Yerevan City|id:1213|410|320"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Յոգուրտ.արտադրանք «7 Ուտրա» սեխ-ելակ 2.5% 350գր",
+    "old": 395,
+    "new": 95,
+    "pct": 76,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168623.png",
+    "url": "https://yerevan-city.am/shop/product-details/175001",
+    "key": "Yerevan City|id:175001|395|95"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Յոգուրտ.արտադրանք «7 Ուտրա» դեղձ-մարակ.2.5% 350գր",
+    "old": 395,
+    "new": 95,
+    "pct": 76,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168624.png",
+    "url": "https://yerevan-city.am/shop/product-details/175000",
+    "key": "Yerevan City|id:175000|395|95"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սառը սուրճ «ՕԿՖ» լատտե թ/տ 240մլ",
+    "old": 395,
+    "new": 310,
+    "pct": 22,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1106925.png",
+    "url": "https://yerevan-city.am/shop/product-details/51388",
+    "key": "Yerevan City|id:51388|395|310"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սառը սուրճ «ՕԿՖ» կապուչինո թ/տ 240մլ",
+    "old": 395,
+    "new": 310,
+    "pct": 22,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1106926.png",
+    "url": "https://yerevan-city.am/shop/product-details/51387",
+    "key": "Yerevan City|id:51387|395|310"
    }
   ]
  },
