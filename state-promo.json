@@ -5689,23 +5689,12 @@
    "Yerevan City|id:116582|475|355": "2027-02-16",
    "Yerevan City|id:116583|475|355": "2027-02-16",
    "Yerevan City|id:116585|475|355": "2027-02-16",
-   "Yerevan City|id:11552|470|405": "2027-02-16"
+   "Yerevan City|id:11552|470|405": "2027-02-16",
+   "Yerevan City|id:13199|470|420": "2027-02-16"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Սուրճ լուծվող «Nescafe Classic Crema» 190գ",
-    "old": 4950,
-    "new": 3570,
-    "pct": 28,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/rastvorimyy_kofe/437279/",
-    "unit": "",
-    "key": "SAS|id:437279|4950|3570"
-   },
    {
     "store": "SAS",
     "title": "Թեյ մրգային «Curtis» 20*1.7գ",
@@ -10224,12 +10213,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1091877.png",
     "url": "https://yerevan-city.am/shop/product-details/11552",
     "key": "Yerevan City|id:11552|470|405"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հանքային ջուր «Նաբեղլավի» ա/տ 0.5լ",
+    "old": 470,
+    "new": 420,
+    "pct": 11,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1040554.png",
+    "url": "https://yerevan-city.am/shop/product-details/13199",
+    "key": "Yerevan City|id:13199|470|420"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-18T11:15:35.742624+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-18T11:30:48.854755+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
