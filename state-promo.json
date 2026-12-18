@@ -5741,131 +5741,14 @@
    "Yerevan City|id:174061|450|335": "2027-02-16",
    "Yerevan City|id:174066|450|335": "2027-02-16",
    "Yerevan City|id:174069|450|335": "2027-02-16",
-   "Yerevan City|id:174071|450|335": "2027-02-16"
+   "Yerevan City|id:174071|450|335": "2027-02-16",
+   "Yerevan City|id:11083|450|370": "2027-02-16",
+   "Yerevan City|id:34011|450|370": "2027-02-16",
+   "Yerevan City|id:56911|450|370": "2027-02-16"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Աղանդեր սպիտակուցային վանիլի և հապալասի համով «Valio Profeel Vanilla & Blueberry» 175գ",
-    "old": 920,
-    "new": 770,
-    "pct": 16,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/yogurt_puding/913225/",
-    "unit": "",
-    "key": "SAS|id:913225|920|770"
-   },
-   {
-    "store": "SAS",
-    "title": "Հյութ կարմիր նարնջի «Campa» 750մլ",
-    "old": 1190,
-    "new": 1130,
-    "pct": 5,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/sok/853731/",
-    "unit": "",
-    "key": "SAS|id:853731|1190|1130"
-   },
-   {
-    "store": "SAS",
-    "title": "Նեկտար բալի «Campa» 750մլ",
-    "old": 1190,
-    "new": 1130,
-    "pct": 5,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/sok/853727/",
-    "unit": "",
-    "key": "SAS|id:853727|1190|1130"
-   },
-   {
-    "store": "SAS",
-    "title": "Մաստակ բաբլի «Pur» 77գ",
-    "old": 2990,
-    "new": 1495,
-    "pct": 50,
-    "until": "29.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/zhevatelnaya_rezinka/770080/",
-    "unit": "",
-    "key": "SAS|id:770080|2990|1495"
-   },
-   {
-    "store": "SAS",
-    "title": "Մաստակ մրգային «Pur» 81գ",
-    "old": 2990,
-    "new": 1495,
-    "pct": 50,
-    "until": "29.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/zhevatelnaya_rezinka/770073/",
-    "unit": "",
-    "key": "SAS|id:770073|2990|1495"
-   },
-   {
-    "store": "SAS",
-    "title": "Մաստակ անանուխի «Pur» 77գ",
-    "old": 2990,
-    "new": 1495,
-    "pct": 50,
-    "until": "29.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/zhevatelnaya_rezinka/770044/",
-    "unit": "",
-    "key": "SAS|id:770044|2990|1495"
-   },
-   {
-    "store": "SAS",
-    "title": "Մաստակ մրգային «Pur» 81գ",
-    "old": 2990,
-    "new": 1495,
-    "pct": 50,
-    "until": "29.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/zhevatelnaya_rezinka/770043/",
-    "unit": "",
-    "key": "SAS|id:770043|2990|1495"
-   },
-   {
-    "store": "SAS",
-    "title": "Նեկտար բանանի «Սիյա» 0,95լ",
-    "old": 870,
-    "new": 680,
-    "pct": 22,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/946/752/7528451465945382.webp",
-    "url": "https://www.sas.am/catalog/sok/653668/",
-    "unit": "",
-    "key": "SAS|id:653668|870|680"
-   },
-   {
-    "store": "SAS",
-    "title": "Ջեմ մանգոյի և արքայախնձորի «St. Dalfour» 284գ",
-    "old": 2470,
-    "new": 2190,
-    "pct": 11,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/538/409/4097161459569241.webp",
-    "url": "https://www.sas.am/catalog/dzhem/532766/",
-    "unit": "",
-    "key": "SAS|id:532766|2470|2190"
-   },
-   {
-    "store": "SAS",
-    "title": "Չիպս պանրի «Happy Crisp» 75գ",
-    "old": 530,
-    "new": 420,
-    "pct": 21,
-    "until": "08.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/383/704/7045671102217840.webp",
-    "url": "https://www.sas.am/catalog/chipsy/384601/",
-    "unit": "",
-    "key": "SAS|id:384601|530|420"
-   },
    {
     "store": "SAS",
     "title": "Գինի սպիտակ «Կարաս Մուսկատ» 0.75լ",
@@ -9978,12 +9861,45 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167671.png",
     "url": "https://yerevan-city.am/shop/product-details/174071",
     "key": "Yerevan City|id:174071|450|335"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ծամվող մարմելադ «Մամբա» հյութալի կենտրոն 70գր",
+    "old": 450,
+    "new": 370,
+    "pct": 18,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1063651.png",
+    "url": "https://yerevan-city.am/shop/product-details/11083",
+    "key": "Yerevan City|id:11083|450|370"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ծամվող մարմելադ «Մամբա» ծովահեն․անձնակազմը 70գր",
+    "old": 450,
+    "new": 370,
+    "pct": 18,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1105049.png",
+    "url": "https://yerevan-city.am/shop/product-details/34011",
+    "key": "Yerevan City|id:34011|450|370"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ծամվող մարմելադ «Մամբա» մրգեր և յոգուրտ 72գր",
+    "old": 450,
+    "new": 370,
+    "pct": 18,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1063650.png",
+    "url": "https://yerevan-city.am/shop/product-details/56911",
+    "key": "Yerevan City|id:56911|450|370"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-18T19:31:02.921935+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-18T20:01:15.061840+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
