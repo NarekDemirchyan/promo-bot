@@ -5703,7 +5703,8 @@
    "Yerevan City|id:13199|470|420": "2027-02-16",
    "Yerevan City|id:11189|470|370": "2027-02-16",
    "Yerevan City|id:179512|460|370": "2027-02-16",
-   "Yerevan City|id:197285|460|390": "2027-02-16"
+   "Yerevan City|id:197285|460|390": "2027-02-16",
+   "Yerevan City|id:106961|460|330": "2027-02-16"
   }
  },
  "queues": {
@@ -10298,6 +10299,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182540.png",
     "url": "https://yerevan-city.am/shop/product-details/197285",
     "key": "Yerevan City|id:197285|460|390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ծամվող մարմելադ «Չուպա Չուպս» ֆանսի թթու 70գր",
+    "old": 460,
+    "new": 330,
+    "pct": 28,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1139938.png",
+    "url": "https://yerevan-city.am/shop/product-details/106961",
+    "key": "Yerevan City|id:106961|460|330"
    }
   ]
  },
