@@ -5665,23 +5665,12 @@
    "Yerevan City|id:66627|490|390": "2027-02-16",
    "Yerevan City|id:48421|490|390": "2027-02-16",
    "Yerevan City|id:5142|480|350": "2027-02-16",
-   "Yerevan City|id:5635|480|350": "2027-02-16"
+   "Yerevan City|id:5635|480|350": "2027-02-16",
+   "Yerevan City|id:8070|480|350": "2027-02-16"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Կոնյակ «Տիգրան Մեծ 20*» 700մլ",
-    "old": 41500,
-    "new": 35500,
-    "pct": 14,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/armyanskiy_konyak/962882/",
-    "unit": "",
-    "key": "SAS|id:962882|41500|35500"
-   },
    {
     "store": "SAS",
     "title": "Կոնյակ «Տիգրան Մեծ 15*» 700մլ",
@@ -10188,12 +10177,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1039705.png",
     "url": "https://yerevan-city.am/shop/product-details/5635",
     "key": "Yerevan City|id:5635|480|350"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Չորահաց «Մարետտի» պիցցա 70գր",
+    "old": 480,
+    "new": 350,
+    "pct": 27,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1041851.png",
+    "url": "https://yerevan-city.am/shop/product-details/8070",
+    "key": "Yerevan City|id:8070|480|350"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-18T06:30:48.223123+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-18T06:45:37.408672+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
