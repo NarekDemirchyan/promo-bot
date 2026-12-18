@@ -20,23 +20,17 @@
     քմահաճույքը նկարի վրա չազդեն (խմիչքների դեպքը)։
 16. Կշռով ապրանքները (կգ) հրապարակվում են. գինը 1 կգ-ի համար է
     ու մակագրության մեջ գրվում է «/ 1 կգ»։
-17. Նույն ապրանքանիշի ապրանքները (նույն խանութ, նույն ապրանքանիշ, նույն
-    հին ու նոր գին, նույն ավարտի ամսաթիվ) հրապարակվում են
-    ՄԵԿ գրառման մեջ՝ իրար տակ (մինչև 6 ապրանք)։ Նույն անունով մի քանի
-    ապրանքը գրվում է մեկ անգամ՝ «(3 տեսակ)» նշումով։ Նկարը առաջին
-    ապրանքինն է, կոճակը մնում է։
-18. Սահմանները մեծացված են, որ SAS-ի ամբողջ ցուցակը (990+) կարդացվի։
-19. Փուչիկների բաժինը (/catalog/ballon/) նույնպես չի հրապարակվում։
-20. Բոտի հիշողությունն այլևս չի լցվում. ամեն ապրանք հիշվում է
-    ժամանակավոր՝ SAS-ինը մինչև ակցիայի ավարտն ու +3 օր, մնացածը՝ 60 օր։
-    Դրանից հետո բոտը մոռանում է, ու նոր ակցիայի դեպքում ապրանքը նորից
-    կհրապարակվի։
+17. Մեկ հրապարակումը՝ 10 ապրանք (խանութի հերթից, տեսակը կարևոր չէ).
+    նախ 10 նկար ալբոմով (ամեն նկարի անկյունում համար), դրա տակ՝ հաջորդ
+    գրառումը՝ ցուցակով. համար, անուն, հին ու նոր գին, % և ժամկետ,
+    «Աջակցել ալիքին» կոճակով։ Ժամկետանց ապրանքը բաց է թողնվում։
 23. SAS-ի նկարները. ապրանքի էջը նախ բացվում է ուղիղ, իսկ եթե SAS-ը
     արգելափակի («We are temporarily closed»)՝ r.jina.ai-ով։ Վերցվում է էջի
     հիմնական նկարը (og:image / iblock), վերցվում է առաջին բավարար մեծը
     (կողմը ≥ 400 px), ոչ թե ամենամեծը, որ ուրիշ ապրանքի նկար չընտրվի։
     Փոքր պատկերը (ցուցակի մանրապատկերը) վերջին տարբերակն է։
-22. SAS-ի կայքը կարդացվում է միայն երբ հերթում ազատ տեղ կա (առնվազն 10)։
+24. Հրապարակումների հաճախությունը՝ STEP_MIN = 30 րոպե (խանութները հերթով)։
+22. SAS-ի կայքը կարդացվում է միայն երբ հերթում ազատ տեղ կա (առնվազն 50)։
     Նախկինում ամեն 15 րոպեն մեկ կարդում էր 45 էջ, ինչը շատ է, ու r.jina.ai-ը
     կարող էր արգելափակել (401)։ Եթե ունես Jina-ի բանալի, գրիր այն GitHub-ի
     secret-ում JINA_API_KEY անունով, բոտը կօգտագործի այն։
@@ -52,6 +46,7 @@ from datetime import datetime, timedelta, timezone
 from html import escape
 
 import requests
+from concurrent.futures import ThreadPoolExecutor
 
 try:
     from PIL import Image
@@ -64,11 +59,11 @@ DRY = os.environ.get("DRY_RUN", "0") == "1"
 
 STATE = "state-promo.json"
 YE = timezone(timedelta(hours=4))
-STEP_MIN = 14
+STEP_MIN = 30
+BATCH_SIZE = 10
 PUB_FROM, PUB_TO = 0, 24
 QUEUE_CAP = 200
-SAS_MIN_ROOM = 10
-GROUP_MAX = 6
+SAS_MIN_ROOM = 50
 PHOTO_GOOD_SIDE = 400
 JINA_KEY = os.environ.get("JINA_API_KEY", "")
 SEEN_KEEP = 20000
@@ -148,7 +143,6 @@ MONTHS = {"հունվար": 1, "փետրվար": 2, "մարտ": 3, "ապրիլ":
           "հունիս": 6, "հուլիս": 7, "օգոստոս": 8, "սեպտեմբեր": 9,
           "հոկտեմբեր": 10, "նոյեմբեր": 11, "դեկտեմբեր": 12}
 CARD_DATE = re.compile(r"(\d{1,2})\s+([Ա-Ֆա-ֆև]{3,12})\s+(\d{4})")
-QUOTED = re.compile(r"«([^»]+)»")
 SAS_IMG = re.compile(
     r"""(?:https?://(?:www\.)?sas\.am)?/upload/[^\s)\]"'<>]*?iblock/[^\s)\]"'<>]+?\.(?:png|jpe?g|webp)""",
     re.I)
@@ -794,130 +788,135 @@ def to_jpeg(data):
                                             len(out) // 1024, q))
     return out
 
-def caption(it):
-    """Մակագրությունը՝ անունը, ջնջված հին գինը, նորը, ապա ժամկետը։
-    Կշռով ապրանքի դեպքում նոր գնից հետո գրվում է «/ 1 կգ»։"""
-    it["title"] = clean_title(it["title"])
-    old = "%s ֏" % money(it["old"])
-    new = "%s ֏" % money(it["new"])
-    unit = " / %s" % it["unit"] if it.get("unit") else ""
-    text = "<b>%s</b>\n%s\n%s%s%s %s%s (-%s%%)" % (
-        escape(it["store"]), escape(it["title"]),
-        S_OPEN, old, S_CLOSE, new, escape(unit), it["pct"])
-    if it.get("until"):
-        text += "\nՄինչև՝ %s" % it["until"]
-    return text
-
-def gkey(it):
-    """Խմբավորման բանալի. խանութ, գներ, չափ և ապրանքանիշ («...»-ի մեջ առաջին
-    բառը)։ Եթե “ապրանքանիշ” չկա՝ None։"""
-    t = it.get("title") or ""
-    m = QUOTED.search(t)
-    if not m:
-        return None
-    brand = (m.group(1).strip().split(" ") or [""])[0].lower()
-    if not brand:
-        return None
-    return (it.get("store"), it.get("old"), it.get("new"),
-            it.get("unit") or "", brand)
-
-def group_with(it, q, st, store, now):
-    """Հերթից վերցնում է `it`-ին նման ապրանքները (նույն ամսաթվով) մեկ գրառման
-    համար և հանում է դրանք հերթից։"""
-    k = gkey(it)
-    if not k:
-        return []
-    out = []
-    for x in list(q):
-        if len(out) >= GROUP_MAX - 1:
-            break
-        if gkey(x) != k:
-            continue
-        if not x.get("until"):
-            x["until"] = card_until(x)
-            if x["until"]:
-                remember(st["seen"].setdefault(store, {}), x, now)
-        if (x.get("until") or "") != (it.get("until") or ""):
-            continue
-        q.remove(x)
-        out.append(x)
-    return out
-
-def caption_group(items):
-    """Մեկ գրառում մի քանի ապրանքի համար՝ անունները իրար տակ, ապա ընդհանուր
-    գինը և ժամկետը։"""
-    first = items[0]
-    counts = {}
-    for m in items:
-        t = clean_title(m["title"])[:110]
-        counts[t] = counts.get(t, 0) + 1
-    lines = ["<b>%s</b>" % escape(first["store"])]
-    for t, n in counts.items():
-        lines.append(escape(t) + (" (%d տեսակ)" % n if n > 1 else ""))
-    unit = " / %s" % first["unit"] if first.get("unit") else ""
-    lines.append("%s%s ֏%s %s ֏%s (-%s%%)" % (
-        S_OPEN, money(first["old"]), S_CLOSE, money(first["new"]),
-        escape(unit), first["pct"]))
-    if first.get("until"):
-        lines.append("Մինչև՝ %s" % first["until"])
-    return "\n".join(lines)
-
 def plain_text(text):
     return (text.replace("<b>", "").replace("</b>", "")
             .replace(S_OPEN, "").replace(S_CLOSE, ""))
 
-def send(items):
-    if isinstance(items, dict):
-        items = [items]
-    it = items[0]
-    if not it.get("until"):
-        it["until"] = card_until(it)
-    text = caption(it) if len(items) == 1 else caption_group(items)
-    data, name, cands = b"", "photo.jpg", []
-    # Նկարը առաջին ապրանքինն է. եթե չգտնվեց՝ փորձվում է հաջորդը (մինչև 3-ը)։
-    for m in items[:3]:
-        c = photo_candidates(m)
-        if not cands:
-            cands = c
+def add_badge(data, n):
+    """Նկարի վերին ձախ անկյունում դնում է համարը (կարմիր շրջան), որ նկարը
+    համընկնի ցուցակի համարի հետ։ Եթե չստացվի՝ նկարը մնում է առանց համարի։"""
+    if Image is None or not data:
+        return data
+    try:
+        from PIL import ImageDraw, ImageFont
+        im = Image.open(io.BytesIO(data)).convert("RGB")
+        w, h = im.size
+        r = max(26, int(min(w, h) * 0.06))
+        d = ImageDraw.Draw(im)
+        d.ellipse((14, 14, 14 + 2 * r, 14 + 2 * r), fill=(220, 30, 40),
+                  outline=(255, 255, 255), width=3)
         try:
-            d, n = best_photo(m, c)
-        except Exception as e:
-            print("լուսանկարի սխալ: %s" % e)
-            d, n = b"", "photo.jpg"
-        if d:
-            data, name, cands = d, n, c
-            break
-    if DRY:
-        print("[DRY] " + plain_text(text).replace("\n", " | ")
-              + " | նկար՝ %s (%d ԿԲ)" % (name, len(data) // 1024))
-        return True
-    if data:
-        r = requests.post(API + "sendPhoto",
-                          data={"chat_id": CHANNEL, "caption": text,
-                                "parse_mode": "HTML",
-                                "reply_markup": BUTTON},
-                          files={"photo": ("photo.jpg", to_jpeg(data))},
-                          timeout=120)
-        if r.ok and r.json().get("ok"):
-            return True
-        print("Նկարը չգնաց: %s" % r.text[:200])
-    for u in cands[:4]:
-        r = requests.post(API + "sendPhoto",
-                          data={"chat_id": CHANNEL, "photo": u, "caption": text,
-                                "parse_mode": "HTML",
-                                "reply_markup": BUTTON}, timeout=60)
-        if r.ok and r.json().get("ok"):
-            return True
-        print("Հղումով նկարը չգնաց (%s): %s" % (u, r.text[:200]))
-    r = requests.post(API + "sendMessage",
-                      data={"chat_id": CHANNEL, "text": text,
-                            "parse_mode": "HTML",
-                            "reply_markup": BUTTON},
-                      timeout=60)
-    if not (r.ok and r.json().get("ok")):
-        print("Ուղարկելու սխալ: %s" % r.text[:300])
+            font = ImageFont.load_default(size=int(r * 1.2))
+        except TypeError:
+            font = ImageFont.load_default()
+        d.text((14 + r, 14 + r), str(n), fill=(255, 255, 255), font=font, anchor="mm")
+        buf = io.BytesIO()
+        im.save(buf, "JPEG", quality=90, optimize=True)
+        return buf.getvalue()
+    except Exception as e:
+        print("համար նկարի վրա չդրվեց՝ %s" % e)
+        return data
+
+def batch_text(items):
+    """Ցուցակը նկարների տակ՝ համար, անուն, հին ու նոր գին, % և ժամկետ։"""
+    def build(limit):
+        lines = ["<b>%s</b>" % escape(items[0]["store"])]
+        for n, it in enumerate(items, 1):
+            title = clean_title(it["title"])[:limit]
+            unit = " / %s" % it["unit"] if it.get("unit") else ""
+            row = "%s%s ֏%s %s ֏%s (-%s%%)" % (
+                S_OPEN, money(it["old"]), S_CLOSE, money(it["new"]),
+                escape(unit), it["pct"])
+            if it.get("until"):
+                row += " · Մինչև՝ %s" % it["until"]
+            lines.append("\n<b>%d.</b> %s\n%s" % (n, escape(title), row))
+        return "\n".join(lines)
+    text = build(150)
+    if len(text) > 4000:
+        text = build(70)
+    return text
+
+def prepare_photo(it, n):
+    try:
+        data, _ = best_photo(it, photo_candidates(it))
+    except Exception as e:
+        print("լուսանկարի սխալ: %s" % e)
+        data = b""
+    if not data:
+        return b""
+    return add_badge(to_jpeg(data), n)
+
+def post_ok(r):
+    try:
+        return r.ok and r.json().get("ok")
+    except Exception:
         return False
-    return True
+
+def send_batch(items):
+    """Մեկ հրապարակում՝ նկարների ալբոմ + ցուցակ (կոճակով)։ Telegram-ը
+    ալբոմի տակ կոճակ չի թույլատրում, ուստի ցուցակը առանձին գրառում է։"""
+    text = batch_text(items)
+    with ThreadPoolExecutor(max_workers=4) as ex:
+        photos = list(ex.map(lambda p: prepare_photo(p[1], p[0]),
+                             list(enumerate(items, 1))))
+    have = [p for p in photos if p]
+    if DRY:
+        print("[DRY] %d ապրանք, նկար՝ %d/%d" % (len(items), len(have), len(items)))
+        print(plain_text(text))
+        return True
+    if len(have) >= 2:
+        media = [{"type": "photo", "media": "attach://p%d" % k}
+                 for k in range(len(have))]
+        files = {"p%d" % k: ("p%d.jpg" % k, d) for k, d in enumerate(have)}
+        r = requests.post(API + "sendMediaGroup",
+                          data={"chat_id": CHANNEL, "media": json.dumps(media)},
+                          files=files, timeout=240)
+        if not post_ok(r):
+            print("Ալբոմը չգնաց: %s" % r.text[:200])
+    elif len(have) == 1:
+        r = requests.post(API + "sendPhoto", data={"chat_id": CHANNEL},
+                          files={"photo": ("p.jpg", have[0])}, timeout=120)
+        if not post_ok(r):
+            print("Նկարը չգնաց: %s" % r.text[:200])
+    for t in range(3):
+        r = requests.post(API + "sendMessage",
+                          data={"chat_id": CHANNEL, "text": text,
+                                "parse_mode": "HTML",
+                                "disable_web_page_preview": "true",
+                                "reply_markup": BUTTON},
+                          timeout=60)
+        if post_ok(r):
+            return True
+        print("Ցուցակը չգնաց (%d/3): %s" % (t + 1, r.text[:300]))
+        time.sleep(3 * (t + 1))
+    return False
+
+def take_batch(q, st, store, now):
+    """Հերթից վերցնում է մինչև BATCH_SIZE ապրանք։ Ժամկետը (եթե հայտնի չէ)
+    վերցվում է ապրանքի էջից՝ զուգահեռ. ժամկետանցը դեն է նետվում, տեղը
+    լրացվում է հաջորդով։"""
+    batch = []
+    for _ in range(4):
+        cand = []
+        while q and len(batch) + len(cand) < BATCH_SIZE:
+            cand.append(q.pop(0))
+        if not cand:
+            break
+        need = [x for x in cand if not x.get("until")]
+        if need:
+            with ThreadPoolExecutor(max_workers=4) as ex:
+                for x, u in zip(need, ex.map(card_until, need)):
+                    x["until"] = u or ""
+                    if u:
+                        remember(st["seen"].setdefault(store, {}), x, now)
+        for x in cand:
+            if expired(x, now):
+                print("Ակցիան վերջացել է՝ %s (%s)" % (x["title"][:40], x["until"]))
+                continue
+            batch.append(x)
+        if len(batch) >= BATCH_SIZE:
+            break
+    return batch
 
 def publish(st):
     now = datetime.now(YE)
@@ -940,24 +939,13 @@ def publish(st):
         q = st["queues"].get(name) or []
         if not q:
             continue
-        it = q.pop(0)
+        batch = take_batch(q, st, name, now)
         st["queues"][name] = q
-        # Ամսաթիվը վերցվում է ՄԻՆՉԵՎ ժամկետի ստուգումը, որ ժամկետանց ակցիան
-        # անպայման դեն նետվի ու չհրապարակվի։
-        if not it.get("until"):
-            it["until"] = card_until(it)
-            if it["until"]:
-                # City-ի ժամկետը հայտնի է դարձել. հիշողությունը երկարացվում է
-                # մինչև ակցիայի ավարտը, որ երկար ակցիան 60 օրից հետո նորից չգա։
-                remember(st["seen"].setdefault(name, {}), it, now)
-        if expired(it, now):
-            print("Ակցիան վերջացել է՝ %s (%s)" % (it["title"][:40], it["until"]))
+        if not batch:
             continue
-        group = [it] + group_with(it, q, st, name, now)
-        if len(group) > 1:
-            print("Խումբ՝ %d ապրանք մեկ գրառման մեջ" % len(group))
+        print("%s. հրապարակվում է %d ապրանք" % (name, len(batch)))
         try:
-            ok = send(group)
+            ok = send_batch(batch)
         except Exception as e:
             print("ուղարկելու բացառություն: %s" % e)
             ok = False
@@ -965,7 +953,7 @@ def publish(st):
             st["rr"] = (idx + 1) % len(names)
             st["last_publish"] = now.isoformat()
         else:
-            q[0:0] = group
+            q[0:0] = batch
             st["queues"][name] = q
         return
     print("Կայքերում նոր բան չկա. բոլոր հերթերը դատարկ են")
