@@ -5683,23 +5683,12 @@
    "Yerevan City|id:33956|475|355": "2027-02-16",
    "Yerevan City|id:49093|475|355": "2027-02-16",
    "Yerevan City|id:84003|475|355": "2027-02-16",
-   "Yerevan City|id:90353|470|380": "2027-02-16"
+   "Yerevan City|id:90353|470|380": "2027-02-16",
+   "Yerevan City|id:108718|475|355": "2027-02-16"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Պաղպաղակ կաթնային «Frosty Fun Burger» 100գ",
-    "old": 2780,
-    "new": 2100,
-    "pct": 24,
-    "until": "30.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/import_morozenoe/957864/",
-    "unit": "",
-    "key": "SAS|id:957864|2780|2100"
-   },
    {
     "store": "SAS",
     "title": "Թեյ սև «Althaus Earl Grey Classic Organic» 20*1.75գ",
@@ -10254,12 +10243,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1050700.png",
     "url": "https://yerevan-city.am/shop/product-details/90353",
     "key": "Yerevan City|id:90353|470|380"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Յոգուրտ «Էպիկա» առանց շաքար 6% 130գր",
+    "old": 475,
+    "new": 355,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1141453.png",
+    "url": "https://yerevan-city.am/shop/product-details/108718",
+    "key": "Yerevan City|id:108718|475|355"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-18T09:45:38.900023+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-18T10:00:53.473779+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
