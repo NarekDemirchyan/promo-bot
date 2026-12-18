@@ -5705,23 +5705,12 @@
    "Yerevan City|id:179512|460|370": "2027-02-16",
    "Yerevan City|id:197285|460|390": "2027-02-16",
    "Yerevan City|id:106961|460|330": "2027-02-16",
-   "Yerevan City|id:179141|475|355": "2027-02-16"
+   "Yerevan City|id:179141|475|355": "2027-02-16",
+   "Yerevan City|id:197286|460|390": "2027-02-16"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Գարեջուր «Volfas Engelman Blanc Wheat Ale» 0.568լ",
-    "old": 1120,
-    "new": 970,
-    "pct": 13,
-    "until": "05.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/149/257/2572242799194741.webp",
-    "url": "https://www.sas.am/catalog/importnoe_pivo/906565/",
-    "unit": "",
-    "key": "SAS|id:906565|1120|970"
-   },
    {
     "store": "SAS",
     "title": "Սերուցք հարելու համար «Parmalat Chef» 0.5լ, յուղայնությունը՝ 35",
@@ -10276,12 +10265,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1172847.png",
     "url": "https://yerevan-city.am/shop/product-details/179141",
     "key": "Yerevan City|id:179141|475|355"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գազավորված բնական ըմպ. «Յան» ձմերուկ պ/տ 930մլ",
+    "old": 460,
+    "new": 390,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182541.png",
+    "url": "https://yerevan-city.am/shop/product-details/197286",
+    "key": "Yerevan City|id:197286|460|390"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-18T14:31:06.642740+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-18T14:46:00.530191+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
