@@ -5710,23 +5710,15 @@
    "Yerevan City|id:8867|460|320": "2027-02-16",
    "Yerevan City|id:9685|460|350": "2027-02-16",
    "Yerevan City|id:13046|460|370": "2027-02-16",
-   "Yerevan City|id:134186|460|390": "2027-02-16"
+   "Yerevan City|id:134186|460|390": "2027-02-16",
+   "Yerevan City|id:65214|460|330": "2027-02-16",
+   "Yerevan City|id:12875|460|390": "2027-02-16",
+   "Yerevan City|id:12924|460|390": "2027-02-16",
+   "Yerevan City|id:177534|460|390": "2027-02-16"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Հյութ մասուրի «Յան» 930մլ",
-    "old": 1090,
-    "new": 990,
-    "pct": 9,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/sok/4306/",
-    "unit": "",
-    "key": "SAS|id:4306|1090|990"
-   },
    {
     "store": "SAS",
     "title": "Գինի սպիտակ «Southern Ocean Sauvignon Blanc» 0.75լ",
@@ -6893,18 +6885,6 @@
    },
    {
     "store": "SAS",
-    "title": "Հյութ մանգոյի «Յան» 930մլ",
-    "old": 1090,
-    "new": 990,
-    "pct": 9,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/265/650/6502201541123869.webp",
-    "url": "https://www.sas.am/catalog/sok/4299/",
-    "unit": "",
-    "key": "SAS|id:4299|1090|990"
-   },
-   {
-    "store": "SAS",
     "title": "Թխվածքաբլիթ սպիտակուցային բրաունիով «Fitness Shock Brownie» 50գ",
     "old": 950,
     "new": 670,
@@ -7970,18 +7950,6 @@
     "url": "https://www.sas.am/catalog/liqsoup/7352/",
     "unit": "",
     "key": "SAS|id:7352|990|890"
-   },
-   {
-    "store": "SAS",
-    "title": "Հյութ խնձորի «Յան» 930մլ",
-    "old": 1090,
-    "new": 990,
-    "pct": 9,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/sok/4307/",
-    "unit": "",
-    "key": "SAS|id:4307|1090|990"
    },
    {
     "store": "SAS",
@@ -10212,12 +10180,56 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1153270.png",
     "url": "https://yerevan-city.am/shop/product-details/134186",
     "key": "Yerevan City|id:134186|460|390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ծամվող մարմելադ «Չուպա Չուպս» թթու ռոլլեր 70գր",
+    "old": 460,
+    "new": 330,
+    "pct": 28,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1111852.png",
+    "url": "https://yerevan-city.am/shop/product-details/65214",
+    "key": "Yerevan City|id:65214|460|330"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Վաֆլի «Կինդեր» Բուենո, սպիտակ շոկոլադ 39գր",
+    "old": 460,
+    "new": 390,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1059482.png",
+    "url": "https://yerevan-city.am/shop/product-details/12875",
+    "key": "Yerevan City|id:12875|460|390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Վաֆլի «Կինդեր» Բուենո, կաթնային շոկոլադ 43գր",
+    "old": 460,
+    "new": 390,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1042786.png",
+    "url": "https://yerevan-city.am/shop/product-details/12924",
+    "key": "Yerevan City|id:12924|460|390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Վաֆլի «Կինդեր» Բուենո, մուգ շոկոլադ 43գր",
+    "old": 460,
+    "new": 390,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1171193.png",
+    "url": "https://yerevan-city.am/shop/product-details/177534",
+    "key": "Yerevan City|id:177534|460|390"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-18T16:01:19.554222+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-18T16:15:45.329381+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
