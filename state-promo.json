@@ -5822,7 +5822,8 @@
    "Yerevan City|id:175001|395|95": "2027-02-16",
    "Yerevan City|id:175000|395|95": "2027-02-16",
    "Yerevan City|id:51388|395|310": "2027-02-16",
-   "Yerevan City|id:51387|395|310": "2027-02-16"
+   "Yerevan City|id:51387|395|310": "2027-02-16",
+   "Yerevan City|id:105528|390|260": "2027-02-16"
   }
  },
  "queues": {
@@ -10318,6 +10319,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1106926.png",
     "url": "https://yerevan-city.am/shop/product-details/51387",
     "key": "Yerevan City|id:51387|395|310"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ոլոռ դեղին 1կգ",
+    "old": 390,
+    "new": 260,
+    "pct": 33,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1138868.png",
+    "url": "https://yerevan-city.am/shop/product-details/105528",
+    "key": "Yerevan City|id:105528|390|260"
    }
   ]
  },
@@ -10332,7 +10344,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 178,
+ "city_page": 179,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true
