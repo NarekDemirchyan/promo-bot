@@ -5709,23 +5709,12 @@
    "Yerevan City|id:197286|460|390": "2027-02-16",
    "Yerevan City|id:8867|460|320": "2027-02-16",
    "Yerevan City|id:9685|460|350": "2027-02-16",
-   "Yerevan City|id:13046|460|370": "2027-02-16"
+   "Yerevan City|id:13046|460|370": "2027-02-16",
+   "Yerevan City|id:134186|460|390": "2027-02-16"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Շոկոլադե կոնֆետներ «Вечерний Звон»",
-    "old": 7410,
-    "new": 6800,
-    "pct": 8,
-    "until": "29.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/konfety_razvesnye/77604/",
-    "unit": "1 կգ",
-    "key": "SAS|id:77604|7410|6800"
-   },
    {
     "store": "SAS",
     "title": "Հյութ մասուրի «Յան» 930մլ",
@@ -10256,12 +10245,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1075513.png",
     "url": "https://yerevan-city.am/shop/product-details/13046",
     "key": "Yerevan City|id:13046|460|370"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Բրինձ կլոր 1կգ",
+    "old": 460,
+    "new": 390,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1153270.png",
+    "url": "https://yerevan-city.am/shop/product-details/134186",
+    "key": "Yerevan City|id:134186|460|390"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-18T15:30:45.012085+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-18T15:45:35.610012+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
