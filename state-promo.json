@@ -5652,23 +5652,17 @@
    "Yerevan City|id:195517|490|365": "2027-02-16",
    "Yerevan City|id:161543|490|390": "2027-02-16",
    "Yerevan City|id:159300|490|390": "2027-02-16",
-   "Yerevan City|id:94363|490|310": "2027-02-16"
+   "Yerevan City|id:94363|490|310": "2027-02-16",
+   "Yerevan City|id:195527|490|365": "2027-02-16",
+   "Yerevan City|id:195528|490|365": "2027-02-16",
+   "Yerevan City|id:196041|490|365": "2027-02-16",
+   "Yerevan City|id:196042|490|365": "2027-02-16",
+   "Yerevan City|id:196043|490|365": "2027-02-16",
+   "Yerevan City|id:196483|490|365": "2027-02-16"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Յուղը մաքրող միջոց «Grass Azelit Pro» 600մլ",
-    "old": 2150,
-    "new": 1630,
-    "pct": 24,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/forthekitchen/970345/",
-    "unit": "",
-    "key": "SAS|id:970345|2150|1630"
-   },
    {
     "store": "SAS",
     "title": "Սպասք լվացող մեքենայի պատիճներ «Grass Azelit» 100 հատ",
@@ -10180,12 +10174,78 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1131080.png",
     "url": "https://yerevan-city.am/shop/product-details/94363",
     "key": "Yerevan City|id:94363|490|310"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Կոշիկ» կանաչ, թավշյա 13սմ",
+    "old": 490,
+    "new": 365,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179327.png",
+    "url": "https://yerevan-city.am/shop/product-details/195527",
+    "key": "Yerevan City|id:195527|490|365"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Կոշիկ» կարմիր, թավշյա 16սմ",
+    "old": 490,
+    "new": 365,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179328.png",
+    "url": "https://yerevan-city.am/shop/product-details/195528",
+    "key": "Yerevan City|id:195528|490|365"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Սիրտ» բորդո, թավշյա 10սմ",
+    "old": 490,
+    "new": 365,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181128.png",
+    "url": "https://yerevan-city.am/shop/product-details/196041",
+    "key": "Yerevan City|id:196041|490|365"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Նվերի տուփ» կարմիր, թավշյա 6սմ",
+    "old": 490,
+    "new": 365,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181129.png",
+    "url": "https://yerevan-city.am/shop/product-details/196042",
+    "key": "Yerevan City|id:196042|490|365"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Նվերի տուփ» բորդո, թավշյա 6սմ",
+    "old": 490,
+    "new": 365,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181150.png",
+    "url": "https://yerevan-city.am/shop/product-details/196043",
+    "key": "Yerevan City|id:196043|490|365"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ. «Թռչուն» շամպայն, փայլերով 23սմ",
+    "old": 490,
+    "new": 365,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181600.png",
+    "url": "https://yerevan-city.am/shop/product-details/196483",
+    "key": "Yerevan City|id:196483|490|365"
    }
   ]
  },
  "seeded": true,
- "rr": 0,
- "last_publish": "2026-12-18T04:15:39.060822+04:00",
+ "rr": 1,
+ "last_publish": "2026-12-18T04:30:45.077769+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
