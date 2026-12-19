@@ -6386,126 +6386,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Նեկտար դեղձի «Նոյան Պրեմիում» 1լ",
-    "old": 890,
-    "new": 820,
-    "pct": 8,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/sok/166917/",
-    "unit": "",
-    "key": "SAS|id:166917|890|820"
-   },
-   {
-    "store": "SAS",
-    "title": "Հյութ ծիրանի «Նոյան Պրեմիում» 1լ",
-    "old": 890,
-    "new": 820,
-    "pct": 8,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/sok/166905/",
-    "unit": "",
-    "key": "SAS|id:166905|890|820"
-   },
-   {
-    "store": "SAS",
-    "title": "Պապրիկա քաղցր աղացած «Kotanyi» 25գ",
-    "old": 580,
-    "new": 430,
-    "pct": 26,
-    "until": "28.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/spicess/144636/",
-    "unit": "",
-    "key": "SAS|id:144636|580|430"
-   },
-   {
-    "store": "SAS",
-    "title": "Պղպեղ չիլի կծու «Kotanyi» 35գ",
-    "old": 2470,
-    "new": 1790,
-    "pct": 28,
-    "until": "28.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/177/920/9203473659551669.webp",
-    "url": "https://www.sas.am/catalog/spicess/144606/",
-    "unit": "",
-    "key": "SAS|id:144606|2470|1790"
-   },
-   {
-    "store": "SAS",
-    "title": "Օրեգանո «Kotanyi» 8գ",
-    "old": 580,
-    "new": 430,
-    "pct": 26,
-    "until": "28.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/spicess/144101/",
-    "unit": "",
-    "key": "SAS|id:144101|580|430"
-   },
-   {
-    "store": "SAS",
-    "title": "Գարեջուր «Жигули» 0.45լ",
-    "old": 710,
-    "new": 620,
-    "pct": 13,
-    "until": "05.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/importnoe_pivo/135817/",
-    "unit": "",
-    "key": "SAS|id:135817|710|620"
-   },
-   {
-    "store": "SAS",
-    "title": "Ատամի մածուկ «Parodontax» 50մլ",
-    "old": 2550,
-    "new": 2050,
-    "pct": 20,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/dlya_polosti_rta/129723/",
-    "unit": "",
-    "key": "SAS|id:129723|2550|2050"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 8 հատ",
-    "old": 3350,
-    "new": 1670,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/119562/",
-    "unit": "",
-    "key": "SAS|id:119562|3350|1670"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 8 հատ",
-    "old": 3350,
-    "new": 1670,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/118103/",
-    "unit": "",
-    "key": "SAS|id:118103|3350|1670"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 4 հատ",
-    "old": 2950,
-    "new": 1470,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/117715/",
-    "unit": "",
-    "key": "SAS|id:117715|2950|1470"
-   },
-   {
-    "store": "SAS",
     "title": "Ձեթ ձիթապտղի «Colavita Premium Selection» 1լ",
     "old": 11200,
     "new": 7990,
@@ -10870,7 +10750,7 @@
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-19T22:45:43.871176+04:00",
+ "last_publish": "2026-12-19T23:15:48.654237+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10883,5 +10763,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-19 22:3"
+ "last_slot": "2026-12-19 23:1"
 }
