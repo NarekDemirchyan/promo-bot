@@ -6195,7 +6195,11 @@
    "Yerevan City|id:9728|310|240": "2027-02-17",
    "Yerevan City|id:6404|310|240": "2027-02-17",
    "Yerevan City|id:175443|300|250": "2027-02-17",
-   "Yerevan City|id:175442|300|250": "2027-02-17"
+   "Yerevan City|id:175442|300|250": "2027-02-17",
+   "Yerevan City|id:10717|300|250": "2027-02-17",
+   "Yerevan City|id:10722|300|250": "2027-02-17",
+   "Yerevan City|id:10909|300|250": "2027-02-17",
+   "Yerevan City|id:14291|300|210": "2027-02-17"
   }
  },
  "queues": {
@@ -8364,116 +8368,6 @@
   "Yerevan City": [
    {
     "store": "Yerevan City",
-    "title": "Կետչուպ «Մախեև» կրասնոդարյան 300գր",
-    "old": 410,
-    "new": 320,
-    "pct": 22,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1128997.png",
-    "url": "https://yerevan-city.am/shop/product-details/92080",
-    "key": "Yerevan City|id:92080|410|320"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Բրինձ երկար «Օտ Գուրմանա» 450գր",
-    "old": 410,
-    "new": 320,
-    "pct": 22,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1127313.png",
-    "url": "https://yerevan-city.am/shop/product-details/90121",
-    "key": "Yerevan City|id:90121|410|320"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կետչուպ «Մախեև» չիլի 300գր",
-    "old": 410,
-    "new": 320,
-    "pct": 22,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1088157.png",
-    "url": "https://yerevan-city.am/shop/product-details/1221",
-    "key": "Yerevan City|id:1221|410|320"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կետչուպ «Մախեև» տոմատի 300գր",
-    "old": 410,
-    "new": 320,
-    "pct": 22,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1088158.png",
-    "url": "https://yerevan-city.am/shop/product-details/1217",
-    "key": "Yerevan City|id:1217|410|320"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կետչուպ «Մախեև» խորովածի 300գր",
-    "old": 410,
-    "new": 320,
-    "pct": 22,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1088160.png",
-    "url": "https://yerevan-city.am/shop/product-details/1213",
-    "key": "Yerevan City|id:1213|410|320"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Յոգուրտ.արտադրանք «7 Ուտրա» սեխ-ելակ 2.5% 350գր",
-    "old": 395,
-    "new": 95,
-    "pct": 76,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168623.png",
-    "url": "https://yerevan-city.am/shop/product-details/175001",
-    "key": "Yerevan City|id:175001|395|95"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Յոգուրտ.արտադրանք «7 Ուտրա» դեղձ-մարակ.2.5% 350գր",
-    "old": 395,
-    "new": 95,
-    "pct": 76,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168624.png",
-    "url": "https://yerevan-city.am/shop/product-details/175000",
-    "key": "Yerevan City|id:175000|395|95"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սառը սուրճ «ՕԿՖ» լատտե թ/տ 240մլ",
-    "old": 395,
-    "new": 310,
-    "pct": 22,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1106925.png",
-    "url": "https://yerevan-city.am/shop/product-details/51388",
-    "key": "Yerevan City|id:51388|395|310"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սառը սուրճ «ՕԿՖ» կապուչինո թ/տ 240մլ",
-    "old": 395,
-    "new": 310,
-    "pct": 22,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1106926.png",
-    "url": "https://yerevan-city.am/shop/product-details/51387",
-    "key": "Yerevan City|id:51387|395|310"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ոլոռ դեղին 1կգ",
-    "old": 390,
-    "new": 260,
-    "pct": 33,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1138868.png",
-    "url": "https://yerevan-city.am/shop/product-details/105528",
-    "key": "Yerevan City|id:105528|390|260"
-   },
-   {
-    "store": "Yerevan City",
     "title": "Տոնածառի խաղալիք կերամիկական «Հրեշտակ» փոքր",
     "old": 390,
     "new": 290,
@@ -10517,12 +10411,56 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169071.png",
     "url": "https://yerevan-city.am/shop/product-details/175442",
     "key": "Yerevan City|id:175442|300|250"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գազավորված բնական ըմպելիք «Յան» խնձոր պ/տ 470մլ",
+    "old": 300,
+    "new": 250,
+    "pct": 17,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1101845.png",
+    "url": "https://yerevan-city.am/shop/product-details/10717",
+    "key": "Yerevan City|id:10717|300|250"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գազավորված բնական ըմպելիք «Յան» նարինջ պ/տ 470մլ",
+    "old": 300,
+    "new": 250,
+    "pct": 17,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1101846.png",
+    "url": "https://yerevan-city.am/shop/product-details/10722",
+    "key": "Yerevan City|id:10722|300|250"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գազավորված բնական ըմպելիք «Յան» մանգո պ/տ 470մլ",
+    "old": 300,
+    "new": 250,
+    "pct": 17,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1101843.png",
+    "url": "https://yerevan-city.am/shop/product-details/10909",
+    "key": "Yerevan City|id:10909|300|250"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Եգիպտացորենի ձողիկներ «Ապաչի» դասական 85գր",
+    "old": 300,
+    "new": 210,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1090094.png",
+    "url": "https://yerevan-city.am/shop/product-details/14291",
+    "key": "Yerevan City|id:14291|300|210"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-19T18:15:36.169517+04:00",
+ "last_publish": "2026-12-19T18:30:49.356655+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10535,5 +10473,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-19 18:1"
+ "last_slot": "2026-12-19 18:2"
 }
