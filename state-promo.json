@@ -6219,131 +6219,19 @@
    "Yerevan City|id:1874|290|230": "2027-02-17",
    "Yerevan City|id:5034|290|240": "2027-02-17",
    "Yerevan City|id:5047|290|145": "2027-02-17",
-   "Yerevan City|id:6320|290|210": "2027-02-17"
+   "Yerevan City|id:6320|290|210": "2027-02-17",
+   "Yerevan City|id:6461|290|240": "2027-02-17",
+   "Yerevan City|id:6777|290|230": "2027-02-17",
+   "Yerevan City|id:6787|290|230": "2027-02-17",
+   "Yerevan City|id:6802|290|230": "2027-02-17",
+   "Yerevan City|id:10809|290|205": "2027-02-17",
+   "Yerevan City|id:14764|290|205": "2027-02-17",
+   "Yerevan City|id:15134|290|180": "2027-02-17",
+   "Yerevan City|id:15374|290|230": "2027-02-17"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Թխվածքաբլիթ շոկոլադի կտորներով «Gullón Diet Nature» 150գ",
-    "old": 1210,
-    "new": 1130,
-    "pct": 7,
-    "until": "07.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/pechene_kruassan/133587/",
-    "unit": "",
-    "key": "SAS|id:133587|1210|1130"
-   },
-   {
-    "store": "SAS",
-    "title": "Թխվածքաբլիթ կարագով «Butter Cookies» 454գ",
-    "old": 3350,
-    "new": 2930,
-    "pct": 13,
-    "until": "07.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/334/514/5140993411277118.webp",
-    "url": "https://www.sas.am/catalog/pechene_pryaniki/133159/",
-    "unit": "",
-    "key": "SAS|id:133159|3350|2930"
-   },
-   {
-    "store": "SAS",
-    "title": "Տոպրակներ թխելու և սնունդը սառեցնելու «Nicky» 4 հատ",
-    "old": 810,
-    "new": 690,
-    "pct": 15,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/plenka_pishchevaya_folga/3780/",
-    "unit": "",
-    "key": "SAS|id:3780|810|690"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա բաժակ 1 հատ",
-    "old": 3950,
-    "new": 2760,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/stakany_chashki_kruzhki/980859/",
-    "unit": "",
-    "key": "SAS|id:980859|3950|2760"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 1190,
-    "new": 590,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/975094/",
-    "unit": "",
-    "key": "SAS|id:975094|1190|590"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 4950,
-    "new": 2470,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/168/418/4186452927032512.webp",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/974615/",
-    "unit": "",
-    "key": "SAS|id:974615|4950|2470"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 3950,
-    "new": 1970,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/964400/",
-    "unit": "",
-    "key": "SAS|id:964400|3950|1970"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 1790,
-    "new": 890,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/964247/",
-    "unit": "",
-    "key": "SAS|id:964247|1790|890"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա մինի եղևնի 45սմ",
-    "old": 8790,
-    "new": 6150,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnyaya_elka/667588/",
-    "unit": "",
-    "key": "SAS|id:667588|8790|6150"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա բաժակ ձողիկով 1 հատ",
-    "old": 2150,
-    "new": 1500,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/stakany_chashki_kruzhki/664876/",
-    "unit": "",
-    "key": "SAS|id:664876|2150|1500"
-   },
    {
     "store": "SAS",
     "title": "Զուգարանի բաքը մաքրող խորանարներ «Bref» 2*50գ",
@@ -10235,12 +10123,100 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1071075.png",
     "url": "https://yerevan-city.am/shop/product-details/6320",
     "key": "Yerevan City|id:6320|290|210"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Դոնդող «Ռուսսկիյ Պրոդուկտ» ելակ 50գր",
+    "old": 290,
+    "new": 240,
+    "pct": 17,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1052230.png",
+    "url": "https://yerevan-city.am/shop/product-details/6461",
+    "key": "Yerevan City|id:6461|290|240"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Համեմունք հավի համար «Պրեմիքս» խոտաբույսերով 30գր",
+    "old": 290,
+    "new": 230,
+    "pct": 21,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1096728.png",
+    "url": "https://yerevan-city.am/shop/product-details/6777",
+    "key": "Yerevan City|id:6777|290|230"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Համեմունք հավի համար «Պրեմիքս» կար.քաղցր պղպ.30գ",
+    "old": 290,
+    "new": 230,
+    "pct": 21,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1096727.png",
+    "url": "https://yerevan-city.am/shop/product-details/6787",
+    "key": "Yerevan City|id:6787|290|230"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Համեմունք կեսար աղցանի համար «Պրեմիքս» 20գր",
+    "old": 290,
+    "new": 230,
+    "pct": 21,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1096729.png",
+    "url": "https://yerevan-city.am/shop/product-details/6802",
+    "key": "Yerevan City|id:6802|290|230"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կրուասան «7 դեյս» վանիլային 65գր",
+    "old": 290,
+    "new": 205,
+    "pct": 29,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1052288.png",
+    "url": "https://yerevan-city.am/shop/product-details/10809",
+    "key": "Yerevan City|id:10809|290|205"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կրուասան «7 դեյս» կակաո 65գր",
+    "old": 290,
+    "new": 205,
+    "pct": 29,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1043585.png",
+    "url": "https://yerevan-city.am/shop/product-details/14764",
+    "key": "Yerevan City|id:14764|290|205"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Համեմունք խորովածի համար «Վեգետա» 20գր",
+    "old": 290,
+    "new": 180,
+    "pct": 38,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1045297.png",
+    "url": "https://yerevan-city.am/shop/product-details/15134",
+    "key": "Yerevan City|id:15134|290|180"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Չորահացեր գարու «Ռոստովսկիե Էկստրա» 65գր",
+    "old": 290,
+    "new": 230,
+    "pct": 21,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1054633.png",
+    "url": "https://yerevan-city.am/shop/product-details/15374",
+    "key": "Yerevan City|id:15374|290|230"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-19T19:30:47.726536+04:00",
+ "last_publish": "2026-12-19T19:45:33.574187+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10249,9 +10225,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 189,
+ "city_page": 190,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-19 19:2"
+ "last_slot": "2026-12-19 19:3"
 }
