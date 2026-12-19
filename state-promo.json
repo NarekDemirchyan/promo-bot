@@ -6009,131 +6009,21 @@
    "Yerevan City|id:193944|350|210": "2027-02-17",
    "Yerevan City|id:193154|350|190": "2027-02-17",
    "Yerevan City|id:192570|350|190": "2027-02-17",
-   "Yerevan City|id:191619|350|320": "2027-02-17"
+   "Yerevan City|id:191619|350|320": "2027-02-17",
+   "Yerevan City|id:5673|350|310": "2027-02-17",
+   "Yerevan City|id:12282|350|310": "2027-02-17",
+   "Yerevan City|id:12724|350|280": "2027-02-17",
+   "Yerevan City|id:19399|350|310": "2027-02-17",
+   "Yerevan City|id:23681|350|260": "2027-02-17",
+   "Yerevan City|id:23747|350|260": "2027-02-17",
+   "Yerevan City|id:23816|350|270": "2027-02-17",
+   "Yerevan City|id:41164|350|260": "2027-02-17",
+   "Yerevan City|id:44391|350|280": "2027-02-17",
+   "Yerevan City|id:67061|350|190": "2027-02-17"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 փունջ",
-    "old": 890,
-    "new": 440,
-    "pct": 51,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/400/699/699344800919208.webp",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/122090/",
-    "unit": "",
-    "key": "SAS|id:122090|890|440"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 փունջ",
-    "old": 890,
-    "new": 440,
-    "pct": 51,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/332/338/3387322361903612.webp",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/122088/",
-    "unit": "",
-    "key": "SAS|id:122088|890|440"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 փունջ",
-    "old": 890,
-    "new": 440,
-    "pct": 51,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/122087/",
-    "unit": "",
-    "key": "SAS|id:122087|890|440"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 փունջ",
-    "old": 890,
-    "new": 440,
-    "pct": 51,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/204/896/8969663434149068.webp",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/122086/",
-    "unit": "",
-    "key": "SAS|id:122086|890|440"
-   },
-   {
-    "store": "SAS",
-    "title": "Կոնյակ «Hennessy VS» 0.7լ",
-    "old": 25900,
-    "new": 19900,
-    "pct": 23,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/importnyy_konyak_brendi/81115/",
-    "unit": "",
-    "key": "SAS|id:81115|25900|19900"
-   },
-   {
-    "store": "SAS",
-    "title": "Տոնածառի խաղալիքի ամրակ 40 հատ",
-    "old": 790,
-    "new": 390,
-    "pct": 51,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/388/175/1756861447004532.webp",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/41721/",
-    "unit": "",
-    "key": "SAS|id:41721|790|390"
-   },
-   {
-    "store": "SAS",
-    "title": "Շամպայն «Moet & Chandon Brut Impérial» 0.75լ",
-    "old": 38840,
-    "new": 33840,
-    "pct": 13,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/158/344/344218913167501.webp",
-    "url": "https://www.sas.am/catalog/shampanskoe_igristoe_vino/202768/",
-    "unit": "",
-    "key": "SAS|id:202768|38840|33840"
-   },
-   {
-    "store": "SAS",
-    "title": "Շամպայն «Moet & Chandon Rose Impérial Brut» 0.75լ",
-    "old": 43990,
-    "new": 37990,
-    "pct": 14,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/169/106/106658189791619.webp",
-    "url": "https://www.sas.am/catalog/shampanskoe_igristoe_vino/202774/",
-    "unit": "",
-    "key": "SAS|id:202774|43990|37990"
-   },
-   {
-    "store": "SAS",
-    "title": "Լիկյոր «Sheridan's» 0.7լ",
-    "old": 17780,
-    "new": 15650,
-    "pct": 12,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/liker/93026/",
-    "unit": "",
-    "key": "SAS|id:93026|17780|15650"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա հուշանվեր 1 հատ",
-    "old": 1750,
-    "new": 870,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/975264/",
-    "unit": "",
-    "key": "SAS|id:975264|1750|870"
-   },
    {
     "store": "SAS",
     "title": "Գալստյան օրացույց 1 հատ",
@@ -10505,12 +10395,122 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175338.png",
     "url": "https://yerevan-city.am/shop/product-details/191619",
     "key": "Yerevan City|id:191619|350|320"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մայոնեզ «Սլոբոդա» Պրովանսալ 67% 200մլ",
+    "old": 350,
+    "new": 310,
+    "pct": 11,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1040487.png",
+    "url": "https://yerevan-city.am/shop/product-details/5673",
+    "key": "Yerevan City|id:5673|350|310"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հանքային ջուր «Նաբեղլավի» պ/տ 0.5լ",
+    "old": 350,
+    "new": 310,
+    "pct": 11,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1037737.png",
+    "url": "https://yerevan-city.am/shop/product-details/12282",
+    "key": "Yerevan City|id:12282|350|310"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հիլ «Մագիա Վոստոկա» աղացած 10գր",
+    "old": 350,
+    "new": 280,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1091934.png",
+    "url": "https://yerevan-city.am/shop/product-details/12724",
+    "key": "Yerevan City|id:12724|350|280"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Անձեռոցիկներ «Կլեոպատրա» երկշերտ 220հտ",
+    "old": 350,
+    "new": 310,
+    "pct": 11,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1037151.png",
+    "url": "https://yerevan-city.am/shop/product-details/19399",
+    "key": "Yerevan City|id:19399|350|310"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Եզրակ ամանորյա «Պատկերներ»",
+    "old": 350,
+    "new": 260,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1097140.png",
+    "url": "https://yerevan-city.am/shop/product-details/23681",
+    "key": "Yerevan City|id:23681|350|260"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ձմեռ Պապի գլխարկ, թավշյա",
+    "old": 350,
+    "new": 260,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1021388.png",
+    "url": "https://yerevan-city.am/shop/product-details/23747",
+    "key": "Yerevan City|id:23747|350|260"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Լաթ մանրաթելային ապակիների համար 40x40 1հտ",
+    "old": 350,
+    "new": 270,
+    "pct": 23,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1026120.png",
+    "url": "https://yerevan-city.am/shop/product-details/23816",
+    "key": "Yerevan City|id:23816|350|270"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Եզրակ ամանորյա «Եղնիկ»",
+    "old": 350,
+    "new": 260,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1075158.png",
+    "url": "https://yerevan-city.am/shop/product-details/41164",
+    "key": "Yerevan City|id:41164|350|260"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Եգիպտացորենի օսլա «Պրեստոն» 200գր",
+    "old": 350,
+    "new": 280,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1105140.png",
+    "url": "https://yerevan-city.am/shop/product-details/44391",
+    "key": "Yerevan City|id:44391|350|280"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գրիչ «Բերլինգո» Ինսթինքթ 0.7մմ կապույտ",
+    "old": 350,
+    "new": 190,
+    "pct": 46,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1112542.png",
+    "url": "https://yerevan-city.am/shop/product-details/67061",
+    "key": "Yerevan City|id:67061|350|190"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-19T12:06:58.356198+04:00",
+ "last_publish": "2026-12-19T12:15:40.190047+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10523,5 +10523,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-19 12:0"
+ "last_slot": "2026-12-19 12:1"
 }
