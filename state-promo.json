@@ -6039,131 +6039,21 @@
    "Yerevan City|id:174728|350|260": "2027-02-17",
    "Yerevan City|id:196592|350|260": "2027-02-17",
    "Yerevan City|id:196984|350|260": "2027-02-17",
-   "Yerevan City|id:162|345|270": "2027-02-17"
+   "Yerevan City|id:162|345|270": "2027-02-17",
+   "Yerevan City|id:180138|345|270": "2027-02-17",
+   "Yerevan City|id:49174|345|270": "2027-02-17",
+   "Yerevan City|id:18092|345|270": "2027-02-17",
+   "Yerevan City|id:174198|340|230": "2027-02-17",
+   "Yerevan City|id:143234|340|260": "2027-02-17",
+   "Yerevan City|id:64533|340|255": "2027-02-17",
+   "Yerevan City|id:38923|340|260": "2027-02-17",
+   "Yerevan City|id:38915|340|260": "2027-02-17",
+   "Yerevan City|id:23246|340|290": "2027-02-17",
+   "Yerevan City|id:17139|340|280": "2027-02-17"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 1350,
-    "new": 670,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/975197/",
-    "unit": "",
-    "key": "SAS|id:975197|1350|670"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա լույսեր 11մ",
-    "old": 6390,
-    "new": 3190,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/975152/",
-    "unit": "",
-    "key": "SAS|id:975152|6390|3190"
-   },
-   {
-    "store": "SAS",
-    "title": "Իշխան թույլ աղադրված «Այսբերգ» 200գ",
-    "old": 4690,
-    "new": 3720,
-    "pct": 21,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/312/085/0859971461196363.webp",
-    "url": "https://www.sas.am/catalog/kopcheniya_slabosolenaya/783719/",
-    "unit": "",
-    "key": "SAS|id:783719|4690|3720"
-   },
-   {
-    "store": "SAS",
-    "title": "Սափրող սարք «Gillette Blue 3 Cool» 3 հատ",
-    "old": 1910,
-    "new": 1790,
-    "pct": 6,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/stanok_dlya_britya/352103/",
-    "unit": "",
-    "key": "SAS|id:352103|1910|1790"
-   },
-   {
-    "store": "SAS",
-    "title": "Հատակը մաքրելու միջոց «Emsal Блеск» 1լ",
-    "old": 3870,
-    "new": 2790,
-    "pct": 28,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/chistyashchie_sredstva/171080/",
-    "unit": "",
-    "key": "SAS|id:171080|3870|2790"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 12 հատ",
-    "old": 2590,
-    "new": 1810,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/118595/",
-    "unit": "",
-    "key": "SAS|id:118595|2590|1810"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա հուշանվեր 1 հատ",
-    "old": 1990,
-    "new": 990,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/42175/",
-    "unit": "",
-    "key": "SAS|id:42175|1990|990"
-   },
-   {
-    "store": "SAS",
-    "title": "Էլեկտրական մարտկոց «Energizer Plus Power Seal AAA» 2հատ",
-    "old": 1090,
-    "new": 570,
-    "pct": 48,
-    "until": "04.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/batareyka/20349/",
-    "unit": "",
-    "key": "SAS|id:20349|1090|570"
-   },
-   {
-    "store": "SAS",
-    "title": "Զուգարանի թուղթ խոնավ «Zewa Almond Milk» 42 հատ",
-    "old": 990,
-    "new": 830,
-    "pct": 16,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/tualetnaya_bumaga/6683/",
-    "unit": "",
-    "key": "SAS|id:6683|990|830"
-   },
-   {
-    "store": "SAS",
-    "title": "Պանիր կամամբեր «Ile de France» 125գ",
-    "old": 2890,
-    "new": 2550,
-    "pct": 12,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/importnyy_syr/4524/",
-    "unit": "",
-    "key": "SAS|id:4524|2890|2550"
-   },
    {
     "store": "SAS",
     "title": "Նեկտար սև հաղարջի «Յան» 930մլ",
@@ -10055,12 +9945,122 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1047083.png",
     "url": "https://yerevan-city.am/shop/product-details/162",
     "key": "Yerevan City|id:162|345|270"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Բատոնչիկ «ԿիտԿատ» 4 Ֆինգր, անտ.ընկույզ 41.5գր",
+    "old": 345,
+    "new": 270,
+    "pct": 22,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1173857.png",
+    "url": "https://yerevan-city.am/shop/product-details/180138",
+    "key": "Yerevan City|id:180138|345|270"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Բատոնչիկ «ԿիտԿատ» Չանկի, գետնանուշի կարագ 42գր",
+    "old": 345,
+    "new": 270,
+    "pct": 22,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1049968.png",
+    "url": "https://yerevan-city.am/shop/product-details/49174",
+    "key": "Yerevan City|id:49174|345|270"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շոկոլադե սալիկ «ԿիտԿատ» 41.5գր",
+    "old": 345,
+    "new": 270,
+    "pct": 22,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1099453.png",
+    "url": "https://yerevan-city.am/shop/product-details/18092",
+    "key": "Yerevan City|id:18092|345|270"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սլայմ «Հրեշ» Գ8878",
+    "old": 340,
+    "new": 230,
+    "pct": 32,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167794.png",
+    "url": "https://yerevan-city.am/shop/product-details/174198",
+    "key": "Yerevan City|id:174198|340|230"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Բատոնչիկ «Նեսթլե» Նաթս դուո 66գր",
+    "old": 340,
+    "new": 260,
+    "pct": 24,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1045220.png",
+    "url": "https://yerevan-city.am/shop/product-details/143234",
+    "key": "Yerevan City|id:143234|340|260"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Չորահացեր հնդկաձավարի «Յամունա» 80գր",
+    "old": 340,
+    "new": 255,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1111432.png",
+    "url": "https://yerevan-city.am/shop/product-details/64533",
+    "key": "Yerevan City|id:64533|340|255"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սափրող սարք «Վ.Սվորդ» Էքստրա 2 Էսենշլս 1հտ",
+    "old": 340,
+    "new": 260,
+    "pct": 24,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1087405.png",
+    "url": "https://yerevan-city.am/shop/product-details/38923",
+    "key": "Yerevan City|id:38923|340|260"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սափրող սարք «Վուիլկինսոն Սվորդ» Էքստրա 2 Սենսիթիվ 1հտ",
+    "old": 340,
+    "new": 260,
+    "pct": 24,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1087406.png",
+    "url": "https://yerevan-city.am/shop/product-details/38915",
+    "key": "Yerevan City|id:38915|340|260"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Բամբակե փայտիկներ «Սիլկ Սոֆթ» 200հտ",
+    "old": 340,
+    "new": 290,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1103059.png",
+    "url": "https://yerevan-city.am/shop/product-details/23246",
+    "key": "Yerevan City|id:23246|340|290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մարգարին «Նազ» 250գր",
+    "old": 340,
+    "new": 280,
+    "pct": 18,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1037924.png",
+    "url": "https://yerevan-city.am/shop/product-details/17139",
+    "key": "Yerevan City|id:17139|340|280"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-19T14:00:57.914173+04:00",
+ "last_publish": "2026-12-19T14:15:37.783176+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10073,5 +10073,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-19 14:0"
+ "last_slot": "2026-12-19 14:1"
 }
