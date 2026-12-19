@@ -6386,126 +6386,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Ձեթ ձիթապտղի «Colavita Premium Selection» 1լ",
-    "old": 11200,
-    "new": 7990,
-    "pct": 29,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/rastitelnoe/98153/",
-    "unit": "",
-    "key": "SAS|id:98153|11200|7990"
-   },
-   {
-    "store": "SAS",
-    "title": "Մաքրող կրեմ ունիվերսալ «Cif Max» 450մլ",
-    "old": 1570,
-    "new": 1390,
-    "pct": 11,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/forhebathroom/88102/",
-    "unit": "",
-    "key": "SAS|id:88102|1570|1390"
-   },
-   {
-    "store": "SAS",
-    "title": "Կրեկերներ աղով «Croco Salt» 100գ",
-    "old": 480,
-    "new": 420,
-    "pct": 12,
-    "until": "07.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/krekery_solenye_palochki/85392/",
-    "unit": "",
-    "key": "SAS|id:85392|480|420"
-   },
-   {
-    "store": "SAS",
-    "title": "Կոմպոտ մոշի «Արտֆուդ» 1լ",
-    "old": 1050,
-    "new": 930,
-    "pct": 11,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/238/681/681834104314877.webp",
-    "url": "https://www.sas.am/catalog/kompot/75108/",
-    "unit": "",
-    "key": "SAS|id:75108|1050|930"
-   },
-   {
-    "store": "SAS",
-    "title": "Կոկտեյլ կաթնային «Parmalat» 0.5լ յուղայնությունը` 1․9",
-    "old": 1040,
-    "new": 810,
-    "pct": 22,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/113/692/6928682539437854.webp",
-    "url": "https://www.sas.am/catalog/slivki_kokteyl/65660/",
-    "unit": "",
-    "key": "SAS|id:65660|1040|810"
-   },
-   {
-    "store": "SAS",
-    "title": "Կետչուպ կծու «Слобода Острый» 220գ",
-    "old": 310,
-    "new": 280,
-    "pct": 10,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/152/611/6114434177052682.webp",
-    "url": "https://www.sas.am/catalog/ketchup_tomatnyy_sous/63710/",
-    "unit": "",
-    "key": "SAS|id:63710|310|280"
-   },
-   {
-    "store": "SAS",
-    "title": "Զուգարանի թուղթ «Selpak Super Soft» 32 հատ",
-    "old": 6950,
-    "new": 5490,
-    "pct": 21,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/956/173/1735962645486436.webp",
-    "url": "https://www.sas.am/catalog/tualetnaya_bumaga/25271/",
-    "unit": "",
-    "key": "SAS|id:25271|6950|5490"
-   },
-   {
-    "store": "SAS",
-    "title": "Սոուս կեսարի «Слобода Цезарь» 217գ",
-    "old": 630,
-    "new": 570,
-    "pct": 10,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/sous/4399/",
-    "unit": "",
-    "key": "SAS|id:4399|630|570"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 8950,
-    "new": 6260,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/211/081/0815473110594593.webp",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/978651/",
-    "unit": "",
-    "key": "SAS|id:978651|8950|6260"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 8950,
-    "new": 6260,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/142/684/6843733997217131.webp",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/978650/",
-    "unit": "",
-    "key": "SAS|id:978650|8950|6260"
-   },
-   {
-    "store": "SAS",
     "title": "Ամանորյա խաղալիք 1 հատ",
     "old": 8950,
     "new": 6260,
@@ -10750,7 +10630,7 @@
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-19T23:15:48.654237+04:00",
+ "last_publish": "2026-12-19T23:45:37.204738+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10763,5 +10643,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-19 23:1"
+ "last_slot": "2026-12-19 23:3"
 }
