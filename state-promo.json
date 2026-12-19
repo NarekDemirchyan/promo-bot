@@ -6056,126 +6056,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Նեկտար սև հաղարջի «Յան» 930մլ",
-    "old": 1090,
-    "new": 990,
-    "pct": 9,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/sok/4305/",
-    "unit": "",
-    "key": "SAS|id:4305|1090|990"
-   },
-   {
-    "store": "SAS",
-    "title": "Հեղուկ օճառ «Teo Tete-a-Tete» 400մլ",
-    "old": 990,
-    "new": 870,
-    "pct": 12,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/liqsoup/3486/",
-    "unit": "",
-    "key": "SAS|id:3486|990|870"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 1190,
-    "new": 590,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/975086/",
-    "unit": "",
-    "key": "SAS|id:975086|1190|590"
-   },
-   {
-    "store": "SAS",
-    "title": "Լորի ձու \"Ֆարմ Ափ\" 20 հատ",
-    "old": 820,
-    "new": 730,
-    "pct": 11,
-    "until": "14.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/yaytso/962608/",
-    "unit": "",
-    "key": "SAS|id:962608|820|730"
-   },
-   {
-    "store": "SAS",
-    "title": "Էներգետիկ գազավորված ըմպելիք հապալասի «Flash Up Blueberry Donut Limited Edition» 0.45լ",
-    "old": 370,
-    "new": 340,
-    "pct": 8,
-    "until": "05.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/100/500/500493433243036.webp",
-    "url": "https://www.sas.am/catalog/kokteyl_energeticheskiy_napitok/950287/",
-    "unit": "",
-    "key": "SAS|id:950287|370|340"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա հուշանվեր 1 հատ",
-    "old": 1490,
-    "new": 740,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/396/447/447963692535691.webp",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/927740/",
-    "unit": "",
-    "key": "SAS|id:927740|1490|740"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա մոմ 4 հատ",
-    "old": 2870,
-    "new": 1430,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/240/353/3539531328581413.webp",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/667426/",
-    "unit": "",
-    "key": "SAS|id:667426|2870|1430"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա հուշանվեր երաժշտական 1 հատ",
-    "old": 15900,
-    "new": 11130,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/338/907/9073664239404264.webp",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/658917/",
-    "unit": "",
-    "key": "SAS|id:658917|15900|11130"
-   },
-   {
-    "store": "SAS",
-    "title": "Չիզքեյք սառեցված «Daim» 2*85գ",
-    "old": 2100,
-    "new": 1150,
-    "pct": 45,
-    "until": "21.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/279/902/9028823503525244.webp",
-    "url": "https://www.sas.am/catalog/desert_biskvit/636683/",
-    "unit": "",
-    "key": "SAS|id:636683|2100|1150"
-   },
-   {
-    "store": "SAS",
-    "title": "Չիպս սալսա սոուսի «Happy Crisp Nachos» 75գ",
-    "old": 530,
-    "new": 420,
-    "pct": 21,
-    "until": "08.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/332/165/1657663466817752.webp",
-    "url": "https://www.sas.am/catalog/chipsy/501431/",
-    "unit": "",
-    "key": "SAS|id:501431|530|420"
-   },
-   {
-    "store": "SAS",
     "title": "Ամանորյա հուշանվեր 1 հատ",
     "old": 5950,
     "new": 4160,
@@ -10060,7 +9940,7 @@
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-19T14:15:37.783176+04:00",
+ "last_publish": "2026-12-19T14:46:18.405930+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10073,5 +9953,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-19 14:1"
+ "last_slot": "2026-12-19 14:3"
 }
