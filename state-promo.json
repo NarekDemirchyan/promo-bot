@@ -6036,7 +6036,10 @@
    "Yerevan City|id:178508|350|190": "2027-02-17",
    "Yerevan City|id:178503|350|190": "2027-02-17",
    "Yerevan City|id:178453|350|90": "2027-02-17",
-   "Yerevan City|id:174728|350|260": "2027-02-17"
+   "Yerevan City|id:174728|350|260": "2027-02-17",
+   "Yerevan City|id:196592|350|260": "2027-02-17",
+   "Yerevan City|id:196984|350|260": "2027-02-17",
+   "Yerevan City|id:162|345|270": "2027-02-17"
   }
  },
  "queues": {
@@ -7963,116 +7966,6 @@
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Գազավորված բնական ըմպ. «Յան» ձմերուկ պ/տ 930մլ",
-    "old": 460,
-    "new": 390,
-    "pct": 15,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182541.png",
-    "url": "https://yerevan-city.am/shop/product-details/197286",
-    "key": "Yerevan City|id:197286|460|390"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Թխվածքաբլիթ «Օրեո» Օրիգինալ, կրեմի միջուկով 95գր",
-    "old": 460,
-    "new": 320,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1084988.png",
-    "url": "https://yerevan-city.am/shop/product-details/8867",
-    "key": "Yerevan City|id:8867|460|320"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Բամբակե փայտիկներ «Լեդի Քոթն» (փաթեթ) 300հտ",
-    "old": 460,
-    "new": 350,
-    "pct": 24,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1010665.png",
-    "url": "https://yerevan-city.am/shop/product-details/9685",
-    "key": "Yerevan City|id:9685|460|350"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ալյուր «Գարնեց» տարեկանի, ամբողջահատիկ 500գր",
-    "old": 460,
-    "new": 370,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1075513.png",
-    "url": "https://yerevan-city.am/shop/product-details/13046",
-    "key": "Yerevan City|id:13046|460|370"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Բրինձ կլոր 1կգ",
-    "old": 460,
-    "new": 390,
-    "pct": 15,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1153270.png",
-    "url": "https://yerevan-city.am/shop/product-details/134186",
-    "key": "Yerevan City|id:134186|460|390"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ծամվող մարմելադ «Չուպա Չուպս» թթու ռոլլեր 70գր",
-    "old": 460,
-    "new": 330,
-    "pct": 28,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1111852.png",
-    "url": "https://yerevan-city.am/shop/product-details/65214",
-    "key": "Yerevan City|id:65214|460|330"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Վաֆլի «Կինդեր» Բուենո, սպիտակ շոկոլադ 39գր",
-    "old": 460,
-    "new": 390,
-    "pct": 15,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1059482.png",
-    "url": "https://yerevan-city.am/shop/product-details/12875",
-    "key": "Yerevan City|id:12875|460|390"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Վաֆլի «Կինդեր» Բուենո, կաթնային շոկոլադ 43գր",
-    "old": 460,
-    "new": 390,
-    "pct": 15,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1042786.png",
-    "url": "https://yerevan-city.am/shop/product-details/12924",
-    "key": "Yerevan City|id:12924|460|390"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Վաֆլի «Կինդեր» Բուենո, մուգ շոկոլադ 43գր",
-    "old": 460,
-    "new": 390,
-    "pct": 15,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1171193.png",
-    "url": "https://yerevan-city.am/shop/product-details/177534",
-    "key": "Yerevan City|id:177534|460|390"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ծաղկաման «Կավեհ» Ֆլեքսի 8x16սմ",
-    "old": 450,
-    "new": 280,
-    "pct": 38,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1184553.png",
-    "url": "https://yerevan-city.am/shop/product-details/198382",
-    "key": "Yerevan City|id:198382|450|280"
-   },
    {
     "store": "Yerevan City",
     "title": "Պահածոյացված սիսեռ «Ֆրաու Մարտա» ա/շ 310գր",
@@ -10129,12 +10022,45 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168319.png",
     "url": "https://yerevan-city.am/shop/product-details/174728",
     "key": "Yerevan City|id:174728|350|260"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Պատկերներ» փայլերով 15սմ",
+    "old": 350,
+    "new": 260,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181703.png",
+    "url": "https://yerevan-city.am/shop/product-details/196592",
+    "key": "Yerevan City|id:196592|350|260"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա զարդարանք կտորից, տարբեր 3.8x270սմ",
+    "old": 350,
+    "new": 260,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182229.png",
+    "url": "https://yerevan-city.am/shop/product-details/196984",
+    "key": "Yerevan City|id:196984|350|260"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Բատոնչիկ «ԿիտԿատ» 40գր",
+    "old": 345,
+    "new": 270,
+    "pct": 22,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1047083.png",
+    "url": "https://yerevan-city.am/shop/product-details/162",
+    "key": "Yerevan City|id:162|345|270"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-19T13:45:36.567981+04:00",
+ "last_publish": "2026-12-19T14:00:57.914173+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10147,5 +10073,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-19 13:3"
+ "last_slot": "2026-12-19 14:0"
 }
