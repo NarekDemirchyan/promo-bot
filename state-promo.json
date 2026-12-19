@@ -6457,126 +6457,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Նեկտար մանգոյի «Սիս» 1.6լ",
-    "old": 950,
-    "new": 870,
-    "pct": 8,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/sok/4287/",
-    "unit": "",
-    "key": "SAS|id:4287|950|870"
-   },
-   {
-    "store": "SAS",
-    "title": "Սխտոր «Kotanyi» 48գ",
-    "old": 2470,
-    "new": 1790,
-    "pct": 28,
-    "until": "28.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/spicess/3947/",
-    "unit": "",
-    "key": "SAS|id:3947|2470|1790"
-   },
-   {
-    "store": "SAS",
-    "title": "Մշկընկույզ «Kotanyi» 9գ",
-    "old": 980,
-    "new": 730,
-    "pct": 26,
-    "until": "28.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/spicess/3925/",
-    "unit": "",
-    "key": "SAS|id:3925|980|730"
-   },
-   {
-    "store": "SAS",
-    "title": "Օղի «Архангельская Северная Выдержка» 0.5լ",
-    "old": 6290,
-    "new": 5590,
-    "pct": 11,
-    "until": "08.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/importnoe/2400/",
-    "unit": "",
-    "key": "SAS|id:2400|6290|5590"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 790,
-    "new": 390,
-    "pct": 51,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/975330/",
-    "unit": "",
-    "key": "SAS|id:975330|790|390"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 790,
-    "new": 390,
-    "pct": 51,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/975329/",
-    "unit": "",
-    "key": "SAS|id:975329|790|390"
-   },
-   {
-    "store": "SAS",
-    "title": "Տոնածառի գագաթ 1 հատ",
-    "old": 2990,
-    "new": 1490,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/975327/",
-    "unit": "",
-    "key": "SAS|id:975327|2990|1490"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 19900,
-    "new": 9950,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/975325/",
-    "unit": "",
-    "key": "SAS|id:975325|19900|9950"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 2790,
-    "new": 1390,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/975324/",
-    "unit": "",
-    "key": "SAS|id:975324|2790|1390"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 2790,
-    "new": 1390,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/975323/",
-    "unit": "",
-    "key": "SAS|id:975323|2790|1390"
-   },
-   {
-    "store": "SAS",
     "title": "Տոնածառի գագաթ 1 հատ",
     "old": 3590,
     "new": 1790,
@@ -10701,7 +10581,7 @@
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-20T02:15:55.904781+04:00",
+ "last_publish": "2026-12-20T02:45:34.674274+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10714,5 +10594,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-20 02:1"
+ "last_slot": "2026-12-20 02:3"
 }
