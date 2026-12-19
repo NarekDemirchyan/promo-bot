@@ -5921,7 +5921,14 @@
    "Yerevan City|id:192574|390|190": "2027-02-17",
    "Yerevan City|id:193980|390|260": "2027-02-17",
    "Yerevan City|id:194377|390|240": "2027-02-17",
-   "Yerevan City|id:195438|390|290": "2027-02-17"
+   "Yerevan City|id:195438|390|290": "2027-02-17",
+   "Yerevan City|id:192940|380|295": "2027-02-17",
+   "Yerevan City|id:176775|380|300": "2027-02-17",
+   "Yerevan City|id:155128|380|330": "2027-02-17",
+   "Yerevan City|id:91550|380|300": "2027-02-17",
+   "Yerevan City|id:91549|380|300": "2027-02-17",
+   "Yerevan City|id:7065|380|330": "2027-02-17",
+   "Yerevan City|id:879|380|320": "2027-02-17"
   }
  },
  "queues": {
@@ -10210,6 +10217,83 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179236.png",
     "url": "https://yerevan-city.am/shop/product-details/195438",
     "key": "Yerevan City|id:195438|390|290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Քացախ սննդային «ԿոմիսԿոմ» 9% 0.5լ",
+    "old": 380,
+    "new": 295,
+    "pct": 22,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176687.png",
+    "url": "https://yerevan-city.am/shop/product-details/192940",
+    "key": "Yerevan City|id:192940|380|295"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Էներգետիկ ըմպելիք «Ֆլեշ ափ» բաբլ գամ թ/տ 0.45լ",
+    "old": 380,
+    "new": 300,
+    "pct": 21,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170415.png",
+    "url": "https://yerevan-city.am/shop/product-details/176775",
+    "key": "Yerevan City|id:176775|380|300"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Անձեռոցիկներ «Էկկա» Պրեմիում էկոնոմ, երկշերտ 150հտ",
+    "old": 380,
+    "new": 330,
+    "pct": 13,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1154550.png",
+    "url": "https://yerevan-city.am/shop/product-details/155128",
+    "key": "Yerevan City|id:155128|380|330"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Էներգետիկ ըմպելիք «Ֆլեշ ափ» հատապտղային խառնուրդ թ/տ 0.45լ",
+    "old": 380,
+    "new": 300,
+    "pct": 21,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1128500.png",
+    "url": "https://yerevan-city.am/shop/product-details/91550",
+    "key": "Yerevan City|id:91550|380|300"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Էներգետիկ ըմպելիք «Ֆլեշ ափ» թ/տ 0.45լ",
+    "old": 380,
+    "new": 300,
+    "pct": 21,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1128499.png",
+    "url": "https://yerevan-city.am/shop/product-details/91549",
+    "key": "Yerevan City|id:91549|380|300"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Անձեռոցիկներ «Պիանո» հոլոգրաֆիկ, երկշերտ 135հտ",
+    "old": 380,
+    "new": 330,
+    "pct": 13,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1037451.png",
+    "url": "https://yerevan-city.am/shop/product-details/7065",
+    "key": "Yerevan City|id:7065|380|330"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Անձեռոցիկ սպունգանման «Վիլեդա» Վետտեքս 1հտ",
+    "old": 380,
+    "new": 320,
+    "pct": 16,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1035262.png",
+    "url": "https://yerevan-city.am/shop/product-details/879",
+    "key": "Yerevan City|id:879|380|320"
    }
   ]
  },
