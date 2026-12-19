@@ -6440,131 +6440,21 @@
    "Yerevan City|id:175968|270|135": "2027-02-18",
    "Yerevan City|id:95833|270|250": "2027-02-18",
    "Yerevan City|id:86789|270|230": "2027-02-18",
-   "Yerevan City|id:18186|270|250": "2027-02-18"
+   "Yerevan City|id:18186|270|250": "2027-02-18",
+   "Yerevan City|id:4479|270|220": "2027-02-18",
+   "Yerevan City|id:13451|270|245": "2027-02-18",
+   "Yerevan City|id:13460|270|245": "2027-02-18",
+   "Yerevan City|id:13466|270|245": "2027-02-18",
+   "Yerevan City|id:4642|270|250": "2027-02-18",
+   "Yerevan City|id:8921|270|250": "2027-02-18",
+   "Yerevan City|id:9757|270|250": "2027-02-18",
+   "Yerevan City|id:16149|270|250": "2027-02-18",
+   "Yerevan City|id:16164|270|250": "2027-02-18",
+   "Yerevan City|id:17317|270|250": "2027-02-18"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Ամանորյա լույսեր 2մ",
-    "old": 13900,
-    "new": 6950,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/864305/",
-    "unit": "",
-    "key": "SAS|id:864305|13900|6950"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 4950,
-    "new": 2470,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/857984/",
-    "unit": "",
-    "key": "SAS|id:857984|4950|2470"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 2670,
-    "new": 1330,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/851741/",
-    "unit": "",
-    "key": "SAS|id:851741|2670|1330"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա նվերի փաթեթավորման թուղթ 2մ",
-    "old": 1490,
-    "new": 740,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/podarochnye_aksessuary/850923/",
-    "unit": "",
-    "key": "SAS|id:850923|1490|740"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա նվերի փաթեթավորման թուղթ 2մ",
-    "old": 1190,
-    "new": 590,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/podarochnye_aksessuary/850912/",
-    "unit": "",
-    "key": "SAS|id:850912|1190|590"
-   },
-   {
-    "store": "SAS",
-    "title": "Գինի սպիտակ «Կարաս ՔԵՖ» 0.75լ",
-    "old": 3940,
-    "new": 3550,
-    "pct": 10,
-    "until": "08.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/armyanskoe_vino/607569/",
-    "unit": "",
-    "key": "SAS|id:607569|3940|3550"
-   },
-   {
-    "store": "SAS",
-    "title": "Թեյ սև «Richard Royal Classics Lord Grey» 25*2գ",
-    "old": 910,
-    "new": 820,
-    "pct": 10,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/v_paketakh/197861/",
-    "unit": "",
-    "key": "SAS|id:197861|910|820"
-   },
-   {
-    "store": "SAS",
-    "title": "Թեյ կանաչ «Curtis Strawberry Mojito» 20×1.7գ",
-    "old": 910,
-    "new": 820,
-    "pct": 10,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/v_paketakh/197834/",
-    "unit": "",
-    "key": "SAS|id:197834|910|820"
-   },
-   {
-    "store": "SAS",
-    "title": "Պանիր հալած խոզապուխտով «President» 140գ",
-    "old": 1190,
-    "new": 820,
-    "pct": 31,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/importnyy_syr/179112/",
-    "unit": "",
-    "key": "SAS|id:179112|1190|820"
-   },
-   {
-    "store": "SAS",
-    "title": "Փխրեցուցիչ «Kotanyi Dessert» 20գ",
-    "old": 580,
-    "new": 430,
-    "pct": 26,
-    "until": "28.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/spicess/147010/",
-    "unit": "",
-    "key": "SAS|id:147010|580|430"
-   },
    {
     "store": "SAS",
     "title": "Սխտոր մանրացված «Kotanyi» 28գ",
@@ -10816,12 +10706,122 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1000071.png",
     "url": "https://yerevan-city.am/shop/product-details/18186",
     "key": "Yerevan City|id:18186|270|250"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Անձեռոցիկներ «Պապիրուս» 100հտ",
+    "old": 270,
+    "new": 220,
+    "pct": 19,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1028460.png",
+    "url": "https://yerevan-city.am/shop/product-details/4479",
+    "key": "Yerevan City|id:4479|270|220"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կետչուպ «Սլոբոդա» կծու 200գր",
+    "old": 270,
+    "new": 245,
+    "pct": 9,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1061204.png",
+    "url": "https://yerevan-city.am/shop/product-details/13451",
+    "key": "Yerevan City|id:13451|270|245"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կետչուպ «Սլոբոդա» լոլիկի 200գր",
+    "old": 270,
+    "new": 245,
+    "pct": 9,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1061205.png",
+    "url": "https://yerevan-city.am/shop/product-details/13460",
+    "key": "Yerevan City|id:13460|270|245"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կետչուպ «Սլոբոդա» խորովածի 200գր",
+    "old": 270,
+    "new": 245,
+    "pct": 9,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1061206.png",
+    "url": "https://yerevan-city.am/shop/product-details/13466",
+    "key": "Yerevan City|id:13466|270|245"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Օճառ «Պրոտեքս» կրեմ 90գր",
+    "old": 270,
+    "new": 250,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1061034.png",
+    "url": "https://yerevan-city.am/shop/product-details/4642",
+    "key": "Yerevan City|id:4642|270|250"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Օճառ «Փալմոլիվ» ձիթապտուղ և կաթ 90գր",
+    "old": 270,
+    "new": 250,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1003440.png",
+    "url": "https://yerevan-city.am/shop/product-details/8921",
+    "key": "Yerevan City|id:8921|270|250"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Օճառ «Փալմոլիվ» վարդ և կաթ 90գր",
+    "old": 270,
+    "new": 250,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1010749.png",
+    "url": "https://yerevan-city.am/shop/product-details/9757",
+    "key": "Yerevan City|id:9757|270|250"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Օճառ «Փալմոլիվ» նուշի յուղ և կամելիա 90գր",
+    "old": 270,
+    "new": 250,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1085637.png",
+    "url": "https://yerevan-city.am/shop/product-details/16149",
+    "key": "Yerevan City|id:16149|270|250"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Օճառ «Փալմոլիվ» մակադամիայի յուղ 90գր",
+    "old": 270,
+    "new": 250,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1085638.png",
+    "url": "https://yerevan-city.am/shop/product-details/16164",
+    "key": "Yerevan City|id:16164|270|250"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Օճառ «Փալմոլիվ» կանաչ թեյ և վարունգ 90գր",
+    "old": 270,
+    "new": 250,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1023609.png",
+    "url": "https://yerevan-city.am/shop/product-details/17317",
+    "key": "Yerevan City|id:17317|270|250"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-20T01:30:58.243103+04:00",
+ "last_publish": "2026-12-20T01:45:45.672251+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10834,5 +10834,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-20 01:2"
+ "last_slot": "2026-12-20 01:3"
 }
