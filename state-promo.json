@@ -6279,131 +6279,21 @@
    "Yerevan City|id:15134|290|180": "2027-02-17",
    "Yerevan City|id:15374|290|230": "2027-02-17",
    "Yerevan City|id:178593|290|90": "2027-02-17",
-   "Yerevan City|id:177254|290|145": "2027-02-17"
+   "Yerevan City|id:177254|290|145": "2027-02-17",
+   "Yerevan City|id:177027|290|190": "2027-02-17",
+   "Yerevan City|id:176168|290|220": "2027-02-17",
+   "Yerevan City|id:173537|290|110": "2027-02-17",
+   "Yerevan City|id:170224|290|270": "2027-02-17",
+   "Yerevan City|id:162597|290|190": "2027-02-17",
+   "Yerevan City|id:160940|290|215": "2027-02-17",
+   "Yerevan City|id:158488|290|240": "2027-02-17",
+   "Yerevan City|id:128130|290|174": "2027-02-17",
+   "Yerevan City|id:114439|290|190": "2027-02-17",
+   "Yerevan City|id:101031|290|145": "2027-02-17"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Զուգարանի բաքը մաքրող խորանարներ «Bref» 2*50գ",
-    "old": 1850,
-    "new": 1650,
-    "pct": 11,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/forhebathroom/183473/",
-    "unit": "",
-    "key": "SAS|id:183473|1850|1650"
-   },
-   {
-    "store": "SAS",
-    "title": "Պանիր կամամբեր «President» 125գ",
-    "old": 2310,
-    "new": 2120,
-    "pct": 8,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/importnyy_syr/180068/",
-    "unit": "",
-    "key": "SAS|id:180068|2310|2120"
-   },
-   {
-    "store": "SAS",
-    "title": "Ձիթապտուղ կանաչ կորիզով «Delphi» 700գ",
-    "old": 2690,
-    "new": 2030,
-    "pct": 25,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/s_kostochkoy/125393/",
-    "unit": "",
-    "key": "SAS|id:125393|2690|2030"
-   },
-   {
-    "store": "SAS",
-    "title": "Ձեթ եգիպտացորենի «Olitalia» 1լ",
-    "old": 2590,
-    "new": 1890,
-    "pct": 27,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/rastitelnoe/98060/",
-    "unit": "",
-    "key": "SAS|id:98060|2590|1890"
-   },
-   {
-    "store": "SAS",
-    "title": "Մակարոն «Barilla Tortiglioni № 83» 450գ",
-    "old": 840,
-    "new": 690,
-    "pct": 18,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/makaronyy/95750/",
-    "unit": "",
-    "key": "SAS|id:95750|840|690"
-   },
-   {
-    "store": "SAS",
-    "title": "Շոկոլադե կոնֆետներ «Каракум»",
-    "old": 7500,
-    "new": 6900,
-    "pct": 8,
-    "until": "29.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/konfety_razvesnye/77606/",
-    "unit": "1 կգ",
-    "key": "SAS|id:77606|7500|6900"
-   },
-   {
-    "store": "SAS",
-    "title": "Շոկոլադե կոնֆետներ «Ritter Sport»",
-    "old": 15600,
-    "new": 13900,
-    "pct": 11,
-    "until": "07.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/konfety_razvesnye/77430/",
-    "unit": "1 կգ",
-    "key": "SAS|id:77430|15600|13900"
-   },
-   {
-    "store": "SAS",
-    "title": "Թեյ կանաչ «Curtis Fresh Mojito» 20*1.7գ",
-    "old": 630,
-    "new": 520,
-    "pct": 17,
-    "until": "14.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/v_paketakh/8113/",
-    "unit": "",
-    "key": "SAS|id:8113|630|520"
-   },
-   {
-    "store": "SAS",
-    "title": "Մազերի յուղ «L'Oreal Elseve» 100մլ",
-    "old": 3560,
-    "new": 3380,
-    "pct": 5,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/maska_konditsioner_dlya_volos/3325/",
-    "unit": "",
-    "key": "SAS|id:3325|3560|3380"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա բաժակ 1 հատ",
-    "old": 2450,
-    "new": 1710,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/282/662/6626252406527653.webp",
-    "url": "https://www.sas.am/catalog/stakany_chashki_kruzhki/980940/",
-    "unit": "",
-    "key": "SAS|id:980940|2450|1710"
-   },
    {
     "store": "SAS",
     "title": "Ամանորյա սպասքի հավաքածու 4 հատ",
@@ -10775,12 +10665,122 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170902.png",
     "url": "https://yerevan-city.am/shop/product-details/177254",
     "key": "Yerevan City|id:177254|290|145"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Բանջարեղեն մաքրելու դանակ «Դեննի Հոմ» ԴՀ4319-3",
+    "old": 290,
+    "new": 190,
+    "pct": 34,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170667.png",
+    "url": "https://yerevan-city.am/shop/product-details/177027",
+    "key": "Yerevan City|id:177027|290|190"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սուրճի բաժակ ոսկեգույն բռնակով 120մլ 1հտ",
+    "old": 290,
+    "new": 220,
+    "pct": 24,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169799.png",
+    "url": "https://yerevan-city.am/shop/product-details/176168",
+    "key": "Yerevan City|id:176168|290|220"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հացաման օվալ «Հայքսին» 17.5х26.5սմ",
+    "old": 290,
+    "new": 110,
+    "pct": 62,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167133.png",
+    "url": "https://yerevan-city.am/shop/product-details/173537",
+    "key": "Yerevan City|id:173537|290|110"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սոուս «Պրիմո» պանրային 200գր",
+    "old": 290,
+    "new": 270,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1163962.png",
+    "url": "https://yerevan-city.am/shop/product-details/170224",
+    "key": "Yerevan City|id:170224|290|270"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Լաթ մետաղական 25х25սմ 3հտ",
+    "old": 290,
+    "new": 190,
+    "pct": 34,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1160257.png",
+    "url": "https://yerevan-city.am/shop/product-details/162597",
+    "key": "Yerevan City|id:162597|290|190"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա կպչու սպունգանման",
+    "old": 290,
+    "new": 215,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1158575.png",
+    "url": "https://yerevan-city.am/shop/product-details/160940",
+    "key": "Yerevan City|id:160940|290|215"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ագար «Պրեստոն» 7գր",
+    "old": 290,
+    "new": 240,
+    "pct": 17,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1156125.png",
+    "url": "https://yerevan-city.am/shop/product-details/158488",
+    "key": "Yerevan City|id:158488|290|240"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Օճառաման պլաստմասե սպիտակ 12х8х3սմ",
+    "old": 290,
+    "new": 174,
+    "pct": 40,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1148019.png",
+    "url": "https://yerevan-city.am/shop/product-details/128130",
+    "key": "Yerevan City|id:128130|290|174"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Օղու գավաթներ «Դեկոստեկ» գրանյոնկա 50մլ 6հտ 617",
+    "old": 290,
+    "new": 190,
+    "pct": 34,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1144616.png",
+    "url": "https://yerevan-city.am/shop/product-details/114439",
+    "key": "Yerevan City|id:114439|290|190"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Տոնածառ» սպիտակ, փայլերով 14սմ",
+    "old": 290,
+    "new": 145,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1135919.png",
+    "url": "https://yerevan-city.am/shop/product-details/101031",
+    "key": "Yerevan City|id:101031|290|145"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-19T20:06:09.491784+04:00",
+ "last_publish": "2026-12-19T20:15:36.458222+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10793,5 +10793,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-19 20:0"
+ "last_slot": "2026-12-19 20:1"
 }
