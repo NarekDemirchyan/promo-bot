@@ -6457,126 +6457,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Սխտոր մանրացված «Kotanyi» 28գ",
-    "old": 580,
-    "new": 430,
-    "pct": 26,
-    "until": "28.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/spicess/144718/",
-    "unit": "",
-    "key": "SAS|id:144718|580|430"
-   },
-   {
-    "store": "SAS",
-    "title": "Լվացքի փոշի մանկական «Ушастый Нянь» 400գ",
-    "old": 920,
-    "new": 740,
-    "pct": 20,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/forlaundryy/143276/",
-    "unit": "",
-    "key": "SAS|id:143276|920|740"
-   },
-   {
-    "store": "SAS",
-    "title": "Ձիթապտուղ սև կորիզով «XL» 390գ",
-    "old": 960,
-    "new": 820,
-    "pct": 15,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/s_kostochkoy/125606/",
-    "unit": "",
-    "key": "SAS|id:125606|960|820"
-   },
-   {
-    "store": "SAS",
-    "title": "Եգիպտացորենի կողրիկներ մարինացված «Lutik» 340գ",
-    "old": 960,
-    "new": 790,
-    "pct": 18,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/goroshek/89262/",
-    "unit": "",
-    "key": "SAS|id:89262|960|790"
-   },
-   {
-    "store": "SAS",
-    "title": "Սուրճ լուծվող «Jacobs Monarch» 47,5գ",
-    "old": 2450,
-    "new": 1290,
-    "pct": 47,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/rastvorimyy_kofe/83008/",
-    "unit": "",
-    "key": "SAS|id:83008|2450|1290"
-   },
-   {
-    "store": "SAS",
-    "title": "Սուրճ լուծվող «Carte Noire Orginal» 90գ",
-    "old": 6750,
-    "new": 4150,
-    "pct": 39,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/rastvorimyy_kofe/82801/",
-    "unit": "",
-    "key": "SAS|id:82801|6750|4150"
-   },
-   {
-    "store": "SAS",
-    "title": "Շոկոլադե կոնֆետներ «Трюфель»",
-    "old": 8940,
-    "new": 8200,
-    "pct": 8,
-    "until": "29.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/konfety_razvesnye/77623/",
-    "unit": "1 կգ",
-    "key": "SAS|id:77623|8940|8200"
-   },
-   {
-    "store": "SAS",
-    "title": "Յոգուրտ հապալասով «Emmi, Greek Style» 150գ, յուղայնություն՝ 2",
-    "old": 1740,
-    "new": 1240,
-    "pct": 29,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/yogurt_puding/59267/",
-    "unit": "",
-    "key": "SAS|id:59267|1740|1240"
-   },
-   {
-    "store": "SAS",
-    "title": "Օղի «Mamont» 0.5լ",
-    "old": 15500,
-    "new": 11150,
-    "pct": 28,
-    "until": "08.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/importnoe/32354/",
-    "unit": "",
-    "key": "SAS|id:32354|15500|11150"
-   },
-   {
-    "store": "SAS",
-    "title": "Վաֆլե ձողիկներ կակաոյի և գետնանուշի կրեմով «Papadopoulos Caprice» 250գ",
-    "old": 2530,
-    "new": 2270,
-    "pct": 10,
-    "until": "06.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/vafli_vafelnyy_tort/27350/",
-    "unit": "",
-    "key": "SAS|id:27350|2530|2270"
-   },
-   {
-    "store": "SAS",
     "title": "Նեկտար մանգոյի «Սիս» 1.6լ",
     "old": 950,
     "new": 870,
@@ -10821,7 +10701,7 @@
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-20T01:45:45.672251+04:00",
+ "last_publish": "2026-12-20T02:15:55.904781+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10834,5 +10714,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-20 01:3"
+ "last_slot": "2026-12-20 02:1"
 }
