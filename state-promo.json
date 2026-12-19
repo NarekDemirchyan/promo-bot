@@ -5908,7 +5908,12 @@
    "Yerevan City|id:22669|390|290": "2027-02-17",
    "Yerevan City|id:175690|390|330": "2027-02-17",
    "Yerevan City|id:128822|390|290": "2027-02-17",
-   "Yerevan City|id:195437|390|290": "2027-02-17"
+   "Yerevan City|id:195437|390|290": "2027-02-17",
+   "Yerevan City|id:73809|390|350": "2027-02-17",
+   "Yerevan City|id:24037|390|290": "2027-02-17",
+   "Yerevan City|id:32406|390|290": "2027-02-17",
+   "Yerevan City|id:72877|390|290": "2027-02-17",
+   "Yerevan City|id:72911|390|290": "2027-02-17"
   }
  },
  "queues": {
@@ -10284,6 +10289,61 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179235.png",
     "url": "https://yerevan-city.am/shop/product-details/195437",
     "key": "Yerevan City|id:195437|390|290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թխվածքաբլիթ «Ռոշեն» Լովիտա, ազնվամորի 135գր",
+    "old": 390,
+    "new": 350,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1116791.png",
+    "url": "https://yerevan-city.am/shop/product-details/73809",
+    "key": "Yerevan City|id:73809|390|350"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա զարդարանք «Պատկերներ» 50սմ",
+    "old": 390,
+    "new": 290,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1003959.png",
+    "url": "https://yerevan-city.am/shop/product-details/24037",
+    "key": "Yerevan City|id:24037|390|290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք կերամիկական «Պատկերներ» փոքր",
+    "old": 390,
+    "new": 290,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1012039.png",
+    "url": "https://yerevan-city.am/shop/product-details/32406",
+    "key": "Yerevan City|id:32406|390|290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք կերամիկական «Ձմեռ Պապ» փոքր",
+    "old": 390,
+    "new": 290,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1005974.png",
+    "url": "https://yerevan-city.am/shop/product-details/72877",
+    "key": "Yerevan City|id:72877|390|290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա զարդարանք փայտիկով «Ծաղիկ» կարմիր, փոքր",
+    "old": 390,
+    "new": 290,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1097476.png",
+    "url": "https://yerevan-city.am/shop/product-details/72911",
+    "key": "Yerevan City|id:72911|390|290"
    }
   ]
  },
@@ -10298,7 +10358,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 183,
+ "city_page": 184,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true
