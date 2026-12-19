@@ -6299,131 +6299,21 @@
    "Yerevan City|id:180440|290|190": "2027-02-17",
    "Yerevan City|id:192488|290|145": "2027-02-17",
    "Yerevan City|id:192489|290|145": "2027-02-17",
-   "Yerevan City|id:194307|290|220": "2027-02-17"
+   "Yerevan City|id:194307|290|220": "2027-02-17",
+   "Yerevan City|id:21226|290|220": "2027-02-17",
+   "Yerevan City|id:22529|290|215": "2027-02-17",
+   "Yerevan City|id:22535|290|215": "2027-02-17",
+   "Yerevan City|id:27222|290|190": "2027-02-17",
+   "Yerevan City|id:32405|290|215": "2027-02-17",
+   "Yerevan City|id:48391|290|220": "2027-02-17",
+   "Yerevan City|id:64531|290|235": "2027-02-17",
+   "Yerevan City|id:64532|290|235": "2027-02-17",
+   "Yerevan City|id:74537|290|90": "2027-02-17",
+   "Yerevan City|id:76557|290|215": "2027-02-17"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Ամանորյա բաժակ 1 հատ",
-    "old": 4950,
-    "new": 3460,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/stakany_chashki_kruzhki/980856/",
-    "unit": "",
-    "key": "SAS|id:980856|4950|3460"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա բաժակ 1 հատ",
-    "old": 4950,
-    "new": 3460,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/stakany_chashki_kruzhki/980855/",
-    "unit": "",
-    "key": "SAS|id:980855|4950|3460"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա բաժակ 1 հատ",
-    "old": 4950,
-    "new": 3460,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/stakany_chashki_kruzhki/980854/",
-    "unit": "",
-    "key": "SAS|id:980854|4950|3460"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա բաժակ 1 հատ",
-    "old": 4950,
-    "new": 3460,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/stakany_chashki_kruzhki/980853/",
-    "unit": "",
-    "key": "SAS|id:980853|4950|3460"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա բաժակ 1 հատ",
-    "old": 4950,
-    "new": 3460,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/stakany_chashki_kruzhki/980852/",
-    "unit": "",
-    "key": "SAS|id:980852|4950|3460"
-   },
-   {
-    "store": "SAS",
-    "title": "Բաժակ «Hello Kitty»",
-    "old": 4950,
-    "new": 3460,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/stakany_chashki_kruzhki/980848/",
-    "unit": "",
-    "key": "SAS|id:980848|4950|3460"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 11500,
-    "new": 8050,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/978675/",
-    "unit": "",
-    "key": "SAS|id:978675|11500|8050"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 7950,
-    "new": 3970,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/978673/",
-    "unit": "",
-    "key": "SAS|id:978673|7950|3970"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 3950,
-    "new": 2760,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/978670/",
-    "unit": "",
-    "key": "SAS|id:978670|3950|2760"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 8950,
-    "new": 6260,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/978666/",
-    "unit": "",
-    "key": "SAS|id:978666|8950|6260"
-   },
    {
     "store": "SAS",
     "title": "Ամանորյա խաղալիք 1 հատ",
@@ -10555,12 +10445,122 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178081.png",
     "url": "https://yerevan-city.am/shop/product-details/194307",
     "key": "Yerevan City|id:194307|290|220"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գազ.ըմպելիք «Չերնոգոլովկա» թարխուն 0.5լ",
+    "old": 290,
+    "new": 220,
+    "pct": 24,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1089279.png",
+    "url": "https://yerevan-city.am/shop/product-details/21226",
+    "key": "Yerevan City|id:21226|290|220"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա կպչու՝ պատուհանի համար «Տարվա խորհրդանիշ» սիլիկոնե",
+    "old": 290,
+    "new": 215,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1074410.png",
+    "url": "https://yerevan-city.am/shop/product-details/22529",
+    "key": "Yerevan City|id:22529|290|215"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա կպչու՝ պատուհանի համար, սիլիկոնե",
+    "old": 290,
+    "new": 215,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1058875.png",
+    "url": "https://yerevan-city.am/shop/product-details/22535",
+    "key": "Yerevan City|id:22535|290|215"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոշիկի միջատակ ՑՈւայ-447/108-1",
+    "old": 290,
+    "new": 190,
+    "pct": 34,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1092930.png",
+    "url": "https://yerevan-city.am/shop/product-details/27222",
+    "key": "Yerevan City|id:27222|290|190"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Արհեստական ձյուն 14196/14197 80գր",
+    "old": 290,
+    "new": 215,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1013656.png",
+    "url": "https://yerevan-city.am/shop/product-details/32405",
+    "key": "Yerevan City|id:32405|290|215"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Վաֆլի «Միլկա» շոկոլադե 30գր",
+    "old": 290,
+    "new": 220,
+    "pct": 24,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1105893.png",
+    "url": "https://yerevan-city.am/shop/product-details/48391",
+    "key": "Yerevan City|id:48391|290|220"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Չորահաց ցորենի «Յամունա» 80գր",
+    "old": 290,
+    "new": 235,
+    "pct": 19,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1111434.png",
+    "url": "https://yerevan-city.am/shop/product-details/64531",
+    "key": "Yerevan City|id:64531|290|235"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Չորահացեր բրնձե «Յամունա» 80գր",
+    "old": 290,
+    "new": 235,
+    "pct": 19,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1111433.png",
+    "url": "https://yerevan-city.am/shop/product-details/64532",
+    "key": "Yerevan City|id:64532|290|235"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Դրոշներ մանկական «ՏիկՏոկ»",
+    "old": 290,
+    "new": 90,
+    "pct": 69,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1117508.png",
+    "url": "https://yerevan-city.am/shop/product-details/74537",
+    "key": "Yerevan City|id:74537|290|90"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Աղավնի» սպիտակ, փայլերով 2հտ",
+    "old": 290,
+    "new": 215,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1119064.png",
+    "url": "https://yerevan-city.am/shop/product-details/76557",
+    "key": "Yerevan City|id:76557|290|215"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-19T21:00:55.678994+04:00",
+ "last_publish": "2026-12-19T21:15:37.507371+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10573,5 +10573,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-19 21:0"
+ "last_slot": "2026-12-19 21:1"
 }
