@@ -5903,7 +5903,12 @@
    "Yerevan City|id:194481|390|290": "2027-02-17",
    "Yerevan City|id:195789|390|250": "2027-02-17",
    "Yerevan City|id:195793|390|250": "2027-02-17",
-   "Yerevan City|id:195795|390|250": "2027-02-17"
+   "Yerevan City|id:195795|390|250": "2027-02-17",
+   "Yerevan City|id:180207|390|290": "2027-02-17",
+   "Yerevan City|id:22669|390|290": "2027-02-17",
+   "Yerevan City|id:175690|390|330": "2027-02-17",
+   "Yerevan City|id:128822|390|290": "2027-02-17",
+   "Yerevan City|id:195437|390|290": "2027-02-17"
   }
  },
  "queues": {
@@ -10454,6 +10459,61 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179724.png",
     "url": "https://yerevan-city.am/shop/product-details/195795",
     "key": "Yerevan City|id:195795|390|250"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մակարոն-զսպանակ «Ագրո-Ալյանս» 450գր",
+    "old": 390,
+    "new": 290,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1173936.png",
+    "url": "https://yerevan-city.am/shop/product-details/180207",
+    "key": "Yerevan City|id:180207|390|290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հյութ «Սանտալ» նարինջ, գազար, կիտրոն 0.2լ",
+    "old": 390,
+    "new": 290,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1043709.png",
+    "url": "https://yerevan-city.am/shop/product-details/22669",
+    "key": "Yerevan City|id:22669|390|290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Լոբի «Պրոմկոնսերվի» սպիտակ, հյութում 400գր",
+    "old": 390,
+    "new": 330,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169312.png",
+    "url": "https://yerevan-city.am/shop/product-details/175690",
+    "key": "Yerevan City|id:175690|390|330"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք կերամիկական «Բու» փոքր",
+    "old": 390,
+    "new": 290,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1148638.png",
+    "url": "https://yerevan-city.am/shop/product-details/128822",
+    "key": "Yerevan City|id:128822|390|290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա կպչու ՏՍ-02",
+    "old": 390,
+    "new": 290,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179235.png",
+    "url": "https://yerevan-city.am/shop/product-details/195437",
+    "key": "Yerevan City|id:195437|390|290"
    }
   ]
  },
