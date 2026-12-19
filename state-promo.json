@@ -5898,7 +5898,12 @@
    "Yerevan City|id:194355|390|320": "2027-02-17",
    "Yerevan City|id:194356|390|320": "2027-02-17",
    "Yerevan City|id:194365|390|290": "2027-02-17",
-   "Yerevan City|id:194467|390|290": "2027-02-17"
+   "Yerevan City|id:194467|390|290": "2027-02-17",
+   "Yerevan City|id:194476|390|290": "2027-02-17",
+   "Yerevan City|id:194481|390|290": "2027-02-17",
+   "Yerevan City|id:195789|390|250": "2027-02-17",
+   "Yerevan City|id:195793|390|250": "2027-02-17",
+   "Yerevan City|id:195795|390|250": "2027-02-17"
   }
  },
  "queues": {
@@ -10394,6 +10399,61 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178173.png",
     "url": "https://yerevan-city.am/shop/product-details/194467",
     "key": "Yerevan City|id:194467|390|290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ըմպելիք «Ֆանտոլա» մրգ.բաբլ գամ, կոկ.կտոր. 320մլ",
+    "old": 390,
+    "new": 290,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178253.png",
+    "url": "https://yerevan-city.am/shop/product-details/194476",
+    "key": "Yerevan City|id:194476|390|290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ըմպելիք «Ֆանտոլա» նուրբ լիչի, կոկ.կտոր.320մլ",
+    "old": 390,
+    "new": 290,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178258.png",
+    "url": "https://yerevan-city.am/shop/product-details/194481",
+    "key": "Yerevan City|id:194481|390|290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Անձեռոցիկ աման. «Պերո» Պր.ձ.վալս 3շերտ 33x33 20հտ",
+    "old": 390,
+    "new": 250,
+    "pct": 36,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179715.png",
+    "url": "https://yerevan-city.am/shop/product-details/195789",
+    "key": "Yerevan City|id:195789|390|250"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Անձեռոցիկ աման. «Պերո» Պր.Ոչ.տարի3շերտ 33x33 20հտ",
+    "old": 390,
+    "new": 250,
+    "pct": 36,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179721.png",
+    "url": "https://yerevan-city.am/shop/product-details/195793",
+    "key": "Yerevan City|id:195793|390|250"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Անձեռոցիկ աման. «Պերո» Դել.ձ.տոն.3շերտ 33x33 20հտ",
+    "old": 390,
+    "new": 250,
+    "pct": 36,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179724.png",
+    "url": "https://yerevan-city.am/shop/product-details/195795",
+    "key": "Yerevan City|id:195795|390|250"
    }
   ]
  },
@@ -10408,7 +10468,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 182,
+ "city_page": 183,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true
