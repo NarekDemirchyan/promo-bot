@@ -5838,7 +5838,17 @@
    "Yerevan City|id:24058|390|290": "2027-02-17",
    "Yerevan City|id:194468|390|290": "2027-02-17",
    "Yerevan City|id:173472|390|310": "2027-02-17",
-   "Yerevan City|id:128600|390|290": "2027-02-17"
+   "Yerevan City|id:128600|390|290": "2027-02-17",
+   "Yerevan City|id:181325|390|260": "2027-02-17",
+   "Yerevan City|id:181326|390|260": "2027-02-17",
+   "Yerevan City|id:194126|390|290": "2027-02-17",
+   "Yerevan City|id:194127|390|290": "2027-02-17",
+   "Yerevan City|id:194310|390|290": "2027-02-17",
+   "Yerevan City|id:194353|390|320": "2027-02-17",
+   "Yerevan City|id:194355|390|320": "2027-02-17",
+   "Yerevan City|id:194356|390|320": "2027-02-17",
+   "Yerevan City|id:194365|390|290": "2027-02-17",
+   "Yerevan City|id:194467|390|290": "2027-02-17"
   }
  },
  "queues": {
@@ -9854,6 +9864,116 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1148403.png",
     "url": "https://yerevan-city.am/shop/product-details/128600",
     "key": "Yerevan City|id:128600|390|290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մակարոն-զսպանակ «Գրանչիտելլի» 450գր",
+    "old": 390,
+    "new": 260,
+    "pct": 33,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175035.png",
+    "url": "https://yerevan-city.am/shop/product-details/181325",
+    "key": "Yerevan City|id:181325|390|260"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մակարոն-ռոժկի «Գրանչիտելլի» գծավոր 450գր",
+    "old": 390,
+    "new": 260,
+    "pct": 33,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175036.png",
+    "url": "https://yerevan-city.am/shop/product-details/181326",
+    "key": "Yerevan City|id:181326|390|260"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Չորահացեր աշորայի-ցորենի «Մատտի» իտալ.խոտաբ.75գր",
+    "old": 390,
+    "new": 290,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177897.png",
+    "url": "https://yerevan-city.am/shop/product-details/194126",
+    "key": "Yerevan City|id:194126|390|290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Չորահացեր բազմահատ. «Մատտի» չոր.լոլիկ-քիմիոն75գր",
+    "old": 390,
+    "new": 290,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177898.png",
+    "url": "https://yerevan-city.am/shop/product-details/194127",
+    "key": "Yerevan City|id:194127|390|290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թեյ սառը «Չերնոգոլովկա» կիտրոն 0.5լ",
+    "old": 390,
+    "new": 290,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178084.png",
+    "url": "https://yerevan-city.am/shop/product-details/194310",
+    "key": "Yerevan City|id:194310|390|290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գազ.ըմպելիք «Չերնոգոլովկա» Տրեն.վայրի նարինջ 1լ",
+    "old": 390,
+    "new": 320,
+    "pct": 18,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178122.png",
+    "url": "https://yerevan-city.am/shop/product-details/194353",
+    "key": "Yerevan City|id:194353|390|320"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գազ.ըմպելիք «Չերնոգոլովկա» կովկասյան նուռ 1լ",
+    "old": 390,
+    "new": 320,
+    "pct": 18,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178124.png",
+    "url": "https://yerevan-city.am/shop/product-details/194355",
+    "key": "Yerevan City|id:194355|390|320"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գազ.ըմպելիք «Չերնոգոլովկա» Տրեն.թարմ.ցիտրուս 1լ",
+    "old": 390,
+    "new": 320,
+    "pct": 18,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178125.png",
+    "url": "https://yerevan-city.am/shop/product-details/194356",
+    "key": "Yerevan City|id:194356|390|320"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սառը կանաչ թեյ «Չերնոգոլովկա» լայմ-անանուխ 0.5լ",
+    "old": 390,
+    "new": 290,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178140.png",
+    "url": "https://yerevan-city.am/shop/product-details/194365",
+    "key": "Yerevan City|id:194365|390|290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գազ.ըմպելիք «Չերնոգոլովկա» Մոխ.ման-ելակ թ/տ 0.45լ",
+    "old": 390,
+    "new": 290,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178173.png",
+    "url": "https://yerevan-city.am/shop/product-details/194467",
+    "key": "Yerevan City|id:194467|390|290"
    }
   ]
  },
