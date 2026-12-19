@@ -6029,131 +6029,18 @@
    "Yerevan City|id:170205|350|320": "2027-02-17",
    "Yerevan City|id:170206|350|320": "2027-02-17",
    "Yerevan City|id:173344|350|260": "2027-02-17",
-   "Yerevan City|id:174223|350|260": "2027-02-17"
+   "Yerevan City|id:174223|350|260": "2027-02-17",
+   "Yerevan City|id:181043|350|210": "2027-02-17",
+   "Yerevan City|id:180975|350|210": "2027-02-17",
+   "Yerevan City|id:178509|350|190": "2027-02-17",
+   "Yerevan City|id:178508|350|190": "2027-02-17",
+   "Yerevan City|id:178503|350|190": "2027-02-17",
+   "Yerevan City|id:178453|350|90": "2027-02-17",
+   "Yerevan City|id:174728|350|260": "2027-02-17"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Փրփրուն գինի «Zonin Rose Brut» 0.75լ",
-    "old": 6990,
-    "new": 6390,
-    "pct": 9,
-    "until": "08.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/shampanskoe_igristoe_vino/30692/",
-    "unit": "",
-    "key": "SAS|id:30692|6990|6390"
-   },
-   {
-    "store": "SAS",
-    "title": "Զուգարանի թուղթ «Selpak Super Soft» 8 հատ",
-    "old": 2990,
-    "new": 2650,
-    "pct": 11,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/tualetnaya_bumaga/25272/",
-    "unit": "",
-    "key": "SAS|id:25272|2990|2650"
-   },
-   {
-    "store": "SAS",
-    "title": "Էլեկտրական մարտկոց «Duracell ААА 1.5V» 4 հատ",
-    "old": 2190,
-    "new": 1650,
-    "pct": 25,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/batareyka/20344/",
-    "unit": "",
-    "key": "SAS|id:20344|2190|1650"
-   },
-   {
-    "store": "SAS",
-    "title": "Կարամելային կոնֆետներ պնդուկով «Toffifee» 250գ",
-    "old": 2930,
-    "new": 2170,
-    "pct": 26,
-    "until": "08.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/konfety_v_upakovke/3025/",
-    "unit": "",
-    "key": "SAS|id:3025|2930|2170"
-   },
-   {
-    "store": "SAS",
-    "title": "Տեկիլա «El Espolon Blanco» 0.75լ",
-    "old": 18900,
-    "new": 17900,
-    "pct": 5,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/294/616/6163652485350861.webp",
-    "url": "https://www.sas.am/catalog/rom_i_tekilla/7986/",
-    "unit": "",
-    "key": "SAS|id:7986|18900|17900"
-   },
-   {
-    "store": "SAS",
-    "title": "Հեղուկ օճառ «Teo» 400մլ",
-    "old": 990,
-    "new": 890,
-    "pct": 10,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/liqsoup/7352/",
-    "unit": "",
-    "key": "SAS|id:7352|990|890"
-   },
-   {
-    "store": "SAS",
-    "title": "Սրճային ըմպելիք լուծվող «Nescafe Strong» 14.5գ",
-    "old": 100,
-    "new": 70,
-    "pct": 30,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/rastvorimyy_kofe/3082/",
-    "unit": "",
-    "key": "SAS|id:3082|100|70"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա բաժակ 1 հատ",
-    "old": 3950,
-    "new": 2760,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/stakany_chashki_kruzhki/980917/",
-    "unit": "",
-    "key": "SAS|id:980917|3950|2760"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 9950,
-    "new": 4970,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/975246/",
-    "unit": "",
-    "key": "SAS|id:975246|9950|4970"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 3990,
-    "new": 1990,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/975240/",
-    "unit": "",
-    "key": "SAS|id:975240|3990|1990"
-   },
    {
     "store": "SAS",
     "title": "Ամանորյա խաղալիք 1 հատ",
@@ -10165,12 +10052,89 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167823.png",
     "url": "https://yerevan-city.am/shop/product-details/174223",
     "key": "Yerevan City|id:174223|350|260"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ապուրաման «Նորիթազեհ» նեո, ալֆա 20սմ 1հտ",
+    "old": 350,
+    "new": 210,
+    "pct": 40,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174769.png",
+    "url": "https://yerevan-city.am/shop/product-details/181043",
+    "key": "Yerevan City|id:181043|350|210"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ծաղկաման «Կավեհ» 8x13սմ",
+    "old": 350,
+    "new": 210,
+    "pct": 40,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174704.png",
+    "url": "https://yerevan-city.am/shop/product-details/180975",
+    "key": "Yerevan City|id:180975|350|210"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ռետին «Վեյբո» Պանդա 3516-2",
+    "old": 350,
+    "new": 190,
+    "pct": 46,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1172206.png",
+    "url": "https://yerevan-city.am/shop/product-details/178509",
+    "key": "Yerevan City|id:178509|350|190"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ռետին «Վեյբո» Ծովախոզուկ 3516-8",
+    "old": 350,
+    "new": 190,
+    "pct": 46,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1172205.png",
+    "url": "https://yerevan-city.am/shop/product-details/178508",
+    "key": "Yerevan City|id:178508|350|190"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կարկին «Վեյբո» մետաղական",
+    "old": 350,
+    "new": 190,
+    "pct": 46,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1172200.png",
+    "url": "https://yerevan-city.am/shop/product-details/178503",
+    "key": "Yerevan City|id:178503|350|190"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Նոթատետր զսպ․ Ա5 «Ջոյդու» ՔԴ-15202/203",
+    "old": 350,
+    "new": 90,
+    "pct": 74,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1172146.png",
+    "url": "https://yerevan-city.am/shop/product-details/178453",
+    "key": "Yerevan City|id:178453|350|90"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա զարդարանք «Ժապավեն» կտորից 14սմ",
+    "old": 350,
+    "new": 260,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168319.png",
+    "url": "https://yerevan-city.am/shop/product-details/174728",
+    "key": "Yerevan City|id:174728|350|260"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-19T13:30:44.942372+04:00",
+ "last_publish": "2026-12-19T13:45:36.567981+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10179,9 +10143,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 186,
+ "city_page": 187,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-19 13:2"
+ "last_slot": "2026-12-19 13:3"
 }
