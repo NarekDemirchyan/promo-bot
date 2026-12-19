@@ -6313,131 +6313,17 @@
    "Yerevan City|id:100902|290|145": "2027-02-17",
    "Yerevan City|id:21186|290|240": "2027-02-17",
    "Yerevan City|id:16813|290|90": "2027-02-17",
-   "Yerevan City|id:16287|290|240": "2027-02-17"
+   "Yerevan City|id:16287|290|240": "2027-02-17",
+   "Yerevan City|id:193733|290|190": "2027-02-17",
+   "Yerevan City|id:194308|290|220": "2027-02-17",
+   "Yerevan City|id:194309|290|220": "2027-02-17",
+   "Yerevan City|id:195440|290|215": "2027-02-17",
+   "Yerevan City|id:195442|290|215": "2027-02-17",
+   "Yerevan City|id:196033|290|215": "2027-02-17"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Լիկյոր «Baileys Original» 0.7լ",
-    "old": 13600,
-    "new": 11900,
-    "pct": 12,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/liker/92762/",
-    "unit": "",
-    "key": "SAS|id:92762|13600|11900"
-   },
-   {
-    "store": "SAS",
-    "title": "Մակարոն «Barilla Maccheroni № 44» 450գ",
-    "old": 880,
-    "new": 690,
-    "pct": 22,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/425/394/3949792651690266.webp",
-    "url": "https://www.sas.am/catalog/makaronyy/3267/",
-    "unit": "",
-    "key": "SAS|id:3267|880|690"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 1990,
-    "new": 990,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/975199/",
-    "unit": "",
-    "key": "SAS|id:975199|1990|990"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 3950,
-    "new": 2760,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/975124/",
-    "unit": "",
-    "key": "SAS|id:975124|3950|2760"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 1590,
-    "new": 790,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/975111/",
-    "unit": "",
-    "key": "SAS|id:975111|1590|790"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա ակնոց 1 հատ",
-    "old": 990,
-    "new": 690,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodniy_naryad/975052/",
-    "unit": "",
-    "key": "SAS|id:975052|990|690"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 1250,
-    "new": 620,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/975031/",
-    "unit": "",
-    "key": "SAS|id:975031|1250|620"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 2150,
-    "new": 1500,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/974679/",
-    "unit": "",
-    "key": "SAS|id:974679|2150|1500"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա լույսեր 10մ",
-    "old": 6950,
-    "new": 3470,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/285/904/9045363107164176.webp",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/966155/",
-    "unit": "",
-    "key": "SAS|id:966155|6950|3470"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 1590,
-    "new": 790,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/421/289/289212667588575.webp",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/964423/",
-    "unit": "",
-    "key": "SAS|id:964423|1590|790"
-   },
    {
     "store": "SAS",
     "title": "Ամանորյա խաղալիք 1 հատ",
@@ -10373,12 +10259,78 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1048212.png",
     "url": "https://yerevan-city.am/shop/product-details/16287",
     "key": "Yerevan City|id:16287|290|240"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գրչատուփ կտորից",
+    "old": 290,
+    "new": 190,
+    "pct": 34,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177495.png",
+    "url": "https://yerevan-city.am/shop/product-details/193733",
+    "key": "Yerevan City|id:193733|290|190"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գազ.ըմպելիք «Չերնոգոլովկա» լայմ-կիտրոնախոտ 0.5լ",
+    "old": 290,
+    "new": 220,
+    "pct": 24,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178082.png",
+    "url": "https://yerevan-city.am/shop/product-details/194308",
+    "key": "Yerevan City|id:194308|290|220"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գազ.ըմպելիք «Չերնոգոլովկա» կոլա 0.5լ",
+    "old": 290,
+    "new": 220,
+    "pct": 24,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178083.png",
+    "url": "https://yerevan-city.am/shop/product-details/194309",
+    "key": "Yerevan City|id:194309|290|220"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառ փայտե տակդիրով, ոսկեգույն 15սմ",
+    "old": 290,
+    "new": 215,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179238.png",
+    "url": "https://yerevan-city.am/shop/product-details/195440",
+    "key": "Yerevan City|id:195440|290|215"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառ փայտե տակդիրով, վարդագույն 15սմ",
+    "old": 290,
+    "new": 215,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179250.png",
+    "url": "https://yerevan-city.am/shop/product-details/195442",
+    "key": "Yerevan City|id:195442|290|215"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Չմուշկ» սպիտակ, փայլերով 2հտ",
+    "old": 290,
+    "new": 215,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181122.png",
+    "url": "https://yerevan-city.am/shop/product-details/196033",
+    "key": "Yerevan City|id:196033|290|215"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-19T21:45:36.018348+04:00",
+ "last_publish": "2026-12-19T22:15:41.819091+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10391,5 +10343,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-19 21:3"
+ "last_slot": "2026-12-19 22:1"
 }
