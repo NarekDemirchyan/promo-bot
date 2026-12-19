@@ -5913,7 +5913,12 @@
    "Yerevan City|id:24037|390|290": "2027-02-17",
    "Yerevan City|id:32406|390|290": "2027-02-17",
    "Yerevan City|id:72877|390|290": "2027-02-17",
-   "Yerevan City|id:72911|390|290": "2027-02-17"
+   "Yerevan City|id:72911|390|290": "2027-02-17",
+   "Yerevan City|id:175457|390|190": "2027-02-17",
+   "Yerevan City|id:178454|390|220": "2027-02-17",
+   "Yerevan City|id:178609|390|190": "2027-02-17",
+   "Yerevan City|id:181249|390|170": "2027-02-17",
+   "Yerevan City|id:192574|390|190": "2027-02-17"
   }
  },
  "queues": {
@@ -10344,6 +10349,61 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1097476.png",
     "url": "https://yerevan-city.am/shop/product-details/72911",
     "key": "Yerevan City|id:72911|390|290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կիտրոնաքամիչ պլաստմասե 25-6",
+    "old": 390,
+    "new": 190,
+    "pct": 51,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169056.png",
+    "url": "https://yerevan-city.am/shop/product-details/175457",
+    "key": "Yerevan City|id:175457|390|190"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թուղթ «Ջոյդու» գունավոր Ա4 80գր 50թ",
+    "old": 390,
+    "new": 220,
+    "pct": 44,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1172147.png",
+    "url": "https://yerevan-city.am/shop/product-details/178454",
+    "key": "Yerevan City|id:178454|390|220"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Օրագիր ա/ամսաթվերի Ա5 «Ջոյդու» ՔԴ-15143-25Կ",
+    "old": 390,
+    "new": 190,
+    "pct": 51,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1172308.png",
+    "url": "https://yerevan-city.am/shop/product-details/178609",
+    "key": "Yerevan City|id:178609|390|190"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Համեմունքների տարա խցանե կափ.200մլ 6.5x8.5 ԿՍ17",
+    "old": 390,
+    "new": 170,
+    "pct": 56,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174973.png",
+    "url": "https://yerevan-city.am/shop/product-details/181249",
+    "key": "Yerevan City|id:181249|390|170"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հավաքածու գծագրության համ. «Ջիանֆեն» 3կտ",
+    "old": 390,
+    "new": 190,
+    "pct": 51,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176310.png",
+    "url": "https://yerevan-city.am/shop/product-details/192574",
+    "key": "Yerevan City|id:192574|390|190"
    }
   ]
  },
