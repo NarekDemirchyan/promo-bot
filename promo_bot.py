@@ -29,7 +29,12 @@
     հիմնական նկարը (og:image / iblock), վերցվում է առաջին բավարար մեծը
     (կողմը ≥ 400 px), ոչ թե ամենամեծը, որ ուրիշ ապրանքի նկար չընտրվի։
     Փոքր պատկերը (ցուցակի մանրապատկերը) վերջին տարբերակն է։
-24. Հրապարակումների հաճախությունը՝ STEP_MIN = 30 րոպե (խանութները հերթով)։
+24. Գրաֆիկ՝ ամեն 15 րոպեն մեկ հրապարակում. :00 և :30-ին Yerevan City,
+    :15 և :45-ին SAS։ Մեկ քառորդ ժամում՝ միայն մեկ հրապարակում։ Եթե այդ
+    խանութի հերթը դատարկ է՝ գնում է մյուսինը։
+25. Ապրանքի էջերը (SAS-ի նկարի համար, City-ի ժամկետի համար) բացվում են
+    ՀԵՐԹԱԿԱՆՈՒԹՅԱՄԲ՝ դադարով, զննարկչի վերնագրերով, արգելափակվելու դեպքում՝
+    կրկնակի փորձով. 10 էջ միանգամից բացելը կայքը արգելափակում էր։
 22. SAS-ի կայքը կարդացվում է միայն երբ հերթում ազատ տեղ կա (առնվազն 50)։
     Նախկինում ամեն 15 րոպեն մեկ կարդում էր 45 էջ, ինչը շատ է, ու r.jina.ai-ը
     կարող էր արգելափակել (401)։ Եթե ունես Jina-ի բանալի, գրիր այն GitHub-ի
@@ -59,8 +64,10 @@ DRY = os.environ.get("DRY_RUN", "0") == "1"
 
 STATE = "state-promo.json"
 YE = timezone(timedelta(hours=4))
-STEP_MIN = 30
+PUB_ORDER = ["Yerevan City", "SAS"]
 BATCH_SIZE = 10
+SAS_PHOTO_PAUSE = 1.2
+CITY_DATE_PAUSE = 0.6
 PUB_FROM, PUB_TO = 0, 24
 QUEUE_CAP = 200
 SAS_MIN_ROOM = 50
@@ -99,6 +106,12 @@ HDRS = {
     "Accept": "image/avif,image/webp,image/apng,image/*,*/*;q=0.8",
     "Accept-Language": "hy,ru;q=0.9,en;q=0.8",
 }
+
+# Ապրանքի էջերի համար (HDRS-ում նկարի Accept-ն է, էջի համար սխալ է)։
+PAGE_HDRS = dict(HDRS, **{
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "Upgrade-Insecure-Requests": "1",
+})
 
 BOOST = "https://t.me/boost/sale_promos"
 BUTTON = json.dumps(
@@ -591,12 +604,16 @@ def sas_urls(text):
 def sas_page_images(page):
     """SAS-ի ապրանքի էջի նկարները։ Նախ ուղիղ, ապա (եթե չստացվեց) r.jina.ai-ով։"""
     html = ""
-    try:
-        r = requests.get(page, timeout=45, headers=HDRS)
-        if r.ok:
-            html = r.text
-    except Exception as e:
-        print("SAS քարտ: %s" % e)
+    for t in range(2):
+        try:
+            r = requests.get(page, timeout=45, headers=PAGE_HDRS)
+            html = r.text if r.ok else ""
+        except Exception as e:
+            print("SAS քարտ: %s" % e)
+            html = ""
+        if html and "temporarily closed" not in html:
+            break
+        time.sleep(3)
     urls = sas_urls(html)
     if urls:
         return urls
@@ -674,7 +691,7 @@ def card_until(it):
         return ""
     md = ""
     try:
-        md = requests.get(page, timeout=45, headers=HDRS).text
+        md = requests.get(page, timeout=45, headers=PAGE_HDRS).text
     except Exception as e:
         print("ամսաթիվ: %s" % e)
     if "գործում է" not in (md or ""):
@@ -837,6 +854,8 @@ def batch_text(items):
     return text
 
 def prepare_photo(it, n):
+    if it.get("store") == "SAS":
+        time.sleep(SAS_PHOTO_PAUSE)
     try:
         data, _ = best_photo(it, photo_candidates(it))
     except Exception as e:
@@ -856,7 +875,8 @@ def send_batch(items):
     """Մեկ հրապարակում՝ նկարների ալբոմ + ցուցակ (կոճակով)։ Telegram-ը
     ալբոմի տակ կոճակ չի թույլատրում, ուստի ցուցակը առանձին գրառում է։"""
     text = batch_text(items)
-    with ThreadPoolExecutor(max_workers=4) as ex:
+    workers = 1 if items[0].get("store") == "SAS" else 4
+    with ThreadPoolExecutor(max_workers=workers) as ex:
         photos = list(ex.map(lambda p: prepare_photo(p[1], p[0]),
                              list(enumerate(items, 1))))
     have = [p for p in photos if p]
@@ -903,12 +923,16 @@ def take_batch(q, st, store, now):
         if not cand:
             break
         need = [x for x in cand if not x.get("until")]
+        missing = 0
+        for x in need:
+            x["until"] = card_until(x) or ""
+            if x["until"]:
+                remember(st["seen"].setdefault(store, {}), x, now)
+            else:
+                missing += 1
+            time.sleep(CITY_DATE_PAUSE)
         if need:
-            with ThreadPoolExecutor(max_workers=4) as ex:
-                for x, u in zip(need, ex.map(card_until, need)):
-                    x["until"] = u or ""
-                    if u:
-                        remember(st["seen"].setdefault(store, {}), x, now)
+            print("%s. ժամկետ չգտնվեց %d/%d ապրանքի համար" % (store, missing, len(need)))
         for x in cand:
             if expired(x, now):
                 print("Ակցիան վերջացել է՝ %s (%s)" % (x["title"][:40], x["until"]))
@@ -920,22 +944,19 @@ def take_batch(q, st, store, now):
 
 def publish(st):
     now = datetime.now(YE)
-    last = st.get("last_publish") or ""
-    if last:
-        try:
-            last = datetime.fromisoformat(last)
-        except ValueError:
-            last = None
     if not (PUB_FROM <= now.hour < PUB_TO):
         print("Հրապարակման պատուհանից դուրս (%s)" % now.strftime("%H:%M"))
         return
-    if last and now - last < timedelta(minutes=STEP_MIN):
-        print("Սլոտը դեռ չի հասել")
+    quarter = now.minute // 15
+    slot = "%s:%d" % (now.strftime("%Y-%m-%d %H"), quarter)
+    if st.get("last_slot") == slot:
+        print("Այս քառորդ ժամվա հրապարակումը արդեն եղել է (%s)" % slot)
         return
-    names = list(STORES)
-    for i in range(len(names)):
-        idx = (st.get("rr", 0) + i) % len(names)
-        name = names[idx]
+    # :00 և :30՝ առաջին խանութը (Yerevan City), :15 և :45՝ երկրորդը (SAS)։
+    order = [n for n in PUB_ORDER if n in STORES]
+    first = order[quarter % len(order)]
+    names = [first] + [n for n in order if n != first]
+    for name in names:
         q = st["queues"].get(name) or []
         if not q:
             continue
@@ -950,7 +971,7 @@ def publish(st):
             print("ուղարկելու բացառություն: %s" % e)
             ok = False
         if ok:
-            st["rr"] = (idx + 1) % len(names)
+            st["last_slot"] = slot
             st["last_publish"] = now.isoformat()
         else:
             q[0:0] = batch
