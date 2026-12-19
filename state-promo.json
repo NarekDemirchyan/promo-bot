@@ -6019,131 +6019,21 @@
    "Yerevan City|id:23816|350|270": "2027-02-17",
    "Yerevan City|id:41164|350|260": "2027-02-17",
    "Yerevan City|id:44391|350|280": "2027-02-17",
-   "Yerevan City|id:67061|350|190": "2027-02-17"
+   "Yerevan City|id:67061|350|190": "2027-02-17",
+   "Yerevan City|id:76664|350|280": "2027-02-17",
+   "Yerevan City|id:90127|350|280": "2027-02-17",
+   "Yerevan City|id:101015|350|260": "2027-02-17",
+   "Yerevan City|id:128596|350|260": "2027-02-17",
+   "Yerevan City|id:170193|350|310": "2027-02-17",
+   "Yerevan City|id:170200|350|320": "2027-02-17",
+   "Yerevan City|id:170205|350|320": "2027-02-17",
+   "Yerevan City|id:170206|350|320": "2027-02-17",
+   "Yerevan City|id:173344|350|260": "2027-02-17",
+   "Yerevan City|id:174223|350|260": "2027-02-17"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 1390,
-    "new": 690,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/964693/",
-    "unit": "",
-    "key": "SAS|id:964693|1390|690"
-   },
-   {
-    "store": "SAS",
-    "title": "Իշխան ապխտած «Այսբերգ» 200գ±15",
-    "old": 4690,
-    "new": 3720,
-    "pct": 21,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/kopcheniya_slabosolenaya/886692/",
-    "unit": "",
-    "key": "SAS|id:886692|4690|3720"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 1370,
-    "new": 680,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/850885/",
-    "unit": "",
-    "key": "SAS|id:850885|1370|680"
-   },
-   {
-    "store": "SAS",
-    "title": "Ձիթապտուղ սև կորիզով «Latrovalis Greek» 810գ",
-    "old": 2240,
-    "new": 1750,
-    "pct": 22,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/s_kostochkoy/983086/",
-    "unit": "",
-    "key": "SAS|id:983086|2240|1750"
-   },
-   {
-    "store": "SAS",
-    "title": "Լոլիկ չորացրած ձեթի մեջ «Gourmet LAB» 350գ",
-    "old": 1950,
-    "new": 1720,
-    "pct": 12,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/391/635/6359573334775413.webp",
-    "url": "https://www.sas.am/catalog/baklazhan/596132/",
-    "unit": "",
-    "key": "SAS|id:596132|1950|1720"
-   },
-   {
-    "store": "SAS",
-    "title": "Հյութ բալի «Rauch Bravo» 1լ",
-    "old": 1100,
-    "new": 950,
-    "pct": 14,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/309/267/267635513156072.webp",
-    "url": "https://www.sas.am/catalog/sok/258607/",
-    "unit": "",
-    "key": "SAS|id:258607|1100|950"
-   },
-   {
-    "store": "SAS",
-    "title": "Լոգանքի գել «Nivea Крем и Кокос» 250մլ",
-    "old": 1560,
-    "new": 1280,
-    "pct": 18,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/showergell/88267/",
-    "unit": "",
-    "key": "SAS|id:88267|1560|1280"
-   },
-   {
-    "store": "SAS",
-    "title": "Լոգանքի գել «Nivea» 250մլ",
-    "old": 1790,
-    "new": 1440,
-    "pct": 20,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/showergell/35689/",
-    "unit": "",
-    "key": "SAS|id:35689|1790|1440"
-   },
-   {
-    "store": "SAS",
-    "title": "Լոգանքի կրեմ-գել «Nivea» 500մլ",
-    "old": 2300,
-    "new": 1890,
-    "pct": 18,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/showergell/35688/",
-    "unit": "",
-    "key": "SAS|id:35688|2300|1890"
-   },
-   {
-    "store": "SAS",
-    "title": "Լոգանքի գել «Nivea» 250մլ",
-    "old": 1790,
-    "new": 1440,
-    "pct": 20,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/showergell/35681/",
-    "unit": "",
-    "key": "SAS|id:35681|1790|1440"
-   },
    {
     "store": "SAS",
     "title": "Փրփրուն գինի «Zonin Rose Brut» 0.75լ",
@@ -10275,12 +10165,122 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1112542.png",
     "url": "https://yerevan-city.am/shop/product-details/67061",
     "key": "Yerevan City|id:67061|350|190"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ոսպ 1կգ",
+    "old": 350,
+    "new": 280,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1119132.png",
+    "url": "https://yerevan-city.am/shop/product-details/76664",
+    "key": "Yerevan City|id:76664|350|280"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ձավար «Օտ Գուրմանա» 450գր",
+    "old": 350,
+    "new": 280,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1127319.png",
+    "url": "https://yerevan-city.am/shop/product-details/90127",
+    "key": "Yerevan City|id:90127|350|280"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ.փափուկ «Ձ.Պապ/Ձնեմարդ» զանգակով 19սմ",
+    "old": 350,
+    "new": 260,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1135909.png",
+    "url": "https://yerevan-city.am/shop/product-details/101015",
+    "key": "Yerevan City|id:101015|350|260"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Եզրակ ամանորյա «Տոնածառ»",
+    "old": 350,
+    "new": 260,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1148399.png",
+    "url": "https://yerevan-city.am/shop/product-details/128596",
+    "key": "Yerevan City|id:128596|350|260"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մայոնեզային սոուս «Պրիմո» նուրբ 460գր",
+    "old": 350,
+    "new": 310,
+    "pct": 11,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1163929.png",
+    "url": "https://yerevan-city.am/shop/product-details/170193",
+    "key": "Yerevan City|id:170193|350|310"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կետչուպ «Պրիմո» խորովածի 460գր",
+    "old": 350,
+    "new": 320,
+    "pct": 9,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1163943.png",
+    "url": "https://yerevan-city.am/shop/product-details/170200",
+    "key": "Yerevan City|id:170200|350|320"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կետչուպ «Պրիմո» լոլիկի 460գր",
+    "old": 350,
+    "new": 320,
+    "pct": 9,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1163941.png",
+    "url": "https://yerevan-city.am/shop/product-details/170205",
+    "key": "Yerevan City|id:170205|350|320"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կետչուպ «Պրիմո» չիլի 460գր",
+    "old": 350,
+    "new": 320,
+    "pct": 9,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1163944.png",
+    "url": "https://yerevan-city.am/shop/product-details/170206",
+    "key": "Yerevan City|id:170206|350|320"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Զուգարանակոնքի թարմաց. «Բրայթ» 4/1 օվկիանոս 40գր",
+    "old": 350,
+    "new": 260,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1166945.png",
+    "url": "https://yerevan-city.am/shop/product-details/173344",
+    "key": "Yerevan City|id:173344|350|260"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Արհեստական ձյուն ​​չհալվող 80գր",
+    "old": 350,
+    "new": 260,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167823.png",
+    "url": "https://yerevan-city.am/shop/product-details/174223",
+    "key": "Yerevan City|id:174223|350|260"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-19T13:00:56.059892+04:00",
+ "last_publish": "2026-12-19T13:15:39.048152+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10293,5 +10293,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-19 13:0"
+ "last_slot": "2026-12-19 13:1"
 }
