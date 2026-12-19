@@ -5928,7 +5928,17 @@
    "Yerevan City|id:91550|380|300": "2027-02-17",
    "Yerevan City|id:91549|380|300": "2027-02-17",
    "Yerevan City|id:7065|380|330": "2027-02-17",
-   "Yerevan City|id:879|380|320": "2027-02-17"
+   "Yerevan City|id:879|380|320": "2027-02-17",
+   "Yerevan City|id:8549|375|290": "2027-02-17",
+   "Yerevan City|id:8574|375|290": "2027-02-17",
+   "Yerevan City|id:14497|375|340": "2027-02-17",
+   "Yerevan City|id:20578|375|340": "2027-02-17",
+   "Yerevan City|id:30942|375|340": "2027-02-17",
+   "Yerevan City|id:73813|375|340": "2027-02-17",
+   "Yerevan City|id:84417|375|340": "2027-02-17",
+   "Yerevan City|id:4956|370|340": "2027-02-17",
+   "Yerevan City|id:5725|370|340": "2027-02-17",
+   "Yerevan City|id:8224|370|340": "2027-02-17"
   }
  },
  "queues": {
@@ -10064,6 +10074,116 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1035262.png",
     "url": "https://yerevan-city.am/shop/product-details/879",
     "key": "Yerevan City|id:879|380|320"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Վաֆլի «Սլադոնեժ» սերուցքային կրեմով 170գր",
+    "old": 375,
+    "new": 290,
+    "pct": 23,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1082367.png",
+    "url": "https://yerevan-city.am/shop/product-details/8549",
+    "key": "Yerevan City|id:8549|375|290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Վաֆլի «Սլադոնեժ» եփած խտացրած կաթով 170գր",
+    "old": 375,
+    "new": 290,
+    "pct": 23,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1082368.png",
+    "url": "https://yerevan-city.am/shop/product-details/8574",
+    "key": "Yerevan City|id:8574|375|290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ըմպելիք «Մոգու Մոգու» լիչի-կոկոսի կտորներ 320մլ",
+    "old": 375,
+    "new": 340,
+    "pct": 9,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1063930.png",
+    "url": "https://yerevan-city.am/shop/product-details/14497",
+    "key": "Yerevan City|id:14497|375|340"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ըմպելիք «Մոգու Մոգու» սեխ-կոկոսի կտորներ 320մլ",
+    "old": 375,
+    "new": 340,
+    "pct": 9,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1081528.png",
+    "url": "https://yerevan-city.am/shop/product-details/20578",
+    "key": "Yerevan City|id:20578|375|340"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ըմպելիք «Մոգու Մոգու» արք-կոկոսի կտորներ 320մլ",
+    "old": 375,
+    "new": 340,
+    "pct": 9,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1063931.png",
+    "url": "https://yerevan-city.am/shop/product-details/30942",
+    "key": "Yerevan City|id:30942|375|340"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ըմպելիք «Մոգու Մոգու» ելակ-կոկոսի կտորներ 320մլ",
+    "old": 375,
+    "new": 340,
+    "pct": 9,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1063929.png",
+    "url": "https://yerevan-city.am/shop/product-details/73813",
+    "key": "Yerevan City|id:73813|375|340"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ըմպելիք «Մոգու Մոգու» մանգո-կոկոսի կտորներ 320մլ",
+    "old": 375,
+    "new": 340,
+    "pct": 9,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1063932.png",
+    "url": "https://yerevan-city.am/shop/product-details/84417",
+    "key": "Yerevan City|id:84417|375|340"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Լապշա «Ռոլլտոն» տավարի մսի համով 90գր",
+    "old": 370,
+    "new": 340,
+    "pct": 8,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1054291.png",
+    "url": "https://yerevan-city.am/shop/product-details/4956",
+    "key": "Yerevan City|id:4956|370|340"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Լապշա «Ռոլլտոն» հավի մսի համով 90գր",
+    "old": 370,
+    "new": 340,
+    "pct": 8,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1039726.png",
+    "url": "https://yerevan-city.am/shop/product-details/5725",
+    "key": "Yerevan City|id:5725|370|340"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Օճառ «Տեո» Սուպերմաքսի, ֆրեշ 140գր",
+    "old": 370,
+    "new": 340,
+    "pct": 8,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1035723.png",
+    "url": "https://yerevan-city.am/shop/product-details/8224",
+    "key": "Yerevan City|id:8224|370|340"
    }
   ]
  },
