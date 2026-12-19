@@ -6189,131 +6189,17 @@
    "Yerevan City|id:194830|310|220": "2027-02-17",
    "Yerevan City|id:6943|310|270": "2027-02-17",
    "Yerevan City|id:21804|310|250": "2027-02-17",
-   "Yerevan City|id:74146|310|240": "2027-02-17"
+   "Yerevan City|id:74146|310|240": "2027-02-17",
+   "Yerevan City|id:196158|310|250": "2027-02-17",
+   "Yerevan City|id:153582|310|180": "2027-02-17",
+   "Yerevan City|id:9728|310|240": "2027-02-17",
+   "Yerevan City|id:6404|310|240": "2027-02-17",
+   "Yerevan City|id:175443|300|250": "2027-02-17",
+   "Yerevan City|id:175442|300|250": "2027-02-17"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Ամանորյա ափսե 1 հատ",
-    "old": 2750,
-    "new": 1920,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/blyudnitsa_tarelka_podnos/981760/",
-    "unit": "",
-    "key": "SAS|id:981760|2750|1920"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա բաժակ 1 հատ",
-    "old": 3950,
-    "new": 2760,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/stakany_chashki_kruzhki/981759/",
-    "unit": "",
-    "key": "SAS|id:981759|3950|2760"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա ափսե 1 հատ",
-    "old": 2750,
-    "new": 1920,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/blyudnitsa_tarelka_podnos/981746/",
-    "unit": "",
-    "key": "SAS|id:981746|2750|1920"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա բաժակ 1 հատ",
-    "old": 1950,
-    "new": 1360,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/stakany_chashki_kruzhki/980952/",
-    "unit": "",
-    "key": "SAS|id:980952|1950|1360"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա բաժակ 1 հատ",
-    "old": 1950,
-    "new": 1360,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/stakany_chashki_kruzhki/980951/",
-    "unit": "",
-    "key": "SAS|id:980951|1950|1360"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա բաժակ 1 հատ",
-    "old": 1950,
-    "new": 1360,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/stakany_chashki_kruzhki/980950/",
-    "unit": "",
-    "key": "SAS|id:980950|1950|1360"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա սպասք 2 հատ",
-    "old": 1250,
-    "new": 870,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/vilki_lozhki_nozh/980949/",
-    "unit": "",
-    "key": "SAS|id:980949|1250|870"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 8950,
-    "new": 6260,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/241/654/6549172585871784.webp",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/978645/",
-    "unit": "",
-    "key": "SAS|id:978645|8950|6260"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 8950,
-    "new": 6260,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/978644/",
-    "unit": "",
-    "key": "SAS|id:978644|8950|6260"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 8950,
-    "new": 6260,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/978643/",
-    "unit": "",
-    "key": "SAS|id:978643|8950|6260"
-   },
    {
     "store": "SAS",
     "title": "Ամանորյա խաղալիք 1 հատ",
@@ -10565,12 +10451,78 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1117167.png",
     "url": "https://yerevan-city.am/shop/product-details/74146",
     "key": "Yerevan City|id:74146|310|240"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Անձեռոցիկներ «Կլեոպատրա» եռաշերտ 120հտ",
+    "old": 310,
+    "new": 250,
+    "pct": 19,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181261.png",
+    "url": "https://yerevan-city.am/shop/product-details/196158",
+    "key": "Yerevan City|id:196158|310|250"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սննդային թաղանթ «Հոմ Կոմֆորտ» 15մ",
+    "old": 310,
+    "new": 180,
+    "pct": 42,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1154193.png",
+    "url": "https://yerevan-city.am/shop/product-details/153582",
+    "key": "Yerevan City|id:153582|310|180"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Խոնավ անձեռոցիկներ «Նովիտա» մեյք ափ 15հտ",
+    "old": 310,
+    "new": 240,
+    "pct": 23,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1010580.png",
+    "url": "https://yerevan-city.am/shop/product-details/9728",
+    "key": "Yerevan City|id:9728|310|240"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Խոնավ անձեռոցիկներ «Նովիտա» ինտիմ 15հտ",
+    "old": 310,
+    "new": 240,
+    "pct": 23,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1025965.png",
+    "url": "https://yerevan-city.am/shop/product-details/6404",
+    "key": "Yerevan City|id:6404|310|240"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գազավորված բնական ըմպելիք «Յան» ցիտրուս.խառ.470մլ",
+    "old": 300,
+    "new": 250,
+    "pct": 17,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169072.png",
+    "url": "https://yerevan-city.am/shop/product-details/175443",
+    "key": "Yerevan City|id:175443|300|250"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գազավորված բնական ըմպելիք «Յան» լայմ-կիտրոն 470մլ",
+    "old": 300,
+    "new": 250,
+    "pct": 17,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169071.png",
+    "url": "https://yerevan-city.am/shop/product-details/175442",
+    "key": "Yerevan City|id:175442|300|250"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-19T18:00:57.740473+04:00",
+ "last_publish": "2026-12-19T18:15:36.169517+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10579,9 +10531,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 188,
+ "city_page": 189,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-19 18:0"
+ "last_slot": "2026-12-19 18:1"
 }
