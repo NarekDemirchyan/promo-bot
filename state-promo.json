@@ -5918,7 +5918,10 @@
    "Yerevan City|id:178454|390|220": "2027-02-17",
    "Yerevan City|id:178609|390|190": "2027-02-17",
    "Yerevan City|id:181249|390|170": "2027-02-17",
-   "Yerevan City|id:192574|390|190": "2027-02-17"
+   "Yerevan City|id:192574|390|190": "2027-02-17",
+   "Yerevan City|id:193980|390|260": "2027-02-17",
+   "Yerevan City|id:194377|390|240": "2027-02-17",
+   "Yerevan City|id:195438|390|290": "2027-02-17"
   }
  },
  "queues": {
@@ -10174,6 +10177,39 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176310.png",
     "url": "https://yerevan-city.am/shop/product-details/192574",
     "key": "Yerevan City|id:192574|390|190"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մոխրաման «ԴԿ Գլասս» 10.5սմ 1հտ Ա054",
+    "old": 390,
+    "new": 260,
+    "pct": 33,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177739.png",
+    "url": "https://yerevan-city.am/shop/product-details/193980",
+    "key": "Yerevan City|id:193980|390|260"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ապուրաման խորը կեր. «Կակաչ» 21սմ 1հտ",
+    "old": 390,
+    "new": 240,
+    "pct": 38,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178144.png",
+    "url": "https://yerevan-city.am/shop/product-details/194377",
+    "key": "Yerevan City|id:194377|390|240"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա կպչու նեոնային ՅՑՑ-8",
+    "old": 390,
+    "new": 290,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179236.png",
+    "url": "https://yerevan-city.am/shop/product-details/195438",
+    "key": "Yerevan City|id:195438|390|290"
    }
   ]
  },
@@ -10188,7 +10224,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 184,
+ "city_page": 185,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true
