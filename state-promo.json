@@ -6871,126 +6871,6 @@
    {
     "store": "SAS",
     "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 17500,
-    "new": 12250,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/738/104/1047123752746590.webp",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/974727/",
-    "unit": "",
-    "key": "SAS|id:974727|17500|12250"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 7950,
-    "new": 5560,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/401/125/1253831385051457.webp",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/974726/",
-    "unit": "",
-    "key": "SAS|id:974726|7950|5560"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 13900,
-    "new": 9730,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/974724/",
-    "unit": "",
-    "key": "SAS|id:974724|13900|9730"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 13500,
-    "new": 6750,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/974722/",
-    "unit": "",
-    "key": "SAS|id:974722|13500|6750"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 3950,
-    "new": 1970,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/974721/",
-    "unit": "",
-    "key": "SAS|id:974721|3950|1970"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 7550,
-    "new": 5280,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/974720/",
-    "unit": "",
-    "key": "SAS|id:974720|7550|5280"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 3950,
-    "new": 1970,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/974718/",
-    "unit": "",
-    "key": "SAS|id:974718|3950|1970"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 11500,
-    "new": 8050,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/974716/",
-    "unit": "",
-    "key": "SAS|id:974716|11500|8050"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 19900,
-    "new": 9950,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/974699/",
-    "unit": "",
-    "key": "SAS|id:974699|19900|9950"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա հուշանվեր 1 հատ",
-    "old": 3950,
-    "new": 2760,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/974697/",
-    "unit": "",
-    "key": "SAS|id:974697|3950|2760"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
     "old": 7950,
     "new": 3970,
     "pct": 50,
@@ -11234,7 +11114,7 @@
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-20T14:15:35.749469+04:00",
+ "last_publish": "2026-12-20T14:45:37.607611+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -11247,5 +11127,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-20 14:1"
+ "last_slot": "2026-12-20 14:3"
 }
