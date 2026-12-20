@@ -7116,131 +7116,22 @@
    "Yerevan City|id:167052|19990|11290": "2027-02-18",
    "Yerevan City|id:70167|19950|14990": "2027-02-18",
    "Yerevan City|id:101128|19950|14990": "2027-02-18",
-   "Yerevan City|id:101184|19950|14990": "2027-02-18"
+   "Yerevan City|id:101184|19950|14990": "2027-02-18",
+   "Yerevan City|id:101203|19950|14990": "2027-02-18",
+   "Yerevan City|id:29885|19690|14090": "2027-02-18",
+   "Yerevan City|id:30055|19690|14090": "2027-02-18",
+   "Yerevan City|id:178078|19590|15451": "2027-02-18",
+   "Yerevan City|id:165564|18990|16990": "2027-02-18",
+   "Yerevan City|id:660|18990|17490": "2027-02-18",
+   "Yerevan City|id:177318|18720|16889": "2027-02-18",
+   "Yerevan City|id:1392|18690|17589": "2027-02-18",
+   "Yerevan City|id:167451|18650|14750": "2027-02-18",
+   "Yerevan City|id:7557|18150|16340": "2027-02-18",
+   "Yerevan City|id:18560|17990|16450": "2027-02-18"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Թեյ սև «Curtis Blue Berries Blues» 20*1.8գ",
-    "old": 910,
-    "new": 820,
-    "pct": 10,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/v_paketakh/197829/",
-    "unit": "",
-    "key": "SAS|id:197829|910|820"
-   },
-   {
-    "store": "SAS",
-    "title": "Ատամի մածուկ «Splat Отбеливание Плюс» 130գ",
-    "old": 1570,
-    "new": 1340,
-    "pct": 15,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/dlya_polosti_rta/130433/",
-    "unit": "",
-    "key": "SAS|id:130433|1570|1340"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 8 հատ",
-    "old": 3350,
-    "new": 1670,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/119563/",
-    "unit": "",
-    "key": "SAS|id:119563|3350|1670"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 6 հատ",
-    "old": 3950,
-    "new": 1970,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/117984/",
-    "unit": "",
-    "key": "SAS|id:117984|3950|1970"
-   },
-   {
-    "store": "SAS",
-    "title": "Շոկոլադե կոնֆետներ «Laica»",
-    "old": 10200,
-    "new": 8900,
-    "pct": 13,
-    "until": "06.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/298/746/7462902732017688.webp",
-    "url": "https://www.sas.am/catalog/konfety_razvesnye/77367/",
-    "unit": "1 կգ",
-    "key": "SAS|id:77367|10200|8900"
-   },
-   {
-    "store": "SAS",
-    "title": "Էլեկտրական մարտկոց «Eveready Super Heavy Duty AA» 4հատ",
-    "old": 990,
-    "new": 660,
-    "pct": 33,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/200/044/0446912562855660.webp",
-    "url": "https://www.sas.am/catalog/batareyka/20371/",
-    "unit": "",
-    "key": "SAS|id:20371|990|660"
-   },
-   {
-    "store": "SAS",
-    "title": "Բաստուրմա «Բեկոն Դվին»",
-    "old": 17520,
-    "new": 15190,
-    "pct": 13,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/362/708/708364455563613.webp",
-    "url": "https://www.sas.am/catalog/basturma_i_sudzhuk/20038/",
-    "unit": "1 կգ",
-    "key": "SAS|id:20038|17520|15190"
-   },
-   {
-    "store": "SAS",
-    "title": "Ձողիկներ ծովախեցգետնի «Vici Снежный Краб» 500գ",
-    "old": 2090,
-    "new": 1450,
-    "pct": 31,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/moreprodukt/4181/",
-    "unit": "",
-    "key": "SAS|id:4181|2090|1450"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 890,
-    "new": 620,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/966343/",
-    "unit": "",
-    "key": "SAS|id:966343|890|620"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա լույսեր 11մ",
-    "old": 6950,
-    "new": 3470,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/966161/",
-    "unit": "",
-    "key": "SAS|id:966161|6950|3470"
-   },
    {
     "store": "SAS",
     "title": "Ամանորյա լույսեր 30մ",
@@ -10893,12 +10784,133 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1136073.png",
     "url": "https://yerevan-city.am/shop/product-details/101184",
     "key": "Yerevan City|id:101184|19950|14990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի «Քլո Մանու» կարմիր անապակ 0.75լ",
+    "old": 19950,
+    "new": 14990,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1136092.png",
+    "url": "https://yerevan-city.am/shop/product-details/101203",
+    "key": "Yerevan City|id:101203|19950|14990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շոկոլադե կոնֆետներ «Լինդ» Լինդոր բուլկ, սպիտակ կգ",
+    "old": 19690,
+    "new": 14090,
+    "pct": 28,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1058929.png",
+    "url": "https://yerevan-city.am/shop/product-details/29885",
+    "key": "Yerevan City|id:29885|19690|14090"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շոկոլադե կոնֆետներ «Լինդ» Լինդոր բուլկ, կաթնային կգ",
+    "old": 19690,
+    "new": 14090,
+    "pct": 28,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1058933.png",
+    "url": "https://yerevan-city.am/shop/product-details/30055",
+    "key": "Yerevan City|id:30055|19690|14090"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Օղի «Մամոնտ» Նորթման 0.7լ",
+    "old": 19590,
+    "new": 15451,
+    "pct": 21,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1171754.png",
+    "url": "https://yerevan-city.am/shop/product-details/178078",
+    "key": "Yerevan City|id:178078|19590|15451"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Օղի «Ռոմանով» 1.75լ",
+    "old": 18990,
+    "new": 16990,
+    "pct": 11,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1161300.png",
+    "url": "https://yerevan-city.am/shop/product-details/165564",
+    "key": "Yerevan City|id:165564|18990|16990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոնյակ «Կրեմլին Էվրդ» 15տ (տուփով) 0.5լ",
+    "old": 18990,
+    "new": 17490,
+    "pct": 8,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1051957.png",
+    "url": "https://yerevan-city.am/shop/product-details/660",
+    "key": "Yerevan City|id:660|18990|17490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Լիկյոր-ամարետտո «Ադրիատիկո» Բիանկո, նուշ 0.7լ",
+    "old": 18720,
+    "new": 16889,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170956.png",
+    "url": "https://yerevan-city.am/shop/product-details/177318",
+    "key": "Yerevan City|id:177318|18720|16889"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Վիսկի «Ջիմ Բիմ» Բուրբոն 0.7լ",
+    "old": 18690,
+    "new": 17589,
+    "pct": 6,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1040150.png",
+    "url": "https://yerevan-city.am/shop/product-details/1392",
+    "key": "Yerevan City|id:1392|18690|17589"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Օղի «Մամոնտ» Այվորի, օրգանիկ 0.7լ",
+    "old": 18650,
+    "new": 14750,
+    "pct": 21,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1162829.png",
+    "url": "https://yerevan-city.am/shop/product-details/167451",
+    "key": "Yerevan City|id:167451|18650|14750"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոնյակ «Արքա» 15տ (տուփով) 0.5լ",
+    "old": 18150,
+    "new": 16340,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1052620.png",
+    "url": "https://yerevan-city.am/shop/product-details/7557",
+    "key": "Yerevan City|id:7557|18150|16340"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոնյակ «Նոյ» Հուշանվերային 10տ , տուփ 0.7լ+2բաժ.",
+    "old": 17990,
+    "new": 16450,
+    "pct": 9,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1102131.png",
+    "url": "https://yerevan-city.am/shop/product-details/18560",
+    "key": "Yerevan City|id:18560|17990|16450"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-20T22:03:15.058279+04:00",
+ "last_publish": "2026-12-20T22:17:56.296535+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10911,5 +10923,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-20 22:0"
+ "last_slot": "2026-12-20 22:1"
 }
