@@ -6527,126 +6527,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 5990,
-    "new": 4190,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/975289/",
-    "unit": "",
-    "key": "SAS|id:975289|5990|4190"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա լուսամփոփ 1 հատ",
-    "old": 5990,
-    "new": 2990,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/975278/",
-    "unit": "",
-    "key": "SAS|id:975278|5990|2990"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա լուսամփոփ 1 հատ",
-    "old": 5990,
-    "new": 2990,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/975277/",
-    "unit": "",
-    "key": "SAS|id:975277|5990|2990"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա ժապավեն 1 հատ",
-    "old": 790,
-    "new": 390,
-    "pct": 51,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/975275/",
-    "unit": "",
-    "key": "SAS|id:975275|790|390"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 890,
-    "new": 620,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/975271/",
-    "unit": "",
-    "key": "SAS|id:975271|890|620"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 5590,
-    "new": 3910,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/975267/",
-    "unit": "",
-    "key": "SAS|id:975267|5590|3910"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 49900,
-    "new": 24950,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/975266/",
-    "unit": "",
-    "key": "SAS|id:975266|49900|24950"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա հուշանվեր 1 հատ",
-    "old": 4790,
-    "new": 3350,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/975265/",
-    "unit": "",
-    "key": "SAS|id:975265|4790|3350"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 4390,
-    "new": 3070,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/975263/",
-    "unit": "",
-    "key": "SAS|id:975263|4390|3070"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 4390,
-    "new": 3070,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/975262/",
-    "unit": "",
-    "key": "SAS|id:975262|4390|3070"
-   },
-   {
-    "store": "SAS",
     "title": "Ամանորյա խաղալիք 1 հատ",
     "old": 7190,
     "new": 3590,
@@ -10771,7 +10651,7 @@
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-20T04:45:40.783110+04:00",
+ "last_publish": "2026-12-20T05:15:40.629587+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10784,5 +10664,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-20 04:3"
+ "last_slot": "2026-12-20 05:1"
 }
