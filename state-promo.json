@@ -6618,131 +6618,14 @@
    "Yerevan City|id:130871|220|190": "2027-02-18",
    "Yerevan City|id:130872|220|190": "2027-02-18",
    "Yerevan City|id:130874|220|190": "2027-02-18",
-   "Yerevan City|id:130875|220|190": "2027-02-18"
+   "Yerevan City|id:130875|220|190": "2027-02-18",
+   "Yerevan City|id:130878|220|190": "2027-02-18",
+   "Yerevan City|id:174470|220|120": "2027-02-18",
+   "Yerevan City|id:11241|210|190": "2027-02-18"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Սուրճ լուծվող «Jardin Guatemala Atitlan» 95գ",
-    "old": 3050,
-    "new": 2290,
-    "pct": 25,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/rastvorimyy_kofe/83030/",
-    "unit": "",
-    "key": "SAS|id:83030|3050|2290"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա եղևնի 210սմ",
-    "old": 69500,
-    "new": 34750,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnyaya_elka/44976/",
-    "unit": "",
-    "key": "SAS|id:44976|69500|34750"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա եղևնի 180սմ",
-    "old": 49500,
-    "new": 24750,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnyaya_elka/44970/",
-    "unit": "",
-    "key": "SAS|id:44970|49500|24750"
-   },
-   {
-    "store": "SAS",
-    "title": "Ուլունքներից շղթա 10մ",
-    "old": 1970,
-    "new": 980,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/41341/",
-    "unit": "",
-    "key": "SAS|id:41341|1970|980"
-   },
-   {
-    "store": "SAS",
-    "title": "Էլեկտրական մարտկոց «Energizer AA LR6» 2հատ",
-    "old": 1090,
-    "new": 570,
-    "pct": 48,
-    "until": "04.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/batareyka/20347/",
-    "unit": "",
-    "key": "SAS|id:20347|1090|570"
-   },
-   {
-    "store": "SAS",
-    "title": "Դեմքի դիմակ «Garnier Skin Naturals» 28գ",
-    "old": 790,
-    "new": 570,
-    "pct": 28,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/vse_dlya_litsa/7245/",
-    "unit": "",
-    "key": "SAS|id:7245|790|570"
-   },
-   {
-    "store": "SAS",
-    "title": "Նեկտար ելակի և բանանի «Յան» 930մլ",
-    "old": 1090,
-    "new": 990,
-    "pct": 9,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/sok/4309/",
-    "unit": "",
-    "key": "SAS|id:4309|1090|990"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 7990,
-    "new": 3990,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/975239/",
-    "unit": "",
-    "key": "SAS|id:975239|7990|3990"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 5990,
-    "new": 2990,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/975238/",
-    "unit": "",
-    "key": "SAS|id:975238|5990|2990"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 5990,
-    "new": 2990,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/975237/",
-    "unit": "",
-    "key": "SAS|id:975237|5990|2990"
-   },
    {
     "store": "SAS",
     "title": "Լիմոնադ ֆեյխոայի «Zedazeni» 0.5լ",
@@ -10634,12 +10517,45 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1150444.png",
     "url": "https://yerevan-city.am/shop/product-details/130875",
     "key": "Yerevan City|id:130875|220|190"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հյութ պարունակող ըմպելիք «ՎիտաԳո» ելակ 200մլ",
+    "old": 220,
+    "new": 190,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1150447.png",
+    "url": "https://yerevan-city.am/shop/product-details/130878",
+    "key": "Yerevan City|id:130878|220|190"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թաս պլաստմասե «Դունյա» 1լ",
+    "old": 220,
+    "new": 120,
+    "pct": 45,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168074.png",
+    "url": "https://yerevan-city.am/shop/product-details/174470",
+    "key": "Yerevan City|id:174470|220|120"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պանիր հալած «Հոխլանդ» խոզապուխտով 50գր",
+    "old": 210,
+    "new": 190,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1045096.png",
+    "url": "https://yerevan-city.am/shop/product-details/11241",
+    "key": "Yerevan City|id:11241|210|190"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-20T08:01:15.596268+04:00",
+ "last_publish": "2026-12-20T08:15:40.597994+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10648,9 +10564,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 195,
+ "city_page": 196,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-20 08:0"
+ "last_slot": "2026-12-20 08:1"
 }
