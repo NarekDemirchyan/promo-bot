@@ -6933,131 +6933,19 @@
    "Yerevan City|id:4497|120|95": "2027-02-18",
    "Yerevan City|id:6359|120|95": "2027-02-18",
    "Yerevan City|id:8216|120|95": "2027-02-18",
-   "Yerevan City|id:11033|120|95": "2027-02-18"
+   "Yerevan City|id:11033|120|95": "2027-02-18",
+   "Yerevan City|id:192891|120|70": "2027-02-18",
+   "Yerevan City|id:192565|120|60": "2027-02-18",
+   "Yerevan City|id:170561|120|95": "2027-02-18",
+   "Yerevan City|id:50107|120|95": "2027-02-18",
+   "Yerevan City|id:19052|120|70": "2027-02-18",
+   "Yerevan City|id:17262|120|95": "2027-02-18",
+   "Yerevan City|id:16830|120|95": "2027-02-18",
+   "Yerevan City|id:15217|120|85": "2027-02-18"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 1850,
-    "new": 920,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/974622/",
-    "unit": "",
-    "key": "SAS|id:974622|1850|920"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 5950,
-    "new": 2970,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/974618/",
-    "unit": "",
-    "key": "SAS|id:974618|5950|2970"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 9950,
-    "new": 6960,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/974616/",
-    "unit": "",
-    "key": "SAS|id:974616|9950|6960"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 2 հատ",
-    "old": 1850,
-    "new": 920,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/974609/",
-    "unit": "",
-    "key": "SAS|id:974609|1850|920"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 1890,
-    "new": 940,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/974608/",
-    "unit": "",
-    "key": "SAS|id:974608|1890|940"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 1890,
-    "new": 940,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/974607/",
-    "unit": "",
-    "key": "SAS|id:974607|1890|940"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 1890,
-    "new": 940,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/974606/",
-    "unit": "",
-    "key": "SAS|id:974606|1890|940"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 1890,
-    "new": 940,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/974605/",
-    "unit": "",
-    "key": "SAS|id:974605|1890|940"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 4590,
-    "new": 2290,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/974603/",
-    "unit": "",
-    "key": "SAS|id:974603|4590|2290"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 2390,
-    "new": 1190,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/974600/",
-    "unit": "",
-    "key": "SAS|id:974600|2390|1190"
-   },
    {
     "store": "SAS",
     "title": "Ամանորյա խաղալիք 1 հատ",
@@ -11153,12 +11041,100 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1069181.png",
     "url": "https://yerevan-city.am/shop/product-details/11033",
     "key": "Yerevan City|id:11033|120|95"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գրչատուփ «Միդգո» նախշերով 23x12սմ 018-Ա6",
+    "old": 120,
+    "new": 70,
+    "pct": 42,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176639.png",
+    "url": "https://yerevan-city.am/shop/product-details/192891",
+    "key": "Yerevan City|id:192891|120|70"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Նրբագիծ-գրիչ «Սքայ Գլորի» 7մլ ՍԳ-51027",
+    "old": 120,
+    "new": 60,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176292.png",
+    "url": "https://yerevan-city.am/shop/product-details/192565",
+    "key": "Yerevan City|id:192565|120|60"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կապուչինո «Դելիզիո Կաֆֆինո» շոկ.փշրանքով 25գր",
+    "old": 120,
+    "new": 95,
+    "pct": 21,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1164277.png",
+    "url": "https://yerevan-city.am/shop/product-details/170561",
+    "key": "Yerevan City|id:170561|120|95"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մաստակ «Դիրոլ» ածուխով, անանուխ 13.6գր",
+    "old": 120,
+    "new": 95,
+    "pct": 21,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1106644.png",
+    "url": "https://yerevan-city.am/shop/product-details/50107",
+    "key": "Yerevan City|id:50107|120|95"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գրչատուփ «Դինգլի» վանդակավոր 23x12սմ 617-Ա6",
+    "old": 120,
+    "new": 70,
+    "pct": 42,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1033387.png",
+    "url": "https://yerevan-city.am/shop/product-details/19052",
+    "key": "Yerevan City|id:19052|120|70"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մաստակ «Դիրոլ» ելակ և կեռաս 13.6գր",
+    "old": 120,
+    "new": 95,
+    "pct": 21,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1053203.png",
+    "url": "https://yerevan-city.am/shop/product-details/17262",
+    "key": "Yerevan City|id:17262|120|95"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մաստակ «Դիրոլ» սառցե անանուխ 13.6գր",
+    "old": 120,
+    "new": 95,
+    "pct": 21,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1038646.png",
+    "url": "https://yerevan-city.am/shop/product-details/16830",
+    "key": "Yerevan City|id:16830|120|95"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պոլիէթիլենային տոպրակ «Երևան Սիթի» Զվարթնոց, փոքր",
+    "old": 120,
+    "new": 85,
+    "pct": 29,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1005866.png",
+    "url": "https://yerevan-city.am/shop/product-details/15217",
+    "key": "Yerevan City|id:15217|120|85"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-20T16:30:50.479599+04:00",
+ "last_publish": "2026-12-20T16:45:38.500137+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -11167,9 +11143,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 199,
+ "city_page": 200,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-20 16:2"
+ "last_slot": "2026-12-20 16:3"
 }
