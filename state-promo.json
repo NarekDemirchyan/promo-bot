@@ -6716,126 +6716,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 2990,
-    "new": 2090,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnyaya_elka/975165/",
-    "unit": "",
-    "key": "SAS|id:975165|2990|2090"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 7190,
-    "new": 5030,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/975161/",
-    "unit": "",
-    "key": "SAS|id:975161|7190|5030"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա հուշանվեր 1 հատ",
-    "old": 1190,
-    "new": 830,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/975159/",
-    "unit": "",
-    "key": "SAS|id:975159|1190|830"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա լույսեր 10մ",
-    "old": 9950,
-    "new": 4970,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/975155/",
-    "unit": "",
-    "key": "SAS|id:975155|9950|4970"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա լույսեր 8մ",
-    "old": 4950,
-    "new": 2470,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/975154/",
-    "unit": "",
-    "key": "SAS|id:975154|4950|2470"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա լույսեր 30մ",
-    "old": 13900,
-    "new": 6950,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/975153/",
-    "unit": "",
-    "key": "SAS|id:975153|13900|6950"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա լույսեր 30մ",
-    "old": 13900,
-    "new": 6950,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/975151/",
-    "unit": "",
-    "key": "SAS|id:975151|13900|6950"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա լույսեր 15մ",
-    "old": 9990,
-    "new": 4990,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/975150/",
-    "unit": "",
-    "key": "SAS|id:975150|9990|4990"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 2990,
-    "new": 2090,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnyaya_elka/975148/",
-    "unit": "",
-    "key": "SAS|id:975148|2990|2090"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 46սմ",
-    "old": 2990,
-    "new": 2090,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnyaya_elka/975147/",
-    "unit": "",
-    "key": "SAS|id:975147|2990|2090"
-   },
-   {
-    "store": "SAS",
     "title": "Պանիր հալած սերուցքային «President» 400գ",
     "old": 2580,
     "new": 1750,
@@ -10840,7 +10720,7 @@
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-20T10:15:38.766552+04:00",
+ "last_publish": "2026-12-20T10:45:38.803583+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10853,5 +10733,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-20 10:1"
+ "last_slot": "2026-12-20 10:3"
 }
