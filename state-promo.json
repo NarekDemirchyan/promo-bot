@@ -3627,7 +3627,13 @@
    "SAS|id:98358|5250|4490": "2027-01-03",
    "SAS|id:6040|990|930": "2027-01-03",
    "SAS|id:4318|2470|1790": "2026-12-31",
-   "SAS|id:3305|790|570": "2027-01-03"
+   "SAS|id:3305|790|570": "2027-01-03",
+   "SAS|id:864919|2950|2060": "2027-01-18",
+   "SAS|id:735595|12900|10900": "2027-01-11",
+   "SAS|id:682636|600|350": "2027-01-28",
+   "SAS|id:144102|580|430": "2026-12-31",
+   "SAS|id:87130|970|920": "2027-01-03",
+   "SAS|id:34592|1260|1050": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -7100,131 +7106,20 @@
    "Yerevan City|id:191633|21990|19101": "2027-02-18",
    "Yerevan City|id:167481|21990|11490": "2027-02-18",
    "Yerevan City|id:4985|21990|9020": "2027-02-18",
-   "Yerevan City|id:1002|21990|19989": "2027-02-18"
+   "Yerevan City|id:1002|21990|19989": "2027-02-18",
+   "Yerevan City|id:101119|21950|16989": "2027-02-18",
+   "Yerevan City|id:175927|21000|15051": "2027-02-18",
+   "Yerevan City|id:132889|20500|18989": "2027-02-18",
+   "Yerevan City|id:158559|20120|19154": "2027-02-18",
+   "Yerevan City|id:70162|19990|14991": "2027-02-18",
+   "Yerevan City|id:161524|19990|9995": "2027-02-18",
+   "Yerevan City|id:167052|19990|11290": "2027-02-18",
+   "Yerevan City|id:70167|19950|14990": "2027-02-18",
+   "Yerevan City|id:101128|19950|14990": "2027-02-18"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 23900,
-    "new": 11950,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/964539/",
-    "unit": "",
-    "key": "SAS|id:964539|23900|11950"
-   },
-   {
-    "store": "SAS",
-    "title": "Շամպուն «Nivea Men Deep» 250մլ",
-    "old": 1680,
-    "new": 1550,
-    "pct": 8,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/dlya_volos2/938658/",
-    "unit": "",
-    "key": "SAS|id:938658|1680|1550"
-   },
-   {
-    "store": "SAS",
-    "title": "Ձեթ դդմի «Kotanyi Gourmet» 250մլ",
-    "old": 8180,
-    "new": 6590,
-    "pct": 19,
-    "until": "28.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/rastitelnoe/918141/",
-    "unit": "",
-    "key": "SAS|id:918141|8180|6590"
-   },
-   {
-    "store": "SAS",
-    "title": "Միջադիրներ «Always Ultra Platinum Night» 5 հատ",
-    "old": 1130,
-    "new": 1070,
-    "pct": 5,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/dlya_intimnoy_gigieny2/913524/",
-    "unit": "",
-    "key": "SAS|id:913524|1130|1070"
-   },
-   {
-    "store": "SAS",
-    "title": "Անձեռոցիկ խոնավ մանկական «Smile Baby» 100 հատ",
-    "old": 1090,
-    "new": 930,
-    "pct": 15,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/podguzniki/858439/",
-    "unit": "",
-    "key": "SAS|id:858439|1090|930"
-   },
-   {
-    "store": "SAS",
-    "title": "Օղի «Архангельская Выдержанная» 0.5լ",
-    "old": 6150,
-    "new": 5690,
-    "pct": 7,
-    "until": "08.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/importnoe/855631/",
-    "unit": "",
-    "key": "SAS|id:855631|6150|5690"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա մոմ 2 հատ",
-    "old": 3950,
-    "new": 1970,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/853811/",
-    "unit": "",
-    "key": "SAS|id:853811|3950|1970"
-   },
-   {
-    "store": "SAS",
-    "title": "Շոկոլադե սալիկ պիստակով և կոնաֆայով «Chikalab Chikasport Dubai» 100գ",
-    "old": 3490,
-    "new": 2870,
-    "pct": 18,
-    "until": "07.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/399/766/7665033262821365.webp",
-    "url": "https://www.sas.am/catalog/plitka/759169/",
-    "unit": "",
-    "key": "SAS|id:759169|3490|2870"
-   },
-   {
-    "store": "SAS",
-    "title": "Կարտոֆիլ ֆրի սառեցված «Farm Frites» 1000գ",
-    "old": 1840,
-    "new": 1520,
-    "pct": 17,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/177/581/581137392732315.webp",
-    "url": "https://www.sas.am/catalog/frukty_ovoshchi_yagody/742079/",
-    "unit": "",
-    "key": "SAS|id:742079|1840|1520"
-   },
-   {
-    "store": "SAS",
-    "title": "Լեչո «Gourmet LAB» 350գ",
-    "old": 1120,
-    "new": 990,
-    "pct": 12,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/502/040/040190849045518.webp",
-    "url": "https://www.sas.am/catalog/baklazhan/673439/",
-    "unit": "",
-    "key": "SAS|id:673439|1120|990"
-   },
    {
     "store": "SAS",
     "title": "Թեյ սև «Curtis Blue Berries Blues» 20*1.8գ",
@@ -8844,6 +8739,78 @@
     "url": "https://www.sas.am/catalog/vse_dlya_litsa/3305/",
     "unit": "",
     "key": "SAS|id:3305|790|570"
+   },
+   {
+    "store": "SAS",
+    "title": "Ամանորյա բաժակ 1 հատ",
+    "old": 2950,
+    "new": 2060,
+    "pct": 30,
+    "until": "15.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/stakany_chashki_kruzhki/864919/",
+    "unit": "",
+    "key": "SAS|id:864919|2950|2060"
+   },
+   {
+    "store": "SAS",
+    "title": "Օղի «Նալբանդյան Բլեք» 0.5լ",
+    "old": 12900,
+    "new": 10900,
+    "pct": 16,
+    "until": "08.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/armyanskoe_vodka/735595/",
+    "unit": "",
+    "key": "SAS|id:735595|12900|10900"
+   },
+   {
+    "store": "SAS",
+    "title": "Ոչ ալկոհոլային գազավորված ըմպելիք մոխիտոյի «Fonti di Crodo» 0.33լ",
+    "old": 600,
+    "new": 350,
+    "pct": 42,
+    "until": "25.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/osvezhayushchiy_napitok/682636/",
+    "unit": "",
+    "key": "SAS|id:682636|600|350"
+   },
+   {
+    "store": "SAS",
+    "title": "Հազրեվարդ «Kotanyi» 15գ",
+    "old": 580,
+    "new": 430,
+    "pct": 26,
+    "until": "28.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/567/899/899467338368936.webp",
+    "url": "https://www.sas.am/catalog/spicess/144102/",
+    "unit": "",
+    "key": "SAS|id:144102|580|430"
+   },
+   {
+    "store": "SAS",
+    "title": "Ձեռքերի կրեմ «Nivea Soothing Care» 75մլ",
+    "old": 970,
+    "new": 920,
+    "pct": 5,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/vse_dlya_ukhoda_za_rukami_ustarelo/87130/",
+    "unit": "",
+    "key": "SAS|id:87130|970|920"
+   },
+   {
+    "store": "SAS",
+    "title": "Լոգանքի կրեմ-գել «Le Petit Marseillais» 250մլ",
+    "old": 1260,
+    "new": 1050,
+    "pct": 17,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/649/329/32912490549984.webp",
+    "url": "https://www.sas.am/catalog/showergell/34592/",
+    "unit": "",
+    "key": "SAS|id:34592|1260|1050"
    }
   ],
   "Yerevan City": [
@@ -10936,12 +10903,111 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1047038.png",
     "url": "https://yerevan-city.am/shop/product-details/1002",
     "key": "Yerevan City|id:1002|21990|19989"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի «Շատո Պուժուխ» Մուլիսեն Մեդոկ, կարմ.չոր 0.75լ",
+    "old": 21950,
+    "new": 16989,
+    "pct": 23,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1136007.png",
+    "url": "https://yerevan-city.am/shop/product-details/101119",
+    "key": "Yerevan City|id:101119|21950|16989"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոնֆ.հավաքածու «Լինդ» Սվիս Լաքշրի Սելեքշն 410գր",
+    "old": 21000,
+    "new": 15051,
+    "pct": 28,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169551.png",
+    "url": "https://yerevan-city.am/shop/product-details/175927",
+    "key": "Yerevan City|id:175927|21000|15051"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Վիսկի «Ջոննի Վոլքեր» Ռեդ Լեյբլ 1լ",
+    "old": 20500,
+    "new": 18989,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1152306.png",
+    "url": "https://yerevan-city.am/shop/product-details/132889",
+    "key": "Yerevan City|id:132889|20500|18989"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Վիսկի «Բլեք Սմոք» Օրիգինալ 8տ (տուփով) 1լ",
+    "old": 20120,
+    "new": 19154,
+    "pct": 5,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1156196.png",
+    "url": "https://yerevan-city.am/shop/product-details/158559",
+    "key": "Yerevan City|id:158559|20120|19154"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի «Մեզոն Կաստել» Շատ.դյու Պապ, կարմիր չոր 0.75լ",
+    "old": 19990,
+    "new": 14991,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1114226.png",
+    "url": "https://yerevan-city.am/shop/product-details/70162",
+    "key": "Yerevan City|id:70162|19990|14991"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառ կանաչ 210սմ ԳՍ24028-4/0826006",
+    "old": 19990,
+    "new": 9995,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1159164.png",
+    "url": "https://yerevan-city.am/shop/product-details/161524",
+    "key": "Yerevan City|id:161524|19990|9995"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Արդուկի սեղան «Դ.Հոմ» 138x36սմ ԱյԲ-03",
+    "old": 19990,
+    "new": 11290,
+    "pct": 44,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1162671.png",
+    "url": "https://yerevan-city.am/shop/product-details/167052",
+    "key": "Yerevan City|id:167052|19990|11290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի «Շատո» Սիրան Մարգո, կարմիր չոր 0.75լ",
+    "old": 19950,
+    "new": 14990,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1114230.png",
+    "url": "https://yerevan-city.am/shop/product-details/70167",
+    "key": "Yerevan City|id:70167|19950|14990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի «Գուլի» Կոս դ՛Էստոուրնել, կարմիր անապակ 0.7",
+    "old": 19950,
+    "new": 14990,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1136016.png",
+    "url": "https://yerevan-city.am/shop/product-details/101128",
+    "key": "Yerevan City|id:101128|19950|14990"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-20T21:36:26.798865+04:00",
+ "last_publish": "2026-12-20T21:50:49.216868+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10950,9 +11016,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 3,
+ "city_page": 4,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-20 21:2"
+ "last_slot": "2026-12-20 21:3"
 }
