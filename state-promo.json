@@ -6585,131 +6585,18 @@
    "Yerevan City|id:194641|240|215": "2027-02-18",
    "Yerevan City|id:194642|240|215": "2027-02-18",
    "Yerevan City|id:194841|240|190": "2027-02-18",
-   "Yerevan City|id:1167|240|170": "2027-02-18"
+   "Yerevan City|id:1167|240|170": "2027-02-18",
+   "Yerevan City|id:17229|240|175": "2027-02-18",
+   "Yerevan City|id:17252|240|175": "2027-02-18",
+   "Yerevan City|id:70078|240|175": "2027-02-18",
+   "Yerevan City|id:70079|240|175": "2027-02-18",
+   "Yerevan City|id:98500|240|175": "2027-02-18",
+   "Yerevan City|id:193782|240|175": "2027-02-18",
+   "Yerevan City|id:5642|230|190": "2027-02-18"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 1390,
-    "new": 690,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/964049/",
-    "unit": "",
-    "key": "SAS|id:964049|1390|690"
-   },
-   {
-    "store": "SAS",
-    "title": "Շամպուն «Dove Coconut Oil Damage Expert» 375մլ",
-    "old": 2390,
-    "new": 2100,
-    "pct": 12,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/dlya_volos2/950881/",
-    "unit": "",
-    "key": "SAS|id:950881|2390|2100"
-   },
-   {
-    "store": "SAS",
-    "title": "Գարեջուր «Դարգետ Արմենիան Իմփերիալ Ստաուտ» 0․33լ",
-    "old": 1450,
-    "new": 1150,
-    "pct": 21,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/armyanskoe/948851/",
-    "unit": "",
-    "key": "SAS|id:948851|1450|1150"
-   },
-   {
-    "store": "SAS",
-    "title": "Դոնաթ սպիտակուցային շոկոլադե միջուկով «Fitness Shock Chocolate» 70գ",
-    "old": 1040,
-    "new": 730,
-    "pct": 30,
-    "until": "07.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/151/659/6598041774682479.webp",
-    "url": "https://www.sas.am/catalog/desert_biskvit/902788/",
-    "unit": "",
-    "key": "SAS|id:902788|1040|730"
-   },
-   {
-    "store": "SAS",
-    "title": "Վարտիք-տակդիրներ «Merries XXL» 15-28կգ, 24 հատ",
-    "old": 11080,
-    "new": 9990,
-    "pct": 10,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/276/752/7528133658660072.webp",
-    "url": "https://www.sas.am/catalog/podguzniki/867515/",
-    "unit": "",
-    "key": "SAS|id:867515|11080|9990"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա նվերի փաթեթավորման թուղթ 1 հատ",
-    "old": 790,
-    "new": 390,
-    "pct": 51,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/247/405/4051122006791000.webp",
-    "url": "https://www.sas.am/catalog/podarochnye_aksessuary/853751/",
-    "unit": "",
-    "key": "SAS|id:853751|790|390"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա եղևնի 180սմ",
-    "old": 79500,
-    "new": 39750,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnyaya_elka/851144/",
-    "unit": "",
-    "key": "SAS|id:851144|79500|39750"
-   },
-   {
-    "store": "SAS",
-    "title": "Գարեջուր «Վիմպել Պիլսներ» 0.33լ",
-    "old": 690,
-    "new": 580,
-    "pct": 16,
-    "until": "05.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/armyanskoe/799516/",
-    "unit": "",
-    "key": "SAS|id:799516|690|580"
-   },
-   {
-    "store": "SAS",
-    "title": "Փրփրուն գինի «JP. Chenet 24 Carat Gold» 0.75լ",
-    "old": 8390,
-    "new": 7590,
-    "pct": 10,
-    "until": "08.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/shampanskoe_igristoe_vino/794470/",
-    "unit": "",
-    "key": "SAS|id:794470|8390|7590"
-   },
-   {
-    "store": "SAS",
-    "title": "Փրփրուն գինի «Mondoro Prosecco» 0.75լ",
-    "old": 8220,
-    "new": 5890,
-    "pct": 28,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/shampanskoe_igristoe_vino/792554/",
-    "unit": "",
-    "key": "SAS|id:792554|8220|5890"
-   },
    {
     "store": "SAS",
     "title": "Շտրուդել «Պանացեա» 500գ",
@@ -10928,12 +10815,89 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1088165.png",
     "url": "https://yerevan-city.am/shop/product-details/1167",
     "key": "Yerevan City|id:1167|240|170"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Վարսակի շիլա «Բիստրով» ելակ և կաթ 40գր",
+    "old": 240,
+    "new": 175,
+    "pct": 27,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1082876.png",
+    "url": "https://yerevan-city.am/shop/product-details/17229",
+    "key": "Yerevan City|id:17229|240|175"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Վարսակի շիլա «Բիստրով» հապալաս 40գր",
+    "old": 240,
+    "new": 175,
+    "pct": 27,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1082877.png",
+    "url": "https://yerevan-city.am/shop/product-details/17252",
+    "key": "Yerevan City|id:17252|240|175"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Վարսակի շիլա «Բիստրով» անտառային հատապտուղներ40գ",
+    "old": 240,
+    "new": 175,
+    "pct": 27,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1114151.png",
+    "url": "https://yerevan-city.am/shop/product-details/70078",
+    "key": "Yerevan City|id:70078|240|175"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Վարսակի շիլա «Բիստրով» չամիչ և ընդեղեն 40գր",
+    "old": 240,
+    "new": 175,
+    "pct": 27,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1114152.png",
+    "url": "https://yerevan-city.am/shop/product-details/70079",
+    "key": "Yerevan City|id:70079|240|175"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Վարսակի շիլա «Բիստրով» ելակ, դեղձ և խնձոր 35գր",
+    "old": 240,
+    "new": 175,
+    "pct": 27,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1133978.png",
+    "url": "https://yerevan-city.am/shop/product-details/98500",
+    "key": "Yerevan City|id:98500|240|175"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Վարսակի շիլա «Բիստրով» կարմիր հապալաս և մեղր 40գր",
+    "old": 240,
+    "new": 175,
+    "pct": 27,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177540.png",
+    "url": "https://yerevan-city.am/shop/product-details/193782",
+    "key": "Yerevan City|id:193782|240|175"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թխվածքաբլիթ «Յուբիլեյնոյե» ավանդական 112գր",
+    "old": 230,
+    "new": 190,
+    "pct": 17,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1047178.png",
+    "url": "https://yerevan-city.am/shop/product-details/5642",
+    "key": "Yerevan City|id:5642|230|190"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-20T06:30:46.131777+04:00",
+ "last_publish": "2026-12-20T06:45:43.076343+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10942,9 +10906,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 194,
+ "city_page": 195,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-20 06:2"
+ "last_slot": "2026-12-20 06:3"
 }
