@@ -8679,116 +8679,6 @@
   "Yerevan City": [
    {
     "store": "Yerevan City",
-    "title": "Կրուասան «Բոնո» վանիլային 80գր",
-    "old": 350,
-    "new": 250,
-    "pct": 29,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178423.png",
-    "url": "https://yerevan-city.am/shop/product-details/194620",
-    "key": "Yerevan City|id:194620|350|250"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կրուասան «Բոնո» շոկոլադե 80գր",
-    "old": 350,
-    "new": 250,
-    "pct": 29,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178422.png",
-    "url": "https://yerevan-city.am/shop/product-details/194619",
-    "key": "Yerevan City|id:194619|350|250"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Էներգետիկ ըմպելիք «Հար» Տեսլա, մանգ-մար.թ/տ 330մլ",
-    "old": 350,
-    "new": 244,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178420.png",
-    "url": "https://yerevan-city.am/shop/product-details/194617",
-    "key": "Yerevan City|id:194617|350|244"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Էներգետիկ ըմպելիք «Հար» Տեսլա, հատապտղ. թ/տ 330մլ",
-    "old": 350,
-    "new": 244,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178418.png",
-    "url": "https://yerevan-city.am/shop/product-details/194615",
-    "key": "Yerevan City|id:194615|350|244"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Աքցան մետաղական «ՏՀԼ»",
-    "old": 350,
-    "new": 175,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178146.png",
-    "url": "https://yerevan-city.am/shop/product-details/194379",
-    "key": "Yerevan City|id:194379|350|175"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գոգաթիակ+խոզանակ սեղանի համար «Մաքսել» Յ-424",
-    "old": 350,
-    "new": 210,
-    "pct": 40,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177712.png",
-    "url": "https://yerevan-city.am/shop/product-details/193944",
-    "key": "Yerevan City|id:193944|350|210"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գրչատուփ մետաղ. ԶԼ-107",
-    "old": 350,
-    "new": 190,
-    "pct": 46,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176904.png",
-    "url": "https://yerevan-city.am/shop/product-details/193154",
-    "key": "Yerevan City|id:193154|350|190"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հավաքածու գծագրության համ. «ՍյաոԲոՇի» 7կտ",
-    "old": 350,
-    "new": 190,
-    "pct": 46,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176297.png",
-    "url": "https://yerevan-city.am/shop/product-details/192570",
-    "key": "Yerevan City|id:192570|350|190"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մայոնեզ «Սլոբոդա» լորի ձվով 67% 200մլ",
-    "old": 350,
-    "new": 320,
-    "pct": 9,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175338.png",
-    "url": "https://yerevan-city.am/shop/product-details/191619",
-    "key": "Yerevan City|id:191619|350|320"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մայոնեզ «Սլոբոդա» Պրովանսալ 67% 200մլ",
-    "old": 350,
-    "new": 310,
-    "pct": 11,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1040487.png",
-    "url": "https://yerevan-city.am/shop/product-details/5673",
-    "key": "Yerevan City|id:5673|350|310"
-   },
-   {
-    "store": "Yerevan City",
     "title": "Հանքային ջուր «Նաբեղլավի» պ/տ 0.5լ",
     "old": 350,
     "new": 310,
@@ -10881,7 +10771,7 @@
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-20T04:15:36.744306+04:00",
+ "last_publish": "2026-12-20T04:31:09.426528+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10894,5 +10784,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-20 04:1"
+ "last_slot": "2026-12-20 04:2"
 }
