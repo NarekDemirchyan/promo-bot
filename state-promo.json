@@ -3633,7 +3633,16 @@
    "SAS|id:682636|600|350": "2027-01-28",
    "SAS|id:144102|580|430": "2026-12-31",
    "SAS|id:87130|970|920": "2027-01-03",
-   "SAS|id:34592|1260|1050": "2027-01-03"
+   "SAS|id:34592|1260|1050": "2027-01-03",
+   "SAS|id:844611|2620|2390": "2027-01-03",
+   "SAS|id:510989|5650|5240": "2027-01-03",
+   "SAS|id:282277|20500|14900": "2027-01-11",
+   "SAS|id:166909|890|690": "2027-01-03",
+   "SAS|id:144616|2470|1790": "2026-12-31",
+   "SAS|id:119565|3350|1670": "2027-01-18",
+   "SAS|id:119399|3950|1970": "2027-01-18",
+   "SAS|id:99682|870|760": "2027-01-03",
+   "SAS|id:6038|990|930": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -7127,131 +7136,21 @@
    "Yerevan City|id:1392|18690|17589": "2027-02-18",
    "Yerevan City|id:167451|18650|14750": "2027-02-18",
    "Yerevan City|id:7557|18150|16340": "2027-02-18",
-   "Yerevan City|id:18560|17990|16450": "2027-02-18"
+   "Yerevan City|id:18560|17990|16450": "2027-02-18",
+   "Yerevan City|id:13213|17990|12589": "2027-02-18",
+   "Yerevan City|id:36597|17990|13991": "2027-02-18",
+   "Yerevan City|id:101137|17990|14989": "2027-02-18",
+   "Yerevan City|id:167383|17990|14289": "2027-02-18",
+   "Yerevan City|id:169462|17990|13991": "2027-02-18",
+   "Yerevan City|id:179009|17990|16391": "2027-02-18",
+   "Yerevan City|id:179010|17990|16391": "2027-02-18",
+   "Yerevan City|id:193637|17990|13991": "2027-02-18",
+   "Yerevan City|id:196739|17990|13491": "2027-02-18",
+   "Yerevan City|id:196252|17950|13990": "2027-02-18"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Ամանորյա լույսեր 30մ",
-    "old": 12500,
-    "new": 6250,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/966159/",
-    "unit": "",
-    "key": "SAS|id:966159|12500|6250"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա լույսեր 11մ",
-    "old": 6950,
-    "new": 3470,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/966158/",
-    "unit": "",
-    "key": "SAS|id:966158|6950|3470"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա լույսեր 11մ",
-    "old": 6950,
-    "new": 3470,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/966157/",
-    "unit": "",
-    "key": "SAS|id:966157|6950|3470"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա լույսեր 7մ",
-    "old": 6950,
-    "new": 3470,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/966156/",
-    "unit": "",
-    "key": "SAS|id:966156|6950|3470"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 28900,
-    "new": 20230,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/966152/",
-    "unit": "",
-    "key": "SAS|id:966152|28900|20230"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա մոմակալ 1 հատ",
-    "old": 3690,
-    "new": 1840,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/966141/",
-    "unit": "",
-    "key": "SAS|id:966141|3690|1840"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա մոմակալ 1 հատ",
-    "old": 2850,
-    "new": 1420,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/966140/",
-    "unit": "",
-    "key": "SAS|id:966140|2850|1420"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 1250,
-    "new": 620,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/240/583/5836311137555020.webp",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/966139/",
-    "unit": "",
-    "key": "SAS|id:966139|1250|620"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 1250,
-    "new": 620,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/966138/",
-    "unit": "",
-    "key": "SAS|id:966138|1250|620"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 890,
-    "new": 440,
-    "pct": 51,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/966136/",
-    "unit": "",
-    "key": "SAS|id:966136|890|440"
-   },
    {
     "store": "SAS",
     "title": "Ամանորյա խաղալիք 1 հատ",
@@ -8703,6 +8602,114 @@
     "url": "https://www.sas.am/catalog/showergell/34592/",
     "unit": "",
     "key": "SAS|id:34592|1260|1050"
+   },
+   {
+    "store": "SAS",
+    "title": "Շամպուն «Head & Shoulders» 360մլ",
+    "old": 2620,
+    "new": 2390,
+    "pct": 9,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/dlya_volos2/844611/",
+    "unit": "",
+    "key": "SAS|id:844611|2620|2390"
+   },
+   {
+    "store": "SAS",
+    "title": "Սուրճ հատիկավոր «Egoiste Truffle» 250գ",
+    "old": 5650,
+    "new": 5240,
+    "pct": 7,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/molotyy/510989/",
+    "unit": "",
+    "key": "SAS|id:510989|5650|5240"
+   },
+   {
+    "store": "SAS",
+    "title": "Օղի «Mamont» 0.7լ",
+    "old": 20500,
+    "new": 14900,
+    "pct": 27,
+    "until": "08.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/importnoe/282277/",
+    "unit": "",
+    "key": "SAS|id:282277|20500|14900"
+   },
+   {
+    "store": "SAS",
+    "title": "Նեկտար բանանի և ելակի «Նոյան Պրեմիում» 1լ",
+    "old": 890,
+    "new": 690,
+    "pct": 22,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/sok/166909/",
+    "unit": "",
+    "key": "SAS|id:166909|890|690"
+   },
+   {
+    "store": "SAS",
+    "title": "Աղ-պղպեղ «Kotanyi» 65գ",
+    "old": 2470,
+    "new": 1790,
+    "pct": 28,
+    "until": "28.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/sakhar_sol_soda/144616/",
+    "unit": "",
+    "key": "SAS|id:144616|2470|1790"
+   },
+   {
+    "store": "SAS",
+    "title": "Ամանորյա խաղալիք 8 հատ",
+    "old": 3350,
+    "new": 1670,
+    "pct": 50,
+    "until": "15.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/elochnye_igrushki/119565/",
+    "unit": "",
+    "key": "SAS|id:119565|3350|1670"
+   },
+   {
+    "store": "SAS",
+    "title": "Ամանորյա խաղալիք 6 հատ",
+    "old": 3950,
+    "new": 1970,
+    "pct": 50,
+    "until": "15.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/elochnye_igrushki/119399/",
+    "unit": "",
+    "key": "SAS|id:119399|3950|1970"
+   },
+   {
+    "store": "SAS",
+    "title": "Աղբի տոպրակներ «Фрекен Бок» 35լ",
+    "old": 870,
+    "new": 760,
+    "pct": 13,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/pakety_dlya_musora/99682/",
+    "unit": "",
+    "key": "SAS|id:99682|870|760"
+   },
+   {
+    "store": "SAS",
+    "title": "Հյութ դեղձի «Sunny Amare From Armenia» 750մլ",
+    "old": 990,
+    "new": 930,
+    "pct": 6,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/sok/6038/",
+    "unit": "",
+    "key": "SAS|id:6038|990|930"
    }
   ],
   "Yerevan City": [
@@ -10795,12 +10802,122 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1102131.png",
     "url": "https://yerevan-city.am/shop/product-details/18560",
     "key": "Yerevan City|id:18560|17990|16450"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոնյակ «Հեննեսսի» Վ.Ս (տուփով) 0.5լ",
+    "old": 17990,
+    "new": 12589,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1044189.png",
+    "url": "https://yerevan-city.am/shop/product-details/13213",
+    "key": "Yerevan City|id:13213|17990|12589"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Օղի «Բելվեդեր» 0.7լ",
+    "old": 17990,
+    "new": 13991,
+    "pct": 22,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1074438.png",
+    "url": "https://yerevan-city.am/shop/product-details/36597",
+    "key": "Yerevan City|id:36597|17990|13991"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի «Շատո» Պավիլլիոն Բողոդյա, կարմիր չոր 0.75լ",
+    "old": 17990,
+    "new": 14989,
+    "pct": 17,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1136025.png",
+    "url": "https://yerevan-city.am/shop/product-details/101137",
+    "key": "Yerevan City|id:101137|17990|14989"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Օղի «Պիթոն» Պրեմիում (տուբա) 0.5լ",
+    "old": 17990,
+    "new": 14289,
+    "pct": 21,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1162816.png",
+    "url": "https://yerevan-city.am/shop/product-details/167383",
+    "key": "Yerevan City|id:167383|17990|14289"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Օղի «Բելվեդեր» օրգանիկ 0.7լ",
+    "old": 17990,
+    "new": 13991,
+    "pct": 22,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1163310.png",
+    "url": "https://yerevan-city.am/shop/product-details/169462",
+    "key": "Yerevan City|id:169462|17990|13991"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի կարմիր «Կոտոշ» Սիրենի Գ.Ռեզերվ 0.75լ",
+    "old": 17990,
+    "new": 16391,
+    "pct": 9,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1172711.png",
+    "url": "https://yerevan-city.am/shop/product-details/179009",
+    "key": "Yerevan City|id:179009|17990|16391"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի «Կոտոշ» Կանգուն Գ.Ռեզերվ, սպիտակ չոր 0.75լ",
+    "old": 17990,
+    "new": 16391,
+    "pct": 9,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1172712.png",
+    "url": "https://yerevan-city.am/shop/product-details/179010",
+    "key": "Yerevan City|id:179010|17990|16391"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Օդային տապակիչ «Սոնիֆեր» 4.5լ 1500Վտ",
+    "old": 17990,
+    "new": 13991,
+    "pct": 22,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177395.png",
+    "url": "https://yerevan-city.am/shop/product-details/193637",
+    "key": "Yerevan City|id:193637|17990|13991"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա լույսեր բազմերանգ 400լեդ 200x200",
+    "old": 17990,
+    "new": 13491,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181984.png",
+    "url": "https://yerevan-city.am/shop/product-details/196739",
+    "key": "Yerevan City|id:196739|17990|13491"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պանիր տրյուֆելով «Ֆեռարինի» կգ",
+    "old": 17950,
+    "new": 13990,
+    "pct": 22,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181366.png",
+    "url": "https://yerevan-city.am/shop/product-details/196252",
+    "key": "Yerevan City|id:196252|17950|13990"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-20T22:33:06.047479+04:00",
+ "last_publish": "2026-12-20T22:51:27.700503+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10813,5 +10930,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-20 22:2"
+ "last_slot": "2026-12-20 22:3"
 }
