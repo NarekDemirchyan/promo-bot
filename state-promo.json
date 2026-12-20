@@ -6689,131 +6689,21 @@
    "Yerevan City|id:5606|190|170": "2027-02-18",
    "Yerevan City|id:5974|190|160": "2027-02-18",
    "Yerevan City|id:8181|190|130": "2027-02-18",
-   "Yerevan City|id:8881|190|140": "2027-02-18"
+   "Yerevan City|id:8881|190|140": "2027-02-18",
+   "Yerevan City|id:99745|190|160": "2027-02-18",
+   "Yerevan City|id:173345|190|140": "2027-02-18",
+   "Yerevan City|id:22528|190|140": "2027-02-18",
+   "Yerevan City|id:23716|190|140": "2027-02-18",
+   "Yerevan City|id:24040|190|140": "2027-02-18",
+   "Yerevan City|id:50560|190|90": "2027-02-18",
+   "Yerevan City|id:100908|190|140": "2027-02-18",
+   "Yerevan City|id:171901|190|90": "2027-02-18",
+   "Yerevan City|id:171904|190|90": "2027-02-18",
+   "Yerevan City|id:173783|190|140": "2027-02-18"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Ամանորյա մատուցաման 1 հատ",
-    "old": 1590,
-    "new": 1110,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/161/873/8732903537204076.webp",
-    "url": "https://www.sas.am/catalog/blyudnitsa_tarelka_podnos/975220/",
-    "unit": "",
-    "key": "SAS|id:975220|1590|1110"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 2790,
-    "new": 1390,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/112/367/367968203315030.webp",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/975219/",
-    "unit": "",
-    "key": "SAS|id:975219|2790|1390"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 2790,
-    "new": 1390,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/398/654/6547393576568844.webp",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/975218/",
-    "unit": "",
-    "key": "SAS|id:975218|2790|1390"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 2790,
-    "new": 1390,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/310/470/4708552812680990.webp",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/975217/",
-    "unit": "",
-    "key": "SAS|id:975217|2790|1390"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա հուշանվեր 1 հատ",
-    "old": 4390,
-    "new": 3070,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/565/769/7694923634536782.webp",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/975215/",
-    "unit": "",
-    "key": "SAS|id:975215|4390|3070"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա հուշանվեր 1 հատ",
-    "old": 1590,
-    "new": 1110,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/156/542/542489175745082.webp",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/975214/",
-    "unit": "",
-    "key": "SAS|id:975214|1590|1110"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 890,
-    "new": 440,
-    "pct": 51,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/343/869/8693652857042176.webp",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/975208/",
-    "unit": "",
-    "key": "SAS|id:975208|890|440"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 790,
-    "new": 390,
-    "pct": 51,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/467/482/4823043303888289.webp",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/975207/",
-    "unit": "",
-    "key": "SAS|id:975207|790|390"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 2390,
-    "new": 1190,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/320/423/4237121665424591.webp",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/975203/",
-    "unit": "",
-    "key": "SAS|id:975203|2390|1190"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 2390,
-    "new": 1190,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/407/218/2182871098051924.webp",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/975202/",
-    "unit": "",
-    "key": "SAS|id:975202|2390|1190"
-   },
    {
     "store": "SAS",
     "title": "Ամանորյա խաղալիք 1 հատ",
@@ -11065,12 +10955,122 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1084987.png",
     "url": "https://yerevan-city.am/shop/product-details/8881",
     "key": "Yerevan City|id:8881|190|140"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Լապշա «Դոշիրակ» Քվիսթի, հավի մսի համով 70գր",
+    "old": 190,
+    "new": 160,
+    "pct": 16,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1135151.png",
+    "url": "https://yerevan-city.am/shop/product-details/99745",
+    "key": "Yerevan City|id:99745|190|160"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Զուգարանակոնքի թարմաց. «Բրայթ» օվկիանոս(պահ)40գր",
+    "old": 190,
+    "new": 140,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1166946.png",
+    "url": "https://yerevan-city.am/shop/product-details/173345",
+    "key": "Yerevan City|id:173345|190|140"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա զարդարանք «Ժապավեն» փայլերով 10սմ 3հտ",
+    "old": 190,
+    "new": 140,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1074409.png",
+    "url": "https://yerevan-city.am/shop/product-details/22528",
+    "key": "Yerevan City|id:22528|190|140"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք ստվարաթղթե, միջին 1հտ",
+    "old": 190,
+    "new": 140,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1058810.png",
+    "url": "https://yerevan-city.am/shop/product-details/23716",
+    "key": "Yerevan City|id:23716|190|140"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա զարդարանք «Ճտքակոշիկ» թավշյա, փոքր",
+    "old": 190,
+    "new": 140,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1011199.png",
+    "url": "https://yerevan-city.am/shop/product-details/24040",
+    "key": "Yerevan City|id:24040|190|140"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գունաներկում կպչուներով 8թերթ",
+    "old": 190,
+    "new": 90,
+    "pct": 53,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1089378.png",
+    "url": "https://yerevan-city.am/shop/product-details/50560",
+    "key": "Yerevan City|id:50560|190|90"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա զարդարանք կտորից 2.5x270սմ 1հտ",
+    "old": 190,
+    "new": 140,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1135801.png",
+    "url": "https://yerevan-city.am/shop/product-details/100908",
+    "key": "Yerevan City|id:100908|190|140"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գրիչ գելային «Սթիթչ» 1հտ ԳՊ-133",
+    "old": 190,
+    "new": 90,
+    "pct": 53,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1165364.png",
+    "url": "https://yerevan-city.am/shop/product-details/171901",
+    "key": "Yerevan City|id:171901|190|90"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գրիչ գելային «Մարզաշապիկ» 1հտ ԳՊ-290",
+    "old": 190,
+    "new": 90,
+    "pct": 53,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1165367.png",
+    "url": "https://yerevan-city.am/shop/product-details/171904",
+    "key": "Yerevan City|id:171904|190|90"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա գրիչ գելային «Պատկերներ»",
+    "old": 190,
+    "new": 140,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167381.png",
+    "url": "https://yerevan-city.am/shop/product-details/173783",
+    "key": "Yerevan City|id:173783|190|140"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-20T09:01:12.908915+04:00",
+ "last_publish": "2026-12-20T09:15:35.690970+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -11083,5 +11083,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-20 09:0"
+ "last_slot": "2026-12-20 09:1"
 }
