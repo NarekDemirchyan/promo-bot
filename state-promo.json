@@ -6520,131 +6520,26 @@
    "Yerevan City|id:181270|250|120": "2027-02-18",
    "Yerevan City|id:192483|250|190": "2027-02-18",
    "Yerevan City|id:192563|250|90": "2027-02-18",
-   "Yerevan City|id:192902|250|190": "2027-02-18"
+   "Yerevan City|id:192902|250|190": "2027-02-18",
+   "Yerevan City|id:63420|250|90": "2027-02-18",
+   "Yerevan City|id:193171|250|150": "2027-02-18",
+   "Yerevan City|id:195619|250|185": "2027-02-18",
+   "Yerevan City|id:6493|245|225": "2027-02-18",
+   "Yerevan City|id:86786|240|215": "2027-02-18",
+   "Yerevan City|id:86787|240|215": "2027-02-18",
+   "Yerevan City|id:99724|240|215": "2027-02-18",
+   "Yerevan City|id:99727|240|215": "2027-02-18",
+   "Yerevan City|id:194637|240|215": "2027-02-18",
+   "Yerevan City|id:194638|240|215": "2027-02-18",
+   "Yerevan City|id:194639|240|215": "2027-02-18",
+   "Yerevan City|id:194641|240|215": "2027-02-18",
+   "Yerevan City|id:194642|240|215": "2027-02-18",
+   "Yerevan City|id:194841|240|190": "2027-02-18",
+   "Yerevan City|id:1167|240|170": "2027-02-18"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 7190,
-    "new": 3590,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/975259/",
-    "unit": "",
-    "key": "SAS|id:975259|7190|3590"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 2390,
-    "new": 1670,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/975258/",
-    "unit": "",
-    "key": "SAS|id:975258|2390|1670"
-   },
-   {
-    "store": "SAS",
-    "title": "Տիկնիկ",
-    "old": 7990,
-    "new": 3990,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/dlya_devochek/975256/",
-    "unit": "",
-    "key": "SAS|id:975256|7990|3990"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 5590,
-    "new": 2790,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/496/007/0075631526923306.webp",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/975255/",
-    "unit": "",
-    "key": "SAS|id:975255|5590|2790"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 1950,
-    "new": 1360,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/204/897/8970092688693160.webp",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/975251/",
-    "unit": "",
-    "key": "SAS|id:975251|1950|1360"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 7990,
-    "new": 5590,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/408/468/468991453263216.webp",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/975245/",
-    "unit": "",
-    "key": "SAS|id:975245|7990|5590"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 7990,
-    "new": 5590,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/635/131/1312972329161308.webp",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/975244/",
-    "unit": "",
-    "key": "SAS|id:975244|7990|5590"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 9950,
-    "new": 6960,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/471/278/2785112693350245.webp",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/975243/",
-    "unit": "",
-    "key": "SAS|id:975243|9950|6960"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 9950,
-    "new": 6960,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/395/292/2924671295160620.webp",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/975242/",
-    "unit": "",
-    "key": "SAS|id:975242|9950|6960"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 9950,
-    "new": 6960,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/328/079/0796892809996616.webp",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/975241/",
-    "unit": "",
-    "key": "SAS|id:975241|9950|6960"
-   },
    {
     "store": "SAS",
     "title": "Թխվածքաբլիթ սպիտակուցային շոկոլադե բրաունիով «Fitness Shock Brownie» 50գ",
@@ -10481,12 +10376,177 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176650.png",
     "url": "https://yerevan-city.am/shop/product-details/192902",
     "key": "Yerevan City|id:192902|250|190"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Լողի ակնոց 1102/7310",
+    "old": 250,
+    "new": 90,
+    "pct": 64,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1035443.png",
+    "url": "https://yerevan-city.am/shop/product-details/63420",
+    "key": "Yerevan City|id:63420|250|90"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գրիչ «Միաեղջյուր» 10գույն 1հտ 1012/1019",
+    "old": 250,
+    "new": 150,
+    "pct": 40,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176921.png",
+    "url": "https://yerevan-city.am/shop/product-details/193171",
+    "key": "Yerevan City|id:193171|250|150"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա գրիչ «Պատկերներ» 10գույյն",
+    "old": 250,
+    "new": 185,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179424.png",
+    "url": "https://yerevan-city.am/shop/product-details/195619",
+    "key": "Yerevan City|id:195619|250|185"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մարգարին «Սանֆուդ» կաթնային 82% 250գր",
+    "old": 245,
+    "new": 225,
+    "pct": 8,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1096687.png",
+    "url": "https://yerevan-city.am/shop/product-details/6493",
+    "key": "Yerevan City|id:6493|245|225"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կետչուպ «Պրիմո» լոլիկի 200գր",
+    "old": 240,
+    "new": 215,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1124622.png",
+    "url": "https://yerevan-city.am/shop/product-details/86786",
+    "key": "Yerevan City|id:86786|240|215"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կետչուպ «Պրիմո» խորովածի 200գր",
+    "old": 240,
+    "new": 215,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1124623.png",
+    "url": "https://yerevan-city.am/shop/product-details/86787",
+    "key": "Yerevan City|id:86787|240|215"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կետչուպ «Պրիմո» չիլի 200գր",
+    "old": 240,
+    "new": 215,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1135130.png",
+    "url": "https://yerevan-city.am/shop/product-details/99724",
+    "key": "Yerevan City|id:99724|240|215"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կետչուպ «Պրիմո» հայկական 200գր",
+    "old": 240,
+    "new": 215,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1135132.png",
+    "url": "https://yerevan-city.am/shop/product-details/99727",
+    "key": "Yerevan City|id:99727|240|215"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գազավորված ըմպելիք «Վիվա» Տանձ 1.25լ",
+    "old": 240,
+    "new": 215,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178434.png",
+    "url": "https://yerevan-city.am/shop/product-details/194637",
+    "key": "Yerevan City|id:194637|240|215"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գազավորված ըմպելիք «Վիվա» Նարինջ 1.25լ",
+    "old": 240,
+    "new": 215,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178435.png",
+    "url": "https://yerevan-city.am/shop/product-details/194638",
+    "key": "Yerevan City|id:194638|240|215"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գազավորված ըմպելիք «Վիվա» Թարխուն 1.25լ",
+    "old": 240,
+    "new": 215,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178436.png",
+    "url": "https://yerevan-city.am/shop/product-details/194639",
+    "key": "Yerevan City|id:194639|240|215"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գազավորված ըմպելիք «Վիվա» Կարմիր նարինջ 1.25լ",
+    "old": 240,
+    "new": 215,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178437.png",
+    "url": "https://yerevan-city.am/shop/product-details/194641",
+    "key": "Yerevan City|id:194641|240|215"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գազավորված ըմպելիք «Վիվա» Մոխիտո 1.25լ",
+    "old": 240,
+    "new": 215,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178438.png",
+    "url": "https://yerevan-city.am/shop/product-details/194642",
+    "key": "Yerevan City|id:194642|240|215"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շերեփի տակդիր պլաստմասե",
+    "old": 240,
+    "new": 190,
+    "pct": 21,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178643.png",
+    "url": "https://yerevan-city.am/shop/product-details/194841",
+    "key": "Yerevan City|id:194841|240|190"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մանանեխ «Մախեև» ռուսական 140գր",
+    "old": 240,
+    "new": 170,
+    "pct": 29,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1088165.png",
+    "url": "https://yerevan-city.am/shop/product-details/1167",
+    "key": "Yerevan City|id:1167|240|170"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-20T05:30:57.373926+04:00",
+ "last_publish": "2026-12-20T05:46:00.831559+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10499,5 +10559,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-20 05:2"
+ "last_slot": "2026-12-20 05:3"
 }
