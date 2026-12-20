@@ -7175,126 +7175,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 7370,
-    "new": 5150,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/966111/",
-    "unit": "",
-    "key": "SAS|id:966111|7370|5150"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 7370,
-    "new": 5150,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/966110/",
-    "unit": "",
-    "key": "SAS|id:966110|7370|5150"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 1250,
-    "new": 870,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/966102/",
-    "unit": "",
-    "key": "SAS|id:966102|1250|870"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 1250,
-    "new": 870,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/966101/",
-    "unit": "",
-    "key": "SAS|id:966101|1250|870"
-   },
-   {
-    "store": "SAS",
-    "title": "Ձյուն արհեստական",
-    "old": 890,
-    "new": 440,
-    "pct": 51,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/966062/",
-    "unit": "",
-    "key": "SAS|id:966062|890|440"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա նվերի տուփ 1 հատ",
-    "old": 9950,
-    "new": 4970,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/_gift_accessories/966061/",
-    "unit": "",
-    "key": "SAS|id:966061|9950|4970"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա նվերի փաթեթավորման թուղթ 1 հատ",
-    "old": 2490,
-    "new": 1740,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/_gift_accessories/966059/",
-    "unit": "",
-    "key": "SAS|id:966059|2490|1740"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա հուշանվեր 1 հատ",
-    "old": 2150,
-    "new": 1070,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/965880/",
-    "unit": "",
-    "key": "SAS|id:965880|2150|1070"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա գլխազարդ 1 հատ",
-    "old": 1950,
-    "new": 970,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/333/811/8112343232924292.webp",
-    "url": "https://www.sas.am/catalog/novogodniy_naryad/965878/",
-    "unit": "",
-    "key": "SAS|id:965878|1950|970"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա գլխարկ 1 հատ",
-    "old": 3290,
-    "new": 1640,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodniy_naryad/965877/",
-    "unit": "",
-    "key": "SAS|id:965877|3290|1640"
-   },
-   {
-    "store": "SAS",
     "title": "Շամպուն «Nivea Men Anti-Grease» 500մլ",
     "old": 2680,
     "new": 2480,
@@ -10819,7 +10699,7 @@
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-20T23:32:53.053646+04:00",
+ "last_publish": "2026-12-20T23:47:34.551347+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10832,5 +10712,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-20 23:2"
+ "last_slot": "2026-12-20 23:3"
 }
