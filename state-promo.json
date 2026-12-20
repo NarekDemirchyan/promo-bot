@@ -6678,131 +6678,22 @@
    "Yerevan City|id:2827|210|190": "2027-02-18",
    "Yerevan City|id:10028|210|190": "2027-02-18",
    "Yerevan City|id:7361|210|180": "2027-02-18",
-   "Yerevan City|id:3284|205|165": "2027-02-18"
+   "Yerevan City|id:3284|205|165": "2027-02-18",
+   "Yerevan City|id:3280|195|140": "2027-02-18",
+   "Yerevan City|id:4195|195|140": "2027-02-18",
+   "Yerevan City|id:12921|195|160": "2027-02-18",
+   "Yerevan City|id:16720|195|140": "2027-02-18",
+   "Yerevan City|id:18208|195|160": "2027-02-18",
+   "Yerevan City|id:116380|195|146": "2027-02-18",
+   "Yerevan City|id:4504|190|130": "2027-02-18",
+   "Yerevan City|id:5606|190|170": "2027-02-18",
+   "Yerevan City|id:5974|190|160": "2027-02-18",
+   "Yerevan City|id:8181|190|130": "2027-02-18",
+   "Yerevan City|id:8881|190|140": "2027-02-18"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Լիմոնադ ֆեյխոայի «Zedazeni» 0.5լ",
-    "old": 520,
-    "new": 450,
-    "pct": 13,
-    "until": "28.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/osvezhayushchiy_napitok/406885/",
-    "unit": "",
-    "key": "SAS|id:406885|520|450"
-   },
-   {
-    "store": "SAS",
-    "title": "Դափնու տերև «Kotanyi» 5գ",
-    "old": 580,
-    "new": 430,
-    "pct": 26,
-    "until": "28.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/spicess/143877/",
-    "unit": "",
-    "key": "SAS|id:143877|580|430"
-   },
-   {
-    "store": "SAS",
-    "title": "Գազավորված ըմպելիք թարխունի «Zedazeni» 0.5լ",
-    "old": 520,
-    "new": 450,
-    "pct": 13,
-    "until": "28.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/osvezhayushchiy_napitok/93363/",
-    "unit": "",
-    "key": "SAS|id:93363|520|450"
-   },
-   {
-    "store": "SAS",
-    "title": "Լիմոնադ տանձի «Zedazeni» 0.5լ",
-    "old": 520,
-    "new": 450,
-    "pct": 13,
-    "until": "28.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/osvezhayushchiy_napitok/93360/",
-    "unit": "",
-    "key": "SAS|id:93360|520|450"
-   },
-   {
-    "store": "SAS",
-    "title": "Գազավորված ըմպելիք խաղողի «Zedazeni» 0.5լ",
-    "old": 520,
-    "new": 450,
-    "pct": 13,
-    "until": "28.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/osvezhayushchiy_napitok/93359/",
-    "unit": "",
-    "key": "SAS|id:93359|520|450"
-   },
-   {
-    "store": "SAS",
-    "title": "Գինի կարմիր «J.P. Chenet Cabarnet-Syrah» 0.75լ",
-    "old": 3790,
-    "new": 3590,
-    "pct": 5,
-    "until": "08.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/import_vino/29850/",
-    "unit": "",
-    "key": "SAS|id:29850|3790|3590"
-   },
-   {
-    "store": "SAS",
-    "title": "Էլեկտրական մարտկոց «Eveready Super Heavy Duty AAA» 4հատ",
-    "old": 990,
-    "new": 660,
-    "pct": 33,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/batareyka/20372/",
-    "unit": "",
-    "key": "SAS|id:20372|990|660"
-   },
-   {
-    "store": "SAS",
-    "title": "Գինի կարմիր «Նոա Արենի» 0.75լ",
-    "old": 6740,
-    "new": 4990,
-    "pct": 26,
-    "until": "08.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/armyanskoe_vino/2339/",
-    "unit": "",
-    "key": "SAS|id:2339|6740|4990"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 790,
-    "new": 390,
-    "pct": 51,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/737/074/074411690983251.webp",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/975235/",
-    "unit": "",
-    "key": "SAS|id:975235|790|390"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 7990,
-    "new": 5590,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/367/499/4998903147937567.webp",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/975223/",
-    "unit": "",
-    "key": "SAS|id:975223|7990|5590"
-   },
    {
     "store": "SAS",
     "title": "Ամանորյա մատուցաման 1 հատ",
@@ -11163,12 +11054,133 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1053053.png",
     "url": "https://yerevan-city.am/shop/product-details/3284",
     "key": "Yerevan City|id:3284|205|165"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մաստակ «Դիրոլ» Իքս-Ֆրեշ, ձմերուկ 16գր",
+    "old": 195,
+    "new": 140,
+    "pct": 28,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1053238.png",
+    "url": "https://yerevan-city.am/shop/product-details/3280",
+    "key": "Yerevan City|id:3280|195|140"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մաստակ «Դիրոլ» Իքս-Ֆրեշ, սառցե մանդարին 16գր",
+    "old": 195,
+    "new": 140,
+    "pct": 28,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1038902.png",
+    "url": "https://yerevan-city.am/shop/product-details/4195",
+    "key": "Yerevan City|id:4195|195|140"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Զիրա «Մագիա Վոստոկա» 10գր",
+    "old": 195,
+    "new": 160,
+    "pct": 18,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1091932.png",
+    "url": "https://yerevan-city.am/shop/product-details/12921",
+    "key": "Yerevan City|id:12921|195|160"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մաստակ «Դիրոլ» Իքս-Ֆրեշ, հապալաս և ցիտրուս 16գր",
+    "old": 195,
+    "new": 140,
+    "pct": 28,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1082920.png",
+    "url": "https://yerevan-city.am/shop/product-details/16720",
+    "key": "Yerevan City|id:16720|195|140"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Դափնու տերև «Մագիա Վոստոկա» 15գր",
+    "old": 195,
+    "new": 160,
+    "pct": 18,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1100509.png",
+    "url": "https://yerevan-city.am/shop/product-details/18208",
+    "key": "Yerevan City|id:18208|195|160"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սուրճ լուծվող «Յակոբս» մոկկա 21.9գր",
+    "old": 195,
+    "new": 146,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1146515.png",
+    "url": "https://yerevan-city.am/shop/product-details/116380",
+    "key": "Yerevan City|id:116380|195|146"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Խմորիչ «Զոլոտոյե Տեստո» 15գր",
+    "old": 190,
+    "new": 130,
+    "pct": 32,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1042324.png",
+    "url": "https://yerevan-city.am/shop/product-details/4504",
+    "key": "Yerevan City|id:4504|190|130"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Խոնավ անձեռոցիկներ «Սմայլ» հակաբակտերիալ 15հտ",
+    "old": 190,
+    "new": 170,
+    "pct": 11,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1017433.png",
+    "url": "https://yerevan-city.am/shop/product-details/5606",
+    "key": "Yerevan City|id:5606|190|170"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սափրող սարք «Ժիլետ» 2",
+    "old": 190,
+    "new": 160,
+    "pct": 16,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1021093.png",
+    "url": "https://yerevan-city.am/shop/product-details/5974",
+    "key": "Yerevan City|id:5974|190|160"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սամիթի սերմ «Զոլոտոե Տեստո» 15գր",
+    "old": 190,
+    "new": 130,
+    "pct": 32,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1035864.png",
+    "url": "https://yerevan-city.am/shop/product-details/8181",
+    "key": "Yerevan City|id:8181|190|130"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թխվածքաբլիթ «Օրեո» կակաոյով և կրեմի միջուկով 38գր",
+    "old": 190,
+    "new": 140,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1084987.png",
+    "url": "https://yerevan-city.am/shop/product-details/8881",
+    "key": "Yerevan City|id:8881|190|140"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-20T08:36:03.442134+04:00",
+ "last_publish": "2026-12-20T08:45:36.652564+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -11181,5 +11193,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-20 08:2"
+ "last_slot": "2026-12-20 08:3"
 }
