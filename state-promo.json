@@ -7295,126 +7295,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Ամանորյա մինի եղևնի 26սմ",
-    "old": 3850,
-    "new": 1920,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/239/473/4735101398962246.webp",
-    "url": "https://www.sas.am/catalog/novogodnyaya_elka/964754/",
-    "unit": "",
-    "key": "SAS|id:964754|3850|1920"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 6650,
-    "new": 3320,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/143/083/083766551060924.webp",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/964741/",
-    "unit": "",
-    "key": "SAS|id:964741|6650|3320"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 5380,
-    "new": 2690,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/979/033/0337142435224051.webp",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/964740/",
-    "unit": "",
-    "key": "SAS|id:964740|5380|2690"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 1790,
-    "new": 890,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/261/139/1397531110344203.webp",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/964738/",
-    "unit": "",
-    "key": "SAS|id:964738|1790|890"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 7550,
-    "new": 5280,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/215/726/7268662397830139.webp",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/964728/",
-    "unit": "",
-    "key": "SAS|id:964728|7550|5280"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 8250,
-    "new": 5770,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/881/814/814387895214326.webp",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/964727/",
-    "unit": "",
-    "key": "SAS|id:964727|8250|5770"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 12500,
-    "new": 8750,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/996/869/8690921273783814.webp",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/964726/",
-    "unit": "",
-    "key": "SAS|id:964726|12500|8750"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա լույսեր 1.5սմ",
-    "old": 9950,
-    "new": 6960,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/964454/",
-    "unit": "",
-    "key": "SAS|id:964454|9950|6960"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա լուսամփոփ 1 հատ",
-    "old": 16700,
-    "new": 11690,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/948056/",
-    "unit": "",
-    "key": "SAS|id:948056|16700|11690"
-   },
-   {
-    "store": "SAS",
-    "title": "Պատիճ սուրճի «L'OR Espresso Lungo Profondo» 10 հատ, 52գ",
-    "old": 3120,
-    "new": 1890,
-    "pct": 39,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/drugoy/938118/",
-    "unit": "",
-    "key": "SAS|id:938118|3120|1890"
-   },
-   {
-    "store": "SAS",
     "title": "Պաքսիմատ սխտորով և համեմունքներով «Kotanyi» 70գ",
     "old": 1230,
     "new": 920,
@@ -11659,7 +11539,7 @@
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-21T01:15:41.505583+04:00",
+ "last_publish": "2026-12-21T01:45:37.322994+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -11672,5 +11552,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-21 01:1"
+ "last_slot": "2026-12-21 01:3"
 }
