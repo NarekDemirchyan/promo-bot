@@ -7077,131 +7077,13 @@
    "Yerevan City|id:196447|26990|20240": "2027-02-18",
    "Yerevan City|id:196445|26990|20240": "2027-02-18",
    "Yerevan City|id:65579|26990|24990": "2027-02-18",
-   "Yerevan City|id:176638|26790|22289": "2027-02-18"
+   "Yerevan City|id:176638|26790|22289": "2027-02-18",
+   "Yerevan City|id:2856|26690|19900": "2027-02-18",
+   "Yerevan City|id:22006|25990|22991": "2027-02-18"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Ամանորյա մոմ 2 հատ",
-    "old": 3950,
-    "new": 1970,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/svechi_fakel/966405/",
-    "unit": "",
-    "key": "SAS|id:966405|3950|1970"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 7950,
-    "new": 3970,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/966404/",
-    "unit": "",
-    "key": "SAS|id:966404|7950|3970"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 7950,
-    "new": 3970,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/966403/",
-    "unit": "",
-    "key": "SAS|id:966403|7950|3970"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա ժապավեն 1 հատ",
-    "old": 990,
-    "new": 690,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/966385/",
-    "unit": "",
-    "key": "SAS|id:966385|990|690"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 4950,
-    "new": 2470,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/966384/",
-    "unit": "",
-    "key": "SAS|id:966384|4950|2470"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա հուշանվեր 1 հատ",
-    "old": 5750,
-    "new": 2870,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/966382/",
-    "unit": "",
-    "key": "SAS|id:966382|5750|2870"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա հուշանվեր 1 հատ",
-    "old": 3690,
-    "new": 1840,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/966373/",
-    "unit": "",
-    "key": "SAS|id:966373|3690|1840"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա հուշանվեր 1 հատ",
-    "old": 3290,
-    "new": 2300,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/966370/",
-    "unit": "",
-    "key": "SAS|id:966370|3290|2300"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա հուշանվեր 1 հատ",
-    "old": 3290,
-    "new": 2300,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/966369/",
-    "unit": "",
-    "key": "SAS|id:966369|3290|2300"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 3950,
-    "new": 1970,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/966363/",
-    "unit": "",
-    "key": "SAS|id:966363|3950|1970"
-   },
    {
     "store": "SAS",
     "title": "Ամանորյա դեկորացիա 1 հատ",
@@ -11153,12 +11035,34 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170274.png",
     "url": "https://yerevan-city.am/shop/product-details/176638",
     "key": "Yerevan City|id:176638|26790|22289"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Օղի «Բելուգա» Տրանսատլանտիկ 0.7լ",
+    "old": 26690,
+    "new": 19900,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1049901.png",
+    "url": "https://yerevan-city.am/shop/product-details/2856",
+    "key": "Yerevan City|id:2856|26690|19900"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Վիսկի «Գլենմորանժ» Օրիգինալ 10տ 0.7լ",
+    "old": 25990,
+    "new": 22991,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1056400.png",
+    "url": "https://yerevan-city.am/shop/product-details/22006",
+    "key": "Yerevan City|id:22006|25990|22991"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-20T20:36:49.510508+04:00",
+ "last_publish": "2026-12-20T20:45:38.699050+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -11167,9 +11071,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 2,
+ "city_page": 3,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-20 20:2"
+ "last_slot": "2026-12-20 20:3"
 }
