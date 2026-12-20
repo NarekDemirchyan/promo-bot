@@ -6994,131 +6994,21 @@
    "Yerevan City|id:197351|75990|37995": "2027-02-18",
    "Yerevan City|id:18357|75900|71589": "2027-02-18",
    "Yerevan City|id:172725|69250|55989": "2027-02-18",
-   "Yerevan City|id:179930|64990|31988": "2027-02-18"
+   "Yerevan City|id:179930|64990|31988": "2027-02-18",
+   "Yerevan City|id:178309|61990|44689": "2027-02-18",
+   "Yerevan City|id:197357|59990|29995": "2027-02-18",
+   "Yerevan City|id:197355|59990|29995": "2027-02-18",
+   "Yerevan City|id:7792|56900|52388": "2027-02-18",
+   "Yerevan City|id:197350|54990|27495": "2027-02-18",
+   "Yerevan City|id:196444|49990|37488": "2027-02-18",
+   "Yerevan City|id:172722|48990|44101": "2027-02-18",
+   "Yerevan City|id:198260|46990|39988": "2027-02-18",
+   "Yerevan City|id:102848|46900|37698": "2027-02-18",
+   "Yerevan City|id:195925|45990|22995": "2027-02-18"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Էլեկտրական մարտկոց «Energizer Max AA» 4 հատ",
-    "old": 2090,
-    "new": 1040,
-    "pct": 50,
-    "until": "04.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/303/437/4376391052061803.webp",
-    "url": "https://www.sas.am/catalog/batareyka/395581/",
-    "unit": "",
-    "key": "SAS|id:395581|2090|1040"
-   },
-   {
-    "store": "SAS",
-    "title": "Արհեստական ձյուն",
-    "old": 770,
-    "new": 380,
-    "pct": 51,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/197/004/0046143085866597.webp",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/163696/",
-    "unit": "",
-    "key": "SAS|id:163696|770|380"
-   },
-   {
-    "store": "SAS",
-    "title": "Մայոնեզ պրովանսալ «Слобода Провансаль» 200մլ",
-    "old": 400,
-    "new": 360,
-    "pct": 10,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/276/086/0861671306650967.webp",
-    "url": "https://www.sas.am/catalog/mayonez/95672/",
-    "unit": "",
-    "key": "SAS|id:95672|400|360"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա աղցանաման 5 հատ",
-    "old": 5350,
-    "new": 3740,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/prinadlezhnosti_dlya_dekoratsii_stola/966591/",
-    "unit": "",
-    "key": "SAS|id:966591|5350|3740"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա մատուցաման 4 հատ",
-    "old": 7790,
-    "new": 5450,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/prinadlezhnosti_dlya_dekoratsii_stola/966589/",
-    "unit": "",
-    "key": "SAS|id:966589|7790|5450"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա մատուցաման 6 հատ",
-    "old": 7790,
-    "new": 5450,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/prinadlezhnosti_dlya_dekoratsii_stola/966586/",
-    "unit": "",
-    "key": "SAS|id:966586|7790|5450"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա բաժակ 1 հատ",
-    "old": 6550,
-    "new": 4580,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/164/992/9920242640036468.webp",
-    "url": "https://www.sas.am/catalog/stakany_chashki_kruzhki/966581/",
-    "unit": "",
-    "key": "SAS|id:966581|6550|4580"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա մատուցաման 4 հատ",
-    "old": 6150,
-    "new": 4300,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/115/080/0803993336122031.webp",
-    "url": "https://www.sas.am/catalog/prinadlezhnosti_dlya_dekoratsii_stola/966578/",
-    "unit": "",
-    "key": "SAS|id:966578|6150|4300"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա մատուցաման 1 հատ",
-    "old": 2890,
-    "new": 1440,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/317/670/6700222662857253.webp",
-    "url": "https://www.sas.am/catalog/prinadlezhnosti_dlya_dekoratsii_stola/966523/",
-    "unit": "",
-    "key": "SAS|id:966523|2890|1440"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա բաժակ 1 հատ",
-    "old": 2850,
-    "new": 1990,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/316/828/8286223801806740.webp",
-    "url": "https://www.sas.am/catalog/stakany_chashki_kruzhki/966519/",
-    "unit": "",
-    "key": "SAS|id:966519|2850|1990"
-   },
    {
     "store": "SAS",
     "title": "Ամանորյա բաժակ 1 հատ",
@@ -10950,12 +10840,122 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1173649.png",
     "url": "https://yerevan-city.am/shop/product-details/179930",
     "key": "Yerevan City|id:179930|64990|31988"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Օղի «Լոուերս» (տուփով) 1լ",
+    "old": 61990,
+    "new": 44689,
+    "pct": 28,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1171991.png",
+    "url": "https://yerevan-city.am/shop/product-details/178309",
+    "key": "Yerevan City|id:178309|61990|44689"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառ կանաչ 210սմ ՍՅՏԲ-0826045",
+    "old": 59990,
+    "new": 29995,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182610.png",
+    "url": "https://yerevan-city.am/shop/product-details/197357",
+    "key": "Yerevan City|id:197357|59990|29995"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառ կանաչ, ձյունով 210սմ ՍՅ25ՀԿԶՏ-019",
+    "old": 59990,
+    "new": 29995,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182608.png",
+    "url": "https://yerevan-city.am/shop/product-details/197355",
+    "key": "Yerevan City|id:197355|59990|29995"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոնյակ «Տիրակալ» 25տ (տուփով) 0.7լ",
+    "old": 56900,
+    "new": 52388,
+    "pct": 8,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1044839.png",
+    "url": "https://yerevan-city.am/shop/product-details/7792",
+    "key": "Yerevan City|id:7792|56900|52388"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառ կանաչ, ձյունով 180սմ ՍՅՏ-2601",
+    "old": 54990,
+    "new": 27495,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182603.png",
+    "url": "https://yerevan-city.am/shop/product-details/197350",
+    "key": "Yerevan City|id:197350|54990|27495"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ձմեռ Պապ երաժշտական 1մ",
+    "old": 49990,
+    "new": 37488,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181561.png",
+    "url": "https://yerevan-city.am/shop/product-details/196444",
+    "key": "Yerevan City|id:196444|49990|37488"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Վիսկի «Բլեք Սմոք» Օրիգինալ 18տ (տուփով) 1լ",
+    "old": 48990,
+    "new": 44101,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1166303.png",
+    "url": "https://yerevan-city.am/shop/product-details/172722",
+    "key": "Yerevan City|id:172722|48990|44101"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառ կոներով և լույսերով 160սմ",
+    "old": 46990,
+    "new": 39988,
+    "pct": 15,
+    "until": "",
+    "img": "",
+    "url": "https://yerevan-city.am/shop/product-details/198260",
+    "key": "Yerevan City|id:198260|46990|39988"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ձկնկիթ կետայի «Լունսկոե մորե» ա/տ 320գր",
+    "old": 46900,
+    "new": 37698,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1137706.png",
+    "url": "https://yerevan-city.am/shop/product-details/102848",
+    "key": "Yerevan City|id:102848|46900|37698"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառ կանաչ 150սմ ՍԸՏԲ-0826209",
+    "old": 45990,
+    "new": 22995,
+    "pct": 50,
+    "until": "",
+    "img": "",
+    "url": "https://yerevan-city.am/shop/product-details/195925",
+    "key": "Yerevan City|id:195925|45990|22995"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-20T18:30:55.134353+04:00",
+ "last_publish": "2026-12-20T18:45:35.624185+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10968,5 +10968,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-20 18:2"
+ "last_slot": "2026-12-20 18:3"
 }
