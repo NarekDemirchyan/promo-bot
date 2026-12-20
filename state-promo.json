@@ -9227,116 +9227,6 @@
   "Yerevan City": [
    {
     "store": "Yerevan City",
-    "title": "Գրիչ «Բերլինգո» Թրիանգլ 100Տ 0.7մմ կարմիր",
-    "old": 130,
-    "new": 50,
-    "pct": 62,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1148817.png",
-    "url": "https://yerevan-city.am/shop/product-details/129008",
-    "key": "Yerevan City|id:129008|130|50"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գրենական սպունգ «ՓենՓայ» ՊՊ-5301",
-    "old": 130,
-    "new": 70,
-    "pct": 46,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1165918.png",
-    "url": "https://yerevan-city.am/shop/product-details/172333",
-    "key": "Yerevan City|id:172333|130|70"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մաստակ «Դիրոլ» ձմերուկ և սեխ 13.6գր",
-    "old": 120,
-    "new": 95,
-    "pct": 21,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1043776.png",
-    "url": "https://yerevan-city.am/shop/product-details/400",
-    "key": "Yerevan City|id:400|120|95"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Վանիլին «Մառանիկ» 10գր",
-    "old": 120,
-    "new": 95,
-    "pct": 21,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1050034.png",
-    "url": "https://yerevan-city.am/shop/product-details/4117",
-    "key": "Yerevan City|id:4117|120|95"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մաստակ «Դիրոլ» ցրտաշունչ անանուխ 13.6գր",
-    "old": 120,
-    "new": 95,
-    "pct": 21,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1041678.png",
-    "url": "https://yerevan-city.am/shop/product-details/4497",
-    "key": "Yerevan City|id:4497|120|95"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մաստակ «Դիրոլ» ելակ 13.6գր",
-    "old": 120,
-    "new": 95,
-    "pct": 21,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1045668.png",
-    "url": "https://yerevan-city.am/shop/product-details/6359",
-    "key": "Yerevan City|id:6359|120|95"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մաստակ «Դիրոլ» ձմերուկի թարմություն 13.6գր",
-    "old": 120,
-    "new": 95,
-    "pct": 21,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1042537.png",
-    "url": "https://yerevan-city.am/shop/product-details/8216",
-    "key": "Yerevan City|id:8216|120|95"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մաստակ «Դիրոլ» սպիտակ անանուխ 13.6գր",
-    "old": 120,
-    "new": 95,
-    "pct": 21,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1069181.png",
-    "url": "https://yerevan-city.am/shop/product-details/11033",
-    "key": "Yerevan City|id:11033|120|95"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գրչատուփ «Միդգո» նախշերով 23x12սմ 018-Ա6",
-    "old": 120,
-    "new": 70,
-    "pct": 42,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176639.png",
-    "url": "https://yerevan-city.am/shop/product-details/192891",
-    "key": "Yerevan City|id:192891|120|70"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Նրբագիծ-գրիչ «Սքայ Գլորի» 7մլ ՍԳ-51027",
-    "old": 120,
-    "new": 60,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176292.png",
-    "url": "https://yerevan-city.am/shop/product-details/192565",
-    "key": "Yerevan City|id:192565|120|60"
-   },
-   {
-    "store": "Yerevan City",
     "title": "Կապուչինո «Դելիզիո Կաֆֆինո» շոկ.փշրանքով 25գր",
     "old": 120,
     "new": 95,
@@ -11429,7 +11319,7 @@
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-21T02:15:37.773544+04:00",
+ "last_publish": "2026-12-21T02:30:50.819628+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -11442,5 +11332,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-21 02:1"
+ "last_slot": "2026-12-21 02:2"
 }
