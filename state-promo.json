@@ -6608,131 +6608,21 @@
    "Yerevan City|id:24776|220|165": "2027-02-18",
    "Yerevan City|id:24779|220|165": "2027-02-18",
    "Yerevan City|id:25058|220|165": "2027-02-18",
-   "Yerevan City|id:64548|220|150": "2027-02-18"
+   "Yerevan City|id:64548|220|150": "2027-02-18",
+   "Yerevan City|id:65007|220|165": "2027-02-18",
+   "Yerevan City|id:101011|220|110": "2027-02-18",
+   "Yerevan City|id:128549|220|165": "2027-02-18",
+   "Yerevan City|id:172196|220|150": "2027-02-18",
+   "Yerevan City|id:178584|220|50": "2027-02-18",
+   "Yerevan City|id:130868|220|190": "2027-02-18",
+   "Yerevan City|id:130871|220|190": "2027-02-18",
+   "Yerevan City|id:130872|220|190": "2027-02-18",
+   "Yerevan City|id:130874|220|190": "2027-02-18",
+   "Yerevan City|id:130875|220|190": "2027-02-18"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Հյութ նարնջի «Rauch Happy Day» 1լ",
-    "old": 1950,
-    "new": 1650,
-    "pct": 15,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/sok/166444/",
-    "unit": "",
-    "key": "SAS|id:166444|1950|1650"
-   },
-   {
-    "store": "SAS",
-    "title": "Պղպեղ սև աղացած «Kotanyi» 20գ",
-    "old": 580,
-    "new": 430,
-    "pct": 26,
-    "until": "28.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/spicess/144717/",
-    "unit": "",
-    "key": "SAS|id:144717|580|430"
-   },
-   {
-    "store": "SAS",
-    "title": "Համեմունք իտալական խոտաբույսերով «Kotanyi» 48գ",
-    "old": 2470,
-    "new": 1790,
-    "pct": 28,
-    "until": "28.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/spicess/144611/",
-    "unit": "",
-    "key": "SAS|id:144611|2470|1790"
-   },
-   {
-    "store": "SAS",
-    "title": "Մեխակ ամբողջական «Kotanyi» 18գ",
-    "old": 980,
-    "new": 730,
-    "pct": 26,
-    "until": "28.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/spicess/144318/",
-    "unit": "",
-    "key": "SAS|id:144318|980|730"
-   },
-   {
-    "store": "SAS",
-    "title": "Մշկընկույզ աղացած «Kotanyi» 18գ",
-    "old": 580,
-    "new": 430,
-    "pct": 26,
-    "until": "28.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/spicess/143875/",
-    "unit": "",
-    "key": "SAS|id:143875|580|430"
-   },
-   {
-    "store": "SAS",
-    "title": "Թխվածքաբլիթ առանց շաքարի «Gullon» 170գ",
-    "old": 1050,
-    "new": 880,
-    "pct": 16,
-    "until": "07.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/pechene_pryaniki/133602/",
-    "unit": "",
-    "key": "SAS|id:133602|1050|880"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 8 հատ",
-    "old": 3350,
-    "new": 1670,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/118102/",
-    "unit": "",
-    "key": "SAS|id:118102|3350|1670"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 6 հատ",
-    "old": 1970,
-    "new": 980,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/118054/",
-    "unit": "",
-    "key": "SAS|id:118054|1970|980"
-   },
-   {
-    "store": "SAS",
-    "title": "Մակարոն «Delverde Conchiglie Rigate №44» 500գ",
-    "old": 870,
-    "new": 820,
-    "pct": 6,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/makaronyy/95807/",
-    "unit": "",
-    "key": "SAS|id:95807|870|820"
-   },
-   {
-    "store": "SAS",
-    "title": "Հեղուկ օճառ մանկական «Ушастый Нянь» 300մլ",
-    "old": 1190,
-    "new": 1050,
-    "pct": 12,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/soapsoap/88512/",
-    "unit": "",
-    "key": "SAS|id:88512|1190|1050"
-   },
    {
     "store": "SAS",
     "title": "Սուրճ լուծվող «Jardin Guatemala Atitlan» 95գ",
@@ -10744,12 +10634,122 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1001769.png",
     "url": "https://yerevan-city.am/shop/product-details/64548",
     "key": "Yerevan City|id:64548|220|150"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա փայլ 9սմ",
+    "old": 220,
+    "new": 165,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1029754.png",
+    "url": "https://yerevan-city.am/shop/product-details/65007",
+    "key": "Yerevan City|id:65007|220|165"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք փափուկ «Ձնեմարդ» կարմիր 13սմ",
+    "old": 220,
+    "new": 110,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1135905.png",
+    "url": "https://yerevan-city.am/shop/product-details/101011",
+    "key": "Yerevan City|id:101011|220|110"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա փայլ, ճտքակոշիկներով 8սմ",
+    "old": 220,
+    "new": 165,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1148355.png",
+    "url": "https://yerevan-city.am/shop/product-details/128549",
+    "key": "Yerevan City|id:128549|220|165"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գունաներկում գունավոր, կպչուներով 8թերթ",
+    "old": 220,
+    "new": 150,
+    "pct": 32,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1165753.png",
+    "url": "https://yerevan-city.am/shop/product-details/172196",
+    "key": "Yerevan City|id:172196|220|150"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սրիչ+ռետին «Դայմարսե» ԴՄՍ-852",
+    "old": 220,
+    "new": 50,
+    "pct": 77,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1172279.png",
+    "url": "https://yerevan-city.am/shop/product-details/178584",
+    "key": "Yerevan City|id:178584|220|50"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հյութ պարունակող ըմպելիք «ՎիտաԳո» խնձոր 200մլ",
+    "old": 220,
+    "new": 190,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1150437.png",
+    "url": "https://yerevan-city.am/shop/product-details/130868",
+    "key": "Yerevan City|id:130868|220|190"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հյութ պարունակող ըմպելիք «ՎիտաԳո» նարինջ 200մլ",
+    "old": 220,
+    "new": 190,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1150440.png",
+    "url": "https://yerevan-city.am/shop/product-details/130871",
+    "key": "Yerevan City|id:130871|220|190"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հյութ պարունակող ըմպելիք «ՎիտաԳո» շատ հատապտուղներ 200մլ",
+    "old": 220,
+    "new": 190,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1150441.png",
+    "url": "https://yerevan-city.am/shop/product-details/130872",
+    "key": "Yerevan City|id:130872|220|190"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հյութ պարունակող ըմպելիք «ՎիտաԳո» բանան և խնձոր 200մլ",
+    "old": 220,
+    "new": 190,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1150443.png",
+    "url": "https://yerevan-city.am/shop/product-details/130874",
+    "key": "Yerevan City|id:130874|220|190"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հյութ պար.ըմպելիք «ՎիտաԳո» մուլտիվիտամին 200մլ",
+    "old": 220,
+    "new": 190,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1150444.png",
+    "url": "https://yerevan-city.am/shop/product-details/130875",
+    "key": "Yerevan City|id:130875|220|190"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-20T07:30:45.967330+04:00",
+ "last_publish": "2026-12-20T07:45:36.430916+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10762,5 +10762,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-20 07:2"
+ "last_slot": "2026-12-20 07:3"
 }
