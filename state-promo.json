@@ -6850,131 +6850,24 @@
    "Yerevan City|id:158502|160|130": "2027-02-18",
    "Yerevan City|id:158493|160|130": "2027-02-18",
    "Yerevan City|id:114425|160|145": "2027-02-18",
-   "Yerevan City|id:69768|160|80": "2027-02-18"
+   "Yerevan City|id:69768|160|80": "2027-02-18",
+   "Yerevan City|id:12690|160|130": "2027-02-18",
+   "Yerevan City|id:13579|160|145": "2027-02-18",
+   "Yerevan City|id:12802|160|130": "2027-02-18",
+   "Yerevan City|id:12791|160|130": "2027-02-18",
+   "Yerevan City|id:24028|160|120": "2027-02-18",
+   "Yerevan City|id:12708|160|130": "2027-02-18",
+   "Yerevan City|id:33265|160|90": "2027-02-18",
+   "Yerevan City|id:24033|160|120": "2027-02-18",
+   "Yerevan City|id:13148|150|120": "2027-02-18",
+   "Yerevan City|id:178506|150|50": "2027-02-18",
+   "Yerevan City|id:170221|150|130": "2027-02-18",
+   "Yerevan City|id:75787|150|120": "2027-02-18",
+   "Yerevan City|id:13234|150|120": "2027-02-18"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Ամանորյա գորգ 1 հատ",
-    "old": 2950,
-    "new": 1470,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/974982/",
-    "unit": "",
-    "key": "SAS|id:974982|2950|1470"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա բաժակ 2 հատ",
-    "old": 5990,
-    "new": 4190,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/157/692/6927562876407787.webp",
-    "url": "https://www.sas.am/catalog/stakany_chashki_kruzhki/974975/",
-    "unit": "",
-    "key": "SAS|id:974975|5990|4190"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա բաժակ 1 հատ",
-    "old": 3990,
-    "new": 1990,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/538/673/673652181684980.webp",
-    "url": "https://www.sas.am/catalog/stakany_chashki_kruzhki/974971/",
-    "unit": "",
-    "key": "SAS|id:974971|3990|1990"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա թխման կաղապար 1 հատ",
-    "old": 1790,
-    "new": 1250,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/339/815/8154761428591724.webp",
-    "url": "https://www.sas.am/catalog/plenka_pishchevaya_folga/974959/",
-    "unit": "",
-    "key": "SAS|id:974959|1790|1250"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 19900,
-    "new": 13930,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/921/600/6003331913691882.webp",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/974945/",
-    "unit": "",
-    "key": "SAS|id:974945|19900|13930"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 6950,
-    "new": 3470,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/364/773/7732572377821816.webp",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/974943/",
-    "unit": "",
-    "key": "SAS|id:974943|6950|3470"
-   },
-   {
-    "store": "SAS",
-    "title": "Կոկտեյլի ձողիկներ 20 հատ",
-    "old": 590,
-    "new": 290,
-    "pct": 51,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/793/327/3271343405325130.webp",
-    "url": "https://www.sas.am/catalog/prinadlezhnosti_dlya_dekoratsii_stola/974937/",
-    "unit": "",
-    "key": "SAS|id:974937|590|290"
-   },
-   {
-    "store": "SAS",
-    "title": "Կոկտեյլի ձողիկներ 50 հատ",
-    "old": 590,
-    "new": 290,
-    "pct": 51,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/356/407/4073434111236116.webp",
-    "url": "https://www.sas.am/catalog/prinadlezhnosti_dlya_dekoratsii_stola/974936/",
-    "unit": "",
-    "key": "SAS|id:974936|590|290"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա գլուխկոտրուկ-փազլ 1 հատ",
-    "old": 6390,
-    "new": 3190,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/399/178/178234112575934.webp",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/974935/",
-    "unit": "",
-    "key": "SAS|id:974935|6390|3190"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա ժապավեն 1 հատ",
-    "old": 1990,
-    "new": 990,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/183/160/160281416521346.webp",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/974934/",
-    "unit": "",
-    "key": "SAS|id:974934|1990|990"
-   },
    {
     "store": "SAS",
     "title": "Ամանորյա ժապավեն 1 հատ",
@@ -11313,12 +11206,155 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1114032.png",
     "url": "https://yerevan-city.am/shop/product-details/69768",
     "key": "Yerevan City|id:69768|160|80"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Դարչին «Մագիա Վոստոկա» աղացած 15գր",
+    "old": 160,
+    "new": 130,
+    "pct": 19,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1091938.png",
+    "url": "https://yerevan-city.am/shop/product-details/12690",
+    "key": "Yerevan City|id:12690|160|130"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Վերմիշել «Ռոլլտոն» տավարի մսի համով 60գր",
+    "old": 160,
+    "new": 145,
+    "pct": 9,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1042653.png",
+    "url": "https://yerevan-city.am/shop/product-details/13579",
+    "key": "Yerevan City|id:13579|160|145"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մշկընկույզ «Մագիա Վոստոկա» աղացած 10գր",
+    "old": 160,
+    "new": 130,
+    "pct": 19,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1091942.png",
+    "url": "https://yerevan-city.am/shop/product-details/12802",
+    "key": "Yerevan City|id:12802|160|130"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սև պղպեղ «Մագիա Վոստոկա» աղացած 10գր",
+    "old": 160,
+    "new": 130,
+    "pct": 19,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1091948.png",
+    "url": "https://yerevan-city.am/shop/product-details/12791",
+    "key": "Yerevan City|id:12791|160|130"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա զարդարանք «Ձմեռ Պապ» սահնակով, փոքր",
+    "old": 160,
+    "new": 120,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1025410.png",
+    "url": "https://yerevan-city.am/shop/product-details/24028",
+    "key": "Yerevan City|id:24028|160|120"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Քրքում «Մագիա Վոստոկա» 10գր",
+    "old": 160,
+    "new": 130,
+    "pct": 19,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1091940.png",
+    "url": "https://yerevan-city.am/shop/product-details/12708",
+    "key": "Yerevan City|id:12708|160|130"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Նրբագիծ-գրիչ «Օֆֆիս Սփեյս» 5մլ",
+    "old": 160,
+    "new": 90,
+    "pct": 44,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1089351.png",
+    "url": "https://yerevan-city.am/shop/product-details/33265",
+    "key": "Yerevan City|id:33265|160|90"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա զարդարանք «Պատկերներ» 30սմ",
+    "old": 160,
+    "new": 120,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1008667.png",
+    "url": "https://yerevan-city.am/shop/product-details/24033",
+    "key": "Yerevan City|id:24033|160|120"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Համեմունք հավի համար «Մագիա Վոստոկա» 15գր",
+    "old": 150,
+    "new": 120,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1091955.png",
+    "url": "https://yerevan-city.am/shop/product-details/13148",
+    "key": "Yerevan City|id:13148|150|120"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սրիչ «Վեյբո» երկտեղանի",
+    "old": 150,
+    "new": 50,
+    "pct": 67,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1172203.png",
+    "url": "https://yerevan-city.am/shop/product-details/178506",
+    "key": "Yerevan City|id:178506|150|50"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սոուս «Պրիմո» չիլի, կծու սխտորով 200գր",
+    "old": 150,
+    "new": 130,
+    "pct": 13,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1163956.png",
+    "url": "https://yerevan-city.am/shop/product-details/170221",
+    "key": "Yerevan City|id:170221|150|130"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Աջիկա «Մագիա Վոստոկա» 15գր",
+    "old": 150,
+    "new": 120,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1118754.png",
+    "url": "https://yerevan-city.am/shop/product-details/75787",
+    "key": "Yerevan City|id:75787|150|120"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Քարրի «Մագիա Վոստոկա» 15գր",
+    "old": 150,
+    "new": 120,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1091958.png",
+    "url": "https://yerevan-city.am/shop/product-details/13234",
+    "key": "Yerevan City|id:13234|150|120"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-20T13:36:20.689706+04:00",
+ "last_publish": "2026-12-20T13:45:38.368216+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -11331,5 +11367,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-20 13:2"
+ "last_slot": "2026-12-20 13:3"
 }
