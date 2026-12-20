@@ -6955,131 +6955,19 @@
    "Yerevan City|id:24031|90|65": "2027-02-18",
    "Yerevan City|id:178524|90|50": "2027-02-18",
    "Yerevan City|id:178575|90|60": "2027-02-18",
-   "Yerevan City|id:17537|85|65": "2027-02-18"
+   "Yerevan City|id:17537|85|65": "2027-02-18",
+   "Yerevan City|id:27220|85|65": "2027-02-18",
+   "Yerevan City|id:50879|85|65": "2027-02-18",
+   "Yerevan City|id:11874|80|65": "2027-02-18",
+   "Yerevan City|id:24335|80|60": "2027-02-18",
+   "Yerevan City|id:50590|80|50": "2027-02-18",
+   "Yerevan City|id:17505|70|50": "2027-02-18",
+   "Yerevan City|id:192884|70|55": "2027-02-18",
+   "Yerevan City|id:3660|65|40": "2027-02-18"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Համեմունք լոլիկով և ձիթապտղով «Kotanyi» 20գ",
-    "old": 980,
-    "new": 730,
-    "pct": 26,
-    "until": "28.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/190/386/3864803353873576.webp",
-    "url": "https://www.sas.am/catalog/spicess/971179/",
-    "unit": "",
-    "key": "SAS|id:971179|980|730"
-   },
-   {
-    "store": "SAS",
-    "title": "Համեմունք ձկան «Kotanyi» 15գ",
-    "old": 580,
-    "new": 430,
-    "pct": 26,
-    "until": "28.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/143/232/2329794172894172.webp",
-    "url": "https://www.sas.am/catalog/spicess/971177/",
-    "unit": "",
-    "key": "SAS|id:971177|580|430"
-   },
-   {
-    "store": "SAS",
-    "title": "Արհեստական ձյուն 400մլ",
-    "old": 2850,
-    "new": 1420,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/278/536/5361633718980042.webp",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/967010/",
-    "unit": "",
-    "key": "SAS|id:967010|2850|1420"
-   },
-   {
-    "store": "SAS",
-    "title": "Գալստյան օրացույց 1 հատ",
-    "old": 5950,
-    "new": 2970,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/214/046/0469732013724520.webp",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/967007/",
-    "unit": "",
-    "key": "SAS|id:967007|5950|2970"
-   },
-   {
-    "store": "SAS",
-    "title": "Գալստյան օրացույց 1 հատ",
-    "old": 5950,
-    "new": 2970,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/155/037/0376432773738522.webp",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/967006/",
-    "unit": "",
-    "key": "SAS|id:967006|5950|2970"
-   },
-   {
-    "store": "SAS",
-    "title": "Գալստյան օրացույց 1 հատ",
-    "old": 5950,
-    "new": 2970,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/941/857/8572312340476828.webp",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/967005/",
-    "unit": "",
-    "key": "SAS|id:967005|5950|2970"
-   },
-   {
-    "store": "SAS",
-    "title": "Գալստյան օրացույց 1 հատ",
-    "old": 5950,
-    "new": 2970,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/103/250/2506921264395934.webp",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/967004/",
-    "unit": "",
-    "key": "SAS|id:967004|5950|2970"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա լույսեր 2x2մ",
-    "old": 19500,
-    "new": 9750,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/221/680/6804534010497726.webp",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/967003/",
-    "unit": "",
-    "key": "SAS|id:967003|19500|9750"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 4490,
-    "new": 2240,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/794/963/9634673554217907.webp",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/967002/",
-    "unit": "",
-    "key": "SAS|id:967002|4490|2240"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա հագուստ 1 հատ",
-    "old": 13900,
-    "new": 6950,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodniy_naryad/966992/",
-    "unit": "",
-    "key": "SAS|id:966992|13900|6950"
-   },
    {
     "store": "SAS",
     "title": "Թեյի քամիչ 1 հատ",
@@ -10924,12 +10812,100 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1093379.png",
     "url": "https://yerevan-city.am/shop/product-details/17537",
     "key": "Yerevan City|id:17537|85|65"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սուրճ լուծվող «Նեսկաֆե» դասական 3-ը 1-ում 14.5գր",
+    "old": 85,
+    "new": 65,
+    "pct": 24,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1103840.png",
+    "url": "https://yerevan-city.am/shop/product-details/27220",
+    "key": "Yerevan City|id:27220|85|65"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սուրճ լուծվող «Նեսկաֆե» փափուկ 3-ը 1-ում 14.5գր",
+    "old": 85,
+    "new": 65,
+    "pct": 24,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1106882.png",
+    "url": "https://yerevan-city.am/shop/product-details/50879",
+    "key": "Yerevan City|id:50879|85|65"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սուրճ լուծվող «Նեսկաֆե» դասական 2գր",
+    "old": 80,
+    "new": 65,
+    "pct": 19,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1041276.png",
+    "url": "https://yerevan-city.am/shop/product-details/11874",
+    "key": "Yerevan City|id:11874|80|65"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ձմեռ Պապի գլխարկ, մեծ",
+    "old": 80,
+    "new": 60,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1007106.png",
+    "url": "https://yerevan-city.am/shop/product-details/24335",
+    "key": "Yerevan City|id:24335|80|60"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Քանոն ճկվող 20սմ",
+    "old": 80,
+    "new": 50,
+    "pct": 38,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1090870.png",
+    "url": "https://yerevan-city.am/shop/product-details/50590",
+    "key": "Yerevan City|id:50590|80|50"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սուպեր սոսինձ ունիվերսալ 3գր",
+    "old": 70,
+    "new": 50,
+    "pct": 29,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1023378.png",
+    "url": "https://yerevan-city.am/shop/product-details/17505",
+    "key": "Yerevan City|id:17505|70|50"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սուրճ լուծվող «Մաքսվել Հաուս» օրգ. 3-ը1-ում 18գր",
+    "old": 70,
+    "new": 55,
+    "pct": 21,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176596.png",
+    "url": "https://yerevan-city.am/shop/product-details/192884",
+    "key": "Yerevan City|id:192884|70|55"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Վանիլին «Զոլոտոյե Տեստո» շաքարով 4գր",
+    "old": 65,
+    "new": 40,
+    "pct": 38,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1042457.png",
+    "url": "https://yerevan-city.am/shop/product-details/3660",
+    "key": "Yerevan City|id:3660|65|40"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-20T17:30:50.938487+04:00",
+ "last_publish": "2026-12-20T17:50:33.649684+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10938,9 +10914,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 200,
+ "city_page": 1,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-20 17:2"
+ "last_slot": "2026-12-20 17:3"
 }
