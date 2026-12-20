@@ -7283,7 +7283,12 @@
    "Yerevan City|id:176824|14990|10490": "2027-02-19",
    "Yerevan City|id:194139|14990|10490": "2027-02-19",
    "Yerevan City|id:175527|14990|11350": "2027-02-19",
-   "Yerevan City|id:78176|14990|12999": "2027-02-19"
+   "Yerevan City|id:78176|14990|12999": "2027-02-19",
+   "Yerevan City|id:4228|14990|13490": "2027-02-19",
+   "Yerevan City|id:197222|14990|7495": "2027-02-19",
+   "Yerevan City|id:197223|14990|7495": "2027-02-19",
+   "Yerevan City|id:197224|14990|7495": "2027-02-19",
+   "Yerevan City|id:196254|14950|10990": "2027-02-19"
   }
  },
  "queues": {
@@ -9576,7 +9581,7 @@
     "old": 150,
     "new": 120,
     "pct": 20,
-    "until": "",
+    "until": "10.01.2027",
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1091954.png",
     "url": "https://yerevan-city.am/shop/product-details/13121",
     "key": "Yerevan City|id:13121|150|120"
@@ -9598,7 +9603,7 @@
     "old": 150,
     "new": 120,
     "pct": 20,
-    "until": "",
+    "until": "10.01.2027",
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1091949.png",
     "url": "https://yerevan-city.am/shop/product-details/12828",
     "key": "Yerevan City|id:12828|150|120"
@@ -9620,7 +9625,7 @@
     "old": 150,
     "new": 120,
     "pct": 20,
-    "until": "",
+    "until": "10.01.2027",
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1091946.png",
     "url": "https://yerevan-city.am/shop/product-details/12773",
     "key": "Yerevan City|id:12773|150|120"
@@ -9631,7 +9636,7 @@
     "old": 150,
     "new": 120,
     "pct": 20,
-    "until": "",
+    "until": "10.01.2027",
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1091933.png",
     "url": "https://yerevan-city.am/shop/product-details/12733",
     "key": "Yerevan City|id:12733|150|120"
@@ -9642,7 +9647,7 @@
     "old": 150,
     "new": 105,
     "pct": 30,
-    "until": "",
+    "until": "06.01.2027",
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1054474.png",
     "url": "https://yerevan-city.am/shop/product-details/10947",
     "key": "Yerevan City|id:10947|150|105"
@@ -9664,7 +9669,7 @@
     "old": 130,
     "new": 95,
     "pct": 27,
-    "until": "",
+    "until": "27.12.2026",
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1084044.png",
     "url": "https://yerevan-city.am/shop/product-details/24061",
     "key": "Yerevan City|id:24061|130|95"
@@ -11714,6 +11719,61 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1040763.png",
     "url": "https://yerevan-city.am/shop/product-details/78176",
     "key": "Yerevan City|id:78176|14990|12999"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Վիսկի «Ջոննի Վոլքեր» Ռեդ Լեյբլ 0.7լ",
+    "old": 14990,
+    "new": 13490,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1049955.png",
+    "url": "https://yerevan-city.am/shop/product-details/4228",
+    "key": "Yerevan City|id:4228|14990|13490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Վիսկի «Գրանթս» Տրոպիկական ֆիեստա 0.7լ",
+    "old": 14990,
+    "new": 7495,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182475.png",
+    "url": "https://yerevan-city.am/shop/product-details/197222",
+    "key": "Yerevan City|id:197222|14990|7495"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Վիսկի «Գրանթս» Ամառային նարինջ 0.7լ",
+    "old": 14990,
+    "new": 7495,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182476.png",
+    "url": "https://yerevan-city.am/shop/product-details/197223",
+    "key": "Yerevan City|id:197223|14990|7495"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Վիսկի «Գրանթս» Ձմերային աղանդեր 0.7լ",
+    "old": 14990,
+    "new": 7495,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182477.png",
+    "url": "https://yerevan-city.am/shop/product-details/197224",
+    "key": "Yerevan City|id:197224|14990|7495"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պանիր գրանա պադանո «Ֆեռարինի» կգ",
+    "old": 14950,
+    "new": 10990,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181368.png",
+    "url": "https://yerevan-city.am/shop/product-details/196254",
+    "key": "Yerevan City|id:196254|14950|10990"
    }
   ]
  },
