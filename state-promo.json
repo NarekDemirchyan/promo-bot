@@ -6598,131 +6598,21 @@
    "Yerevan City|id:16981|230|190": "2027-02-18",
    "Yerevan City|id:193079|230|185": "2027-02-18",
    "Yerevan City|id:193081|230|185": "2027-02-18",
-   "Yerevan City|id:193082|230|185": "2027-02-18"
+   "Yerevan City|id:193082|230|185": "2027-02-18",
+   "Yerevan City|id:86788|230|195": "2027-02-18",
+   "Yerevan City|id:158250|230|205": "2027-02-18",
+   "Yerevan City|id:159035|220|110": "2027-02-18",
+   "Yerevan City|id:17413|220|150": "2027-02-18",
+   "Yerevan City|id:23247|220|190": "2027-02-18",
+   "Yerevan City|id:457|220|130": "2027-02-18",
+   "Yerevan City|id:24776|220|165": "2027-02-18",
+   "Yerevan City|id:24779|220|165": "2027-02-18",
+   "Yerevan City|id:25058|220|165": "2027-02-18",
+   "Yerevan City|id:64548|220|150": "2027-02-18"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Շտրուդել «Պանացեա» 500գ",
-    "old": 2050,
-    "new": 1620,
-    "pct": 21,
-    "until": "28.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/115/526/5261644085162877.webp",
-    "url": "https://www.sas.am/catalog/blinchik_bliny/667027/",
-    "unit": "",
-    "key": "SAS|id:667027|2050|1620"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 4790,
-    "new": 2390,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/423/597/5971821133562574.webp",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/553795/",
-    "unit": "",
-    "key": "SAS|id:553795|4790|2390"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա լույսեր 8մ",
-    "old": 5950,
-    "new": 2970,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/541092/",
-    "unit": "",
-    "key": "SAS|id:541092|5950|2970"
-   },
-   {
-    "store": "SAS",
-    "title": "Շամպուն «Լավ» 475մլ",
-    "old": 5990,
-    "new": 3050,
-    "pct": 49,
-    "until": "29.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/dlya_volos2/509416/",
-    "unit": "",
-    "key": "SAS|id:509416|5990|3050"
-   },
-   {
-    "store": "SAS",
-    "title": "Պղպեղների խառնուրդ մանրացված «Kotanyi» 12գ",
-    "old": 580,
-    "new": 430,
-    "pct": 26,
-    "until": "28.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/spicess/482724/",
-    "unit": "",
-    "key": "SAS|id:482724|580|430"
-   },
-   {
-    "store": "SAS",
-    "title": "Վանիլային շաքար «Kotanyi» 10գ",
-    "old": 580,
-    "new": 430,
-    "pct": 26,
-    "until": "28.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/spicess/482723/",
-    "unit": "",
-    "key": "SAS|id:482723|580|430"
-   },
-   {
-    "store": "SAS",
-    "title": "Գարեջուր «Chouffe Cherry» 0.33լ",
-    "old": 1880,
-    "new": 1590,
-    "pct": 15,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/importnoe_pivo/475214/",
-    "unit": "",
-    "key": "SAS|id:475214|1880|1590"
-   },
-   {
-    "store": "SAS",
-    "title": "Համեմունք «Kotanyi Toscana» 20գ",
-    "old": 990,
-    "new": 730,
-    "pct": 26,
-    "until": "28.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/spicess/267780/",
-    "unit": "",
-    "key": "SAS|id:267780|990|730"
-   },
-   {
-    "store": "SAS",
-    "title": "Համեմունք ձվածեղի «Kotanyi» 20գ",
-    "old": 580,
-    "new": 430,
-    "pct": 26,
-    "until": "28.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/spicess/267775/",
-    "unit": "",
-    "key": "SAS|id:267775|580|430"
-   },
-   {
-    "store": "SAS",
-    "title": "Պղպեղ կարմիր, կծու, աղացած «Kotanyi» 25գ",
-    "old": 580,
-    "new": 430,
-    "pct": 26,
-    "until": "28.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/spicess/254029/",
-    "unit": "",
-    "key": "SAS|id:254029|580|430"
-   },
    {
     "store": "SAS",
     "title": "Հյութ նարնջի «Rauch Happy Day» 1լ",
@@ -10854,12 +10744,122 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176833.png",
     "url": "https://yerevan-city.am/shop/product-details/193082",
     "key": "Yerevan City|id:193082|230|185"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մայոնեզ «Պրիմո» դասական 50% 200գր",
+    "old": 230,
+    "new": 195,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1124624.png",
+    "url": "https://yerevan-city.am/shop/product-details/86788",
+    "key": "Yerevan City|id:86788|230|195"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Դրաժե «Լակասիտոս» անձրևանոց 11գր",
+    "old": 230,
+    "new": 205,
+    "pct": 11,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1155883.png",
+    "url": "https://yerevan-city.am/shop/product-details/158250",
+    "key": "Yerevan City|id:158250|230|205"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "ՕՃառ գլիցերինով «Ջո» լայմ և հալվե 75գր",
+    "old": 220,
+    "new": 110,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1156695.png",
+    "url": "https://yerevan-city.am/shop/product-details/159035",
+    "key": "Yerevan City|id:159035|220|110"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պոլիէթիլենային տոպրակ «Երևան Սիթի» գծավոր, մեծ",
+    "old": 220,
+    "new": 150,
+    "pct": 32,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1029961.png",
+    "url": "https://yerevan-city.am/shop/product-details/17413",
+    "key": "Yerevan City|id:17413|220|150"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Բամբակե փայտիկներ «Սիլկ Սոֆթ» 100հտ",
+    "old": 220,
+    "new": 190,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1103060.png",
+    "url": "https://yerevan-city.am/shop/product-details/23247",
+    "key": "Yerevan City|id:23247|220|190"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Աշխատանքային ձեռնոց կտոր-ռետինից 1զույգ",
+    "old": 220,
+    "new": 130,
+    "pct": 41,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1005195.png",
+    "url": "https://yerevan-city.am/shop/product-details/457",
+    "key": "Yerevan City|id:457|220|130"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա փայլ, կանաչ 11սմ 2մ",
+    "old": 220,
+    "new": 165,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1010549.png",
+    "url": "https://yerevan-city.am/shop/product-details/24776",
+    "key": "Yerevan City|id:24776|220|165"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա փայլ, փաթիլներով 8սմ 2մ",
+    "old": 220,
+    "new": 165,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1013582.png",
+    "url": "https://yerevan-city.am/shop/product-details/24779",
+    "key": "Yerevan City|id:24779|220|165"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա փայլ, սպիտակ եզրերով 11սմ 2մ",
+    "old": 220,
+    "new": 165,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1074888.png",
+    "url": "https://yerevan-city.am/shop/product-details/25058",
+    "key": "Yerevan City|id:25058|220|165"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թղթապանակ ռեզինով Ա4 «Միդգո» նախշերով 4160/4161",
+    "old": 220,
+    "new": 150,
+    "pct": 32,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1001769.png",
+    "url": "https://yerevan-city.am/shop/product-details/64548",
+    "key": "Yerevan City|id:64548|220|150"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-20T07:01:05.627226+04:00",
+ "last_publish": "2026-12-20T07:15:37.501823+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10872,5 +10872,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-20 07:0"
+ "last_slot": "2026-12-20 07:1"
 }
