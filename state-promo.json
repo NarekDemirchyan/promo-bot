@@ -7491,131 +7491,18 @@
    "Yerevan City|id:12479|8950|8250": "2027-02-19",
    "Yerevan City|id:196233|8950|4475": "2027-02-19",
    "Yerevan City|id:93870|8910|7570": "2027-02-19",
-   "Yerevan City|id:14494|8820|8400": "2027-02-19"
+   "Yerevan City|id:14494|8820|8400": "2027-02-19",
+   "Yerevan City|id:71896|8790|8250": "2027-02-19",
+   "Yerevan City|id:161454|8790|7910": "2027-02-19",
+   "Yerevan City|id:6199|8790|6900": "2027-02-19",
+   "Yerevan City|id:47808|8790|7990": "2027-02-19",
+   "Yerevan City|id:2728|8690|7990": "2027-02-19",
+   "Yerevan City|id:8723|8690|7990": "2027-02-19",
+   "Yerevan City|id:10295|8690|7990": "2027-02-19"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Ամանորյա լույսեր 550սմ",
-    "old": 8950,
-    "new": 4470,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/964469/",
-    "unit": "",
-    "key": "SAS|id:964469|8950|4470"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա լույսեր 1050սմ",
-    "old": 15900,
-    "new": 7950,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/964468/",
-    "unit": "",
-    "key": "SAS|id:964468|15900|7950"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա լույսեր 700սմ",
-    "old": 9950,
-    "new": 6960,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/402/245/2454833778025510.webp",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/964467/",
-    "unit": "",
-    "key": "SAS|id:964467|9950|6960"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 9950,
-    "new": 6960,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/364/390/3900082172298018.webp",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/964466/",
-    "unit": "",
-    "key": "SAS|id:964466|9950|6960"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 8270,
-    "new": 5780,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/224/206/206710738313601.webp",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/964465/",
-    "unit": "",
-    "key": "SAS|id:964465|8270|5780"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 5950,
-    "new": 2970,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/262/009/009835712427822.webp",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/964464/",
-    "unit": "",
-    "key": "SAS|id:964464|5950|2970"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 5950,
-    "new": 2970,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/377/603/603740364451662.webp",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/964463/",
-    "unit": "",
-    "key": "SAS|id:964463|5950|2970"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 5950,
-    "new": 2970,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/298/418/4183721758444494.webp",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/964462/",
-    "unit": "",
-    "key": "SAS|id:964462|5950|2970"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 29900,
-    "new": 14950,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/341/947/947529440537931.webp",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/964459/",
-    "unit": "",
-    "key": "SAS|id:964459|29900|14950"
-   },
-   {
-    "store": "SAS",
-    "title": "Պատիճ սուրճի «L'OR Espresso Splendente» 10 հատ, 52գ",
-    "old": 3120,
-    "new": 1890,
-    "pct": 39,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/227/457/457870518259426.webp",
-    "url": "https://www.sas.am/catalog/drugoy/938119/",
-    "unit": "",
-    "key": "SAS|id:938119|3120|1890"
-   },
    {
     "store": "SAS",
     "title": "Մազի ներկ «Loreal Excellence Creme» №3U",
@@ -10079,12 +9966,89 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1047596.png",
     "url": "https://yerevan-city.am/shop/product-details/14494",
     "key": "Yerevan City|id:14494|8820|8400"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Օղի «Օհանյան» Ֆանտոմ 0.5լ",
+    "old": 8790,
+    "new": 8250,
+    "pct": 6,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1115300.png",
+    "url": "https://yerevan-city.am/shop/product-details/71896",
+    "key": "Yerevan City|id:71896|8790|8250"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Լիկյոր «Ակում» նուռ 0.5լ",
+    "old": 8790,
+    "new": 7910,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1159058.png",
+    "url": "https://yerevan-city.am/shop/product-details/161454",
+    "key": "Yerevan City|id:161454|8790|7910"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Փրփրուն գինի «Մարտինի» Աստի, քաղցր 0.75լ",
+    "old": 8790,
+    "new": 6900,
+    "pct": 22,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1052829.png",
+    "url": "https://yerevan-city.am/shop/product-details/6199",
+    "key": "Yerevan City|id:6199|8790|6900"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Օղի «Դանզկա» Դենմարկից 0.7լ",
+    "old": 8790,
+    "new": 7990,
+    "pct": 9,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1054581.png",
+    "url": "https://yerevan-city.am/shop/product-details/47808",
+    "key": "Yerevan City|id:47808|8790|7990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շոկոլադե կոնֆետներ «Սորինի» կանաչ կգ",
+    "old": 8690,
+    "new": 7990,
+    "pct": 8,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1038069.png",
+    "url": "https://yerevan-city.am/shop/product-details/2728",
+    "key": "Yerevan City|id:2728|8690|7990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շոկոլադե կոնֆետներ «Սորինի» սպիտակ կգ",
+    "old": 8690,
+    "new": 7990,
+    "pct": 8,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1043210.png",
+    "url": "https://yerevan-city.am/shop/product-details/8723",
+    "key": "Yerevan City|id:8723|8690|7990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շոկոլադե կոնֆետներ «Սորինի» կապույտ կգ",
+    "old": 8690,
+    "new": 7990,
+    "pct": 8,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1043484.png",
+    "url": "https://yerevan-city.am/shop/product-details/10295",
+    "key": "Yerevan City|id:10295|8690|7990"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-21T10:32:36.171141+04:00",
+ "last_publish": "2026-12-21T10:47:25.909217+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10093,9 +10057,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 12,
+ "city_page": 13,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-21 10:2"
+ "last_slot": "2026-12-21 10:3"
 }
