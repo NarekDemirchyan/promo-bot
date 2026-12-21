@@ -8056,7 +8056,11 @@
    "Yerevan City|id:4897|4750|4270": "2027-02-20",
    "Yerevan City|id:158459|4750|4350": "2027-02-20",
    "Yerevan City|id:9098|4720|4280": "2027-02-20",
-   "Yerevan City|id:8071|4690|4060": "2027-02-20"
+   "Yerevan City|id:8071|4690|4060": "2027-02-20",
+   "Yerevan City|id:16187|4690|4450": "2027-02-20",
+   "Yerevan City|id:71897|4690|4370": "2027-02-20",
+   "Yerevan City|id:129364|4690|1400": "2027-02-20",
+   "Yerevan City|id:175867|4690|3490": "2027-02-20"
   }
  },
  "queues": {
@@ -8435,116 +8439,6 @@
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Կոնյակ «Ուրարտու» 5տ (տուփով) 0.5լ",
-    "old": 5830,
-    "new": 5250,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1156186.png",
-    "url": "https://yerevan-city.am/shop/product-details/158549",
-    "key": "Yerevan City|id:158549|5830|5250"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Բեկոն եփած-ապխտած «Մոյա Սեմյա» վակուում կգ",
-    "old": 5790,
-    "new": 4990,
-    "pct": 14,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1060044.png",
-    "url": "https://yerevan-city.am/shop/product-details/2350",
-    "key": "Yerevan City|id:2350|5790|4990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Պաշինա «Մոյա Սեմյա» կգ",
-    "old": 5790,
-    "new": 4990,
-    "pct": 14,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1046890.png",
-    "url": "https://yerevan-city.am/shop/product-details/24005",
-    "key": "Yerevan City|id:24005|5790|4990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հլածուկի ձեթ-սփրեյ «Կոտանի» 500մլ",
-    "old": 5790,
-    "new": 3690,
-    "pct": 36,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1108984.png",
-    "url": "https://yerevan-city.am/shop/product-details/54779",
-    "key": "Yerevan City|id:54779|5790|3690"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Փրփրուն գինի «Պիչինի» Պրոսեկկո, էքստրա չոր 0.75լ",
-    "old": 5790,
-    "new": 5200,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1109342.png",
-    "url": "https://yerevan-city.am/shop/product-details/55202",
-    "key": "Yerevan City|id:55202|5790|5200"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ձիթապտուղ կանաչ «Բելլա Կոնտադինի» խորոված կգ",
-    "old": 5790,
-    "new": 5390,
-    "pct": 7,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183080.png",
-    "url": "https://yerevan-city.am/shop/product-details/197826",
-    "key": "Yerevan City|id:197826|5790|5390"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սուրճ լուծվող «Կարտ Նուար» ա/տ 95գր",
-    "old": 5790,
-    "new": 3490,
-    "pct": 40,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1047463.png",
-    "url": "https://yerevan-city.am/shop/product-details/17693",
-    "key": "Yerevan City|id:17693|5790|3490"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Շոկոլադե կոնֆետներ «Ակկոնդ» Ադել, խառնուրդ կգ",
-    "old": 5790,
-    "new": 4990,
-    "pct": 14,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1126397.png",
-    "url": "https://yerevan-city.am/shop/product-details/88936",
-    "key": "Yerevan City|id:88936|5790|4990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կոկտեյլ «Ցարսկայա» նեգրոնի 0.5լ",
-    "old": 5790,
-    "new": 4650,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1163133.png",
-    "url": "https://yerevan-city.am/shop/product-details/169251",
-    "key": "Yerevan City|id:169251|5790|4650"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կոկտեյլ «Ցարսկայա» բլեք ռաշն 0.5լ",
-    "old": 5790,
-    "new": 4650,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1163134.png",
-    "url": "https://yerevan-city.am/shop/product-details/169252",
-    "key": "Yerevan City|id:169252|5790|4650"
-   },
    {
     "store": "Yerevan City",
     "title": "Կոնֆ.հավաքածու «Մարկ Սևունի» շոկ-չրեր-ընդ. 270գր",
@@ -10590,12 +10484,56 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1041092.png",
     "url": "https://yerevan-city.am/shop/product-details/8071",
     "key": "Yerevan City|id:8071|4690|4060"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոնյակ «Նոյ» ընծայական 5տ (տուփով) 0.5լ",
+    "old": 4690,
+    "new": 4450,
+    "pct": 5,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1037988.png",
+    "url": "https://yerevan-city.am/shop/product-details/16187",
+    "key": "Yerevan City|id:16187|4690|4450"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Օղի «Չիստայա Կապլյա» 0.5լ",
+    "old": 4690,
+    "new": 4370,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1115301.png",
+    "url": "https://yerevan-city.am/shop/product-details/71897",
+    "key": "Yerevan City|id:71897|4690|4370"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Բևեռային աստղ» վարդագույն",
+    "old": 4690,
+    "new": 1400,
+    "pct": 70,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1149151.png",
+    "url": "https://yerevan-city.am/shop/product-details/129364",
+    "key": "Yerevan City|id:129364|4690|1400"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թավա ա/կ «Ռեյ Քիթչն» 26սմ ՀՑ-ՊՖ6726",
+    "old": 4690,
+    "new": 3490,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169494.png",
+    "url": "https://yerevan-city.am/shop/product-details/175867",
+    "key": "Yerevan City|id:175867|4690|3490"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-22T02:17:21.761033+04:00",
+ "last_publish": "2026-12-22T02:32:44.517593+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10608,5 +10546,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-22 02:1"
+ "last_slot": "2026-12-22 02:2"
 }
