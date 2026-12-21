@@ -7397,131 +7397,21 @@
    "Yerevan City|id:129061|10990|8990": "2027-02-19",
    "Yerevan City|id:129057|10990|8990": "2027-02-19",
    "Yerevan City|id:114723|10990|9990": "2027-02-19",
-   "Yerevan City|id:89112|10990|9490": "2027-02-19"
+   "Yerevan City|id:89112|10990|9490": "2027-02-19",
+   "Yerevan City|id:8946|10990|10150": "2027-02-19",
+   "Yerevan City|id:13375|10890|9790": "2027-02-19",
+   "Yerevan City|id:103221|10790|9890": "2027-02-19",
+   "Yerevan City|id:3098|10700|9990": "2027-02-19",
+   "Yerevan City|id:18181|10690|9490": "2027-02-19",
+   "Yerevan City|id:132739|10690|9890": "2027-02-19",
+   "Yerevan City|id:12526|10660|10150": "2027-02-19",
+   "Yerevan City|id:8572|10590|9790": "2027-02-19",
+   "Yerevan City|id:76949|10590|9590": "2027-02-19",
+   "Yerevan City|id:1919|10530|9890": "2027-02-19"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 34900,
-    "new": 24430,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/965876/",
-    "unit": "",
-    "key": "SAS|id:965876|34900|24430"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 29900,
-    "new": 20930,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/965875/",
-    "unit": "",
-    "key": "SAS|id:965875|29900|20930"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 1750,
-    "new": 1220,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/965871/",
-    "unit": "",
-    "key": "SAS|id:965871|1750|1220"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա մոմակալ 1 հատ",
-    "old": 3950,
-    "new": 1970,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/965867/",
-    "unit": "",
-    "key": "SAS|id:965867|3950|1970"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա մոմակալ 1 հատ",
-    "old": 4950,
-    "new": 2470,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/965866/",
-    "unit": "",
-    "key": "SAS|id:965866|4950|2470"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա մոմակալ 1 հատ",
-    "old": 3950,
-    "new": 1970,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/965860/",
-    "unit": "",
-    "key": "SAS|id:965860|3950|1970"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 1950,
-    "new": 970,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/965853/",
-    "unit": "",
-    "key": "SAS|id:965853|1950|970"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա եղևնի 210սմ",
-    "old": 79500,
-    "new": 39750,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnyaya_elka/965843/",
-    "unit": "",
-    "key": "SAS|id:965843|79500|39750"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա թխման կաղապար 1 հատ",
-    "old": 2550,
-    "new": 1780,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/plenka_pishchevaya_folga/965804/",
-    "unit": "",
-    "key": "SAS|id:965804|2550|1780"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա թխման կաղապար 1 հատ",
-    "old": 3290,
-    "new": 2300,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/203/847/8473674041803781.webp",
-    "url": "https://www.sas.am/catalog/plenka_pishchevaya_folga/965803/",
-    "unit": "",
-    "key": "SAS|id:965803|3290|2300"
-   },
    {
     "store": "SAS",
     "title": "Ամանորյա թխման կաղապար 6 հատ",
@@ -11029,12 +10919,122 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1126566.png",
     "url": "https://yerevan-city.am/shop/product-details/89112",
     "key": "Yerevan City|id:89112|10990|9490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Օղի «Ցարսկայա» Օրիգինալ 1լ",
+    "old": 10990,
+    "new": 10150,
+    "pct": 8,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1047776.png",
+    "url": "https://yerevan-city.am/shop/product-details/8946",
+    "key": "Yerevan City|id:8946|10990|10150"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Օղի «Օնեգին» 0.5լ",
+    "old": 10890,
+    "new": 9790,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1085400.png",
+    "url": "https://yerevan-city.am/shop/product-details/13375",
+    "key": "Yerevan City|id:13375|10890|9790"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի կարմիր «Կոտոշ» Ռեզերվ 0.75լ",
+    "old": 10790,
+    "new": 9890,
+    "pct": 8,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1138075.png",
+    "url": "https://yerevan-city.am/shop/product-details/103221",
+    "key": "Yerevan City|id:103221|10790|9890"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Լիկյոր «Շերիդանս» սուրճ և սերուցք 0.5լ",
+    "old": 10700,
+    "new": 9990,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1054714.png",
+    "url": "https://yerevan-city.am/shop/product-details/3098",
+    "key": "Yerevan City|id:3098|10700|9990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոնյակ «Զոլոտոյ» 10տ (տուփով) 0.5լ",
+    "old": 10690,
+    "new": 9490,
+    "pct": 11,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1042908.png",
+    "url": "https://yerevan-city.am/shop/product-details/18181",
+    "key": "Yerevan City|id:18181|10690|9490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի կարմիր «Լուսարև» Արենի Ռեզերվ 0.75լ",
+    "old": 10690,
+    "new": 9890,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1152156.png",
+    "url": "https://yerevan-city.am/shop/product-details/132739",
+    "key": "Yerevan City|id:132739|10690|9890"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Օղի «Օհանյան» Այս 0.7լ",
+    "old": 10660,
+    "new": 10150,
+    "pct": 5,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1075261.png",
+    "url": "https://yerevan-city.am/shop/product-details/12526",
+    "key": "Yerevan City|id:12526|10660|10150"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոնյակ «Նոյ» դասական 7տ (տուփով) 0.7լ",
+    "old": 10590,
+    "new": 9790,
+    "pct": 8,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1047914.png",
+    "url": "https://yerevan-city.am/shop/product-details/8572",
+    "key": "Yerevan City|id:8572|10590|9790"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Օղի «Արխանգելսկայա» սեվերնայա վիդերժկա 1լ",
+    "old": 10590,
+    "new": 9590,
+    "pct": 9,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1119396.png",
+    "url": "https://yerevan-city.am/shop/product-details/76949",
+    "key": "Yerevan City|id:76949|10590|9590"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոնֆ.հավաքածու «Բաչի» մուգ շոկոլադ ա/գ 350գր",
+    "old": 10530,
+    "new": 9890,
+    "pct": 6,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1093327.png",
+    "url": "https://yerevan-city.am/shop/product-details/1919",
+    "key": "Yerevan City|id:1919|10530|9890"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-21T06:02:43.854053+04:00",
+ "last_publish": "2026-12-21T06:17:24.027191+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -11047,5 +11047,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-21 06:0"
+ "last_slot": "2026-12-21 06:1"
 }
