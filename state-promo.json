@@ -3818,7 +3818,14 @@
    "SAS|id:851377|2450|1220": "2027-01-18",
    "SAS|id:850883|3950|1970": "2027-01-18",
    "SAS|id:170639|880|790": "2027-01-03",
-   "SAS|id:20198|440|230": "2027-01-07"
+   "SAS|id:20198|440|230": "2027-01-07",
+   "SAS|id:948033|14500|10150": "2027-01-18",
+   "SAS|id:884447|16700|15400": "2027-01-10",
+   "SAS|id:635679|2090|1950": "2027-01-11",
+   "SAS|id:350542|1660|1370": "2027-01-03",
+   "SAS|id:86351|2330|1640": "2027-01-03",
+   "SAS|id:32461|8720|7400": "2027-01-11",
+   "SAS|id:8022|1250|1120": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -7807,7 +7814,12 @@
    "Yerevan City|id:88247|5690|4590": "2027-02-19",
    "Yerevan City|id:88246|5690|4590": "2027-02-19",
    "Yerevan City|id:28808|5690|4490": "2027-02-19",
-   "Yerevan City|id:21993|5690|4890": "2027-02-19"
+   "Yerevan City|id:21993|5690|4890": "2027-02-19",
+   "Yerevan City|id:15513|5690|4860": "2027-02-19",
+   "Yerevan City|id:17447|5670|4530": "2027-02-19",
+   "Yerevan City|id:8608|5670|5130": "2027-02-19",
+   "Yerevan City|id:869|5670|4530": "2027-02-19",
+   "Yerevan City|id:73129|5650|4910": "2027-02-19"
   }
  },
  "queues": {
@@ -9902,12 +9914,67 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1099688.png",
     "url": "https://yerevan-city.am/shop/product-details/21993",
     "key": "Yerevan City|id:21993|5690|4890"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Օղի «Պառլամենտ» 0.5լ",
+    "old": 5690,
+    "new": 4860,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1053932.png",
+    "url": "https://yerevan-city.am/shop/product-details/15513",
+    "key": "Yerevan City|id:15513|5690|4860"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոնֆետների հավաքածու «Մարկ Սևունի» Լաունջ 280գր",
+    "old": 5670,
+    "new": 4530,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1059853.png",
+    "url": "https://yerevan-city.am/shop/product-details/17447",
+    "key": "Yerevan City|id:17447|5670|4530"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոնյակ «Իջևան» 5տ (տուփով) 0.5լ",
+    "old": 5670,
+    "new": 5130,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1070889.png",
+    "url": "https://yerevan-city.am/shop/product-details/8608",
+    "key": "Yerevan City|id:8608|5670|5130"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոնֆետների հավաքածու «Մարկ Սևունի» Ավանգարդ 280գր",
+    "old": 5670,
+    "new": 4530,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1057291.png",
+    "url": "https://yerevan-city.am/shop/product-details/869",
+    "key": "Yerevan City|id:869|5670|4530"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի սպիտակ «Ֆրունզիկ» Ոսկեհատ 0․75լ",
+    "old": 5650,
+    "new": 4910,
+    "pct": 13,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1116313.png",
+    "url": "https://yerevan-city.am/shop/product-details/73129",
+    "key": "Yerevan City|id:73129|5650|4910"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-21T20:32:32.634827+04:00",
+ "last_publish": "2026-12-21T20:49:43.249765+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -9916,9 +9983,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 22,
+ "city_page": 23,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-21 20:2"
+ "last_slot": "2026-12-21 20:3"
 }
