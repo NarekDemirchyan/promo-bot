@@ -7446,7 +7446,9 @@
    "Yerevan City|id:130696|9690|6910": "2027-02-19",
    "Yerevan City|id:194793|9680|6990": "2027-02-19",
    "Yerevan City|id:195101|9670|8690": "2027-02-19",
-   "Yerevan City|id:15733|9650|6840": "2027-02-19"
+   "Yerevan City|id:15733|9650|6840": "2027-02-19",
+   "Yerevan City|id:194286|9590|5990": "2027-02-19",
+   "Yerevan City|id:31675|9590|4795": "2027-02-19"
   }
  },
  "queues": {
@@ -8401,116 +8403,6 @@
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Վիսկի «Բլեք Սմոք» Օրիգինալ 8տ (տուփով) 1լ",
-    "old": 20120,
-    "new": 19154,
-    "pct": 5,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1156196.png",
-    "url": "https://yerevan-city.am/shop/product-details/158559",
-    "key": "Yerevan City|id:158559|20120|19154"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գինի «Մեզոն Կաստել» Շատ.դյու Պապ, կարմիր չոր 0.75լ",
-    "old": 19990,
-    "new": 14991,
-    "pct": 25,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1114226.png",
-    "url": "https://yerevan-city.am/shop/product-details/70162",
-    "key": "Yerevan City|id:70162|19990|14991"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառ կանաչ 210սմ ԳՍ24028-4/0826006",
-    "old": 19990,
-    "new": 9995,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1159164.png",
-    "url": "https://yerevan-city.am/shop/product-details/161524",
-    "key": "Yerevan City|id:161524|19990|9995"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Արդուկի սեղան «Դ.Հոմ» 138x36սմ ԱյԲ-03",
-    "old": 19990,
-    "new": 11290,
-    "pct": 44,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1162671.png",
-    "url": "https://yerevan-city.am/shop/product-details/167052",
-    "key": "Yerevan City|id:167052|19990|11290"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գինի «Շատո» Սիրան Մարգո, կարմիր չոր 0.75լ",
-    "old": 19950,
-    "new": 14990,
-    "pct": 25,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1114230.png",
-    "url": "https://yerevan-city.am/shop/product-details/70167",
-    "key": "Yerevan City|id:70167|19950|14990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գինի «Գուլի» Կոս դ՛Էստոուրնել, կարմիր անապակ 0.7",
-    "old": 19950,
-    "new": 14990,
-    "pct": 25,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1136016.png",
-    "url": "https://yerevan-city.am/shop/product-details/101128",
-    "key": "Yerevan City|id:101128|19950|14990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գինի «Բարոն դե Բրան» Մարգո, կարմիր անապակ 0.75լ",
-    "old": 19950,
-    "new": 14990,
-    "pct": 25,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1136073.png",
-    "url": "https://yerevan-city.am/shop/product-details/101184",
-    "key": "Yerevan City|id:101184|19950|14990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գինի «Քլո Մանու» կարմիր անապակ 0.75լ",
-    "old": 19950,
-    "new": 14990,
-    "pct": 25,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1136092.png",
-    "url": "https://yerevan-city.am/shop/product-details/101203",
-    "key": "Yerevan City|id:101203|19950|14990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Շոկոլադե կոնֆետներ «Լինդ» Լինդոր բուլկ, սպիտակ կգ",
-    "old": 19690,
-    "new": 14090,
-    "pct": 28,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1058929.png",
-    "url": "https://yerevan-city.am/shop/product-details/29885",
-    "key": "Yerevan City|id:29885|19690|14090"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Շոկոլադե կոնֆետներ «Լինդ» Լինդոր բուլկ, կաթնային կգ",
-    "old": 19690,
-    "new": 14090,
-    "pct": 28,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1058933.png",
-    "url": "https://yerevan-city.am/shop/product-details/30055",
-    "key": "Yerevan City|id:30055|19690|14090"
-   },
    {
     "store": "Yerevan City",
     "title": "Օղի «Մամոնտ» Նորթման 0.7լ",
@@ -10578,12 +10470,34 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1072195.png",
     "url": "https://yerevan-city.am/shop/product-details/15733",
     "key": "Yerevan City|id:15733|9650|6840"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մորտադելլա «Ֆեռարինի» պիստակ և նուշ ա/գ/լ/կաթ կգ",
+    "old": 9590,
+    "new": 5990,
+    "pct": 38,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178058.png",
+    "url": "https://yerevan-city.am/shop/product-details/194286",
+    "key": "Yerevan City|id:194286|9590|5990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Վերմուտ «Գանչա» Էքստրա չոր 1լ",
+    "old": 9590,
+    "new": 4795,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1104033.png",
+    "url": "https://yerevan-city.am/shop/product-details/31675",
+    "key": "Yerevan City|id:31675|9590|4795"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-21T08:17:48.164304+04:00",
+ "last_publish": "2026-12-21T08:34:23.412822+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10596,5 +10510,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-21 08:1"
+ "last_slot": "2026-12-21 08:2"
 }
