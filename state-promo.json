@@ -7710,122 +7710,22 @@
    "Yerevan City|id:11895|6350|5510": "2027-02-19",
    "Yerevan City|id:4874|6350|5700": "2027-02-19",
    "Yerevan City|id:8220|6330|5510": "2027-02-19",
-   "Yerevan City|id:194442|6290|4400": "2027-02-19"
+   "Yerevan City|id:194442|6290|4400": "2027-02-19",
+   "Yerevan City|id:177191|6490|4540": "2027-02-19",
+   "Yerevan City|id:195180|6490|3245": "2027-02-19",
+   "Yerevan City|id:195181|6490|3245": "2027-02-19",
+   "Yerevan City|id:196588|6490|3245": "2027-02-19",
+   "Yerevan City|id:196590|6490|3245": "2027-02-19",
+   "Yerevan City|id:196630|6490|3245": "2027-02-19",
+   "Yerevan City|id:6624|6290|5790": "2027-02-19",
+   "Yerevan City|id:158557|6290|5660": "2027-02-19",
+   "Yerevan City|id:158558|6290|5660": "2027-02-19",
+   "Yerevan City|id:114903|6290|5550": "2027-02-19"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Խորոված պատրաստելու հավաքածու ճամպրուկով 5կտոր",
-    "old": 8990,
-    "new": 4990,
-    "pct": 44,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1142581.png",
-    "url": "https://yerevan-city.am/shop/product-details/111706",
-    "key": "Yerevan City|id:111706|8990|4990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տատիկ փափուկ, կանգնած 59սմ",
-    "old": 8990,
-    "new": 4495,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167363.png",
-    "url": "https://yerevan-city.am/shop/product-details/173762",
-    "key": "Yerevan City|id:173762|8990|4495"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մանկական երաժշտական մոբիլ ՀԼ2025-6",
-    "old": 8990,
-    "new": 6290,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170457.png",
-    "url": "https://yerevan-city.am/shop/product-details/176819",
-    "key": "Yerevan City|id:176819|8990|6290"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ավտոմեքենա-տրանսֆորմեր հեռակառ. ՄԴ815-1",
-    "old": 8990,
-    "new": 6290,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178669.png",
-    "url": "https://yerevan-city.am/shop/product-details/194864",
-    "key": "Yerevan City|id:194864|8990|6290"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կոնյակ «Նոյ» ընծայական 7տ (տուփով) 0.5լ+բաժակ",
-    "old": 8950,
-    "new": 8250,
-    "pct": 8,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1091818.png",
-    "url": "https://yerevan-city.am/shop/product-details/12479",
-    "key": "Yerevan City|id:12479|8950|8250"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Պրոշուտտո «Ֆեռարինի» Նաստրո Դ՛Օռո ա/գ կգ",
-    "old": 8950,
-    "new": 4475,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181346.png",
-    "url": "https://yerevan-city.am/shop/product-details/196233",
-    "key": "Yerevan City|id:196233|8950|4475"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Լվացքի փոշի «Արիել» ակվա, գունավոր 9կգ",
-    "old": 8910,
-    "new": 7570,
-    "pct": 15,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1130701.png",
-    "url": "https://yerevan-city.am/shop/product-details/93870",
-    "key": "Yerevan City|id:93870|8910|7570"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Օղի «Օհանյան» 0.7լ",
-    "old": 8820,
-    "new": 8400,
-    "pct": 5,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1047596.png",
-    "url": "https://yerevan-city.am/shop/product-details/14494",
-    "key": "Yerevan City|id:14494|8820|8400"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Օղի «Օհանյան» Ֆանտոմ 0.5լ",
-    "old": 8790,
-    "new": 8250,
-    "pct": 6,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1115300.png",
-    "url": "https://yerevan-city.am/shop/product-details/71896",
-    "key": "Yerevan City|id:71896|8790|8250"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Լիկյոր «Ակում» նուռ 0.5լ",
-    "old": 8790,
-    "new": 7910,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1159058.png",
-    "url": "https://yerevan-city.am/shop/product-details/161454",
-    "key": "Yerevan City|id:161454|8790|7910"
-   },
    {
     "store": "Yerevan City",
     "title": "Փրփրուն գինի «Մարտինի» Աստի, քաղցր 0.75լ",
@@ -9805,12 +9705,122 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178221.png",
     "url": "https://yerevan-city.am/shop/product-details/194442",
     "key": "Yerevan City|id:194442|6290|4400"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տիկնիկ աքսեսուարներով Բեյբի սու լովելը 262-3",
+    "old": 6490,
+    "new": 4540,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170834.png",
+    "url": "https://yerevan-city.am/shop/product-details/177191",
+    "key": "Yerevan City|id:177191|6490|4540"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա լույսեր տ.սպ.պղնձե կան.լար 600լեդ 10մ",
+    "old": 6490,
+    "new": 3245,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178978.png",
+    "url": "https://yerevan-city.am/shop/product-details/195180",
+    "key": "Yerevan City|id:195180|6490|3245"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա լույսեր տ.սպ.պղնձե արծ.լար 600լեդ 10մ",
+    "old": 6490,
+    "new": 3245,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178979.png",
+    "url": "https://yerevan-city.am/shop/product-details/195181",
+    "key": "Yerevan City|id:195181|6490|3245"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ. «Գունդ» ոսկ. 42հտ",
+    "old": 6490,
+    "new": 3245,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181697.png",
+    "url": "https://yerevan-city.am/shop/product-details/196588",
+    "key": "Yerevan City|id:196588|6490|3245"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ. «Գունդ» արծաթ. 42հտ",
+    "old": 6490,
+    "new": 3245,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181699.png",
+    "url": "https://yerevan-city.am/shop/product-details/196590",
+    "key": "Yerevan City|id:196590|6490|3245"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Գունդ» կարմիր 42հտ",
+    "old": 6490,
+    "new": 3245,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181851.png",
+    "url": "https://yerevan-city.am/shop/product-details/196630",
+    "key": "Yerevan City|id:196630|6490|3245"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոնյակ «Զոլոտոյ» 3տ (տուփով) 0.7լ",
+    "old": 6290,
+    "new": 5790,
+    "pct": 8,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1052104.png",
+    "url": "https://yerevan-city.am/shop/product-details/6624",
+    "key": "Yerevan City|id:6624|6290|5790"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ալկ.խմիչք «Լեգենդա Արմենիի» ծիրանի (տուփով) 0.5լ",
+    "old": 6290,
+    "new": 5660,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1156194.png",
+    "url": "https://yerevan-city.am/shop/product-details/158557",
+    "key": "Yerevan City|id:158557|6290|5660"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ալկ.խմիչք «Լեգենդա Արմենիի» սուրճի (տուփով) 0.5լ",
+    "old": 6290,
+    "new": 5660,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1156195.png",
+    "url": "https://yerevan-city.am/shop/product-details/158558",
+    "key": "Yerevan City|id:158558|6290|5660"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի կարմիր «Մատսու» Էլ Պիկարո 0.75լ",
+    "old": 6290,
+    "new": 5550,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1145036.png",
+    "url": "https://yerevan-city.am/shop/product-details/114903",
+    "key": "Yerevan City|id:114903|6290|5550"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-21T17:32:47.722506+04:00",
+ "last_publish": "2026-12-21T17:47:24.528614+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -9823,5 +9833,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-21 17:2"
+ "last_slot": "2026-12-21 17:3"
 }
