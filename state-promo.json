@@ -3813,7 +3813,12 @@
    "SAS|id:84554|72690|2540": "2027-01-03",
    "SAS|id:3805|990|910": "2027-01-03",
    "SAS|id:864288|2950|1470": "2027-01-18",
-   "SAS|id:14168|1210|1050": "2027-01-10"
+   "SAS|id:14168|1210|1050": "2027-01-10",
+   "SAS|id:964066|2250|1120": "2027-01-18",
+   "SAS|id:851377|2450|1220": "2027-01-18",
+   "SAS|id:850883|3950|1970": "2027-01-18",
+   "SAS|id:170639|880|790": "2027-01-03",
+   "SAS|id:20198|440|230": "2027-01-07"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -7762,122 +7767,80 @@
    "Yerevan City|id:163098|5990|2995": "2027-02-19",
    "Yerevan City|id:173760|5990|2995": "2027-02-19",
    "Yerevan City|id:175836|5990|2995": "2027-02-19",
-   "Yerevan City|id:175839|5990|3420": "2027-02-19"
+   "Yerevan City|id:175839|5990|3420": "2027-02-19",
+   "Yerevan City|id:176875|5990|4190": "2027-02-19",
+   "Yerevan City|id:176933|5990|4190": "2027-02-19",
+   "Yerevan City|id:177179|5990|4190": "2027-02-19",
+   "Yerevan City|id:179084|5990|4490": "2027-02-19",
+   "Yerevan City|id:179085|5990|4490": "2027-02-19",
+   "Yerevan City|id:179087|5990|4490": "2027-02-19",
+   "Yerevan City|id:181367|5990|4190": "2027-02-19"
   }
  },
  "queues": {
-  "SAS": [],
+  "SAS": [
+   {
+    "store": "SAS",
+    "title": "Ամանորյա խաղալիք 1 հատ",
+    "old": 2250,
+    "new": 1120,
+    "pct": 50,
+    "until": "15.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/elochnye_igrushki/964066/",
+    "unit": "",
+    "key": "SAS|id:964066|2250|1120"
+   },
+   {
+    "store": "SAS",
+    "title": "Ամանորյա դեկորացիա 2 հատ",
+    "old": 2450,
+    "new": 1220,
+    "pct": 50,
+    "until": "15.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/851377/",
+    "unit": "",
+    "key": "SAS|id:851377|2450|1220"
+   },
+   {
+    "store": "SAS",
+    "title": "Ամանորյա դեկորացիա 2 հատ",
+    "old": 3950,
+    "new": 1970,
+    "pct": 50,
+    "until": "15.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/850883/",
+    "unit": "",
+    "key": "SAS|id:850883|3950|1970"
+   },
+   {
+    "store": "SAS",
+    "title": "Լվացող միջոց կոյուղու խողովակների համար «Sanfor» 750գ",
+    "old": 880,
+    "new": 790,
+    "pct": 10,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/forhebathroom/170639/",
+    "unit": "",
+    "key": "SAS|id:170639|880|790"
+   },
+   {
+    "store": "SAS",
+    "title": "Էլեկտրական մարտկոց «Energizer AAA» 1 հատ",
+    "old": 440,
+    "new": 230,
+    "pct": 48,
+    "until": "04.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/batareyka/20198/",
+    "unit": "",
+    "key": "SAS|id:20198|440|230"
+   }
+  ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Մատուցման ափսե աման. «Տոնածառ» կեր.կանաչ եզր. 3հտ",
-    "old": 7990,
-    "new": 3995,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179388.png",
-    "url": "https://yerevan-city.am/shop/product-details/195613",
-    "key": "Yerevan City|id:195613|7990|3995"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մանղալ 2800Բ",
-    "old": 7990,
-    "new": 3790,
-    "pct": 53,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1173655.png",
-    "url": "https://yerevan-city.am/shop/product-details/179935",
-    "key": "Yerevan City|id:179935|7990|3790"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մանղալ 2079ՆԲ",
-    "old": 7990,
-    "new": 3790,
-    "pct": 53,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1173654.png",
-    "url": "https://yerevan-city.am/shop/product-details/179934",
-    "key": "Yerevan City|id:179934|7990|3790"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Զենքի հավաքածու Տ23Ա",
-    "old": 7990,
-    "new": 5590,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170065.png",
-    "url": "https://yerevan-city.am/shop/product-details/176434",
-    "key": "Yerevan City|id:176434|7990|5590"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ամանորյա զարդ. «Արջ Մարդուկ-ջարդուկ» կանաչ 43սմ",
-    "old": 7990,
-    "new": 2390,
-    "pct": 70,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167839.png",
-    "url": "https://yerevan-city.am/shop/product-details/174240",
-    "key": "Yerevan City|id:174240|7990|2390"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ափսե ամանորյա կեր. «Երեխաներ» 25սմ 2հտ",
-    "old": 7990,
-    "new": 3995,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167272.png",
-    "url": "https://yerevan-city.am/shop/product-details/173678",
-    "key": "Yerevan City|id:173678|7990|3995"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ամանորյա լույսեր տ.սպ.պղնձե արծ.լար 1000լեդ 100մ",
-    "old": 7990,
-    "new": 3995,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167231.png",
-    "url": "https://yerevan-city.am/shop/product-details/173632",
-    "key": "Yerevan City|id:173632|7990|3995"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ամանորյա լույսեր տ.սպ.պղնձե կան.լար 1000լեդ 100մ",
-    "old": 7990,
-    "new": 3995,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167230.png",
-    "url": "https://yerevan-city.am/shop/product-details/173631",
-    "key": "Yerevan City|id:173631|7990|3995"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Նկարչության հավաք. «Տրի սովը» այր.փայտ 8հտ",
-    "old": 7990,
-    "new": 5590,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1161780.png",
-    "url": "https://yerevan-city.am/shop/product-details/166088",
-    "key": "Yerevan City|id:166088|7990|5590"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Պանիր գաուդա «Պրեզիդենտ» կգ",
-    "old": 7990,
-    "new": 6990,
-    "pct": 13,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1158460.png",
-    "url": "https://yerevan-city.am/shop/product-details/160835",
-    "key": "Yerevan City|id:160835|7990|6990"
-   },
    {
     "store": "Yerevan City",
     "title": "Օղի «Ֆինլանդիա» 0.7լ",
@@ -9857,12 +9820,89 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169469.png",
     "url": "https://yerevan-city.am/shop/product-details/175839",
     "key": "Yerevan City|id:175839|5990|3420"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տիկնիկ-նորածին ՍՆԲ222Ֆ",
+    "old": 5990,
+    "new": 4190,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170521.png",
+    "url": "https://yerevan-city.am/shop/product-details/176875",
+    "key": "Yerevan City|id:176875|5990|4190"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոնստրուկտոր «Ֆորմուլա Ռեյսր» 796կտ",
+    "old": 5990,
+    "new": 4190,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170580.png",
+    "url": "https://yerevan-city.am/shop/product-details/176933",
+    "key": "Yerevan City|id:176933|5990|4190"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տիկնիկ Բեյբի սո լովելի 236-2",
+    "old": 5990,
+    "new": 4190,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170799.png",
+    "url": "https://yerevan-city.am/shop/product-details/177179",
+    "key": "Yerevan City|id:177179|5990|4190"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թեյի հավաքածու «Ահմադ» Լոնդոնյան հավ. թ/տ 3x25գր",
+    "old": 5990,
+    "new": 4490,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1172792.png",
+    "url": "https://yerevan-city.am/shop/product-details/179084",
+    "key": "Yerevan City|id:179084|5990|4490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թեյ սև «Ահմադ» Անգլիական նախաճաշ թ/տ 20x2գր",
+    "old": 5990,
+    "new": 4490,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1172791.png",
+    "url": "https://yerevan-city.am/shop/product-details/179085",
+    "key": "Yerevan City|id:179085|5990|4490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թեյի հավաքածու «Ահմադ» Բրիտանական հավ.թ/տ 3x25գր",
+    "old": 5990,
+    "new": 4490,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1172794.png",
+    "url": "https://yerevan-city.am/shop/product-details/179087",
+    "key": "Yerevan City|id:179087|5990|4490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շախմատ փայտե ՑՄ-1/ԱԱ80-ՍԼԴ-9",
+    "old": 5990,
+    "new": 4190,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175084.png",
+    "url": "https://yerevan-city.am/shop/product-details/181367",
+    "key": "Yerevan City|id:181367|5990|4190"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-21T19:17:22.895673+04:00",
+ "last_publish": "2026-12-21T19:35:06.902027+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -9871,9 +9911,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 20,
+ "city_page": 21,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-21 19:1"
+ "last_slot": "2026-12-21 19:2"
 }
