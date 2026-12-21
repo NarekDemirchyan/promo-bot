@@ -7969,122 +7969,21 @@
    "Yerevan City|id:48300|4990|4190": "2027-02-20",
    "Yerevan City|id:30013|4990|4190": "2027-02-20",
    "Yerevan City|id:24011|4990|4190": "2027-02-20",
-   "Yerevan City|id:13434|4990|4190": "2027-02-20"
+   "Yerevan City|id:13434|4990|4190": "2027-02-20",
+   "Yerevan City|id:195171|4990|2495": "2027-02-20",
+   "Yerevan City|id:195172|4990|2495": "2027-02-20",
+   "Yerevan City|id:195422|4990|3490": "2027-02-20",
+   "Yerevan City|id:196066|4990|2495": "2027-02-20",
+   "Yerevan City|id:196072|4990|2495": "2027-02-20",
+   "Yerevan City|id:2016|4950|4600": "2027-02-20",
+   "Yerevan City|id:10764|4950|4600": "2027-02-20",
+   "Yerevan City|id:11031|4950|4600": "2027-02-20",
+   "Yerevan City|id:94612|4950|3950": "2027-02-20"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Հնդկական ընկույզ ՎՎ240 կգ",
-    "old": 5990,
-    "new": 5290,
-    "pct": 12,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1050949.png",
-    "url": "https://yerevan-city.am/shop/product-details/11953",
-    "key": "Yerevan City|id:11953|5990|5290"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Փափուկ խաղալիք «Տարվա խորհրդանիշ» 35սմ",
-    "old": 5990,
-    "new": 3990,
-    "pct": 33,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1135312.png",
-    "url": "https://yerevan-city.am/shop/product-details/99961",
-    "key": "Yerevan City|id:99961|5990|3990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ձմեռ Պապ երաժշտական 30սմ",
-    "old": 5990,
-    "new": 2995,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1136713.png",
-    "url": "https://yerevan-city.am/shop/product-details/101822",
-    "key": "Yerevan City|id:101822|5990|2995"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Պորտվեյն «Սանդեման» Ռուբի Պորտո, կարմիր քաղցր 0.75լ",
-    "old": 5990,
-    "new": 5390,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1144532.png",
-    "url": "https://yerevan-city.am/shop/product-details/114347",
-    "key": "Yerevan City|id:114347|5990|5390"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Օղի «Գուբերնատոր» 0.5լ",
-    "old": 5990,
-    "new": 5390,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1149323.png",
-    "url": "https://yerevan-city.am/shop/product-details/129541",
-    "key": "Yerevan City|id:129541|5990|5390"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Պանիր գաուդա «Դաիլի Դաիրի» 48% կգ",
-    "old": 5990,
-    "new": 4990,
-    "pct": 17,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1158267.png",
-    "url": "https://yerevan-city.am/shop/product-details/160647",
-    "key": "Yerevan City|id:160647|5990|4990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ձմեռ Պապի հագուստ, թավշյա",
-    "old": 5990,
-    "new": 2995,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1006062.png",
-    "url": "https://yerevan-city.am/shop/product-details/163098",
-    "key": "Yerevan City|id:163098|5990|2995"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Արջ փափուկ, կանգնած 50սմ",
-    "old": 5990,
-    "new": 2995,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167361.png",
-    "url": "https://yerevan-city.am/shop/product-details/173760",
-    "key": "Yerevan City|id:173760|5990|2995"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կոնյակ «Քոչարի» 5տ 0.5լ",
-    "old": 5990,
-    "new": 2995,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169466.png",
-    "url": "https://yerevan-city.am/shop/product-details/175836",
-    "key": "Yerevan City|id:175836|5990|2995"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Օղի «Լիտուենիան» Օրիգինալ 0.5լ",
-    "old": 5990,
-    "new": 3420,
-    "pct": 43,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169469.png",
-    "url": "https://yerevan-city.am/shop/product-details/175839",
-    "key": "Yerevan City|id:175839|5990|3420"
-   },
    {
     "store": "Yerevan City",
     "title": "Տիկնիկ-նորածին ՍՆԲ222Ֆ",
@@ -10064,12 +9963,111 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1048022.png",
     "url": "https://yerevan-city.am/shop/product-details/13434",
     "key": "Yerevan City|id:13434|4990|4190"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա լույսեր տաք սպ. թափ.լար 240լեդ 50մ",
+    "old": 4990,
+    "new": 2495,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178972.png",
+    "url": "https://yerevan-city.am/shop/product-details/195171",
+    "key": "Yerevan City|id:195171|4990|2495"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա լույսեր տ.սպ. թարթող 200լեդ 5մ",
+    "old": 4990,
+    "new": 2495,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178973.png",
+    "url": "https://yerevan-city.am/shop/product-details/195172",
+    "key": "Yerevan City|id:195172|4990|2495"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ավտոմեքենաների հավաքածու, մետաղ. 7հատ",
+    "old": 4990,
+    "new": 3490,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179230.png",
+    "url": "https://yerevan-city.am/shop/product-details/195422",
+    "key": "Yerevan City|id:195422|4990|3490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Աղջիկ փափուկ, փափուկ ոտքերով 45սմ",
+    "old": 4990,
+    "new": 2495,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181170.png",
+    "url": "https://yerevan-city.am/shop/product-details/196066",
+    "key": "Yerevan City|id:196066|4990|2495"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Արջ փափուկ, կանգնած 35սմ",
+    "old": 4990,
+    "new": 2495,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181175.png",
+    "url": "https://yerevan-city.am/shop/product-details/196072",
+    "key": "Yerevan City|id:196072|4990|2495"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի վարդագույն «Տակառ» Արենի 0.75լ",
+    "old": 4950,
+    "new": 4600,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1058439.png",
+    "url": "https://yerevan-city.am/shop/product-details/2016",
+    "key": "Yerevan City|id:2016|4950|4600"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի կարմիր «Տակառ» Արենի 0.75լ",
+    "old": 4950,
+    "new": 4600,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1053827.png",
+    "url": "https://yerevan-city.am/shop/product-details/10764",
+    "key": "Yerevan City|id:10764|4950|4600"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի սպիտակ «Տակառ» Կանգուն 0․75լ",
+    "old": 4950,
+    "new": 4600,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1045162.png",
+    "url": "https://yerevan-city.am/shop/product-details/11031",
+    "key": "Yerevan City|id:11031|4950|4600"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Փրփրուն գինի «Մեզոն Կաստել» Կրեմ.դը Բորդ.Բր.0.75լ",
+    "old": 4950,
+    "new": 3950,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1131246.png",
+    "url": "https://yerevan-city.am/shop/product-details/94612",
+    "key": "Yerevan City|id:94612|4950|3950"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-22T01:02:41.094835+04:00",
+ "last_publish": "2026-12-22T01:17:17.851436+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10078,9 +10076,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 28,
+ "city_page": 29,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-22 01:0"
+ "last_slot": "2026-12-22 01:1"
 }
