@@ -7367,131 +7367,21 @@
    "Yerevan City|id:63651|11990|8389": "2027-02-19",
    "Yerevan City|id:129452|11990|6990": "2027-02-19",
    "Yerevan City|id:162969|11990|3590": "2027-02-19",
-   "Yerevan City|id:177175|11990|8389": "2027-02-19"
+   "Yerevan City|id:177175|11990|8389": "2027-02-19",
+   "Yerevan City|id:180958|11990|6190": "2027-02-19",
+   "Yerevan City|id:196255|11950|5975": "2027-02-19",
+   "Yerevan City|id:194869|11920|8340": "2027-02-19",
+   "Yerevan City|id:5603|11900|11290": "2027-02-19",
+   "Yerevan City|id:193304|11900|4890": "2027-02-19",
+   "Yerevan City|id:175838|11890|5945": "2027-02-19",
+   "Yerevan City|id:2151|11890|10800": "2027-02-19",
+   "Yerevan City|id:173430|11890|10590": "2027-02-19",
+   "Yerevan City|id:179005|11820|10800": "2027-02-19",
+   "Yerevan City|id:177887|11790|10090": "2027-02-19"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Կետչուպ իտալական «Heinz Итальянский» 800գ",
-    "old": 1990,
-    "new": 1650,
-    "pct": 17,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/827/591/5910281743144843.webp",
-    "url": "https://www.sas.am/catalog/ketchup_tomatnyy_sous/748603/",
-    "unit": "",
-    "key": "SAS|id:748603|1990|1650"
-   },
-   {
-    "store": "SAS",
-    "title": "Դեմքի կրեմ «L'Oreal Paris 65+» 50մլ",
-    "old": 3390,
-    "new": 2690,
-    "pct": 21,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/vse_dlya_litsa/592304/",
-    "unit": "",
-    "key": "SAS|id:592304|3390|2690"
-   },
-   {
-    "store": "SAS",
-    "title": "Սուրճ լուծվող «Nescafe Gold» 290գ",
-    "old": 6890,
-    "new": 5190,
-    "pct": 25,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/rastvorimyy_kofe/426597/",
-    "unit": "",
-    "key": "SAS|id:426597|6890|5190"
-   },
-   {
-    "store": "SAS",
-    "title": "Սոուս քնջութի՝ կծու «Real Thai Sesame Hot» 200մլ",
-    "old": 1090,
-    "new": 950,
-    "pct": 13,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/sous/379359/",
-    "unit": "",
-    "key": "SAS|id:379359|1090|950"
-   },
-   {
-    "store": "SAS",
-    "title": "Մանրահատակը մաքրելու միջոց «Emsal Parquet» 1լ",
-    "old": 3870,
-    "new": 2790,
-    "pct": 28,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/chistyashchie_sredstva/171079/",
-    "unit": "",
-    "key": "SAS|id:171079|3870|2790"
-   },
-   {
-    "store": "SAS",
-    "title": "Սոուս կեսարի «Heinz Цезарь» 200գ",
-    "old": 950,
-    "new": 790,
-    "pct": 17,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/sous/169046/",
-    "unit": "",
-    "key": "SAS|id:169046|950|790"
-   },
-   {
-    "store": "SAS",
-    "title": "Հյութ մուլտիվիտամին «Rauch Happy Day» 1լ",
-    "old": 1290,
-    "new": 1170,
-    "pct": 9,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/sok/166458/",
-    "unit": "",
-    "key": "SAS|id:166458|1290|1170"
-   },
-   {
-    "store": "SAS",
-    "title": "Պղպեղ սև հատիկավոր «Kotanyi» 20գ",
-    "old": 580,
-    "new": 430,
-    "pct": 26,
-    "until": "28.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/spicess/144716/",
-    "unit": "",
-    "key": "SAS|id:144716|580|430"
-   },
-   {
-    "store": "SAS",
-    "title": "Թխվածքաբլիթ պնդուկի միջուկով «Bahlsen Hit» 220գ",
-    "old": 1190,
-    "new": 930,
-    "pct": 22,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/794/073/0739983387563538.webp",
-    "url": "https://www.sas.am/catalog/pechene_pryaniki/132999/",
-    "unit": "",
-    "key": "SAS|id:132999|1190|930"
-   },
-   {
-    "store": "SAS",
-    "title": "Շոկոլադե կոնֆետների հավաքածու «Մարկ Սևունի Լաունջ» 280գ",
-    "old": 6690,
-    "new": 5340,
-    "pct": 20,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/253/592/5925902360863067.webp",
-    "url": "https://www.sas.am/catalog/nabory_konfet/111482/",
-    "unit": "",
-    "key": "SAS|id:111482|6690|5340"
-   },
    {
     "store": "SAS",
     "title": "Ձեթ ձիթապտղի «Pietro Coricelli Pomace» 1լ",
@@ -11359,12 +11249,122 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170795.png",
     "url": "https://yerevan-city.am/shop/product-details/177175",
     "key": "Yerevan City|id:177175|11990|8389"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Աղբաման սենսորային «Ֆոլոու մի» 12լ 4147 01",
+    "old": 11990,
+    "new": 6190,
+    "pct": 48,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174690.png",
+    "url": "https://yerevan-city.am/shop/product-details/180958",
+    "key": "Yerevan City|id:180958|11990|6190"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մորտադելլա «Ֆեռարինի» տրյուֆելով ա/գ/լ/կաթ կգ",
+    "old": 11950,
+    "new": 5975,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181369.png",
+    "url": "https://yerevan-city.am/shop/product-details/196255",
+    "key": "Yerevan City|id:196255|11950|5975"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ավտոմեքենա հեռակառավարումով 1:22",
+    "old": 11920,
+    "new": 8340,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178674.png",
+    "url": "https://yerevan-city.am/shop/product-details/194869",
+    "key": "Yerevan City|id:194869|11920|8340"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Լիկյոր «Բեյլիս» իռլանդական կրեմ 0.7լ",
+    "old": 11900,
+    "new": 11290,
+    "pct": 5,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1046331.png",
+    "url": "https://yerevan-city.am/shop/product-details/5603",
+    "key": "Yerevan City|id:5603|11900|11290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պանիր կապույտ բորբոսով «Գրին Պրոդ» կգ",
+    "old": 11900,
+    "new": 4890,
+    "pct": 59,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177047.png",
+    "url": "https://yerevan-city.am/shop/product-details/193304",
+    "key": "Yerevan City|id:193304|11900|4890"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոնյակ «Քոչարի» 10տ (տուփով) 0.5լ",
+    "old": 11890,
+    "new": 5945,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169468.png",
+    "url": "https://yerevan-city.am/shop/product-details/175838",
+    "key": "Yerevan City|id:175838|11890|5945"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Օղի «Չիստիե Ռոսի» օրգանիկ 0.5լ",
+    "old": 11890,
+    "new": 10800,
+    "pct": 9,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1070645.png",
+    "url": "https://yerevan-city.am/shop/product-details/2151",
+    "key": "Yerevan City|id:2151|11890|10800"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Օղի «Օնեգին» օրգանիկ 0.5լ",
+    "old": 11890,
+    "new": 10590,
+    "pct": 11,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167027.png",
+    "url": "https://yerevan-city.am/shop/product-details/173430",
+    "key": "Yerevan City|id:173430|11890|10590"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Օղի «Ստոլի» ա/գ 0.7լ",
+    "old": 11820,
+    "new": 10800,
+    "pct": 9,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1172707.png",
+    "url": "https://yerevan-city.am/shop/product-details/179005",
+    "key": "Yerevan City|id:179005|11820|10800"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոնյակ «Արամե» 10տ (տուփով) 0.5լ+2բաժակ",
+    "old": 11790,
+    "new": 10090,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1171562.png",
+    "url": "https://yerevan-city.am/shop/product-details/177887",
+    "key": "Yerevan City|id:177887|11790|10090"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-21T04:30:52.834574+04:00",
+ "last_publish": "2026-12-21T04:45:50.577263+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -11377,5 +11377,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-21 04:2"
+ "last_slot": "2026-12-21 04:3"
 }
