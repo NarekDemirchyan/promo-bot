@@ -7417,131 +7417,13 @@
    "Yerevan City|id:169054|10270|9240": "2027-02-19",
    "Yerevan City|id:13494|10090|9090": "2027-02-19",
    "Yerevan City|id:194423|10030|7020": "2027-02-19",
-   "Yerevan City|id:101823|9990|4995": "2027-02-19"
+   "Yerevan City|id:101823|9990|4995": "2027-02-19",
+   "Yerevan City|id:128890|9990|6990": "2027-02-19",
+   "Yerevan City|id:166499|9990|6990": "2027-02-19"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 5350,
-    "new": 2670,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/964700/",
-    "unit": "",
-    "key": "SAS|id:964700|5350|2670"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 5350,
-    "new": 2670,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/964699/",
-    "unit": "",
-    "key": "SAS|id:964699|5350|2670"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 9450,
-    "new": 6610,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/168/208/2080632681734631.webp",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/964698/",
-    "unit": "",
-    "key": "SAS|id:964698|9450|6610"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 3250,
-    "new": 1620,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/964696/",
-    "unit": "",
-    "key": "SAS|id:964696|3250|1620"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 3250,
-    "new": 1620,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/964695/",
-    "unit": "",
-    "key": "SAS|id:964695|3250|1620"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 3250,
-    "new": 1620,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/964694/",
-    "unit": "",
-    "key": "SAS|id:964694|3250|1620"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 990,
-    "new": 490,
-    "pct": 51,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/964638/",
-    "unit": "",
-    "key": "SAS|id:964638|990|490"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա եղևնի 210սմ",
-    "old": 59900,
-    "new": 29950,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnyaya_elka/964634/",
-    "unit": "",
-    "key": "SAS|id:964634|59900|29950"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա եղևնի 150սմ",
-    "old": 89500,
-    "new": 44750,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnyaya_elka/964633/",
-    "unit": "",
-    "key": "SAS|id:964633|89500|44750"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա եղևնի 150սմ",
-    "old": 79500,
-    "new": 39750,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnyaya_elka/964632/",
-    "unit": "",
-    "key": "SAS|id:964632|79500|39750"
-   },
    {
     "store": "SAS",
     "title": "Ամանորյա դեկորացիա 1 հատ",
@@ -10809,12 +10691,34 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1136714.png",
     "url": "https://yerevan-city.am/shop/product-details/101823",
     "key": "Yerevan City|id:101823|9990|4995"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Փափուկ խաղալիք «Տարվա խորհրդանիշ» 45սմ",
+    "old": 9990,
+    "new": 6990,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1148705.png",
+    "url": "https://yerevan-city.am/shop/product-details/128890",
+    "key": "Yerevan City|id:128890|9990|6990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ավտոմեքենա-տանկ հեռակառավարումով ՅԵ-342",
+    "old": 9990,
+    "new": 6990,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1162165.png",
+    "url": "https://yerevan-city.am/shop/product-details/166499",
+    "key": "Yerevan City|id:166499|9990|6990"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-21T07:01:38.698741+04:00",
+ "last_publish": "2026-12-21T07:17:47.615972+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10823,9 +10727,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 9,
+ "city_page": 10,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-21 07:0"
+ "last_slot": "2026-12-21 07:1"
 }
