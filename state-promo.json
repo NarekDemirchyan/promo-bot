@@ -7977,116 +7977,6 @@
   "Yerevan City": [
    {
     "store": "Yerevan City",
-    "title": "Ձմեռ Պապ փափուկ, ճոճաթոռով 30սմ",
-    "old": 5990,
-    "new": 2995,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181549.png",
-    "url": "https://yerevan-city.am/shop/product-details/196442",
-    "key": "Yerevan City|id:196442|5990|2995"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ձմեռ Պապ փափուկ, սահնակով 30սմ",
-    "old": 5990,
-    "new": 2995,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181548.png",
-    "url": "https://yerevan-city.am/shop/product-details/196441",
-    "key": "Yerevan City|id:196441|5990|2995"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ձյունանուշ երաժշտական 30սմ",
-    "old": 5990,
-    "new": 2995,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181192.png",
-    "url": "https://yerevan-city.am/shop/product-details/196083",
-    "key": "Yerevan City|id:196083|5990|2995"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տղա փափուկ, երկարացվող ոտքերով 30-45սմ",
-    "old": 5990,
-    "new": 2995,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181169.png",
-    "url": "https://yerevan-city.am/shop/product-details/196065",
-    "key": "Yerevan City|id:196065|5990|2995"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Աղջիկ փափուկ, երկարացվող ոտքերով 30-45սմ",
-    "old": 5990,
-    "new": 2995,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181168.png",
-    "url": "https://yerevan-city.am/shop/product-details/196064",
-    "key": "Yerevan City|id:196064|5990|2995"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ձնեմարդ փափուկ, կանգնած, կարմիր 45սմ",
-    "old": 5990,
-    "new": 2995,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181167.png",
-    "url": "https://yerevan-city.am/shop/product-details/196063",
-    "key": "Yerevan City|id:196063|5990|2995"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ձնեմարդ փափուկ, կանգնած 45սմ",
-    "old": 5990,
-    "new": 2995,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181166.png",
-    "url": "https://yerevan-city.am/shop/product-details/196062",
-    "key": "Yerevan City|id:196062|5990|2995"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հարկերով սկուտեղ աման.կեր. «Նոր տարի» երկհարկանի",
-    "old": 5990,
-    "new": 2995,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1180050.png",
-    "url": "https://yerevan-city.am/shop/product-details/195826",
-    "key": "Yerevan City|id:195826|5990|2995"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սփռոց ամանորյա տոնածառով 150x250սմ",
-    "old": 5990,
-    "new": 2990,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178779.png",
-    "url": "https://yerevan-city.am/shop/product-details/195009",
-    "key": "Yerevan City|id:195009|5990|2990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Բետոնխառնիչ հեռակառավարումով 9050-14",
-    "old": 5990,
-    "new": 4190,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178672.png",
-    "url": "https://yerevan-city.am/shop/product-details/194867",
-    "key": "Yerevan City|id:194867|5990|4190"
-   },
-   {
-    "store": "Yerevan City",
     "title": "Հնդկական ընկույզ ՎՎ240 կգ",
     "old": 5990,
     "new": 5290,
@@ -10179,7 +10069,7 @@
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-22T00:47:19.356245+04:00",
+ "last_publish": "2026-12-22T01:02:41.094835+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10192,5 +10082,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-22 00:3"
+ "last_slot": "2026-12-22 01:0"
 }
