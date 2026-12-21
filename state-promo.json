@@ -7469,131 +7469,17 @@
    "Yerevan City|id:8616|9100|8590": "2027-02-19",
    "Yerevan City|id:133060|8990|5990": "2027-02-19",
    "Yerevan City|id:194282|8990|4495": "2027-02-19",
-   "Yerevan City|id:101045|8990|6990": "2027-02-19"
+   "Yerevan City|id:101045|8990|6990": "2027-02-19",
+   "Yerevan City|id:196262|8990|5990": "2027-02-19",
+   "Yerevan City|id:196082|8990|4495": "2027-02-19",
+   "Yerevan City|id:196075|8990|4495": "2027-02-19",
+   "Yerevan City|id:196073|8990|4495": "2027-02-19",
+   "Yerevan City|id:195835|8990|4495": "2027-02-19",
+   "Yerevan City|id:195699|8990|6290": "2027-02-19"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Ամանորյա լույսեր 600սմ",
-    "old": 25900,
-    "new": 12950,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/964497/",
-    "unit": "",
-    "key": "SAS|id:964497|25900|12950"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա լույսեր 600սմ",
-    "old": 25900,
-    "new": 12950,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/964496/",
-    "unit": "",
-    "key": "SAS|id:964496|25900|12950"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 15900,
-    "new": 11130,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/964495/",
-    "unit": "",
-    "key": "SAS|id:964495|15900|11130"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա հուշանվեր 1 հատ",
-    "old": 8550,
-    "new": 5980,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/964494/",
-    "unit": "",
-    "key": "SAS|id:964494|8550|5980"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա լույսեր 300սմ",
-    "old": 17500,
-    "new": 8750,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/964492/",
-    "unit": "",
-    "key": "SAS|id:964492|17500|8750"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա լույսեր 300սմ",
-    "old": 17500,
-    "new": 8750,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/964491/",
-    "unit": "",
-    "key": "SAS|id:964491|17500|8750"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա լույսեր 1200սմ",
-    "old": 25900,
-    "new": 12950,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/964490/",
-    "unit": "",
-    "key": "SAS|id:964490|25900|12950"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա լույսեր 600սմ",
-    "old": 15900,
-    "new": 7950,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/964489/",
-    "unit": "",
-    "key": "SAS|id:964489|15900|7950"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա լույսեր 600սմ",
-    "old": 15900,
-    "new": 7950,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/964488/",
-    "unit": "",
-    "key": "SAS|id:964488|15900|7950"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա լույսեր 210սմ",
-    "old": 15900,
-    "new": 7950,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/964487/",
-    "unit": "",
-    "key": "SAS|id:964487|15900|7950"
-   },
    {
     "store": "SAS",
     "title": "Ամանորյա լույսեր 1050սմ",
@@ -10285,12 +10171,78 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1135933.png",
     "url": "https://yerevan-city.am/shop/product-details/101045",
     "key": "Yerevan City|id:101045|8990|6990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շան կեր «Ֆրանկի» 10կգ",
+    "old": 8990,
+    "new": 5990,
+    "pct": 33,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181376.png",
+    "url": "https://yerevan-city.am/shop/product-details/196262",
+    "key": "Yerevan City|id:196262|8990|5990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ձմեռ Պապ երաժշտական 40սմ",
+    "old": 8990,
+    "new": 4495,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181191.png",
+    "url": "https://yerevan-city.am/shop/product-details/196082",
+    "key": "Yerevan City|id:196082|8990|4495"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ձմեռ Պապ փափուկ, կանգնած 45սմ",
+    "old": 8990,
+    "new": 4495,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181178.png",
+    "url": "https://yerevan-city.am/shop/product-details/196075",
+    "key": "Yerevan City|id:196075|8990|4495"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ձմեռ Պապ փափուկ, կանգնած, սպիտակ 45սմ",
+    "old": 8990,
+    "new": 4495,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181176.png",
+    "url": "https://yerevan-city.am/shop/product-details/196073",
+    "key": "Yerevan City|id:196073|8990|4495"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա զարդ. «Լապտեր» մետաղ.լույսով 54սմ",
+    "old": 8990,
+    "new": 4495,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1180078.png",
+    "url": "https://yerevan-city.am/shop/product-details/195835",
+    "key": "Yerevan City|id:195835|8990|4495"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ավտոմեքենա հեռակառավարումով ՔԻՔՍ3688-13",
+    "old": 8990,
+    "new": 6290,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179525.png",
+    "url": "https://yerevan-city.am/shop/product-details/195699",
+    "key": "Yerevan City|id:195699|8990|6290"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-21T09:32:47.034816+04:00",
+ "last_publish": "2026-12-21T09:47:27.269473+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10299,9 +10251,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 11,
+ "city_page": 12,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-21 09:2"
+ "last_slot": "2026-12-21 09:3"
 }
