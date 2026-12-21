@@ -7377,131 +7377,21 @@
    "Yerevan City|id:2151|11890|10800": "2027-02-19",
    "Yerevan City|id:173430|11890|10590": "2027-02-19",
    "Yerevan City|id:179005|11820|10800": "2027-02-19",
-   "Yerevan City|id:177887|11790|10090": "2027-02-19"
+   "Yerevan City|id:177887|11790|10090": "2027-02-19",
+   "Yerevan City|id:195695|11690|8179": "2027-02-19",
+   "Yerevan City|id:4390|11590|7990": "2027-02-19",
+   "Yerevan City|id:71895|11540|11000": "2027-02-19",
+   "Yerevan City|id:2593|11450|10900": "2027-02-19",
+   "Yerevan City|id:194434|11050|7729": "2027-02-19",
+   "Yerevan City|id:129451|10990|6590": "2027-02-19",
+   "Yerevan City|id:195335|10990|7690": "2027-02-19",
+   "Yerevan City|id:195831|10990|5495": "2027-02-19",
+   "Yerevan City|id:195861|10990|5495": "2027-02-19",
+   "Yerevan City|id:129056|10990|8990": "2027-02-19"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Ձեթ ձիթապտղի «Pietro Coricelli Pomace» 1լ",
-    "old": 5250,
-    "new": 4490,
-    "pct": 14,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/rastitelnoe/98358/",
-    "unit": "",
-    "key": "SAS|id:98358|5250|4490"
-   },
-   {
-    "store": "SAS",
-    "title": "Հյութ խնձորի «Sunny Amare From Armenia» 750մլ",
-    "old": 990,
-    "new": 930,
-    "pct": 6,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/sok/6040/",
-    "unit": "",
-    "key": "SAS|id:6040|990|930"
-   },
-   {
-    "store": "SAS",
-    "title": "Աղ հիմալայան «Kotanyi» 88գ",
-    "old": 2470,
-    "new": 1790,
-    "pct": 28,
-    "until": "28.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/sakhar_sol_soda/4318/",
-    "unit": "",
-    "key": "SAS|id:4318|2470|1790"
-   },
-   {
-    "store": "SAS",
-    "title": "Դեմքի դիմակ «Garnier Skin Naturals»",
-    "old": 790,
-    "new": 570,
-    "pct": 28,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/393/721/7216312896827705.webp",
-    "url": "https://www.sas.am/catalog/vse_dlya_litsa/3305/",
-    "unit": "",
-    "key": "SAS|id:3305|790|570"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա բաժակ 1 հատ",
-    "old": 2950,
-    "new": 2060,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/stakany_chashki_kruzhki/864919/",
-    "unit": "",
-    "key": "SAS|id:864919|2950|2060"
-   },
-   {
-    "store": "SAS",
-    "title": "Օղի «Նալբանդյան Բլեք» 0.5լ",
-    "old": 12900,
-    "new": 10900,
-    "pct": 16,
-    "until": "08.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/armyanskoe_vodka/735595/",
-    "unit": "",
-    "key": "SAS|id:735595|12900|10900"
-   },
-   {
-    "store": "SAS",
-    "title": "Ոչ ալկոհոլային գազավորված ըմպելիք մոխիտոյի «Fonti di Crodo» 0.33լ",
-    "old": 600,
-    "new": 350,
-    "pct": 42,
-    "until": "25.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/osvezhayushchiy_napitok/682636/",
-    "unit": "",
-    "key": "SAS|id:682636|600|350"
-   },
-   {
-    "store": "SAS",
-    "title": "Հազրեվարդ «Kotanyi» 15գ",
-    "old": 580,
-    "new": 430,
-    "pct": 26,
-    "until": "28.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/567/899/899467338368936.webp",
-    "url": "https://www.sas.am/catalog/spicess/144102/",
-    "unit": "",
-    "key": "SAS|id:144102|580|430"
-   },
-   {
-    "store": "SAS",
-    "title": "Ձեռքերի կրեմ «Nivea Soothing Care» 75մլ",
-    "old": 970,
-    "new": 920,
-    "pct": 5,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/vse_dlya_ukhoda_za_rukami_ustarelo/87130/",
-    "unit": "",
-    "key": "SAS|id:87130|970|920"
-   },
-   {
-    "store": "SAS",
-    "title": "Լոգանքի կրեմ-գել «Le Petit Marseillais» 250մլ",
-    "old": 1260,
-    "new": 1050,
-    "pct": 17,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/649/329/32912490549984.webp",
-    "url": "https://www.sas.am/catalog/showergell/34592/",
-    "unit": "",
-    "key": "SAS|id:34592|1260|1050"
-   },
    {
     "store": "SAS",
     "title": "Շամպուն «Head & Shoulders» 360մլ",
@@ -11249,12 +11139,122 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1171562.png",
     "url": "https://yerevan-city.am/shop/product-details/177887",
     "key": "Yerevan City|id:177887|11790|10090"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ավտոմեքենա հեռակառավարումով ՀՑԼ-3901Ց",
+    "old": 11690,
+    "new": 8179,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179521.png",
+    "url": "https://yerevan-city.am/shop/product-details/195695",
+    "key": "Yerevan City|id:195695|11690|8179"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պանիր բրի «Պրեզիդենտ» կգ",
+    "old": 11590,
+    "new": 7990,
+    "pct": 31,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1042381.png",
+    "url": "https://yerevan-city.am/shop/product-details/4390",
+    "key": "Yerevan City|id:4390|11590|7990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Օղի «Օհանյան» Ֆանտոմ 0.7լ",
+    "old": 11540,
+    "new": 11000,
+    "pct": 5,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1115299.png",
+    "url": "https://yerevan-city.am/shop/product-details/71895",
+    "key": "Yerevan City|id:71895|11540|11000"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Օղի «Օհանյան» 1լ",
+    "old": 11450,
+    "new": 10900,
+    "pct": 5,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1059968.png",
+    "url": "https://yerevan-city.am/shop/product-details/2593",
+    "key": "Yerevan City|id:2593|11450|10900"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ավտոմեքենա հեռակառավարումով հնարամիտ",
+    "old": 11050,
+    "new": 7729,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178213.png",
+    "url": "https://yerevan-city.am/shop/product-details/194434",
+    "key": "Yerevan City|id:194434|11050|7729"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կաթսա «Ռեյ Քիթչն» 26սմ ՀՍ-ՖՍ6726 (Ինդ)",
+    "old": 10990,
+    "new": 6590,
+    "pct": 40,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1149239.png",
+    "url": "https://yerevan-city.am/shop/product-details/129451",
+    "key": "Yerevan City|id:129451|10990|6590"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ավտոմեքենա հեռակառավարումով 3688-Պ133Ա",
+    "old": 10990,
+    "new": 7690,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179139.png",
+    "url": "https://yerevan-city.am/shop/product-details/195335",
+    "key": "Yerevan City|id:195335|10990|7690"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա կերամիկական կոմպոզիցիա լույսով",
+    "old": 10990,
+    "new": 5495,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1180064.png",
+    "url": "https://yerevan-city.am/shop/product-details/195831",
+    "key": "Yerevan City|id:195831|10990|5495"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Աման.զարդ. «Ջր.Տոնածառ» Պատկերներ, լույսով, ՈՒՍԲ",
+    "old": 10990,
+    "new": 5495,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1180371.png",
+    "url": "https://yerevan-city.am/shop/product-details/195861",
+    "key": "Yerevan City|id:195861|10990|5495"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պանիր «Ամանտի» կանաչ պեստո 50% կգ",
+    "old": 10990,
+    "new": 8990,
+    "pct": 18,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1148865.png",
+    "url": "https://yerevan-city.am/shop/product-details/129056",
+    "key": "Yerevan City|id:129056|10990|8990"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-21T05:06:25.856670+04:00",
+ "last_publish": "2026-12-21T05:17:56.776495+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -11267,5 +11267,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-21 05:0"
+ "last_slot": "2026-12-21 05:1"
 }
