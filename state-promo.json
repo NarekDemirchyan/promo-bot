@@ -8081,131 +8081,17 @@
    "Yerevan City|id:196728|4590|2295": "2027-02-20",
    "Yerevan City|id:196765|4590|2295": "2027-02-20",
    "Yerevan City|id:198272|4590|2295": "2027-02-20",
-   "Yerevan City|id:198273|4590|2295": "2027-02-20"
+   "Yerevan City|id:198273|4590|2295": "2027-02-20",
+   "Yerevan City|id:198274|4590|2295": "2027-02-20",
+   "Yerevan City|id:198275|4590|2295": "2027-02-20",
+   "Yerevan City|id:177657|4590|2990": "2027-02-20",
+   "Yerevan City|id:2375|4560|3980": "2027-02-20",
+   "Yerevan City|id:53397|4550|4090": "2027-02-20",
+   "Yerevan City|id:100753|4550|4090": "2027-02-20"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 1970,
-    "new": 1370,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/964198/",
-    "unit": "",
-    "key": "SAS|id:964198|1970|1370"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 4190,
-    "new": 2930,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/964197/",
-    "unit": "",
-    "key": "SAS|id:964197|4190|2930"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 4950,
-    "new": 2470,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/964196/",
-    "unit": "",
-    "key": "SAS|id:964196|4950|2470"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 2250,
-    "new": 1120,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/964192/",
-    "unit": "",
-    "key": "SAS|id:964192|2250|1120"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 1790,
-    "new": 890,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/964191/",
-    "unit": "",
-    "key": "SAS|id:964191|1790|890"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 2450,
-    "new": 1220,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/964190/",
-    "unit": "",
-    "key": "SAS|id:964190|2450|1220"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 1790,
-    "new": 890,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/964188/",
-    "unit": "",
-    "key": "SAS|id:964188|1790|890"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 1190,
-    "new": 590,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/964135/",
-    "unit": "",
-    "key": "SAS|id:964135|1190|590"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 6 հատ",
-    "old": 3950,
-    "new": 1970,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/964114/",
-    "unit": "",
-    "key": "SAS|id:964114|3950|1970"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 6 հատ",
-    "old": 3950,
-    "new": 1970,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/964113/",
-    "unit": "",
-    "key": "SAS|id:964113|3950|1970"
-   },
    {
     "store": "SAS",
     "title": "Ամանորյա խաղալիք 1 հատ",
@@ -10321,12 +10207,78 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183544.png",
     "url": "https://yerevan-city.am/shop/product-details/198273",
     "key": "Yerevan City|id:198273|4590|2295"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ. «Գունդ» կապուչ. 60հտ 0126099-3",
+    "old": 4590,
+    "new": 2295,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183545.png",
+    "url": "https://yerevan-city.am/shop/product-details/198274",
+    "key": "Yerevan City|id:198274|4590|2295"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ. «Գունդ» 60հտ ՍՅ24ՑՋՀԲ-272",
+    "old": 4590,
+    "new": 2295,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183546.png",
+    "url": "https://yerevan-city.am/shop/product-details/198275",
+    "key": "Yerevan City|id:198275|4590|2295"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տորթի աման մետաղ.ոտիկով «Լորենզա» Հասթի",
+    "old": 4590,
+    "new": 2990,
+    "pct": 35,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1171329.png",
+    "url": "https://yerevan-city.am/shop/product-details/177657",
+    "key": "Yerevan City|id:177657|4590|2990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շոկոլադե կոնֆետներ «Ակկոնդ» Պտիցա դիվնայա, դասական կգ",
+    "old": 4560,
+    "new": 3980,
+    "pct": 13,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1060120.png",
+    "url": "https://yerevan-city.am/shop/product-details/2375",
+    "key": "Yerevan City|id:2375|4560|3980"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի վարդագույն «Լե Գրան Նուար» 0.75լ",
+    "old": 4550,
+    "new": 4090,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1107952.png",
+    "url": "https://yerevan-city.am/shop/product-details/53397",
+    "key": "Yerevan City|id:53397|4550|4090"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի կարմիր «Լե Գրան Նուար» Կաբ.Սավին 0.75լ",
+    "old": 4550,
+    "new": 4090,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1135646.png",
+    "url": "https://yerevan-city.am/shop/product-details/100753",
+    "key": "Yerevan City|id:100753|4550|4090"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-22T03:32:36.358650+04:00",
+ "last_publish": "2026-12-22T03:46:59.383762+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10335,9 +10287,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 30,
+ "city_page": 31,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-22 03:2"
+ "last_slot": "2026-12-22 03:3"
 }
