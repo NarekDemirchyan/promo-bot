@@ -3825,7 +3825,21 @@
    "SAS|id:350542|1660|1370": "2027-01-03",
    "SAS|id:86351|2330|1640": "2027-01-03",
    "SAS|id:32461|8720|7400": "2027-01-11",
-   "SAS|id:8022|1250|1120": "2027-01-03"
+   "SAS|id:8022|1250|1120": "2027-01-03",
+   "SAS|id:931737|950|730": "2026-12-31",
+   "SAS|id:936755|1050|840": "2027-01-03",
+   "SAS|id:907687|1570|1420": "2027-01-03",
+   "SAS|id:669911|1230|610": "2027-01-18",
+   "SAS|id:669475|7790|5450": "2027-01-18",
+   "SAS|id:384600|530|420": "2027-01-11",
+   "SAS|id:355223|1060|820": "2027-01-03",
+   "SAS|id:304204|6350|5550": "2027-01-11",
+   "SAS|id:228180|1850|920": "2027-01-18",
+   "SAS|id:143863|980|730": "2026-12-31",
+   "SAS|id:117975|3950|1970": "2027-01-18",
+   "SAS|id:63504|970|830": "2027-01-03",
+   "SAS|id:5816|570|520": "2027-01-08",
+   "SAS|id:3944|2470|1790": "2026-12-31"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -7895,11 +7909,79 @@
    "Yerevan City|id:6405|5050|3650": "2027-02-19",
    "Yerevan City|id:14505|5050|4220": "2027-02-19",
    "Yerevan City|id:54826|5050|3990": "2027-02-19",
-   "Yerevan City|id:131802|5050|4650": "2027-02-19"
+   "Yerevan City|id:131802|5050|4650": "2027-02-19",
+   "Yerevan City|id:167489|5050|4560": "2027-02-19",
+   "Yerevan City|id:18121|5020|4350": "2027-02-19",
+   "Yerevan City|id:174569|5020|3720": "2027-02-19",
+   "Yerevan City|id:172529|4990|3990": "2027-02-19",
+   "Yerevan City|id:129058|4990|4490": "2027-02-19",
+   "Yerevan City|id:158137|4990|4690": "2027-02-19",
+   "Yerevan City|id:160645|4990|4590": "2027-02-19",
+   "Yerevan City|id:160646|4990|4590": "2027-02-19",
+   "Yerevan City|id:50906|4990|3990": "2027-02-19",
+   "Yerevan City|id:180668|4990|2390": "2027-02-19",
+   "Yerevan City|id:180669|4990|2390": "2027-02-19",
+   "Yerevan City|id:101402|4990|3390": "2027-02-19",
+   "Yerevan City|id:180134|4990|3390": "2027-02-19",
+   "Yerevan City|id:109731|4990|3790": "2027-02-19",
+   "Yerevan City|id:130978|4990|3790": "2027-02-19",
+   "Yerevan City|id:131824|4990|3990": "2027-02-19",
+   "Yerevan City|id:178324|4990|3290": "2027-02-19",
+   "Yerevan City|id:171777|4990|4290": "2027-02-19",
+   "Yerevan City|id:196749|4990|3490": "2027-02-19"
   }
  },
  "queues": {
-  "SAS": [],
+  "SAS": [
+   {
+    "store": "SAS",
+    "title": "Ամանորյա խաղալիք 6 հատ",
+    "old": 3950,
+    "new": 1970,
+    "pct": 50,
+    "until": "15.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/elochnye_igrushki/117975/",
+    "unit": "",
+    "key": "SAS|id:117975|3950|1970"
+   },
+   {
+    "store": "SAS",
+    "title": "Կետչուպ կծու «Heinz Супер Острый» 320գ",
+    "old": 970,
+    "new": 830,
+    "pct": 14,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/ketchup_tomatnyy_sous/63504/",
+    "unit": "",
+    "key": "SAS|id:63504|970|830"
+   },
+   {
+    "store": "SAS",
+    "title": "Գարեջուր «Жигули» 0.31լ",
+    "old": 570,
+    "new": 520,
+    "pct": 9,
+    "until": "05.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/importnoe_pivo/5816/",
+    "unit": "",
+    "key": "SAS|id:5816|570|520"
+   },
+   {
+    "store": "SAS",
+    "title": "Համեմունք հավի «Kotanyi» 52գ",
+    "old": 2470,
+    "new": 1790,
+    "pct": 28,
+    "until": "28.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/spicess/3944/",
+    "unit": "",
+    "key": "SAS|id:3944|2470|1790"
+   }
+  ],
   "Yerevan City": [
    {
     "store": "Yerevan City",
@@ -9891,12 +9973,221 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1151336.png",
     "url": "https://yerevan-city.am/shop/product-details/131802",
     "key": "Yerevan City|id:131802|5050|4650"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի «Իջևան» Փյուր Կարբո, կարմիր չոր 0.75լ",
+    "old": 5050,
+    "new": 4560,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1162869.png",
+    "url": "https://yerevan-city.am/shop/product-details/167489",
+    "key": "Yerevan City|id:167489|5050|4560"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոնյակ «Մանե» 5տ (տուփով) 0.5լ",
+    "old": 5020,
+    "new": 4350,
+    "pct": 13,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1041476.png",
+    "url": "https://yerevan-city.am/shop/product-details/18121",
+    "key": "Yerevan City|id:18121|5020|4350"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սափրող սարք «Ժիլետ» Բլու3 Կոմֆորտ 9+3հտ",
+    "old": 5020,
+    "new": 3720,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168171.png",
+    "url": "https://yerevan-city.am/shop/product-details/174569",
+    "key": "Yerevan City|id:174569|5020|3720"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պանիր գաուդա «Մելկովիտա» կգ",
+    "old": 4990,
+    "new": 3990,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1166109.png",
+    "url": "https://yerevan-city.am/shop/product-details/172529",
+    "key": "Yerevan City|id:172529|4990|3990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պանիր գաուդա «Դաիլի Դաիրի» կլոր 48% կգ",
+    "old": 4990,
+    "new": 4490,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1148867.png",
+    "url": "https://yerevan-city.am/shop/product-details/129058",
+    "key": "Yerevan City|id:129058|4990|4490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պանիր չեդդեր «Դաիլի Դաիրի» կարմիր 48% կգ",
+    "old": 4990,
+    "new": 4690,
+    "pct": 6,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1155765.png",
+    "url": "https://yerevan-city.am/shop/product-details/158137",
+    "key": "Yerevan City|id:158137|4990|4690"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պանիր չեդդեր «Դաիլի Դաիրի» 48% կգ",
+    "old": 4990,
+    "new": 4590,
+    "pct": 8,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1158265.png",
+    "url": "https://yerevan-city.am/shop/product-details/160645",
+    "key": "Yerevan City|id:160645|4990|4590"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պանիր էմմենտալ «Դաիլի Դաիրի» 45% կգ",
+    "old": 4990,
+    "new": 4590,
+    "pct": 8,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1158266.png",
+    "url": "https://yerevan-city.am/shop/product-details/160646",
+    "key": "Yerevan City|id:160646|4990|4590"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ընկույզ Մակադամիա կգ",
+    "old": 4990,
+    "new": 3990,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1085022.png",
+    "url": "https://yerevan-city.am/shop/product-details/50906",
+    "key": "Yerevan City|id:50906|4990|3990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Խոզանակ լեզվի համար «Գրին» 48հտ",
+    "old": 4990,
+    "new": 2390,
+    "pct": 52,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174401.png",
+    "url": "https://yerevan-city.am/shop/product-details/180668",
+    "key": "Yerevan City|id:180668|4990|2390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ատամմաքրիչ թելով «Գրին» 150հտ",
+    "old": 4990,
+    "new": 2390,
+    "pct": 52,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174402.png",
+    "url": "https://yerevan-city.am/shop/product-details/180669",
+    "key": "Yerevan City|id:180669|4990|2390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շոկոլադե կոնֆետներ «Նաթս» կգ",
+    "old": 4990,
+    "new": 3390,
+    "pct": 32,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1052904.png",
+    "url": "https://yerevan-city.am/shop/product-details/101402",
+    "key": "Yerevan City|id:101402|4990|3390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շոկոլադե կոնֆետներ «Նաթս» աղի կարամել կգ",
+    "old": 4990,
+    "new": 3390,
+    "pct": 32,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1173853.png",
+    "url": "https://yerevan-city.am/shop/product-details/180134",
+    "key": "Yerevan City|id:180134|4990|3390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մանգոյի չիր, դեղին կգ",
+    "old": 4990,
+    "new": 3790,
+    "pct": 24,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1047539.png",
+    "url": "https://yerevan-city.am/shop/product-details/109731",
+    "key": "Yerevan City|id:109731|4990|3790"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մանգոյի չիր, կարմիր կգ",
+    "old": 4990,
+    "new": 3790,
+    "pct": 24,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1052099.png",
+    "url": "https://yerevan-city.am/shop/product-details/130978",
+    "key": "Yerevan City|id:130978|4990|3790"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Արքայախնձորի չիր օղակներ կգ",
+    "old": 4990,
+    "new": 3990,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1151343.png",
+    "url": "https://yerevan-city.am/shop/product-details/131824",
+    "key": "Yerevan City|id:131824|4990|3990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պապայայի չիր, կարմիր կգ",
+    "old": 4990,
+    "new": 3290,
+    "pct": 34,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1172016.png",
+    "url": "https://yerevan-city.am/shop/product-details/178324",
+    "key": "Yerevan City|id:178324|4990|3290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի «Անսելման» Ռիսլինգ, սպիտակ չոր 0.75լ",
+    "old": 4990,
+    "new": 4290,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1165333.png",
+    "url": "https://yerevan-city.am/shop/product-details/171777",
+    "key": "Yerevan City|id:171777|4990|4290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պանիր կաչոտտա «Բերգադեր» ա/լ 650գր",
+    "old": 4990,
+    "new": 3490,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182002.png",
+    "url": "https://yerevan-city.am/shop/product-details/196749",
+    "key": "Yerevan City|id:196749|4990|3490"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-21T23:01:29.225028+04:00",
+ "last_publish": "2026-12-21T23:19:59.471303+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -9909,5 +10200,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-21 23:0"
+ "last_slot": "2026-12-21 23:1"
 }
