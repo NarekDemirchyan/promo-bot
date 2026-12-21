@@ -7394,7 +7394,10 @@
    "Yerevan City|id:129067|10990|8990": "2027-02-19",
    "Yerevan City|id:129064|10990|8990": "2027-02-19",
    "Yerevan City|id:129063|10990|8990": "2027-02-19",
-   "Yerevan City|id:129061|10990|8990": "2027-02-19"
+   "Yerevan City|id:129061|10990|8990": "2027-02-19",
+   "Yerevan City|id:129057|10990|8990": "2027-02-19",
+   "Yerevan City|id:114723|10990|9990": "2027-02-19",
+   "Yerevan City|id:89112|10990|9490": "2027-02-19"
   }
  },
  "queues": {
@@ -11103,6 +11106,39 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1148870.png",
     "url": "https://yerevan-city.am/shop/product-details/129061",
     "key": "Yerevan City|id:129061|10990|8990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պանիր «Ամանտի» կարմիր պեստո 50% կգ",
+    "old": 10990,
+    "new": 8990,
+    "pct": 18,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1148866.png",
+    "url": "https://yerevan-city.am/shop/product-details/129057",
+    "key": "Yerevan City|id:129057|10990|8990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Անկողնային հավաքածու ընտ․ «Անիթեքս» 220x240",
+    "old": 10990,
+    "new": 9990,
+    "pct": 9,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1144878.png",
+    "url": "https://yerevan-city.am/shop/product-details/114723",
+    "key": "Yerevan City|id:114723|10990|9990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի կարմիր «Ջրաղացպանյան» Ռեզերվ 0.75լ",
+    "old": 10990,
+    "new": 9490,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1126566.png",
+    "url": "https://yerevan-city.am/shop/product-details/89112",
+    "key": "Yerevan City|id:89112|10990|9490"
    }
   ]
  },
