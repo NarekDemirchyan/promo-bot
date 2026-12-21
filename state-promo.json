@@ -9272,116 +9272,6 @@
   "Yerevan City": [
    {
     "store": "Yerevan City",
-    "title": "Գինի «Շատո» Լինչ Բաժ, Պաուլիակ, կարմիր չոր 0.75լ",
-    "old": 110950,
-    "new": 79995,
-    "pct": 28,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1136042.png",
-    "url": "https://yerevan-city.am/shop/product-details/101149",
-    "key": "Yerevan City|id:101149|110950|79995"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառ կանաչ 210սմ ՍԸՏԲ-0826211",
-    "old": 89990,
-    "new": 44995,
-    "pct": 50,
-    "until": "",
-    "img": "",
-    "url": "https://yerevan-city.am/shop/product-details/195927",
-    "key": "Yerevan City|id:195927|89990|44995"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառ ձյունով և լույսերով 180սմ",
-    "old": 81990,
-    "new": 49989,
-    "pct": 39,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183531.png",
-    "url": "https://yerevan-city.am/shop/product-details/198259",
-    "key": "Yerevan City|id:198259|81990|49989"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գոճի հտ",
-    "old": 79990,
-    "new": 61752,
-    "pct": 23,
-    "until": "",
-    "img": "",
-    "url": "https://yerevan-city.am/shop/product-details/198534",
-    "key": "Yerevan City|id:198534|79990|61752"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Օղի «Լոուերս» (փայտե տուփով) 1լ",
-    "old": 79990,
-    "new": 58449,
-    "pct": 27,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1171990.png",
-    "url": "https://yerevan-city.am/shop/product-details/178308",
-    "key": "Yerevan City|id:178308|79990|58449"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կոնյակ «Գրանդ Սարգիս» 25տ (տուփով) 0.5լ",
-    "old": 79350,
-    "new": 71423,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1166305.png",
-    "url": "https://yerevan-city.am/shop/product-details/172724",
-    "key": "Yerevan City|id:172724|79350|71423"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառ կանաչ 240սմ ՍՅՏԲ-0826047",
-    "old": 75990,
-    "new": 37995,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182612.png",
-    "url": "https://yerevan-city.am/shop/product-details/197359",
-    "key": "Yerevan City|id:197359|75990|37995"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառ կանաչ, ձյունով 210սմ ՍՅՏ-2602",
-    "old": 75990,
-    "new": 37995,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182604.png",
-    "url": "https://yerevan-city.am/shop/product-details/197351",
-    "key": "Yerevan City|id:197351|75990|37995"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կոնյակ «Տիրակալ» 25տ (պտտվող տուփով) 0.7լ",
-    "old": 75900,
-    "new": 71589,
-    "pct": 6,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1049059.png",
-    "url": "https://yerevan-city.am/shop/product-details/18357",
-    "key": "Yerevan City|id:18357|75900|71589"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կոնյակ «Գրանդ Սարգիս» 23տ (տուփով) 0.5լ",
-    "old": 69250,
-    "new": 55989,
-    "pct": 19,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1166306.png",
-    "url": "https://yerevan-city.am/shop/product-details/172725",
-    "key": "Yerevan City|id:172725|69250|55989"
-   },
-   {
-    "store": "Yerevan City",
     "title": "Մանղալ ոտիկներով, ուղղանկյուն",
     "old": 64990,
     "new": 31988,
@@ -11474,7 +11364,7 @@
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-21T04:15:37.920084+04:00",
+ "last_publish": "2026-12-21T04:30:52.834574+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -11487,5 +11377,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-21 04:1"
+ "last_slot": "2026-12-21 04:2"
 }
