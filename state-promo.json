@@ -3773,7 +3773,8 @@
    "SAS|id:964405|1390|690": "2027-01-18",
    "SAS|id:964403|4290|2140": "2027-01-18",
    "SAS|id:45170|89900|44950": "2027-01-18",
-   "SAS|id:3946|2470|1790": "2026-12-31"
+   "SAS|id:3946|2470|1790": "2026-12-31",
+   "SAS|id:597404|1670|1490": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -7475,7 +7476,11 @@
    "Yerevan City|id:196075|8990|4495": "2027-02-19",
    "Yerevan City|id:196073|8990|4495": "2027-02-19",
    "Yerevan City|id:195835|8990|4495": "2027-02-19",
-   "Yerevan City|id:195699|8990|6290": "2027-02-19"
+   "Yerevan City|id:195699|8990|6290": "2027-02-19",
+   "Yerevan City|id:171680|8990|7990": "2027-02-19",
+   "Yerevan City|id:179007|8990|8190": "2027-02-19",
+   "Yerevan City|id:176699|8990|6990": "2027-02-19",
+   "Yerevan City|id:88238|8990|8090": "2027-02-19"
   }
  },
  "queues": {
@@ -8079,130 +8084,21 @@
     "url": "https://www.sas.am/catalog/spicess/3946/",
     "unit": "",
     "key": "SAS|id:3946|2470|1790"
+   },
+   {
+    "store": "SAS",
+    "title": "Չիր ծիրանի «Gourmet Lab» 200գ",
+    "old": 1670,
+    "new": 1490,
+    "pct": 11,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/driedfruitsraisin/597404/",
+    "unit": "",
+    "key": "SAS|id:597404|1670|1490"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Օղի «Մամոնտ» 0.7լ",
-    "old": 17510,
-    "new": 13891,
-    "pct": 21,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1116402.png",
-    "url": "https://yerevan-city.am/shop/product-details/73211",
-    "key": "Yerevan City|id:73211|17510|13891"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Անկ․հավ․երկտ․ «Ռոյալ Հոմ» 100%բամ․220x240",
-    "old": 17250,
-    "new": 15791,
-    "pct": 8,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1147175.png",
-    "url": "https://yerevan-city.am/shop/product-details/117181",
-    "key": "Yerevan City|id:117181|17250|15791"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ամանորյա կերամիկական կոմպոզիցիա լույսով ՋՕՑՄ097",
-    "old": 16990,
-    "new": 12741,
-    "pct": 25,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1180063.png",
-    "url": "https://yerevan-city.am/shop/product-details/195830",
-    "key": "Yerevan City|id:195830|16990|12741"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Անկ․հավ․երկտ․ «ՑինԹայ» 100%բամ․ 250x250",
-    "old": 16990,
-    "new": 9990,
-    "pct": 41,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1162860.png",
-    "url": "https://yerevan-city.am/shop/product-details/167480",
-    "key": "Yerevan City|id:167480|16990|9990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Պանիր «Ամանտի» երեք գույն 50% կգ",
-    "old": 16990,
-    "new": 15191,
-    "pct": 11,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1148871.png",
-    "url": "https://yerevan-city.am/shop/product-details/129062",
-    "key": "Yerevan City|id:129062|16990|15191"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Փրփրուն գինի «Բոտտեգա» Գոլդ Պրոսեկո Բրուտ 0.75լ",
-    "old": 16990,
-    "new": 15000,
-    "pct": 12,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1043658.png",
-    "url": "https://yerevan-city.am/shop/product-details/77298",
-    "key": "Yerevan City|id:77298|16990|15000"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Պրոշուտտո «Ֆեռարինի» Բիգ Ստորկո ա/գ/լ կգ",
-    "old": 16900,
-    "new": 8450,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181345.png",
-    "url": "https://yerevan-city.am/shop/product-details/196231",
-    "key": "Yerevan City|id:196231|16900|8450"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տեկիլա «Էսպոլոն» Բլանկո 0.75լ",
-    "old": 16500,
-    "new": 14990,
-    "pct": 9,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1060362.png",
-    "url": "https://yerevan-city.am/shop/product-details/69697",
-    "key": "Yerevan City|id:69697|16500|14990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Լիկյոր «Վիլլա Մասսա» Լիմոնչելո 0.7լ",
-    "old": 16490,
-    "new": 13890,
-    "pct": 16,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1105713.png",
-    "url": "https://yerevan-city.am/shop/product-details/48111",
-    "key": "Yerevan City|id:48111|16490|13890"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սուրճի հատիկավոր «ԼավԱզզա» Կր.գուստո, կլասիկ 1կգ",
-    "old": 16450,
-    "new": 14280,
-    "pct": 13,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1173867.png",
-    "url": "https://yerevan-city.am/shop/product-details/180148",
-    "key": "Yerevan City|id:180148|16450|14280"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Լիկյոր «Ջիմ Բիմ» խնձոր 0.7լ",
-    "old": 16190,
-    "new": 11650,
-    "pct": 28,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1101979.png",
-    "url": "https://yerevan-city.am/shop/product-details/15357",
-    "key": "Yerevan City|id:15357|16190|11650"
-   },
    {
     "store": "Yerevan City",
     "title": "Լիկյոր «Ջիմ Բիմ» մեղր 0.7լ",
@@ -10237,12 +10133,56 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179525.png",
     "url": "https://yerevan-city.am/shop/product-details/195699",
     "key": "Yerevan City|id:195699|8990|6290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Օղի «Գուբերնատոր» Քլեքշն 0.7լ",
+    "old": 8990,
+    "new": 7990,
+    "pct": 11,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1165213.png",
+    "url": "https://yerevan-city.am/shop/product-details/171680",
+    "key": "Yerevan City|id:171680|8990|7990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի «Կոտոշ» Գրանդ Ռեզերվ, բալ կիսաքաղցր 0.75լ",
+    "old": 8990,
+    "new": 8190,
+    "pct": 9,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1172709.png",
+    "url": "https://yerevan-city.am/shop/product-details/179007",
+    "key": "Yerevan City|id:179007|8990|8190"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պանիր հոլանդական «Լեերդամմեր» կգ",
+    "old": 8990,
+    "new": 6990,
+    "pct": 22,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170329.png",
+    "url": "https://yerevan-city.am/shop/product-details/176699",
+    "key": "Yerevan City|id:176699|8990|6990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ջին «Բարրիստեր» չոր 0.7լ",
+    "old": 8990,
+    "new": 8090,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1125759.png",
+    "url": "https://yerevan-city.am/shop/product-details/88238",
+    "key": "Yerevan City|id:88238|8990|8090"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-21T09:47:27.269473+04:00",
+ "last_publish": "2026-12-21T10:04:53.565614+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10255,5 +10195,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-21 09:3"
+ "last_slot": "2026-12-21 10:0"
 }
