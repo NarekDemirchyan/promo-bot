@@ -7580,122 +7580,22 @@
    "Yerevan City|id:12107|7520|6590": "2027-02-19",
    "Yerevan City|id:10077|7490|6890": "2027-02-19",
    "Yerevan City|id:167384|7490|6750": "2027-02-19",
-   "Yerevan City|id:4206|7490|6650": "2027-02-19"
+   "Yerevan City|id:4206|7490|6650": "2027-02-19",
+   "Yerevan City|id:196770|7490|3745": "2027-02-19",
+   "Yerevan City|id:196766|7490|3745": "2027-02-19",
+   "Yerevan City|id:196431|7490|3745": "2027-02-19",
+   "Yerevan City|id:196408|7490|3745": "2027-02-19",
+   "Yerevan City|id:196061|7490|3745": "2027-02-19",
+   "Yerevan City|id:196060|7490|3745": "2027-02-19",
+   "Yerevan City|id:196059|7490|3745": "2027-02-19",
+   "Yerevan City|id:196058|7490|3745": "2027-02-19",
+   "Yerevan City|id:174917|7490|5290": "2027-02-19",
+   "Yerevan City|id:171724|7490|6990": "2027-02-19"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Ավտոմեքենա հեռակառավարումով 1:22",
-    "old": 11920,
-    "new": 8340,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178674.png",
-    "url": "https://yerevan-city.am/shop/product-details/194869",
-    "key": "Yerevan City|id:194869|11920|8340"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Լիկյոր «Բեյլիս» իռլանդական կրեմ 0.7լ",
-    "old": 11900,
-    "new": 11290,
-    "pct": 5,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1046331.png",
-    "url": "https://yerevan-city.am/shop/product-details/5603",
-    "key": "Yerevan City|id:5603|11900|11290"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Պանիր կապույտ բորբոսով «Գրին Պրոդ» կգ",
-    "old": 11900,
-    "new": 4890,
-    "pct": 59,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177047.png",
-    "url": "https://yerevan-city.am/shop/product-details/193304",
-    "key": "Yerevan City|id:193304|11900|4890"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կոնյակ «Քոչարի» 10տ (տուփով) 0.5լ",
-    "old": 11890,
-    "new": 5945,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169468.png",
-    "url": "https://yerevan-city.am/shop/product-details/175838",
-    "key": "Yerevan City|id:175838|11890|5945"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Օղի «Չիստիե Ռոսի» օրգանիկ 0.5լ",
-    "old": 11890,
-    "new": 10800,
-    "pct": 9,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1070645.png",
-    "url": "https://yerevan-city.am/shop/product-details/2151",
-    "key": "Yerevan City|id:2151|11890|10800"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Օղի «Օնեգին» օրգանիկ 0.5լ",
-    "old": 11890,
-    "new": 10590,
-    "pct": 11,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167027.png",
-    "url": "https://yerevan-city.am/shop/product-details/173430",
-    "key": "Yerevan City|id:173430|11890|10590"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Օղի «Ստոլի» ա/գ 0.7լ",
-    "old": 11820,
-    "new": 10800,
-    "pct": 9,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1172707.png",
-    "url": "https://yerevan-city.am/shop/product-details/179005",
-    "key": "Yerevan City|id:179005|11820|10800"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կոնյակ «Արամե» 10տ (տուփով) 0.5լ+2բաժակ",
-    "old": 11790,
-    "new": 10090,
-    "pct": 14,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1171562.png",
-    "url": "https://yerevan-city.am/shop/product-details/177887",
-    "key": "Yerevan City|id:177887|11790|10090"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ավտոմեքենա հեռակառավարումով ՀՑԼ-3901Ց",
-    "old": 11690,
-    "new": 8179,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179521.png",
-    "url": "https://yerevan-city.am/shop/product-details/195695",
-    "key": "Yerevan City|id:195695|11690|8179"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Պանիր բրի «Պրեզիդենտ» կգ",
-    "old": 11590,
-    "new": 7990,
-    "pct": 31,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1042381.png",
-    "url": "https://yerevan-city.am/shop/product-details/4390",
-    "key": "Yerevan City|id:4390|11590|7990"
-   },
    {
     "store": "Yerevan City",
     "title": "Օղի «Օհանյան» Ֆանտոմ 0.7լ",
@@ -9675,12 +9575,122 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1093675.png",
     "url": "https://yerevan-city.am/shop/product-details/4206",
     "key": "Yerevan City|id:4206|7490|6650"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա զարդ. «Եղնիկ» ոսկ. 30լեդ 37սմ",
+    "old": 7490,
+    "new": 3745,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182021.png",
+    "url": "https://yerevan-city.am/shop/product-details/196770",
+    "key": "Yerevan City|id:196770|7490|3745"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառ արծաթագույն 60լեդ 80սմ",
+    "old": 7490,
+    "new": 3745,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182017.png",
+    "url": "https://yerevan-city.am/shop/product-details/196766",
+    "key": "Yerevan City|id:196766|7490|3745"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Աղջիկ/տղա փափուկ, երկարացվող ոտքերով 45-75սմ",
+    "old": 7490,
+    "new": 3745,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181540.png",
+    "url": "https://yerevan-city.am/shop/product-details/196431",
+    "key": "Yerevan City|id:196431|7490|3745"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Էլֆ փափուկ, երկարացվող ոտքերով 45-75սմ",
+    "old": 7490,
+    "new": 3745,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181526.png",
+    "url": "https://yerevan-city.am/shop/product-details/196408",
+    "key": "Yerevan City|id:196408|7490|3745"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ձնեմարդ փափուկ, երկարացվող ոտքերով 45-80սմ",
+    "old": 7490,
+    "new": 3745,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181165.png",
+    "url": "https://yerevan-city.am/shop/product-details/196061",
+    "key": "Yerevan City|id:196061|7490|3745"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թզուկ փափուկ, երկարացվող ոտքերով 57-88սմ",
+    "old": 7490,
+    "new": 3745,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181164.png",
+    "url": "https://yerevan-city.am/shop/product-details/196060",
+    "key": "Yerevan City|id:196060|7490|3745"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թզուկ փափուկ, երկարացվող ոտքերով 48-80սմ",
+    "old": 7490,
+    "new": 3745,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181163.png",
+    "url": "https://yerevan-city.am/shop/product-details/196059",
+    "key": "Yerevan City|id:196059|7490|3745"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Էլֆ փափուկ, երկարացվող ոտքերով 40-60սմ",
+    "old": 7490,
+    "new": 3745,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181162.png",
+    "url": "https://yerevan-city.am/shop/product-details/196058",
+    "key": "Yerevan City|id:196058|7490|3745"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կաթսա «Ռեյ Քիթչն» 24սմ ՀՍ-ՊՍ7024 (Ինդ)",
+    "old": 7490,
+    "new": 5290,
+    "pct": 29,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168543.png",
+    "url": "https://yerevan-city.am/shop/product-details/174917",
+    "key": "Yerevan City|id:174917|7490|5290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Օղի «Ստոլի» Պրեմիում 0.5լ",
+    "old": 7490,
+    "new": 6990,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1165277.png",
+    "url": "https://yerevan-city.am/shop/product-details/171724",
+    "key": "Yerevan City|id:171724|7490|6990"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-21T14:02:42.639602+04:00",
+ "last_publish": "2026-12-21T14:17:28.867823+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -9693,5 +9703,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-21 14:0"
+ "last_slot": "2026-12-21 14:1"
 }
