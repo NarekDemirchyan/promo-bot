@@ -7602,60 +7602,23 @@
    "Yerevan City|id:4805|7390|6650": "2027-02-19",
    "Yerevan City|id:4820|7390|6650": "2027-02-19",
    "Yerevan City|id:14913|7390|6650": "2027-02-19",
-   "Yerevan City|id:16230|7390|6650": "2027-02-19"
+   "Yerevan City|id:16230|7390|6650": "2027-02-19",
+   "Yerevan City|id:115458|7390|6650": "2027-02-19",
+   "Yerevan City|id:115460|7390|6650": "2027-02-19",
+   "Yerevan City|id:160148|7390|6650": "2027-02-19",
+   "Yerevan City|id:160149|7390|6650": "2027-02-19",
+   "Yerevan City|id:2850|7360|6680": "2027-02-19",
+   "Yerevan City|id:88934|7360|6680": "2027-02-19",
+   "Yerevan City|id:5116|7350|6650": "2027-02-19",
+   "Yerevan City|id:6567|7350|6450": "2027-02-19",
+   "Yerevan City|id:8603|7350|6650": "2027-02-19",
+   "Yerevan City|id:169250|7350|5890": "2027-02-19",
+   "Yerevan City|id:2639|7310|6580": "2027-02-19",
+   "Yerevan City|id:2739|7310|6580": "2027-02-19"
   }
  },
  "queues": {
-  "SAS": [
-   {
-    "store": "SAS",
-    "title": "Գինի կարմիր «Կարաս» 0.75լ",
-    "old": 5890,
-    "new": 4950,
-    "pct": 16,
-    "until": "08.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/armyanskoe_vino/292742/",
-    "unit": "",
-    "key": "SAS|id:292742|5890|4950"
-   },
-   {
-    "store": "SAS",
-    "title": "Հատակի փայտ և դույլ «Vileda Turbo Smart»",
-    "old": 18590,
-    "new": 17450,
-    "pct": 6,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/cleaningagent/238244/",
-    "unit": "",
-    "key": "SAS|id:238244|18590|17450"
-   },
-   {
-    "store": "SAS",
-    "title": "Կոնյակ «Չարենց XO» 0.5լ",
-    "old": 8180,
-    "new": 7290,
-    "pct": 11,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/armyanskiy_konyak/81530/",
-    "unit": "",
-    "key": "SAS|id:81530|8180|7290"
-   },
-   {
-    "store": "SAS",
-    "title": "Էլեկտրական մարտկոց «Duracell AA 1.5V» 2 հատ",
-    "old": 1250,
-    "new": 930,
-    "pct": 26,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/batareyka/20328/",
-    "unit": "",
-    "key": "SAS|id:20328|1250|930"
-   }
-  ],
+  "SAS": [],
   "Yerevan City": [
    {
     "store": "Yerevan City",
@@ -9724,12 +9687,144 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1048214.png",
     "url": "https://yerevan-city.am/shop/product-details/16230",
     "key": "Yerevan City|id:16230|7390|6650"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ալկոհոլային խմիչք «Իջևան» ծիրանի 7տ (տուփով) 0.5լ",
+    "old": 7390,
+    "new": 6650,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1145590.png",
+    "url": "https://yerevan-city.am/shop/product-details/115458",
+    "key": "Yerevan City|id:115458|7390|6650"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ալկոհոլային խմիչք «Իջևան» սուրճի 7տ (տուփով) 0.5լ",
+    "old": 7390,
+    "new": 6650,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1145592.png",
+    "url": "https://yerevan-city.am/shop/product-details/115460",
+    "key": "Yerevan City|id:115460|7390|6650"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի «Իջևան» Սափոր, նուռ կիսաքաղցր 0.75լ",
+    "old": 7390,
+    "new": 6650,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1157827.png",
+    "url": "https://yerevan-city.am/shop/product-details/160148",
+    "key": "Yerevan City|id:160148|7390|6650"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ալկոհոլային խմիչք «Իջևան» բալի 7տ (տուփով) 0.5լ",
+    "old": 7390,
+    "new": 6650,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1157828.png",
+    "url": "https://yerevan-city.am/shop/product-details/160149",
+    "key": "Yerevan City|id:160149|7390|6650"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շոկոլադե կոնֆետներ «Բաբաևսկի» Բելոչկա կգ",
+    "old": 7360,
+    "new": 6680,
+    "pct": 9,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1038033.png",
+    "url": "https://yerevan-city.am/shop/product-details/2850",
+    "key": "Yerevan City|id:2850|7360|6680"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շոկոլադե կոնֆետներ «Բաբաևսկի» կգ",
+    "old": 7360,
+    "new": 6680,
+    "pct": 9,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1126395.png",
+    "url": "https://yerevan-city.am/shop/product-details/88934",
+    "key": "Yerevan City|id:88934|7360|6680"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի սպիտակ «Մխիթար Գոշ» 0․75լ",
+    "old": 7350,
+    "new": 6650,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1088614.png",
+    "url": "https://yerevan-city.am/shop/product-details/5116",
+    "key": "Yerevan City|id:5116|7350|6650"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Օղի «Նեմիրոֆֆ» Դե Լյուքս 0.5լ",
+    "old": 7350,
+    "new": 6450,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1086765.png",
+    "url": "https://yerevan-city.am/shop/product-details/6567",
+    "key": "Yerevan City|id:6567|7350|6450"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոնյակ «Իջևան» 7տ (տուփով) 0.5լ",
+    "old": 7350,
+    "new": 6650,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1070890.png",
+    "url": "https://yerevan-city.am/shop/product-details/8603",
+    "key": "Yerevan City|id:8603|7350|6650"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Լիկյոր «Ցարսկիյ» սերուցքային 0.5լ",
+    "old": 7350,
+    "new": 5890,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1163132.png",
+    "url": "https://yerevan-city.am/shop/product-details/169250",
+    "key": "Yerevan City|id:169250|7350|5890"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մանկ.տակդիր «Փամպերս» պրեմիում քեյր 4 9-14կգ 34հ",
+    "old": 7310,
+    "new": 6580,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1093403.png",
+    "url": "https://yerevan-city.am/shop/product-details/2639",
+    "key": "Yerevan City|id:2639|7310|6580"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մանկ.տակդիր «Փամպերս» պրեմիում քեյր 3 6-10կգ 40հ",
+    "old": 7310,
+    "new": 6580,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1093402.png",
+    "url": "https://yerevan-city.am/shop/product-details/2739",
+    "key": "Yerevan City|id:2739|7310|6580"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-21T14:34:55.919973+04:00",
+ "last_publish": "2026-12-21T14:47:27.119280+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -9742,5 +9837,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-21 14:2"
+ "last_slot": "2026-12-21 14:3"
 }
