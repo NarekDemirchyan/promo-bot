@@ -7720,122 +7720,14 @@
    "Yerevan City|id:6624|6290|5790": "2027-02-19",
    "Yerevan City|id:158557|6290|5660": "2027-02-19",
    "Yerevan City|id:158558|6290|5660": "2027-02-19",
-   "Yerevan City|id:114903|6290|5550": "2027-02-19"
+   "Yerevan City|id:114903|6290|5550": "2027-02-19",
+   "Yerevan City|id:175855|6290|4350": "2027-02-19",
+   "Yerevan City|id:175840|6290|3550": "2027-02-19"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Փրփրուն գինի «Մարտինի» Աստի, քաղցր 0.75լ",
-    "old": 8790,
-    "new": 6900,
-    "pct": 22,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1052829.png",
-    "url": "https://yerevan-city.am/shop/product-details/6199",
-    "key": "Yerevan City|id:6199|8790|6900"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Օղի «Դանզկա» Դենմարկից 0.7լ",
-    "old": 8790,
-    "new": 7990,
-    "pct": 9,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1054581.png",
-    "url": "https://yerevan-city.am/shop/product-details/47808",
-    "key": "Yerevan City|id:47808|8790|7990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Շոկոլադե կոնֆետներ «Սորինի» կանաչ կգ",
-    "old": 8690,
-    "new": 7990,
-    "pct": 8,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1038069.png",
-    "url": "https://yerevan-city.am/shop/product-details/2728",
-    "key": "Yerevan City|id:2728|8690|7990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Շոկոլադե կոնֆետներ «Սորինի» սպիտակ կգ",
-    "old": 8690,
-    "new": 7990,
-    "pct": 8,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1043210.png",
-    "url": "https://yerevan-city.am/shop/product-details/8723",
-    "key": "Yerevan City|id:8723|8690|7990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Շոկոլադե կոնֆետներ «Սորինի» կապույտ կգ",
-    "old": 8690,
-    "new": 7990,
-    "pct": 8,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1043484.png",
-    "url": "https://yerevan-city.am/shop/product-details/10295",
-    "key": "Yerevan City|id:10295|8690|7990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Շոկոլադե կոնֆետներ «Սորինի» մուգ կապույտ կգ",
-    "old": 8690,
-    "new": 7990,
-    "pct": 8,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1045144.png",
-    "url": "https://yerevan-city.am/shop/product-details/10987",
-    "key": "Yerevan City|id:10987|8690|7990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Շոկոլադե կոնֆետներ «Սորինի» դեղին կգ",
-    "old": 8690,
-    "new": 7990,
-    "pct": 8,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1050243.png",
-    "url": "https://yerevan-city.am/shop/product-details/11852",
-    "key": "Yerevan City|id:11852|8690|7990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Շոկոլադե կոնֆետներ «Սորինի» մուգ վարդագույն կգ",
-    "old": 8690,
-    "new": 7990,
-    "pct": 8,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1039359.png",
-    "url": "https://yerevan-city.am/shop/product-details/14840",
-    "key": "Yerevan City|id:14840|8690|7990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Շոկոլադե կոնֆետներ «Սորինի» կարմիր կգ",
-    "old": 8690,
-    "new": 7990,
-    "pct": 8,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1142204.png",
-    "url": "https://yerevan-city.am/shop/product-details/111323",
-    "key": "Yerevan City|id:111323|8690|7990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գինի կարմիր «Ջրաղացպանյան» Տիգրանի, հատ.ընտ 0.75լ",
-    "old": 8690,
-    "new": 7490,
-    "pct": 14,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1139605.png",
-    "url": "https://yerevan-city.am/shop/product-details/106616",
-    "key": "Yerevan City|id:106616|8690|7490"
-   },
    {
     "store": "Yerevan City",
     "title": "Փրփրուն գինի «Մարտինի» Պրոսեկո 0.75լ",
@@ -9815,12 +9707,34 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1145036.png",
     "url": "https://yerevan-city.am/shop/product-details/114903",
     "key": "Yerevan City|id:114903|6290|5550"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կաթսա «Ռեյ Քիթչն» 20սմ ՀՍ-ՊՍ6720 (Ինդ)",
+    "old": 6290,
+    "new": 4350,
+    "pct": 31,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169434.png",
+    "url": "https://yerevan-city.am/shop/product-details/175855",
+    "key": "Yerevan City|id:175855|6290|4350"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Օղի «Լիտուենիան» Գոլդ 0.5լ",
+    "old": 6290,
+    "new": 3550,
+    "pct": 44,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169470.png",
+    "url": "https://yerevan-city.am/shop/product-details/175840",
+    "key": "Yerevan City|id:175840|6290|3550"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-21T17:47:24.528614+04:00",
+ "last_publish": "2026-12-21T18:02:41.998428+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -9829,9 +9743,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 19,
+ "city_page": 20,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-21 17:3"
+ "last_slot": "2026-12-21 18:0"
 }
