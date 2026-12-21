@@ -3796,7 +3796,15 @@
    "SAS|id:292742|5890|4950": "2027-01-11",
    "SAS|id:238244|18590|17450": "2027-01-03",
    "SAS|id:81530|8180|7290": "2027-01-03",
-   "SAS|id:20328|1250|930": "2027-01-03"
+   "SAS|id:20328|1250|930": "2027-01-03",
+   "SAS|id:916306|6590|4900": "2027-01-11",
+   "SAS|id:935333|2370|2250": "2027-01-03",
+   "SAS|id:923129|11650|8550": "2027-01-03",
+   "SAS|id:689874|1130|960": "2027-01-03",
+   "SAS|id:548933|990|490": "2027-01-18",
+   "SAS|id:436460|1230|1090": "2027-01-10",
+   "SAS|id:385885|5390|4850": "2027-01-11",
+   "SAS|id:166923|890|820": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -7626,7 +7634,25 @@
    "Yerevan City|id:9062|7190|6590": "2027-02-19",
    "Yerevan City|id:8604|7190|5790": "2027-02-19",
    "Yerevan City|id:1300|7150|6450": "2027-02-19",
-   "Yerevan City|id:56372|7150|6090": "2027-02-19"
+   "Yerevan City|id:56372|7150|6090": "2027-02-19",
+   "Yerevan City|id:53030|7130|6190": "2027-02-19",
+   "Yerevan City|id:53056|7130|6190": "2027-02-19",
+   "Yerevan City|id:5141|7090|6480": "2027-02-19",
+   "Yerevan City|id:166231|7090|6290": "2027-02-19",
+   "Yerevan City|id:11555|7050|5990": "2027-02-19",
+   "Yerevan City|id:180151|6990|5490": "2027-02-19",
+   "Yerevan City|id:191628|6990|5840": "2027-02-19",
+   "Yerevan City|id:52950|6990|6290": "2027-02-19",
+   "Yerevan City|id:68541|6990|6190": "2027-02-19",
+   "Yerevan City|id:158462|6990|6190": "2027-02-19",
+   "Yerevan City|id:175499|6990|6490": "2027-02-19",
+   "Yerevan City|id:178326|6990|4990": "2027-02-19",
+   "Yerevan City|id:28812|6990|4990": "2027-02-19",
+   "Yerevan City|id:129060|6990|4990": "2027-02-19",
+   "Yerevan City|id:177069|6990|4890": "2027-02-19",
+   "Yerevan City|id:177176|6990|4890": "2027-02-19",
+   "Yerevan City|id:177177|6990|4890": "2027-02-19",
+   "Yerevan City|id:195671|6990|4890": "2027-02-19"
   }
  },
  "queues": {
@@ -9633,12 +9659,210 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1110022.png",
     "url": "https://yerevan-city.am/shop/product-details/56372",
     "key": "Yerevan City|id:56372|7150|6090"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շոկոլադե կոնֆետներ «Ռոշեն» Մոնբլան, կանաչ/ոսկեգույն կգ",
+    "old": 7130,
+    "new": 6190,
+    "pct": 13,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1049138.png",
+    "url": "https://yerevan-city.am/shop/product-details/53030",
+    "key": "Yerevan City|id:53030|7130|6190"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շոկոլադե կոնֆետներ «Ռոշեն» Մոնբլան, կարմիր կգ",
+    "old": 7130,
+    "new": 6190,
+    "pct": 13,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1044116.png",
+    "url": "https://yerevan-city.am/shop/product-details/53056",
+    "key": "Yerevan City|id:53056|7130|6190"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շոկոլադե կոնֆետներ «Բաբաևսկի» Վիզիտ կգ",
+    "old": 7090,
+    "new": 6480,
+    "pct": 9,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1054266.png",
+    "url": "https://yerevan-city.am/shop/product-details/5141",
+    "key": "Yerevan City|id:5141|7090|6480"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոնյակ «Արամե» 7տ (տուփով) 0.5լ",
+    "old": 7090,
+    "new": 6290,
+    "pct": 11,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1161925.png",
+    "url": "https://yerevan-city.am/shop/product-details/166231",
+    "key": "Yerevan City|id:166231|7090|6290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոնֆետների հավաքածու «Ֆեռռերո Ռոշեռ» 300գր",
+    "old": 7050,
+    "new": 5990,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1051530.png",
+    "url": "https://yerevan-city.am/shop/product-details/11555",
+    "key": "Yerevan City|id:11555|7050|5990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Քացախ-բալզամիկ «Ֆատորիա Եստենսե» 250մլ Լ6032",
+    "old": 6990,
+    "new": 5490,
+    "pct": 21,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1173870.png",
+    "url": "https://yerevan-city.am/shop/product-details/180151",
+    "key": "Yerevan City|id:180151|6990|5490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պիստակի կարագ «Սկավուրու» ա/տ 180գր",
+    "old": 6990,
+    "new": 5840,
+    "pct": 16,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175346.png",
+    "url": "https://yerevan-city.am/shop/product-details/191628",
+    "key": "Yerevan City|id:191628|6990|5840"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հնդկական ընկույզ չմաքրած, բոված կգ",
+    "old": 6990,
+    "new": 6290,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1054075.png",
+    "url": "https://yerevan-city.am/shop/product-details/52950",
+    "key": "Yerevan City|id:52950|6990|6290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոնյակ «Այվազովսկի» 7տ (տուփով) 0.5լ",
+    "old": 6990,
+    "new": 6190,
+    "pct": 11,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1113452.png",
+    "url": "https://yerevan-city.am/shop/product-details/68541",
+    "key": "Yerevan City|id:68541|6990|6190"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոնյակ «Արմա» 7տ (տուփով) 0.7լ",
+    "old": 6990,
+    "new": 6190,
+    "pct": 11,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1156098.png",
+    "url": "https://yerevan-city.am/shop/product-details/158462",
+    "key": "Yerevan City|id:158462|6990|6190"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի «Զանգու» Ռեզերվ, կարմիր չոր 0.75լ",
+    "old": 6990,
+    "new": 6490,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169119.png",
+    "url": "https://yerevan-city.am/shop/product-details/175499",
+    "key": "Yerevan City|id:175499|6990|6490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Չիր թզի «Ալադել» կգ",
+    "old": 6990,
+    "new": 4990,
+    "pct": 29,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1172018.png",
+    "url": "https://yerevan-city.am/shop/product-details/178326",
+    "key": "Yerevan City|id:178326|6990|4990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սև պղպեղ հատիկավոր կգ",
+    "old": 6990,
+    "new": 4990,
+    "pct": 29,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1036781.png",
+    "url": "https://yerevan-city.am/shop/product-details/28812",
+    "key": "Yerevan City|id:28812|6990|4990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պանիր մաազդամ «Դաիլի Դաիրի» 45% կգ",
+    "old": 6990,
+    "new": 4990,
+    "pct": 29,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1148869.png",
+    "url": "https://yerevan-city.am/shop/product-details/129060",
+    "key": "Yerevan City|id:129060|6990|4990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Խաղալիք «Սկատ» հեռակառավարումով Դ21",
+    "old": 6990,
+    "new": 4890,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170712.png",
+    "url": "https://yerevan-city.am/shop/product-details/177069",
+    "key": "Yerevan City|id:177069|6990|4890"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տիկնիկ Բեյբի սո լովելի 8825-4",
+    "old": 6990,
+    "new": 4890,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170796.png",
+    "url": "https://yerevan-city.am/shop/product-details/177176",
+    "key": "Yerevan City|id:177176|6990|4890"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տիկնիկ Բեյբի սո լովելի 8825-2",
+    "old": 6990,
+    "new": 4890,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170797.png",
+    "url": "https://yerevan-city.am/shop/product-details/177177",
+    "key": "Yerevan City|id:177177|6990|4890"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տիկնիկ 69001-4",
+    "old": 6990,
+    "new": 4890,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179486.png",
+    "url": "https://yerevan-city.am/shop/product-details/195671",
+    "key": "Yerevan City|id:195671|6990|4890"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-21T15:32:40.690106+04:00",
+ "last_publish": "2026-12-21T15:50:42.821532+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -9651,5 +9875,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-21 15:2"
+ "last_slot": "2026-12-21 15:3"
 }
