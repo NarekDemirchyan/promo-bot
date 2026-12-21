@@ -7622,116 +7622,6 @@
   "Yerevan City": [
    {
     "store": "Yerevan City",
-    "title": "Պանիր «Ամանտի» տակո խառնուրդ 50% կգ",
-    "old": 10990,
-    "new": 8990,
-    "pct": 18,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1148878.png",
-    "url": "https://yerevan-city.am/shop/product-details/129069",
-    "key": "Yerevan City|id:129069|10990|8990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Պանիր «Ամանտի» չիլի 50% կգ",
-    "old": 10990,
-    "new": 8990,
-    "pct": 18,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1148876.png",
-    "url": "https://yerevan-city.am/shop/product-details/129067",
-    "key": "Yerevan City|id:129067|10990|8990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Պանիր «Ամանտի» լիմոնչելլո 50% կգ",
-    "old": 10990,
-    "new": 8990,
-    "pct": 18,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1148873.png",
-    "url": "https://yerevan-city.am/shop/product-details/129064",
-    "key": "Yerevan City|id:129064|10990|8990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Պանիր «Ամանտի» իտալական խոտաբույսեր 50% կգ",
-    "old": 10990,
-    "new": 8990,
-    "pct": 18,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1148872.png",
-    "url": "https://yerevan-city.am/shop/product-details/129063",
-    "key": "Yerevan City|id:129063|10990|8990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Պանիր «Ամանտի» ընկույզ 50% կգ",
-    "old": 10990,
-    "new": 8990,
-    "pct": 18,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1148870.png",
-    "url": "https://yerevan-city.am/shop/product-details/129061",
-    "key": "Yerevan City|id:129061|10990|8990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Պանիր «Ամանտի» կարմիր պեստո 50% կգ",
-    "old": 10990,
-    "new": 8990,
-    "pct": 18,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1148866.png",
-    "url": "https://yerevan-city.am/shop/product-details/129057",
-    "key": "Yerevan City|id:129057|10990|8990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Անկողնային հավաքածու ընտ․ «Անիթեքս» 220x240",
-    "old": 10990,
-    "new": 9990,
-    "pct": 9,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1144878.png",
-    "url": "https://yerevan-city.am/shop/product-details/114723",
-    "key": "Yerevan City|id:114723|10990|9990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գինի կարմիր «Ջրաղացպանյան» Ռեզերվ 0.75լ",
-    "old": 10990,
-    "new": 9490,
-    "pct": 14,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1126566.png",
-    "url": "https://yerevan-city.am/shop/product-details/89112",
-    "key": "Yerevan City|id:89112|10990|9490"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Օղի «Ցարսկայա» Օրիգինալ 1լ",
-    "old": 10990,
-    "new": 10150,
-    "pct": 8,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1047776.png",
-    "url": "https://yerevan-city.am/shop/product-details/8946",
-    "key": "Yerevan City|id:8946|10990|10150"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Օղի «Օնեգին» 0.5լ",
-    "old": 10890,
-    "new": 9790,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1085400.png",
-    "url": "https://yerevan-city.am/shop/product-details/13375",
-    "key": "Yerevan City|id:13375|10890|9790"
-   },
-   {
-    "store": "Yerevan City",
     "title": "Գինի կարմիր «Կոտոշ» Ռեզերվ 0.75լ",
     "old": 10790,
     "new": 9890,
@@ -9824,7 +9714,7 @@
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-21T14:47:27.119280+04:00",
+ "last_publish": "2026-12-21T15:02:44.996296+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -9837,5 +9727,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-21 14:3"
+ "last_slot": "2026-12-21 15:0"
 }
