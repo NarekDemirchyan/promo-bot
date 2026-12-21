@@ -7844,122 +7844,19 @@
    "Yerevan City|id:3382|5490|4990": "2027-02-19",
    "Yerevan City|id:7512|5490|4790": "2027-02-19",
    "Yerevan City|id:10191|5490|4790": "2027-02-19",
-   "Yerevan City|id:11570|5490|4790": "2027-02-19"
+   "Yerevan City|id:11570|5490|4790": "2027-02-19",
+   "Yerevan City|id:195439|5490|2745": "2027-02-19",
+   "Yerevan City|id:192275|5490|4850": "2027-02-19",
+   "Yerevan City|id:178657|5490|3490": "2027-02-19",
+   "Yerevan City|id:174925|5490|3850": "2027-02-19",
+   "Yerevan City|id:167535|5490|4900": "2027-02-19",
+   "Yerevan City|id:158133|5490|4700": "2027-02-19",
+   "Yerevan City|id:108572|5490|4840": "2027-02-19"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Կոնֆետների հավաքածու «Ռաֆաելլո» 500գր",
-    "old": 7150,
-    "new": 6090,
-    "pct": 15,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1110022.png",
-    "url": "https://yerevan-city.am/shop/product-details/56372",
-    "key": "Yerevan City|id:56372|7150|6090"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Շոկոլադե կոնֆետներ «Ռոշեն» Մոնբլան, կանաչ/ոսկեգույն կգ",
-    "old": 7130,
-    "new": 6190,
-    "pct": 13,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1049138.png",
-    "url": "https://yerevan-city.am/shop/product-details/53030",
-    "key": "Yerevan City|id:53030|7130|6190"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Շոկոլադե կոնֆետներ «Ռոշեն» Մոնբլան, կարմիր կգ",
-    "old": 7130,
-    "new": 6190,
-    "pct": 13,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1044116.png",
-    "url": "https://yerevan-city.am/shop/product-details/53056",
-    "key": "Yerevan City|id:53056|7130|6190"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Շոկոլադե կոնֆետներ «Բաբաևսկի» Վիզիտ կգ",
-    "old": 7090,
-    "new": 6480,
-    "pct": 9,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1054266.png",
-    "url": "https://yerevan-city.am/shop/product-details/5141",
-    "key": "Yerevan City|id:5141|7090|6480"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կոնյակ «Արամե» 7տ (տուփով) 0.5լ",
-    "old": 7090,
-    "new": 6290,
-    "pct": 11,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1161925.png",
-    "url": "https://yerevan-city.am/shop/product-details/166231",
-    "key": "Yerevan City|id:166231|7090|6290"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կոնֆետների հավաքածու «Ֆեռռերո Ռոշեռ» 300գր",
-    "old": 7050,
-    "new": 5990,
-    "pct": 15,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1051530.png",
-    "url": "https://yerevan-city.am/shop/product-details/11555",
-    "key": "Yerevan City|id:11555|7050|5990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Քացախ-բալզամիկ «Ֆատորիա Եստենսե» 250մլ Լ6032",
-    "old": 6990,
-    "new": 5490,
-    "pct": 21,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1173870.png",
-    "url": "https://yerevan-city.am/shop/product-details/180151",
-    "key": "Yerevan City|id:180151|6990|5490"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Պիստակի կարագ «Սկավուրու» ա/տ 180գր",
-    "old": 6990,
-    "new": 5840,
-    "pct": 16,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175346.png",
-    "url": "https://yerevan-city.am/shop/product-details/191628",
-    "key": "Yerevan City|id:191628|6990|5840"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հնդկական ընկույզ չմաքրած, բոված կգ",
-    "old": 6990,
-    "new": 6290,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1054075.png",
-    "url": "https://yerevan-city.am/shop/product-details/52950",
-    "key": "Yerevan City|id:52950|6990|6290"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կոնյակ «Այվազովսկի» 7տ (տուփով) 0.5լ",
-    "old": 6990,
-    "new": 6190,
-    "pct": 11,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1113452.png",
-    "url": "https://yerevan-city.am/shop/product-details/68541",
-    "key": "Yerevan City|id:68541|6990|6190"
-   },
    {
     "store": "Yerevan City",
     "title": "Կոնյակ «Արմա» 7տ (տուփով) 0.7լ",
@@ -9939,12 +9836,89 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1038535.png",
     "url": "https://yerevan-city.am/shop/product-details/11570",
     "key": "Yerevan City|id:11570|5490|4790"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառ ձյունածածկ, փայտե տակդիրով 60սմ",
+    "old": 5490,
+    "new": 2745,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179237.png",
+    "url": "https://yerevan-city.am/shop/product-details/195439",
+    "key": "Yerevan City|id:195439|5490|2745"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սոուս «Ամերիքան Գարդեն» հավի թևիկ. համար 1.890լ",
+    "old": 5490,
+    "new": 4850,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176007.png",
+    "url": "https://yerevan-city.am/shop/product-details/192275",
+    "key": "Yerevan City|id:192275|5490|4850"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ծովախեցգետին 50/70 թագ. Վաննամեյ եփած-սառ.կգ",
+    "old": 5490,
+    "new": 3490,
+    "pct": 36,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1172359.png",
+    "url": "https://yerevan-city.am/shop/product-details/178657",
+    "key": "Yerevan City|id:178657|5490|3490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թավա ա/կ «Ռեյ Քիթչն» 28սմ ՀՑ-ՊՖ7028",
+    "old": 5490,
+    "new": 3850,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168551.png",
+    "url": "https://yerevan-city.am/shop/product-details/174925",
+    "key": "Yerevan City|id:174925|5490|3850"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի «Մինաս» կարմիր չոր 0.75լ",
+    "old": 5490,
+    "new": 4900,
+    "pct": 11,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1162909.png",
+    "url": "https://yerevan-city.am/shop/product-details/167535",
+    "key": "Yerevan City|id:167535|5490|4900"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի «Մինաս» Կանգուն, սպիտակ անապակ 0.75լ",
+    "old": 5490,
+    "new": 4700,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1155761.png",
+    "url": "https://yerevan-city.am/shop/product-details/158133",
+    "key": "Yerevan City|id:158133|5490|4700"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոճակներ սպասք լվացող մեքենայի համար «Ֆինիշ» Քուանթում 36հտ",
+    "old": 5490,
+    "new": 4840,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1141309.png",
+    "url": "https://yerevan-city.am/shop/product-details/108572",
+    "key": "Yerevan City|id:108572|5490|4840"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-21T21:32:35.063761+04:00",
+ "last_publish": "2026-12-21T21:47:30.551295+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -9953,9 +9927,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 23,
+ "city_page": 24,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-21 21:2"
+ "last_slot": "2026-12-21 21:3"
 }
