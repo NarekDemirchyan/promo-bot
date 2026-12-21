@@ -7539,7 +7539,13 @@
    "Yerevan City|id:11630|8290|7260": "2027-02-19",
    "Yerevan City|id:7576|8290|7250": "2027-02-19",
    "Yerevan City|id:95327|8250|6860": "2027-02-19",
-   "Yerevan City|id:172528|8190|7370": "2027-02-19"
+   "Yerevan City|id:172528|8190|7370": "2027-02-19",
+   "Yerevan City|id:10159|8090|7350": "2027-02-19",
+   "Yerevan City|id:73150|8050|6990": "2027-02-19",
+   "Yerevan City|id:11233|8050|6874": "2027-02-19",
+   "Yerevan City|id:174252|8020|7490": "2027-02-19",
+   "Yerevan City|id:195873|7990|3995": "2027-02-19",
+   "Yerevan City|id:195827|7990|3995": "2027-02-19"
   }
  },
  "queues": {
@@ -7714,116 +7720,6 @@
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Գինի կարմիր «Շատո» Վղի Քենոն Բուշի 2014 0.75լ",
-    "old": 13990,
-    "new": 10991,
-    "pct": 21,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1136020.png",
-    "url": "https://yerevan-city.am/shop/product-details/101132",
-    "key": "Yerevan City|id:101132|13990|10991"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կաթնային խառն. «Սեմպեր» Նուտրամակս.էկս.1 0-6 800գր",
-    "old": 13950,
-    "new": 11160,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177692.png",
-    "url": "https://yerevan-city.am/shop/product-details/193929",
-    "key": "Yerevan City|id:193929|13950|11160"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Օղի «Ստումբրաս» Պրեմիում, օրգանիկ (տուփով) 0.7լ",
-    "old": 13920,
-    "new": 13090,
-    "pct": 6,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1070637.png",
-    "url": "https://yerevan-city.am/shop/product-details/38789",
-    "key": "Yerevan City|id:38789|13920|13090"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Օղի «Ռուսսկի Ստանդարտ» Պետերբուրգ 1լ",
-    "old": 13570,
-    "new": 10551,
-    "pct": 22,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1035282.png",
-    "url": "https://yerevan-city.am/shop/product-details/994",
-    "key": "Yerevan City|id:994|13570|10551"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սուրճ հատիկավոր «Իտալքաֆֆե» Էքսելսո 1կգ",
-    "old": 13490,
-    "new": 7990,
-    "pct": 41,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1163903.png",
-    "url": "https://yerevan-city.am/shop/product-details/170164",
-    "key": "Yerevan City|id:170164|13490|7990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կոնֆետների հավաքածու «Լինդ» Քոննիսղ 230գր",
-    "old": 13390,
-    "new": 10950,
-    "pct": 18,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1151567.png",
-    "url": "https://yerevan-city.am/shop/product-details/132061",
-    "key": "Yerevan City|id:132061|13390|10950"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Շոկոլադե կոնֆետներ «Ռիթր Սպորտ» խառնուրդ կգ",
-    "old": 13320,
-    "new": 11550,
-    "pct": 13,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1049538.png",
-    "url": "https://yerevan-city.am/shop/product-details/29941",
-    "key": "Yerevan City|id:29941|13320|11550"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Օղի «Օհանյան» օրգանիկ (տուփով) 700մլ",
-    "old": 13290,
-    "new": 12501,
-    "pct": 6,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1093313.png",
-    "url": "https://yerevan-city.am/shop/product-details/3040",
-    "key": "Yerevan City|id:3040|13290|12501"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Բաստուրմա «Մոյա Սեմյա» վակուում կգ",
-    "old": 13290,
-    "new": 11891,
-    "pct": 11,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1040111.png",
-    "url": "https://yerevan-city.am/shop/product-details/15699",
-    "key": "Yerevan City|id:15699|13290|11891"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Օղի «Մամոնտ» 0.5լ",
-    "old": 13190,
-    "new": 10390,
-    "pct": 21,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1116399.png",
-    "url": "https://yerevan-city.am/shop/product-details/73215",
-    "key": "Yerevan City|id:73215|13190|10390"
-   },
    {
     "store": "Yerevan City",
     "title": "Օղի «Բելվեդեր» 0.5լ",
@@ -9847,12 +9743,78 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1166108.png",
     "url": "https://yerevan-city.am/shop/product-details/172528",
     "key": "Yerevan City|id:172528|8190|7370"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սուջուխ «Մոյա Սեմյա» վակուում կգ",
+    "old": 8090,
+    "new": 7350,
+    "pct": 9,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1046577.png",
+    "url": "https://yerevan-city.am/shop/product-details/10159",
+    "key": "Yerevan City|id:10159|8090|7350"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոնյակ «Հրաչյա Քոչար» 7տ (տուփով) 0.7լ",
+    "old": 8050,
+    "new": 6990,
+    "pct": 13,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1116327.png",
+    "url": "https://yerevan-city.am/shop/product-details/73150",
+    "key": "Yerevan City|id:73150|8050|6990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Օղի «Պառլամենտ» 0.7լ",
+    "old": 8050,
+    "new": 6874,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1045095.png",
+    "url": "https://yerevan-city.am/shop/product-details/11233",
+    "key": "Yerevan City|id:11233|8050|6874"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Օղի «Ստումբրաս» Վինթեր Վիթ 0.7լ",
+    "old": 8020,
+    "new": 7490,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167850.png",
+    "url": "https://yerevan-city.am/shop/product-details/174252",
+    "key": "Yerevan City|id:174252|8020|7490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ափսե ամանորյա կեր. «Մարդուկ-ջարդուկ» 25սմ 2հտ",
+    "old": 7990,
+    "new": 3995,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1180399.png",
+    "url": "https://yerevan-city.am/shop/product-details/195873",
+    "key": "Yerevan City|id:195873|7990|3995"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ափսե աման.կեր. «Նոր տարի» 25սմ 2հտ",
+    "old": 7990,
+    "new": 3995,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1180052.png",
+    "url": "https://yerevan-city.am/shop/product-details/195827",
+    "key": "Yerevan City|id:195827|7990|3995"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-21T12:19:59.086681+04:00",
+ "last_publish": "2026-12-21T12:32:27.947312+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -9865,5 +9827,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-21 12:1"
+ "last_slot": "2026-12-21 12:2"
 }
