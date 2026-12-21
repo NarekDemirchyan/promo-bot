@@ -8087,7 +8087,11 @@
    "Yerevan City|id:177657|4590|2990": "2027-02-20",
    "Yerevan City|id:2375|4560|3980": "2027-02-20",
    "Yerevan City|id:53397|4550|4090": "2027-02-20",
-   "Yerevan City|id:100753|4550|4090": "2027-02-20"
+   "Yerevan City|id:100753|4550|4090": "2027-02-20",
+   "Yerevan City|id:7407|4550|4090": "2027-02-20",
+   "Yerevan City|id:158553|4550|4090": "2027-02-20",
+   "Yerevan City|id:174960|4520|4030": "2027-02-20",
+   "Yerevan City|id:175277|4500|3990": "2027-02-20"
   }
  },
  "queues": {
@@ -10273,6 +10277,50 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1135646.png",
     "url": "https://yerevan-city.am/shop/product-details/100753",
     "key": "Yerevan City|id:100753|4550|4090"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի վարդագույն «Կատարո» 0.75լ",
+    "old": 4550,
+    "new": 4090,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1058436.png",
+    "url": "https://yerevan-city.am/shop/product-details/7407",
+    "key": "Yerevan City|id:7407|4550|4090"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոնյակ «Սարգիս» 3տ 0.5լ",
+    "old": 4550,
+    "new": 4090,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1156190.png",
+    "url": "https://yerevan-city.am/shop/product-details/158553",
+    "key": "Yerevan City|id:158553|4550|4090"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոնֆետների հավաքածու «Պարադոքս» 80գր",
+    "old": 4520,
+    "new": 4030,
+    "pct": 11,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168584.png",
+    "url": "https://yerevan-city.am/shop/product-details/174960",
+    "key": "Yerevan City|id:174960|4520|4030"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պետ-Նատ «Սան Դեյ» Ոսկեհատ 0.75լ",
+    "old": 4500,
+    "new": 3990,
+    "pct": 11,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168907.png",
+    "url": "https://yerevan-city.am/shop/product-details/175277",
+    "key": "Yerevan City|id:175277|4500|3990"
    }
   ]
  },
