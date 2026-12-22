@@ -8838,122 +8838,22 @@
    "Yerevan City|id:159588|2390|2190": "2027-02-21",
    "Yerevan City|id:132963|2390|2190": "2027-02-21",
    "Yerevan City|id:116429|2390|1690": "2027-02-21",
-   "Yerevan City|id:115470|2390|2090": "2027-02-21"
+   "Yerevan City|id:115470|2390|2090": "2027-02-21",
+   "Yerevan City|id:32384|2390|1890": "2027-02-21",
+   "Yerevan City|id:32426|2390|1890": "2027-02-21",
+   "Yerevan City|id:63355|2390|2190": "2027-02-21",
+   "Yerevan City|id:63358|2390|2190": "2027-02-21",
+   "Yerevan City|id:96656|2390|2190": "2027-02-21",
+   "Yerevan City|id:90468|2390|2090": "2027-02-21",
+   "Yerevan City|id:90470|2390|2090": "2027-02-21",
+   "Yerevan City|id:401|2390|2040": "2027-02-21",
+   "Yerevan City|id:85653|2390|1250": "2027-02-21",
+   "Yerevan City|id:77605|2390|1970": "2027-02-21"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Գետնանուշի կարագ «Սոնյա» խրթխրթան 510գր",
-    "old": 2790,
-    "new": 2090,
-    "pct": 25,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1101362.png",
-    "url": "https://yerevan-city.am/shop/product-details/22995",
-    "key": "Yerevan City|id:22995|2790|2090"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գետնանուշի կարագ «Սոնյա» փափուկ 510գր",
-    "old": 2790,
-    "new": 2090,
-    "pct": 25,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1101363.png",
-    "url": "https://yerevan-city.am/shop/product-details/22996",
-    "key": "Yerevan City|id:22996|2790|2090"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Թխվածքաբլիթի կրեմ «Լոտուս» ա/տ 400գր",
-    "old": 2790,
-    "new": 2240,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1112461.png",
-    "url": "https://yerevan-city.am/shop/product-details/66619",
-    "key": "Yerevan City|id:66619|2790|2240"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Թխվածքաբլիթի կրեմ «Լոտուս» խրթխրթան ա/տ 380գր",
-    "old": 2790,
-    "new": 2240,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1112459.png",
-    "url": "https://yerevan-city.am/shop/product-details/66620",
-    "key": "Yerevan City|id:66620|2790|2240"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մրգաման ոտիկով «Լեմոջիս» Վեյվ 309",
-    "old": 2790,
-    "new": 1690,
-    "pct": 39,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1149398.png",
-    "url": "https://yerevan-city.am/shop/product-details/129614",
-    "key": "Yerevan City|id:129614|2790|1690"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Շոկ.սալիկ «Կաոկա» Բիո, Էկվ. կաթ.շոկ. 40% 100գր",
-    "old": 2790,
-    "new": 2290,
-    "pct": 18,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1157259.png",
-    "url": "https://yerevan-city.am/shop/product-details/159586",
-    "key": "Yerevan City|id:159586|2790|2290"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գորգ ծղոտից և մորթուց, օվալ 80x60սմ",
-    "old": 2790,
-    "new": 1370,
-    "pct": 51,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1160267.png",
-    "url": "https://yerevan-city.am/shop/product-details/162607",
-    "key": "Yerevan City|id:162607|2790|1370"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Երաժշտական տանկ ՅԵ-347",
-    "old": 2790,
-    "new": 1950,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1162163.png",
-    "url": "https://yerevan-city.am/shop/product-details/166498",
-    "key": "Yerevan City|id:166498|2790|1950"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ձիթապտղի ձեթ «Կամպանյա» Էքստրա Վիրջին ա/տ 0.5լ",
-    "old": 2790,
-    "new": 2190,
-    "pct": 22,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1166439.png",
-    "url": "https://yerevan-city.am/shop/product-details/172858",
-    "key": "Yerevan City|id:172858|2790|2190"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Օղի «Սամոգար» խաղողի 0.5լ",
-    "old": 2790,
-    "new": 2590,
-    "pct": 7,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167853.png",
-    "url": "https://yerevan-city.am/shop/product-details/174255",
-    "key": "Yerevan City|id:174255|2790|2590"
-   },
    {
     "store": "Yerevan City",
     "title": "Սեղանի ֆուտբոլ 22055-3",
@@ -10933,12 +10833,122 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1145602.png",
     "url": "https://yerevan-city.am/shop/product-details/115470",
     "key": "Yerevan City|id:115470|2390|2090"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Երշիկ հում-ապխտած պիկանտ «Բաբիկ» 310գր",
+    "old": 2390,
+    "new": 1890,
+    "pct": 21,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1041985.png",
+    "url": "https://yerevan-city.am/shop/product-details/32384",
+    "key": "Yerevan City|id:32384|2390|1890"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Երշիկ հում-ապխտած կոնյակով «Բաբիկ» 310գր",
+    "old": 2390,
+    "new": 1890,
+    "pct": 21,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1044952.png",
+    "url": "https://yerevan-city.am/shop/product-details/32426",
+    "key": "Yerevan City|id:32426|2390|1890"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի սպիտակ «Օրրան» Կանգուն Վիոնիե 0․75լ",
+    "old": 2390,
+    "new": 2190,
+    "pct": 8,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1110992.png",
+    "url": "https://yerevan-city.am/shop/product-details/63355",
+    "key": "Yerevan City|id:63355|2390|2190"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի կարմիր «Օրրան» Արենի Մալբեկ 0.75լ",
+    "old": 2390,
+    "new": 2190,
+    "pct": 8,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1110995.png",
+    "url": "https://yerevan-city.am/shop/product-details/63358",
+    "key": "Yerevan City|id:63358|2390|2190"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի նռան «Օրրան» կ/քաղցր 0.75լ",
+    "old": 2390,
+    "new": 2190,
+    "pct": 8,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1132665.png",
+    "url": "https://yerevan-city.am/shop/product-details/96656",
+    "key": "Yerevan City|id:96656|2390|2190"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մարտկոց «Դյուրասելլ» Օպտիմում ԱԱ 1.5Վ 4հտ",
+    "old": 2390,
+    "new": 2090,
+    "pct": 13,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1127465.png",
+    "url": "https://yerevan-city.am/shop/product-details/90468",
+    "key": "Yerevan City|id:90468|2390|2090"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մարտկոց «Դյուրասելլ» Օպտիմում ԱԱԱ 1.5Վ 4հտ",
+    "old": 2390,
+    "new": 2090,
+    "pct": 13,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1127467.png",
+    "url": "https://yerevan-city.am/shop/product-details/90470",
+    "key": "Yerevan City|id:90470|2390|2090"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մաքրող միջոց յուղը հեռացնելու համար «Բագի» Շումանիտ 750մլ",
+    "old": 2390,
+    "new": 2040,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1022305.png",
+    "url": "https://yerevan-city.am/shop/product-details/401",
+    "key": "Yerevan City|id:401|2390|2040"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մուրճ լանգետի համար «Դեննի Հոմ» փայտե ԴՀ1715",
+    "old": 2390,
+    "new": 1250,
+    "pct": 48,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1124210.png",
+    "url": "https://yerevan-city.am/shop/product-details/85653",
+    "key": "Yerevan City|id:85653|2390|1250"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հակաօքսիդանտ քսուք աչքերի շուրջ «Լիբրեդերմ» վիտամին Ե 20մլ",
+    "old": 2390,
+    "new": 1970,
+    "pct": 18,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1119957.png",
+    "url": "https://yerevan-city.am/shop/product-details/77605",
+    "key": "Yerevan City|id:77605|2390|1970"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-23T01:03:00.950737+04:00",
+ "last_publish": "2026-12-23T01:17:38.094461+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10951,5 +10961,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-23 01:0"
+ "last_slot": "2026-12-23 01:1"
 }
