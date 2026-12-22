@@ -8360,122 +8360,20 @@
    "Yerevan City|id:192818|3350|2910": "2027-02-20",
    "Yerevan City|id:175509|3330|2990": "2027-02-20",
    "Yerevan City|id:19713|3320|2650": "2027-02-20",
-   "Yerevan City|id:9173|3290|2390": "2027-02-20"
+   "Yerevan City|id:9173|3290|2390": "2027-02-20",
+   "Yerevan City|id:7608|3450|2990": "2027-02-20",
+   "Yerevan City|id:196932|3290|2390": "2027-02-20",
+   "Yerevan City|id:196733|3290|1645": "2027-02-20",
+   "Yerevan City|id:196732|3290|1645": "2027-02-20",
+   "Yerevan City|id:196647|3290|1645": "2027-02-20",
+   "Yerevan City|id:196645|3290|1645": "2027-02-20",
+   "Yerevan City|id:195865|3290|1645": "2027-02-20",
+   "Yerevan City|id:195628|3290|2290": "2027-02-20"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Թեյի հավաքածու «Ահմադ» Կլասիկ հավաքածքու 60x2գր",
-    "old": 4150,
-    "new": 3320,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182779.png",
-    "url": "https://yerevan-city.am/shop/product-details/197535",
-    "key": "Yerevan City|id:197535|4150|3320"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Թեյի հավաքածու «Ահմադ» Էվերգրին հավ. թ/տ 50x2գր",
-    "old": 4150,
-    "new": 3320,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182798.png",
-    "url": "https://yerevan-city.am/shop/product-details/197544",
-    "key": "Yerevan City|id:197544|4150|3320"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կոնֆ.հավաքածու «Պերֆե» Դելիկատ Ֆլավորս 170գր",
-    "old": 4100,
-    "new": 3290,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176969.png",
-    "url": "https://yerevan-city.am/shop/product-details/193214",
-    "key": "Yerevan City|id:193214|4100|3290"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Լվացքի փոշի «Արիել» Ակվա Պուդրա, գուն. ավտ. 3կգ",
-    "old": 4090,
-    "new": 3080,
-    "pct": 25,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1029430.png",
-    "url": "https://yerevan-city.am/shop/product-details/6818",
-    "key": "Yerevan City|id:6818|4090|3080"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Լվացքի փոշի «Արիել» Սպիտակ վարդ, ավտոմատ 3կգ",
-    "old": 4090,
-    "new": 3080,
-    "pct": 25,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1000046.png",
-    "url": "https://yerevan-city.am/shop/product-details/18410",
-    "key": "Yerevan City|id:18410|4090|3080"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Դրաժե «Փինք» տրյուֆել կգ",
-    "old": 4090,
-    "new": 3790,
-    "pct": 7,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1115856.png",
-    "url": "https://yerevan-city.am/shop/product-details/72456",
-    "key": "Yerevan City|id:72456|4090|3790"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հեղուկ լվացքի համար «Արիել» գունավոր 1440մլ",
-    "old": 4090,
-    "new": 3280,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178036.png",
-    "url": "https://yerevan-city.am/shop/product-details/194264",
-    "key": "Yerevan City|id:194264|4090|3280"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հեղուկ լվացքի համար «Արիել» սպիտակ 1440մլ",
-    "old": 4090,
-    "new": 3280,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178037.png",
-    "url": "https://yerevan-city.am/shop/product-details/194265",
-    "key": "Yerevan City|id:194265|4090|3280"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Իշխանի ֆիլե սառը ապխտած «Այս Բերգ» 200գր",
-    "old": 4080,
-    "new": 2990,
-    "pct": 27,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1097772.png",
-    "url": "https://yerevan-city.am/shop/product-details/32204",
-    "key": "Yerevan City|id:32204|4080|2990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կոնֆ.հավաքածու «Միեսզկո» Չերիսսիմո Էքս․ 285գր",
-    "old": 4050,
-    "new": 3620,
-    "pct": 11,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1096803.png",
-    "url": "https://yerevan-city.am/shop/product-details/20628",
-    "key": "Yerevan City|id:20628|4050|3620"
-   },
    {
     "store": "Yerevan City",
     "title": "Գինի սպիտակ «Մատեուշ» կ/չոր 0.75լ",
@@ -10455,12 +10353,100 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1043311.png",
     "url": "https://yerevan-city.am/shop/product-details/9173",
     "key": "Yerevan City|id:9173|3290|2390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոնֆետների հավաքածու «Ռաֆֆաելլո» 200գր",
+    "old": 3450,
+    "new": 2990,
+    "pct": 13,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1073511.png",
+    "url": "https://yerevan-city.am/shop/product-details/7608",
+    "key": "Yerevan City|id:7608|3450|2990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոնստրուկտոր մագնիսական 33կտոր ՀԴ229Ա",
+    "old": 3290,
+    "new": 2390,
+    "pct": 27,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182181.png",
+    "url": "https://yerevan-city.am/shop/product-details/196932",
+    "key": "Yerevan City|id:196932|3290|2390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա զարդ.մետաղական «Զանգակներ» կարմիր",
+    "old": 3290,
+    "new": 1645,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181978.png",
+    "url": "https://yerevan-city.am/shop/product-details/196733",
+    "key": "Yerevan City|id:196733|3290|1645"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա լույսեր տաք սպ. 180լեդ 13.5մ",
+    "old": 3290,
+    "new": 1645,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181977.png",
+    "url": "https://yerevan-city.am/shop/product-details/196732",
+    "key": "Yerevan City|id:196732|3290|1645"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ.ապ. «Գագաթ» շամպայն 30սմ",
+    "old": 3290,
+    "new": 1645,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181873.png",
+    "url": "https://yerevan-city.am/shop/product-details/196647",
+    "key": "Yerevan City|id:196647|3290|1645"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ.ապ. «Գագաթ» կարմիր 30սմ",
+    "old": 3290,
+    "new": 1645,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181870.png",
+    "url": "https://yerevan-city.am/shop/product-details/196645",
+    "key": "Yerevan City|id:196645|3290|1645"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թեյի բաժակ ամանորյա կեր. «Նոր տարի» 2հտ",
+    "old": 3290,
+    "new": 1645,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1180380.png",
+    "url": "https://yerevan-city.am/shop/product-details/195865",
+    "key": "Yerevan City|id:195865|3290|1645"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սուրճի բաժակներ սպիտակ, գծերով 6հտ Գ621",
+    "old": 3290,
+    "new": 2290,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179448.png",
+    "url": "https://yerevan-city.am/shop/product-details/195628",
+    "key": "Yerevan City|id:195628|3290|2290"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-22T12:02:43.462149+04:00",
+ "last_publish": "2026-12-22T12:17:24.374394+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10469,9 +10455,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 41,
+ "city_page": 42,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-22 12:0"
+ "last_slot": "2026-12-22 12:1"
 }
