@@ -3972,7 +3972,8 @@
    "SAS|id:964093|3850|1920": "2027-01-18",
    "SAS|id:935306|6590|5550": "2027-01-03",
    "SAS|id:314918|2350|2190": "2027-01-11",
-   "SAS|id:275030|8190|7750": "2027-01-11"
+   "SAS|id:275030|8190|7750": "2027-01-11",
+   "SAS|id:654313|1050|850": "2027-01-01"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -8883,122 +8884,45 @@
    "Yerevan City|id:132412|2350|1990": "2027-02-21",
    "Yerevan City|id:16634|2350|1980": "2027-02-21",
    "Yerevan City|id:170767|2350|1420": "2027-02-21",
-   "Yerevan City|id:16641|2350|1980": "2027-02-21"
+   "Yerevan City|id:16641|2350|1980": "2027-02-21",
+   "Yerevan City|id:814|2340|1960": "2027-02-21",
+   "Yerevan City|id:181167|2340|1560": "2027-02-21",
+   "Yerevan City|id:17894|2330|1165": "2027-02-21",
+   "Yerevan City|id:17903|2330|1165": "2027-02-21",
+   "Yerevan City|id:11540|2330|2160": "2027-02-21",
+   "Yerevan City|id:12714|2330|2160": "2027-02-21",
+   "Yerevan City|id:12720|2330|2160": "2027-02-21",
+   "Yerevan City|id:12796|2330|2160": "2027-02-21",
+   "Yerevan City|id:12805|2330|2160": "2027-02-21",
+   "Yerevan City|id:12825|2330|2160": "2027-02-21",
+   "Yerevan City|id:13265|2330|2160": "2027-02-21",
+   "Yerevan City|id:13274|2330|2160": "2027-02-21",
+   "Yerevan City|id:13299|2330|2160": "2027-02-21",
+   "Yerevan City|id:29754|2330|2160": "2027-02-21",
+   "Yerevan City|id:29756|2330|2160": "2027-02-21",
+   "Yerevan City|id:29769|2330|2160": "2027-02-21",
+   "Yerevan City|id:48711|2330|2160": "2027-02-21",
+   "Yerevan City|id:48725|2330|2160": "2027-02-21",
+   "Yerevan City|id:48728|2330|2160": "2027-02-21",
+   "Yerevan City|id:48729|2330|2160": "2027-02-21"
   }
  },
  "queues": {
-  "SAS": [],
+  "SAS": [
+   {
+    "store": "SAS",
+    "title": "Շոկոլադե կոնֆետների հավաքածու «Amoretta Classic» 106գ",
+    "old": 1050,
+    "new": 850,
+    "pct": 19,
+    "until": "29.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/nabory_konfet/654313/",
+    "unit": "",
+    "key": "SAS|id:654313|1050|850"
+   }
+  ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Սեղանի խաղ 106",
-    "old": 2690,
-    "new": 1880,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179536.png",
-    "url": "https://yerevan-city.am/shop/product-details/195708",
-    "key": "Yerevan City|id:195708|2690|1880"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Լվացվելու գել «Լորեալ» Ռեվիտալիֆտ վիտամին Ց 150մլ",
-    "old": 2690,
-    "new": 2130,
-    "pct": 21,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176844.png",
-    "url": "https://yerevan-city.am/shop/product-details/193090",
-    "key": "Yerevan City|id:193090|2690|2130"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Լվացվելու գել «Լորեալ» Ռեվիտալիֆտ հիալուրոն 150մլ",
-    "old": 2690,
-    "new": 2130,
-    "pct": 21,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176842.png",
-    "url": "https://yerevan-city.am/shop/product-details/193088",
-    "key": "Yerevan City|id:193088|2690|2130"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սեղանի Թենիս",
-    "old": 2690,
-    "new": 1880,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175480.png",
-    "url": "https://yerevan-city.am/shop/product-details/191755",
-    "key": "Yerevan City|id:191755|2690|1880"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կախարդական ավազ «Տիեզերք» 17կտոր 250գր 3050-2",
-    "old": 2690,
-    "new": 1880,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1171134.png",
-    "url": "https://yerevan-city.am/shop/product-details/177482",
-    "key": "Yerevan City|id:177482|2690|1880"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հավաքածու աղջկա 338-1004",
-    "old": 2690,
-    "new": 1880,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170599.png",
-    "url": "https://yerevan-city.am/shop/product-details/176951",
-    "key": "Yerevan City|id:176951|2690|1880"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հոտազերծիչ սթիք-գել տղամարդու «Ժիլետ» քուլ վեյվ 70մլ",
-    "old": 2690,
-    "new": 2430,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1021517.png",
-    "url": "https://yerevan-city.am/shop/product-details/15913",
-    "key": "Yerevan City|id:15913|2690|2430"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հոտազերծիչ սթիք-գել տղ. «Ժիլետ» սպորտ տրիումֆ 70մլ",
-    "old": 2690,
-    "new": 2430,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1001517.png",
-    "url": "https://yerevan-city.am/shop/product-details/14791",
-    "key": "Yerevan City|id:14791|2690|2430"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Շոկոլադե կոնֆետներ «Ռոշեն» Սորենտո կգ",
-    "old": 2680,
-    "new": 2390,
-    "pct": 11,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1043525.png",
-    "url": "https://yerevan-city.am/shop/product-details/10147",
-    "key": "Yerevan City|id:10147|2680|2390"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Վաֆլե կոնֆետներ «Ռոշեն» Ջոնի Կրոկեր, կաթնային կգ",
-    "old": 2680,
-    "new": 2381,
-    "pct": 11,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1042161.png",
-    "url": "https://yerevan-city.am/shop/product-details/51798",
-    "key": "Yerevan City|id:51798|2680|2381"
-   },
    {
     "store": "Yerevan City",
     "title": "Վաֆլե կոնֆետներ «Ռոշեն» Ջոնի Կրոկեր, շոկոլադե կգ",
@@ -10868,12 +10792,232 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1071713.png",
     "url": "https://yerevan-city.am/shop/product-details/16641",
     "key": "Yerevan City|id:16641|2350|1980"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մարտկոց «Դյուրասելլ» Ց 1.5Վ 2հտ",
+    "old": 2340,
+    "new": 1960,
+    "pct": 16,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1012113.png",
+    "url": "https://yerevan-city.am/shop/product-details/814",
+    "key": "Yerevan City|id:814|2340|1960"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մազերի սփրեյ «Եվա ՆՅՍ» 10-ը 1-ում 60մլ",
+    "old": 2340,
+    "new": 1560,
+    "pct": 33,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174894.png",
+    "url": "https://yerevan-city.am/shop/product-details/181167",
+    "key": "Yerevan City|id:181167|2340|1560"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մարտկոց «Էներջայզեր» Մաքս պլյուս ԱԱԱ 1.5Վ 4+1հտ",
+    "old": 2330,
+    "new": 1165,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1087414.png",
+    "url": "https://yerevan-city.am/shop/product-details/17894",
+    "key": "Yerevan City|id:17894|2330|1165"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մարտկոց «Էներջայզեր» Մաքս պլյուս ԱԱ 1.5Վ 4+1հտ",
+    "old": 2330,
+    "new": 1165,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1087415.png",
+    "url": "https://yerevan-city.am/shop/product-details/17903",
+    "key": "Yerevan City|id:17903|2330|1165"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մազի ներկ «Լորեալ» Էքսելանց 8.13 բաց բեժ շիկահեր",
+    "old": 2330,
+    "new": 2160,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1075341.png",
+    "url": "https://yerevan-city.am/shop/product-details/11540",
+    "key": "Yerevan City|id:11540|2330|2160"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մազի ներկ «Լորեալ» Էքսելանց 5.02 գայթակղիչ շագ.",
+    "old": 2330,
+    "new": 2160,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1075343.png",
+    "url": "https://yerevan-city.am/shop/product-details/12714",
+    "key": "Yerevan City|id:12714|2330|2160"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մազի ներկ «Լորեալ» Էքսելանց 9.1 մոխրագույն շիկ.",
+    "old": 2330,
+    "new": 2160,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1075345.png",
+    "url": "https://yerevan-city.am/shop/product-details/12720",
+    "key": "Yerevan City|id:12720|2330|2160"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մազի ներկ «Լորեալ» Էքսելանց 8.1 մոխրագույն շիկ.",
+    "old": 2330,
+    "new": 2160,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1075348.png",
+    "url": "https://yerevan-city.am/shop/product-details/12796",
+    "key": "Yerevan City|id:12796|2330|2160"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մազի ներկ «Լորեալ» Էքսելանց 7.1 մոխրագույն շիկ.",
+    "old": 2330,
+    "new": 2160,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1075347.png",
+    "url": "https://yerevan-city.am/shop/product-details/12805",
+    "key": "Yerevan City|id:12805|2330|2160"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ներկ մազերի համար «Լորեալ» Էքսելանց 01",
+    "old": 2330,
+    "new": 2160,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1075351.png",
+    "url": "https://yerevan-city.am/shop/product-details/12825",
+    "key": "Yerevan City|id:12825|2330|2160"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մազի ներկ «Լորեալ» Էքսելանց 8.12 առեղծվ. շիկահեր",
+    "old": 2330,
+    "new": 2160,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1089047.png",
+    "url": "https://yerevan-city.am/shop/product-details/13265",
+    "key": "Yerevan City|id:13265|2330|2160"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մազի ներկ «Լորեալ» Էքսելանց 10.21 շիկահեր-սադափ",
+    "old": 2330,
+    "new": 2160,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1089045.png",
+    "url": "https://yerevan-city.am/shop/product-details/13274",
+    "key": "Yerevan City|id:13274|2330|2160"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մազի ներկ «Լորեալ» Էքսելանց 600 մուգ բլոնդ",
+    "old": 2330,
+    "new": 2160,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1089044.png",
+    "url": "https://yerevan-city.am/shop/product-details/13299",
+    "key": "Yerevan City|id:13299|2330|2160"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ներկ մազերի համար «Լորեալ» Էքսելանց 100 սև",
+    "old": 2330,
+    "new": 2160,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1089040.png",
+    "url": "https://yerevan-city.am/shop/product-details/29754",
+    "key": "Yerevan City|id:29754|2330|2160"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մազի ներկ «Լորեալ» Էքսելանց 200 մուգ դարչնագույն",
+    "old": 2330,
+    "new": 2160,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1089041.png",
+    "url": "https://yerevan-city.am/shop/product-details/29756",
+    "key": "Yerevan City|id:29756|2330|2160"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մազի ներկ «Լորեալ» Էքսելանց 4.15 սառցե շոկոլադ",
+    "old": 2330,
+    "new": 2160,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1089046.png",
+    "url": "https://yerevan-city.am/shop/product-details/29769",
+    "key": "Yerevan City|id:29769|2330|2160"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ներկ մազերի համար «Լորեալ» Էքսելանց 400 շագանակ",
+    "old": 2330,
+    "new": 2160,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1089042.png",
+    "url": "https://yerevan-city.am/shop/product-details/48711",
+    "key": "Yerevan City|id:48711|2330|2160"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մազի ներկ «Լորեալ» Էքսելանց 500 բաց շագանակագ.",
+    "old": 2330,
+    "new": 2160,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1089043.png",
+    "url": "https://yerevan-city.am/shop/product-details/48725",
+    "key": "Yerevan City|id:48725|2330|2160"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մազի ներկ «Լորեալ» Էքսելանց 03 բաց մոխրագ. բլոնդ",
+    "old": 2330,
+    "new": 2160,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1106165.png",
+    "url": "https://yerevan-city.am/shop/product-details/48728",
+    "key": "Yerevan City|id:48728|2330|2160"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մազի ներկ «Լորեալ» Էքսելանց 300 մուգ շագանակագ.",
+    "old": 2330,
+    "new": 2160,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1106166.png",
+    "url": "https://yerevan-city.am/shop/product-details/48729",
+    "key": "Yerevan City|id:48729|2330|2160"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-23T02:48:06.059229+04:00",
+ "last_publish": "2026-12-23T03:02:48.029338+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10886,5 +11030,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-23 02:3"
+ "last_slot": "2026-12-23 03:0"
 }
