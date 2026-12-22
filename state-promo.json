@@ -3908,7 +3908,15 @@
    "SAS|id:689861|1130|960": "2027-01-03",
    "SAS|id:689859|1130|960": "2027-01-03",
    "SAS|id:447605|4590|3850": "2027-01-03",
-   "SAS|id:118323|2650|1320": "2027-01-18"
+   "SAS|id:118323|2650|1320": "2027-01-18",
+   "SAS|id:938641|3150|2630": "2027-01-03",
+   "SAS|id:934086|1090|890": "2027-01-17",
+   "SAS|id:931738|1230|920": "2026-12-31",
+   "SAS|id:844600|2620|2390": "2027-01-03",
+   "SAS|id:203300|1670|1580": "2027-01-03",
+   "SAS|id:98616|1430|1170": "2027-01-03",
+   "SAS|id:83019|3050|2290": "2027-01-03",
+   "SAS|id:4373|2060|1590": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -8417,7 +8425,15 @@
    "Yerevan City|id:192290|3190|2820": "2027-02-20",
    "Yerevan City|id:717|3190|1990": "2027-02-20",
    "Yerevan City|id:8796|3190|2690": "2027-02-20",
-   "Yerevan City|id:174730|3190|1595": "2027-02-20"
+   "Yerevan City|id:174730|3190|1595": "2027-02-20",
+   "Yerevan City|id:23727|3250|2750": "2027-02-20",
+   "Yerevan City|id:129281|3190|1930": "2027-02-20",
+   "Yerevan City|id:132274|3180|2860": "2027-02-20",
+   "Yerevan City|id:132273|3180|2860": "2027-02-20",
+   "Yerevan City|id:9929|3180|2890": "2027-02-20",
+   "Yerevan City|id:173438|3150|2390": "2027-02-20",
+   "Yerevan City|id:172480|3150|1990": "2027-02-20",
+   "Yerevan City|id:9779|3150|2850": "2027-02-20"
   }
  },
  "queues": {
@@ -10512,12 +10528,100 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168331.png",
     "url": "https://yerevan-city.am/shop/product-details/174730",
     "key": "Yerevan City|id:174730|3190|1595"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Երշիկ հում-ապխտած կոնյակով «Միթ Ֆուդ» 400գր",
+    "old": 3250,
+    "new": 2750,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1103155.png",
+    "url": "https://yerevan-city.am/shop/product-details/23727",
+    "key": "Yerevan City|id:23727|3250|2750"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մազերի մուս «Նիվեա» Էքստրա ուժեղ 4 150մլ",
+    "old": 3190,
+    "new": 1930,
+    "pct": 39,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1149068.png",
+    "url": "https://yerevan-city.am/shop/product-details/129281",
+    "key": "Yerevan City|id:129281|3190|1930"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Լվացքի գել «Սավեքս» Պրեմիում, գունավոր 960մլ",
+    "old": 3180,
+    "new": 2860,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1151778.png",
+    "url": "https://yerevan-city.am/shop/product-details/132274",
+    "key": "Yerevan City|id:132274|3180|2860"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Լվացքի գել «Սավեքս» Պրեմիում, սպիտակ 960մլ",
+    "old": 3180,
+    "new": 2860,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1151777.png",
+    "url": "https://yerevan-city.am/shop/product-details/132273",
+    "key": "Yerevan City|id:132273|3180|2860"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կարագ սերուցքային «Վալիո» 82% 500գր",
+    "old": 3180,
+    "new": 2890,
+    "pct": 9,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1047343.png",
+    "url": "https://yerevan-city.am/shop/product-details/9929",
+    "key": "Yerevan City|id:9929|3180|2890"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պանիր չանախ «ՄիլկԱրտ» թարխունով, վակուում կգ",
+    "old": 3150,
+    "new": 2390,
+    "pct": 24,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167035.png",
+    "url": "https://yerevan-city.am/shop/product-details/173438",
+    "key": "Yerevan City|id:173438|3150|2390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սավան ձգվող ընտ․ «ՑինԹայ» 180x200",
+    "old": 3150,
+    "new": 1990,
+    "pct": 37,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1166061.png",
+    "url": "https://yerevan-city.am/shop/product-details/172480",
+    "key": "Yerevan City|id:172480|3150|1990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի վարդագույն «Իջևան» Թեյի կ/քաղցր 0.75լ",
+    "old": 3150,
+    "new": 2850,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1056392.png",
+    "url": "https://yerevan-city.am/shop/product-details/9779",
+    "key": "Yerevan City|id:9779|3150|2850"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-22T13:32:34.729821+04:00",
+ "last_publish": "2026-12-22T13:50:24.203286+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10526,9 +10630,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 43,
+ "city_page": 44,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-22 13:2"
+ "last_slot": "2026-12-22 13:3"
 }
