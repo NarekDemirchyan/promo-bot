@@ -8881,144 +8881,14 @@
    "Yerevan City|id:16012|2360|1660": "2027-02-21",
    "Yerevan City|id:180041|2360|1660": "2027-02-21",
    "Yerevan City|id:132412|2350|1990": "2027-02-21",
-   "Yerevan City|id:16634|2350|1980": "2027-02-21"
+   "Yerevan City|id:16634|2350|1980": "2027-02-21",
+   "Yerevan City|id:170767|2350|1420": "2027-02-21",
+   "Yerevan City|id:16641|2350|1980": "2027-02-21"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Սուրճի բաժակներ «Իռոպալ» Սքրյու 130մլ 6հտ",
-    "old": 2690,
-    "new": 1490,
-    "pct": 45,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1104073.png",
-    "url": "https://yerevan-city.am/shop/product-details/31585",
-    "key": "Yerevan City|id:31585|2690|1490"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սոուս «Սկավուրու» շոկոլադե 250գր",
-    "old": 2690,
-    "new": 2240,
-    "pct": 17,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1132367.png",
-    "url": "https://yerevan-city.am/shop/product-details/96356",
-    "key": "Yerevan City|id:96356|2690|2240"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Չորահացի ձողիկներ «Մարիո Ֆոնգո» ձիթ.ձեթ 200գր",
-    "old": 2690,
-    "new": 390,
-    "pct": 86,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174702.png",
-    "url": "https://yerevan-city.am/shop/product-details/180973",
-    "key": "Yerevan City|id:180973|2690|390"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Չորահացի ձողիկներ «Մարիո Ֆոնգո» ամբ.ձիթ.ձեթ 200գր",
-    "old": 2690,
-    "new": 390,
-    "pct": 86,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174703.png",
-    "url": "https://yerevan-city.am/shop/product-details/180974",
-    "key": "Yerevan City|id:180974|2690|390"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Չորահաց «Մարիո Ֆոնգո» օվալ. ձիթապտղի ձեթ 100գր",
-    "old": 2690,
-    "new": 390,
-    "pct": 86,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174709.png",
-    "url": "https://yerevan-city.am/shop/product-details/180980",
-    "key": "Yerevan City|id:180980|2690|390"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կարագ սերուցքային «Ֆեռարինի» 82% 250գր",
-    "old": 2690,
-    "new": 1990,
-    "pct": 26,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178049.png",
-    "url": "https://yerevan-city.am/shop/product-details/194277",
-    "key": "Yerevan City|id:194277|2690|1990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Չորահացեր «Մուլինո Բիանկո» Ֆետտե Դորատե 630գր",
-    "old": 2690,
-    "new": 1990,
-    "pct": 26,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179564.png",
-    "url": "https://yerevan-city.am/shop/product-details/195739",
-    "key": "Yerevan City|id:195739|2690|1990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Զեֆիր ֆրանս. «Սլավյանկա» Ժակլին, ելակը շոկ․ կգ",
-    "old": 2690,
-    "new": 2370,
-    "pct": 12,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1137273.png",
-    "url": "https://yerevan-city.am/shop/product-details/102384",
-    "key": "Yerevan City|id:102384|2690|2370"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Պանիր պարմեզանո «Դոլչե Գրանտո» հնեց. 6ամ 200գր",
-    "old": 2690,
-    "new": 2490,
-    "pct": 7,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1137643.png",
-    "url": "https://yerevan-city.am/shop/product-details/102785",
-    "key": "Yerevan City|id:102785|2690|2490"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հոտազերծիչ սթիք-գել տղամարդու «Ժիլետ» փաուեր ռաշ 70մլ",
-    "old": 2690,
-    "new": 2430,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1071161.png",
-    "url": "https://yerevan-city.am/shop/product-details/10180",
-    "key": "Yerevan City|id:10180|2690|2430"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Թեյի բաժակ ամանորյա կեր. «Մարդուկ-ջարդուկ»",
-    "old": 2690,
-    "new": 1345,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1180392.png",
-    "url": "https://yerevan-city.am/shop/product-details/195869",
-    "key": "Yerevan City|id:195869|2690|1345"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Թեյի բաժակ ամանորյա կեր. «Նոր տարի»",
-    "old": 2690,
-    "new": 1345,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1180383.png",
-    "url": "https://yerevan-city.am/shop/product-details/195867",
-    "key": "Yerevan City|id:195867|2690|1345"
-   },
    {
     "store": "Yerevan City",
     "title": "Սեղանի խաղ 106",
@@ -10976,12 +10846,34 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1071714.png",
     "url": "https://yerevan-city.am/shop/product-details/16634",
     "key": "Yerevan City|id:16634|2350|1980"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Բերանի ողողիչ «Ռիվաժ» ածուխ 500մլ",
+    "old": 2350,
+    "new": 1420,
+    "pct": 40,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1164433.png",
+    "url": "https://yerevan-city.am/shop/product-details/170767",
+    "key": "Yerevan City|id:170767|2350|1420"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ձիթապտուղ կանաչ «Դելֆի» ա/տ 700գր",
+    "old": 2350,
+    "new": 1980,
+    "pct": 16,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1071713.png",
+    "url": "https://yerevan-city.am/shop/product-details/16641",
+    "key": "Yerevan City|id:16641|2350|1980"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-23T02:32:47.898107+04:00",
+ "last_publish": "2026-12-23T02:48:06.059229+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10990,9 +10882,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 59,
+ "city_page": 60,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-23 02:2"
+ "last_slot": "2026-12-23 02:3"
 }
