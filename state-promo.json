@@ -8245,122 +8245,19 @@
    "Yerevan City|id:115473|3790|2490": "2027-02-20",
    "Yerevan City|id:171670|3790|2650": "2027-02-20",
    "Yerevan City|id:195617|3790|1895": "2027-02-20",
-   "Yerevan City|id:195618|3790|1895": "2027-02-20"
+   "Yerevan City|id:195618|3790|1895": "2027-02-20",
+   "Yerevan City|id:170586|3750|2990": "2027-02-20",
+   "Yerevan City|id:17455|3750|2990": "2027-02-20",
+   "Yerevan City|id:17500|3750|2990": "2027-02-20",
+   "Yerevan City|id:194413|3740|2610": "2027-02-20",
+   "Yerevan City|id:197442|3720|3080": "2027-02-20",
+   "Yerevan City|id:37607|3700|2950": "2027-02-20",
+   "Yerevan City|id:158618|3690|2990": "2027-02-20"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Ձիթապտուղ կանաչ «Լադաս» կիտրոնով կգ",
-    "old": 4790,
-    "new": 4390,
-    "pct": 8,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178945.png",
-    "url": "https://yerevan-city.am/shop/product-details/195143",
-    "key": "Yerevan City|id:195143|4790|4390"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ձիթապտուղ կանաչ «Լադաս» նարնջով կգ",
-    "old": 4790,
-    "new": 4390,
-    "pct": 8,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178946.png",
-    "url": "https://yerevan-city.am/shop/product-details/195144",
-    "key": "Yerevan City|id:195144|4790|4390"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գինի կարմիր «Սարգոն» 0.75լ",
-    "old": 4750,
-    "new": 4270,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1058989.png",
-    "url": "https://yerevan-city.am/shop/product-details/4897",
-    "key": "Yerevan City|id:4897|4750|4270"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կոնյակ «Արմա» 5տ (տուփով) 0.7լ",
-    "old": 4750,
-    "new": 4350,
-    "pct": 8,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1156095.png",
-    "url": "https://yerevan-city.am/shop/product-details/158459",
-    "key": "Yerevan City|id:158459|4750|4350"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հալվա «Ռոտ Ֆրոնտ» ջնարակապատ կգ",
-    "old": 4720,
-    "new": 4280,
-    "pct": 9,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1039059.png",
-    "url": "https://yerevan-city.am/shop/product-details/9098",
-    "key": "Yerevan City|id:9098|4720|4280"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Վզամիս «Մոյա Սեմյա» վակուում կգ",
-    "old": 4690,
-    "new": 4060,
-    "pct": 13,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1041092.png",
-    "url": "https://yerevan-city.am/shop/product-details/8071",
-    "key": "Yerevan City|id:8071|4690|4060"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կոնյակ «Նոյ» ընծայական 5տ (տուփով) 0.5լ",
-    "old": 4690,
-    "new": 4450,
-    "pct": 5,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1037988.png",
-    "url": "https://yerevan-city.am/shop/product-details/16187",
-    "key": "Yerevan City|id:16187|4690|4450"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Օղի «Չիստայա Կապլյա» 0.5լ",
-    "old": 4690,
-    "new": 4370,
-    "pct": 7,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1115301.png",
-    "url": "https://yerevan-city.am/shop/product-details/71897",
-    "key": "Yerevan City|id:71897|4690|4370"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղալիք «Բևեռային աստղ» վարդագույն",
-    "old": 4690,
-    "new": 1400,
-    "pct": 70,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1149151.png",
-    "url": "https://yerevan-city.am/shop/product-details/129364",
-    "key": "Yerevan City|id:129364|4690|1400"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Թավա ա/կ «Ռեյ Քիթչն» 26սմ ՀՑ-ՊՖ6726",
-    "old": 4690,
-    "new": 3490,
-    "pct": 26,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169494.png",
-    "url": "https://yerevan-city.am/shop/product-details/175867",
-    "key": "Yerevan City|id:175867|4690|3490"
-   },
    {
     "store": "Yerevan City",
     "title": "Տիկնիկ 1213-11Բ",
@@ -10373,12 +10270,89 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179423.png",
     "url": "https://yerevan-city.am/shop/product-details/195618",
     "key": "Yerevan City|id:195618|3790|1895"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սրճաղաց «Հալեյ» 300Վտ ՀԸ-2109Ա",
+    "old": 3750,
+    "new": 2990,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1164302.png",
+    "url": "https://yerevan-city.am/shop/product-details/170586",
+    "key": "Yerevan City|id:170586|3750|2990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շոկոլադե կոնֆետներ «Դոնիտո» Բալ կգ",
+    "old": 3750,
+    "new": 2990,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1059850.png",
+    "url": "https://yerevan-city.am/shop/product-details/17455",
+    "key": "Yerevan City|id:17455|3750|2990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շոկոլադե կոնֆետներ «Դոնիտո» կաթնային կգ",
+    "old": 3750,
+    "new": 2990,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1059848.png",
+    "url": "https://yerevan-city.am/shop/product-details/17500",
+    "key": "Yerevan City|id:17500|3750|2990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Խաղալիք «Սուրճի սարք»",
+    "old": 3740,
+    "new": 2610,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178192.png",
+    "url": "https://yerevan-city.am/shop/product-details/194413",
+    "key": "Yerevan City|id:194413|3740|2610"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա հավ. «Ըդվենթ օրացույց» 200գր",
+    "old": 3720,
+    "new": 3080,
+    "pct": 17,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182700.png",
+    "url": "https://yerevan-city.am/shop/product-details/197442",
+    "key": "Yerevan City|id:197442|3720|3080"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Դիմափոշի «Ֆլորմար» Լուզ Ինվիզիբլ",
+    "old": 3700,
+    "new": 2950,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1074824.png",
+    "url": "https://yerevan-city.am/shop/product-details/37607",
+    "key": "Yerevan City|id:37607|3700|2950"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Եղեսպակ կգ",
+    "old": 3690,
+    "new": 2990,
+    "pct": 19,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1156256.png",
+    "url": "https://yerevan-city.am/shop/product-details/158618",
+    "key": "Yerevan City|id:158618|3690|2990"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-22T08:17:27.415941+04:00",
+ "last_publish": "2026-12-22T08:32:40.661814+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10391,5 +10365,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-22 08:1"
+ "last_slot": "2026-12-22 08:2"
 }
