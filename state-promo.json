@@ -8322,122 +8322,16 @@
    "Yerevan City|id:179260|3490|2890": "2027-02-20",
    "Yerevan City|id:160896|3490|2030": "2027-02-20",
    "Yerevan City|id:160898|3490|2130": "2027-02-20",
-   "Yerevan City|id:160900|3490|2130": "2027-02-20"
+   "Yerevan City|id:160900|3490|2130": "2027-02-20",
+   "Yerevan City|id:197927|3490|2830": "2027-02-20",
+   "Yerevan City|id:176059|3490|2440": "2027-02-20",
+   "Yerevan City|id:176060|3490|2440": "2027-02-20",
+   "Yerevan City|id:181311|3490|1990": "2027-02-20"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Թռչնի կաթ «Ռոտ Ֆրոնտ» խառնուրդ կգ",
-    "old": 4370,
-    "new": 3970,
-    "pct": 9,
-    "until": "02.01.2027",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1053337.png",
-    "url": "https://yerevan-city.am/shop/product-details/2363",
-    "key": "Yerevan City|id:2363|4370|3970"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ծովախեցգետին թագ. պատյանով 30/40 «Վիչի» 500գր",
-    "old": 4370,
-    "new": 3290,
-    "pct": 25,
-    "until": "07.01.2027",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1054309.png",
-    "url": "https://yerevan-city.am/shop/product-details/4903",
-    "key": "Yerevan City|id:4903|4370|3290"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Լոտո Վ919Ա",
-    "old": 4350,
-    "new": 3042,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168656.png",
-    "url": "https://yerevan-city.am/shop/product-details/175034",
-    "key": "Yerevan City|id:175034|4350|3042"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սիբիրյան թառափի ֆիլե-կտորներ ս/ա «Արտֆիշ» 150գր",
-    "old": 4350,
-    "new": 3880,
-    "pct": 11,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170464.png",
-    "url": "https://yerevan-city.am/shop/product-details/176826",
-    "key": "Yerevan City|id:176826|4350|3880"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կոնյակ «Մանե» 3տ 0.5լ",
-    "old": 4320,
-    "new": 3750,
-    "pct": 13,
-    "until": "06.01.2027",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1039813.png",
-    "url": "https://yerevan-city.am/shop/product-details/4773",
-    "key": "Yerevan City|id:4773|4320|3750"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Բալզամ սափրվելուց հետո «Նիվեա» խոնավեցնող, պաշտպանություն և խնամք 100մլ",
-    "old": 4320,
-    "new": 3630,
-    "pct": 16,
-    "until": "10.01.2027",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1069895.png",
-    "url": "https://yerevan-city.am/shop/product-details/2354",
-    "key": "Yerevan City|id:2354|4320|3630"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Լոսյոն սափրվելուց հետո «Նիվեա» խոնավեցնող, պաշտպանություն և խնամք 100մլ",
-    "old": 4320,
-    "new": 3630,
-    "pct": 16,
-    "until": "10.01.2027",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1003230.png",
-    "url": "https://yerevan-city.am/shop/product-details/7334",
-    "key": "Yerevan City|id:7334|4320|3630"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Լոսյոն սափրվելուց հետո «Նիվեա» ուլտրա, հակաբակտերիալ 100մլ",
-    "old": 4320,
-    "new": 3630,
-    "pct": 16,
-    "until": "10.01.2027",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1089750.png",
-    "url": "https://yerevan-city.am/shop/product-details/23646",
-    "key": "Yerevan City|id:23646|4320|3630"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Բալզամ սափրվելուց հետո «Նիվեա» սառեցնող, զգայուն մաշկի համար 100մլ",
-    "old": 4320,
-    "new": 3630,
-    "pct": 16,
-    "until": "10.01.2027",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1030222.png",
-    "url": "https://yerevan-city.am/shop/product-details/23669",
-    "key": "Yerevan City|id:23669|4320|3630"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Լոսյոն սափրվելուց հետո «Նիվեա» արծաթե պաշտպանություն 100մլ",
-    "old": 4320,
-    "new": 3630,
-    "pct": 16,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1032356.png",
-    "url": "https://yerevan-city.am/shop/product-details/23675",
-    "key": "Yerevan City|id:23675|4320|3630"
-   },
    {
     "store": "Yerevan City",
     "title": "Լոսյոն սափրվելուց հետո «Նիվեա» հանգստացնող, զգայուն մաշկի համար 100մլ",
@@ -10483,12 +10377,56 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1158528.png",
     "url": "https://yerevan-city.am/shop/product-details/160900",
     "key": "Yerevan City|id:160900|3490|2130"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շոկոլադե կրեմ «Նուտելլա» հագեցած կակաո 350գր",
+    "old": 3490,
+    "new": 2830,
+    "pct": 19,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183182.png",
+    "url": "https://yerevan-city.am/shop/product-details/197927",
+    "key": "Yerevan City|id:197927|3490|2830"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Չխկչխկան խաղալիք «ՉիմՍթար» 2հտ ՔՖ366-055",
+    "old": 3490,
+    "new": 2440,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169686.png",
+    "url": "https://yerevan-city.am/shop/product-details/176059",
+    "key": "Yerevan City|id:176059|3490|2440"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Չխկչխկան խաղալիք «ՉիմՍթար» 2հտ ՔՖ366-062",
+    "old": 3490,
+    "new": 2440,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169687.png",
+    "url": "https://yerevan-city.am/shop/product-details/176060",
+    "key": "Yerevan City|id:176060|3490|2440"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գոգաթիակ+ավել «Դեննի Հոմ» ԴՄ23-138",
+    "old": 3490,
+    "new": 1990,
+    "pct": 43,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175007.png",
+    "url": "https://yerevan-city.am/shop/product-details/181311",
+    "key": "Yerevan City|id:181311|3490|1990"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-22T10:32:41.083693+04:00",
+ "last_publish": "2026-12-22T11:02:51.086162+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10501,5 +10439,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-22 10:2"
+ "last_slot": "2026-12-22 11:0"
 }
