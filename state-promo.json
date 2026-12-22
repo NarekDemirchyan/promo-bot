@@ -8131,122 +8131,22 @@
    "Yerevan City|id:7334|4320|3630": "2027-02-20",
    "Yerevan City|id:23646|4320|3630": "2027-02-20",
    "Yerevan City|id:23669|4320|3630": "2027-02-20",
-   "Yerevan City|id:23675|4320|3630": "2027-02-20"
+   "Yerevan City|id:23675|4320|3630": "2027-02-20",
+   "Yerevan City|id:30704|4320|3630": "2027-02-20",
+   "Yerevan City|id:2519|4320|3740": "2027-02-20",
+   "Yerevan City|id:195872|4290|2145": "2027-02-20",
+   "Yerevan City|id:195866|4290|2145": "2027-02-20",
+   "Yerevan City|id:195145|4290|3890": "2027-02-20",
+   "Yerevan City|id:195139|4290|3890": "2027-02-20",
+   "Yerevan City|id:175866|4290|2990": "2027-02-20",
+   "Yerevan City|id:162640|4290|3490": "2027-02-20",
+   "Yerevan City|id:13177|4290|3900": "2027-02-20",
+   "Yerevan City|id:11014|4290|3750": "2027-02-20"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Գինի սպիտակ «Տակառ» օրգանիկ 0․75լ",
-    "old": 5290,
-    "new": 4850,
-    "pct": 8,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167021.png",
-    "url": "https://yerevan-city.am/shop/product-details/173424",
-    "key": "Yerevan City|id:173424|5290|4850"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ձիթապտղի ձեթ «Ամբրաոիլ» Էքստրա Վիրջին ա/տ 1լ",
-    "old": 5290,
-    "new": 4390,
-    "pct": 17,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1173811.png",
-    "url": "https://yerevan-city.am/shop/product-details/180092",
-    "key": "Yerevan City|id:180092|5290|4390"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գինի «Տակառ» Օրգանիկ, Կոլոմբար սպիտակ անապակ 0.75լ",
-    "old": 5290,
-    "new": 4850,
-    "pct": 8,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182709.png",
-    "url": "https://yerevan-city.am/shop/product-details/197451",
-    "key": "Yerevan City|id:197451|5290|4850"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տիկնիկ «ՄայՄայ» 36սմ Բ201-Դ",
-    "old": 5270,
-    "new": 3680,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1166490.png",
-    "url": "https://yerevan-city.am/shop/product-details/172900",
-    "key": "Yerevan City|id:172900|5270|3680"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Լոսյոն սափրվելուց հետո «Ժիլետ» վերականգնող 100մլ",
-    "old": 5210,
-    "new": 4790,
-    "pct": 8,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1162674.png",
-    "url": "https://yerevan-city.am/shop/product-details/167055",
-    "key": "Yerevan City|id:167055|5210|4790"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Խոզի ֆիլե «Միթ Ֆուդ» վակուում կգ",
-    "old": 5190,
-    "new": 4380,
-    "pct": 16,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1171065.png",
-    "url": "https://yerevan-city.am/shop/product-details/177413",
-    "key": "Yerevan City|id:177413|5190|4380"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ալկ. խմիչք «Արամե» ծիրանի (տուփով) 0.5լ",
-    "old": 5190,
-    "new": 4690,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1180553.png",
-    "url": "https://yerevan-city.am/shop/product-details/195899",
-    "key": "Yerevan City|id:195899|5190|4690"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սուրճ հատիկավոր «Էգոիստ» 250գր",
-    "old": 5170,
-    "new": 4590,
-    "pct": 11,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1079841.png",
-    "url": "https://yerevan-city.am/shop/product-details/415",
-    "key": "Yerevan City|id:415|5170|4590"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սուրճ հատիկավոր «Էգոիստ» էսպրեսսո 250գր",
-    "old": 5170,
-    "new": 4590,
-    "pct": 11,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1085000.png",
-    "url": "https://yerevan-city.am/shop/product-details/8706",
-    "key": "Yerevan City|id:8706|5170|4590"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Փրփրուն գինի «Զոնին» Լիմոնետո Շպրից 0.75լ",
-    "old": 5150,
-    "new": 4590,
-    "pct": 11,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1165336.png",
-    "url": "https://yerevan-city.am/shop/product-details/171784",
-    "key": "Yerevan City|id:171784|5150|4590"
-   },
    {
     "store": "Yerevan City",
     "title": "Գինի կարմիր «Հին Արենի» 0.75լ",
@@ -10226,12 +10126,122 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1032356.png",
     "url": "https://yerevan-city.am/shop/product-details/23675",
     "key": "Yerevan City|id:23675|4320|3630"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Լոսյոն սափրվելուց հետո «Նիվեա» հանգստացնող, զգայուն մաշկի համար 100մլ",
+    "old": 4320,
+    "new": 3630,
+    "pct": 16,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1032917.png",
+    "url": "https://yerevan-city.am/shop/product-details/30704",
+    "key": "Yerevan City|id:30704|4320|3630"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ծովախեցգետին մաքրած 200/300 «Վիչի» 500գր",
+    "old": 4320,
+    "new": 3740,
+    "pct": 13,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1077144.png",
+    "url": "https://yerevan-city.am/shop/product-details/2519",
+    "key": "Yerevan City|id:2519|4320|3740"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ափսե ամանորյա կեր. «Մարդուկ-ջարդուկ» 19սմ 2հտ",
+    "old": 4290,
+    "new": 2145,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1180397.png",
+    "url": "https://yerevan-city.am/shop/product-details/195872",
+    "key": "Yerevan City|id:195872|4290|2145"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ափսե աման.կեր. «Նոր տարի» 19սմ 2հտ",
+    "old": 4290,
+    "new": 2145,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1180382.png",
+    "url": "https://yerevan-city.am/shop/product-details/195866",
+    "key": "Yerevan City|id:195866|4290|2145"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ձիթապտուղ կանաչ «Լադաս» բնական պղպեղով կգ",
+    "old": 4290,
+    "new": 3890,
+    "pct": 9,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178947.png",
+    "url": "https://yerevan-city.am/shop/product-details/195145",
+    "key": "Yerevan City|id:195145|4290|3890"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ձիթապտուղ կանաչ «Լադաս» նուշով կգ",
+    "old": 4290,
+    "new": 3890,
+    "pct": 9,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178941.png",
+    "url": "https://yerevan-city.am/shop/product-details/195139",
+    "key": "Yerevan City|id:195139|4290|3890"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թավա ա/կ «Ռեյ Քիթչն» 24սմ ՀՑ-ՊՖ6724",
+    "old": 4290,
+    "new": 2990,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169493.png",
+    "url": "https://yerevan-city.am/shop/product-details/175866",
+    "key": "Yerevan City|id:175866|4290|2990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինու գավաթ ոսկեգույն եզրով 6հտ Ֆ197",
+    "old": 4290,
+    "new": 3490,
+    "pct": 19,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1160220.png",
+    "url": "https://yerevan-city.am/shop/product-details/162640",
+    "key": "Yerevan City|id:162640|4290|3490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Փրփրուն գինի «Տակառ» Էքստրա բրուտ (տուփով) 0.75լ",
+    "old": 4290,
+    "new": 3900,
+    "pct": 9,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1040533.png",
+    "url": "https://yerevan-city.am/shop/product-details/13177",
+    "key": "Yerevan City|id:13177|4290|3900"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի նռան «Գևորգյան» Ռեզերվ կ/քաղցր 0.75լ",
+    "old": 4290,
+    "new": 3750,
+    "pct": 13,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1068957.png",
+    "url": "https://yerevan-city.am/shop/product-details/11014",
+    "key": "Yerevan City|id:11014|4290|3750"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-22T05:17:43.102389+04:00",
+ "last_publish": "2026-12-22T05:32:35.570352+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10244,5 +10254,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-22 05:1"
+ "last_slot": "2026-12-22 05:2"
 }
