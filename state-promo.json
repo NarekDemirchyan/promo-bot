@@ -3949,7 +3949,11 @@
    "SAS|id:583264|18900|15250": "2027-01-09",
    "SAS|id:32770|6950|6150": "2027-01-11",
    "SAS|id:30736|3990|3690": "2027-01-11",
-   "SAS|id:29826|5990|4790": "2027-01-11"
+   "SAS|id:29826|5990|4790": "2027-01-11",
+   "SAS|id:862950|9950|4970": "2027-01-18",
+   "SAS|id:667603|750|370": "2027-01-18",
+   "SAS|id:355085|6990|5590": "2027-01-11",
+   "SAS|id:166926|890|820": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -8678,7 +8682,17 @@
    "Yerevan City|id:195739|2690|1990": "2027-02-20",
    "Yerevan City|id:102384|2690|2370": "2027-02-20",
    "Yerevan City|id:102785|2690|2490": "2027-02-20",
-   "Yerevan City|id:10180|2690|2430": "2027-02-20"
+   "Yerevan City|id:10180|2690|2430": "2027-02-20",
+   "Yerevan City|id:195869|2690|1345": "2027-02-20",
+   "Yerevan City|id:195867|2690|1345": "2027-02-20",
+   "Yerevan City|id:195708|2690|1880": "2027-02-20",
+   "Yerevan City|id:193090|2690|2130": "2027-02-20",
+   "Yerevan City|id:193088|2690|2130": "2027-02-20",
+   "Yerevan City|id:191755|2690|1880": "2027-02-20",
+   "Yerevan City|id:177482|2690|1880": "2027-02-20",
+   "Yerevan City|id:176951|2690|1880": "2027-02-20",
+   "Yerevan City|id:15913|2690|2430": "2027-02-20",
+   "Yerevan City|id:14791|2690|2430": "2027-02-20"
   }
  },
  "queues": {
@@ -10773,12 +10787,122 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1071161.png",
     "url": "https://yerevan-city.am/shop/product-details/10180",
     "key": "Yerevan City|id:10180|2690|2430"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թեյի բաժակ ամանորյա կեր. «Մարդուկ-ջարդուկ»",
+    "old": 2690,
+    "new": 1345,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1180392.png",
+    "url": "https://yerevan-city.am/shop/product-details/195869",
+    "key": "Yerevan City|id:195869|2690|1345"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թեյի բաժակ ամանորյա կեր. «Նոր տարի»",
+    "old": 2690,
+    "new": 1345,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1180383.png",
+    "url": "https://yerevan-city.am/shop/product-details/195867",
+    "key": "Yerevan City|id:195867|2690|1345"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սեղանի խաղ 106",
+    "old": 2690,
+    "new": 1880,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179536.png",
+    "url": "https://yerevan-city.am/shop/product-details/195708",
+    "key": "Yerevan City|id:195708|2690|1880"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Լվացվելու գել «Լորեալ» Ռեվիտալիֆտ վիտամին Ց 150մլ",
+    "old": 2690,
+    "new": 2130,
+    "pct": 21,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176844.png",
+    "url": "https://yerevan-city.am/shop/product-details/193090",
+    "key": "Yerevan City|id:193090|2690|2130"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Լվացվելու գել «Լորեալ» Ռեվիտալիֆտ հիալուրոն 150մլ",
+    "old": 2690,
+    "new": 2130,
+    "pct": 21,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176842.png",
+    "url": "https://yerevan-city.am/shop/product-details/193088",
+    "key": "Yerevan City|id:193088|2690|2130"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սեղանի Թենիս",
+    "old": 2690,
+    "new": 1880,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175480.png",
+    "url": "https://yerevan-city.am/shop/product-details/191755",
+    "key": "Yerevan City|id:191755|2690|1880"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կախարդական ավազ «Տիեզերք» 17կտոր 250գր 3050-2",
+    "old": 2690,
+    "new": 1880,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1171134.png",
+    "url": "https://yerevan-city.am/shop/product-details/177482",
+    "key": "Yerevan City|id:177482|2690|1880"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հավաքածու աղջկա 338-1004",
+    "old": 2690,
+    "new": 1880,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170599.png",
+    "url": "https://yerevan-city.am/shop/product-details/176951",
+    "key": "Yerevan City|id:176951|2690|1880"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հոտազերծիչ սթիք-գել տղամարդու «Ժիլետ» քուլ վեյվ 70մլ",
+    "old": 2690,
+    "new": 2430,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1021517.png",
+    "url": "https://yerevan-city.am/shop/product-details/15913",
+    "key": "Yerevan City|id:15913|2690|2430"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հոտազերծիչ սթիք-գել տղ. «Ժիլետ» սպորտ տրիումֆ 70մլ",
+    "old": 2690,
+    "new": 2430,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1001517.png",
+    "url": "https://yerevan-city.am/shop/product-details/14791",
+    "key": "Yerevan City|id:14791|2690|2430"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-22T20:32:41.159279+04:00",
+ "last_publish": "2026-12-22T20:50:21.901309+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10791,5 +10915,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-22 20:2"
+ "last_slot": "2026-12-22 20:3"
 }
