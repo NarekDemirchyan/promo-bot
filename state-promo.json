@@ -8528,122 +8528,17 @@
    "Yerevan City|id:48011|2990|2390": "2027-02-20",
    "Yerevan City|id:48016|2990|2390": "2027-02-20",
    "Yerevan City|id:96340|2990|2230": "2027-02-20",
-   "Yerevan City|id:96350|2990|2510": "2027-02-20"
+   "Yerevan City|id:96350|2990|2510": "2027-02-20",
+   "Yerevan City|id:191630|2990|2510": "2027-02-20",
+   "Yerevan City|id:191629|2990|2510": "2027-02-20",
+   "Yerevan City|id:180982|2990|390": "2027-02-20",
+   "Yerevan City|id:179012|2990|1990": "2027-02-20",
+   "Yerevan City|id:177238|2990|2090": "2027-02-20"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Փրփրուն գինի «Նովեբոլլե» Սպում.վարդ.էքս.չոր 0.75լ",
-    "old": 3490,
-    "new": 3090,
-    "pct": 11,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1165340.png",
-    "url": "https://yerevan-city.am/shop/product-details/171788",
-    "key": "Yerevan City|id:171788|3490|3090"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գինի կարմիր «Ջի.Փի. Շենե» Մերլո 0.75լ",
-    "old": 3490,
-    "new": 3200,
-    "pct": 8,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1046105.png",
-    "url": "https://yerevan-city.am/shop/product-details/321",
-    "key": "Yerevan City|id:321|3490|3200"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գինի կարմիր «Ջի.Փի. Շենե» կ/չոր 0.75լ",
-    "old": 3490,
-    "new": 3200,
-    "pct": 8,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1046784.png",
-    "url": "https://yerevan-city.am/shop/product-details/14171",
-    "key": "Yerevan City|id:14171|3490|3200"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գինի կարմիր «Ջի.Փի. Շենե» Կաբերնե Սիրահ 0.75լ",
-    "old": 3490,
-    "new": 3200,
-    "pct": 8,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1053076.png",
-    "url": "https://yerevan-city.am/shop/product-details/16866",
-    "key": "Yerevan City|id:16866|3490|3200"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գինի սպիտակ «Ջի.Փի. Շենե» կ/քաղցր 0.75l",
-    "old": 3490,
-    "new": 3200,
-    "pct": 8,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1042969.png",
-    "url": "https://yerevan-city.am/shop/product-details/17451",
-    "key": "Yerevan City|id:17451|3490|3200"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գինի վարդագույն «Ջի.Փի. Շենե» կ/քաղցր 0.75լ",
-    "old": 3490,
-    "new": 3200,
-    "pct": 8,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1040726.png",
-    "url": "https://yerevan-city.am/shop/product-details/17685",
-    "key": "Yerevan City|id:17685|3490|3200"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գինի «Մեզոն Կաստել» Կոտ դյու Ռոն, կարմ.չոր 0.75լ",
-    "old": 3490,
-    "new": 2390,
-    "pct": 32,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1114221.png",
-    "url": "https://yerevan-city.am/shop/product-details/70154",
-    "key": "Yerevan City|id:70154|3490|2390"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գինի «Մեզոն Կաստել» Լանգեդոկ, կարմիր չոր 0.75լ",
-    "old": 3490,
-    "new": 2390,
-    "pct": 32,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1114220.png",
-    "url": "https://yerevan-city.am/shop/product-details/70155",
-    "key": "Yerevan City|id:70155|3490|2390"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գինի սպիտակ «Մեզոն Կաստել» Բորդո Սավ.Բլան, չոր0.75լ",
-    "old": 3490,
-    "new": 2390,
-    "pct": 32,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1114216.png",
-    "url": "https://yerevan-city.am/shop/product-details/70158",
-    "key": "Yerevan City|id:70158|3490|2390"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գինի «Մեզոն Կաստել» Բորդո, կարմիր չոր 0.75լ",
-    "old": 3490,
-    "new": 2390,
-    "pct": 32,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1114217.png",
-    "url": "https://yerevan-city.am/shop/product-details/70163",
-    "key": "Yerevan City|id:70163|3490|2390"
-   },
    {
     "store": "Yerevan City",
     "title": "Փրփրուն գինի «Մեզոն Կաստել» Կյ.Բլանշ, Բրուտ 0.75լ",
@@ -10623,12 +10518,67 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1132360.png",
     "url": "https://yerevan-city.am/shop/product-details/96350",
     "key": "Yerevan City|id:96350|2990|2510"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Անտառային ընկույզի կրեմ «Սկավուրու» ղադ.ա/տ 200գր",
+    "old": 2990,
+    "new": 2510,
+    "pct": 16,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175348.png",
+    "url": "https://yerevan-city.am/shop/product-details/191630",
+    "key": "Yerevan City|id:191630|2990|2510"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Նուշի կրեմ «Սկավուրու» ա/տ 200գր",
+    "old": 2990,
+    "new": 2510,
+    "pct": 16,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175347.png",
+    "url": "https://yerevan-city.am/shop/product-details/191629",
+    "key": "Yerevan City|id:191629|2990|2510"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Չորահացի բարձիկներ «Մարիո Ֆոնգո» ձիթ.ձեթ 130գր",
+    "old": 2990,
+    "new": 390,
+    "pct": 87,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174711.png",
+    "url": "https://yerevan-city.am/shop/product-details/180982",
+    "key": "Yerevan City|id:180982|2990|390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Չիպս «Լեյս» Բյուգլս 3Դ, բնական 300գր",
+    "old": 2990,
+    "new": 1990,
+    "pct": 33,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1172714.png",
+    "url": "https://yerevan-city.am/shop/product-details/179012",
+    "key": "Yerevan City|id:179012|2990|1990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տիկնիկ աքսեսուարներով 91012-2",
+    "old": 2990,
+    "new": 2090,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170885.png",
+    "url": "https://yerevan-city.am/shop/product-details/177238",
+    "key": "Yerevan City|id:177238|2990|2090"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-22T16:32:40.116975+04:00",
+ "last_publish": "2026-12-22T16:47:30.553014+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10637,9 +10587,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 45,
+ "city_page": 46,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-22 16:2"
+ "last_slot": "2026-12-22 16:3"
 }
