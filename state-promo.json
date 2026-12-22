@@ -3938,7 +3938,8 @@
    "SAS|id:530390|3280|2350": "2027-01-18",
    "SAS|id:179154|1190|890": "2027-01-03",
    "SAS|id:112309|1580|1390": "2027-01-03",
-   "SAS|id:2130|1670|1390": "2027-01-03"
+   "SAS|id:2130|1670|1390": "2027-01-03",
+   "SAS|id:862979|9950|4970": "2027-01-18"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -8597,122 +8598,35 @@
    "Yerevan City|id:98145|2850|2190": "2027-02-20",
    "Yerevan City|id:48678|2850|2490": "2027-02-20",
    "Yerevan City|id:11892|2850|1990": "2027-02-20",
-   "Yerevan City|id:8040|2850|2590": "2027-02-20"
+   "Yerevan City|id:8040|2850|2590": "2027-02-20",
+   "Yerevan City|id:7456|2850|1990": "2027-02-20",
+   "Yerevan City|id:7175|2850|1990": "2027-02-20",
+   "Yerevan City|id:4051|2850|1990": "2027-02-20",
+   "Yerevan City|id:264|2850|1990": "2027-02-20",
+   "Yerevan City|id:169273|2840|2590": "2027-02-20",
+   "Yerevan City|id:14923|2840|2560": "2027-02-20",
+   "Yerevan City|id:14540|2840|2560": "2027-02-20",
+   "Yerevan City|id:10200|2840|2560": "2027-02-20",
+   "Yerevan City|id:5880|2840|2180": "2027-02-20",
+   "Yerevan City|id:4941|2840|2560": "2027-02-20"
   }
  },
  "queues": {
-  "SAS": [],
+  "SAS": [
+   {
+    "store": "SAS",
+    "title": "Ամանորյա լույսեր 20մ",
+    "old": 9950,
+    "new": 4970,
+    "pct": 50,
+    "until": "15.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/862979/",
+    "unit": "",
+    "key": "SAS|id:862979|9950|4970"
+   }
+  ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Բրնձի կաթ.շիլա «Սեմպեր» բանան ա/շ/գ 6ամս. 180գր",
-    "old": 3290,
-    "new": 2630,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177649.png",
-    "url": "https://yerevan-city.am/shop/product-details/193886",
-    "key": "Yerevan City|id:193886|3290|2630"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Վարսակի կաթ.շիլա «Սեմպեր» խնձ-բան.ա/շ/գ 6ամս.180գր",
-    "old": 3290,
-    "new": 2630,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177647.png",
-    "url": "https://yerevan-city.am/shop/product-details/193884",
-    "key": "Yerevan City|id:193884|3290|2630"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Բազմ.շիլա «Սեմպեր» ելակ-խնձ-բան.ա/շ/գ 9ամս.180գր",
-    "old": 3290,
-    "new": 2630,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177646.png",
-    "url": "https://yerevan-city.am/shop/product-details/193883",
-    "key": "Yerevan City|id:193883|3290|2630"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Բազմ.շիլա «Սեմպեր» բան-ազնվ-յոգ.ա/շ/գ 6ամս.180գր",
-    "old": 3290,
-    "new": 2630,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177645.png",
-    "url": "https://yerevan-city.am/shop/product-details/193882",
-    "key": "Yerevan City|id:193882|3290|2630"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Եգիպտ.կաթ.շիլա «Սեմպեր» հապալաս ա/շ/գ 6ամս.180գր",
-    "old": 3290,
-    "new": 2630,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177643.png",
-    "url": "https://yerevan-city.am/shop/product-details/193869",
-    "key": "Yerevan City|id:193869|3290|2630"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կետչուպ «Ամերիքեն Գարդեն» լոլիկի ա/գ 1020գր",
-    "old": 3290,
-    "new": 2910,
-    "pct": 12,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176030.png",
-    "url": "https://yerevan-city.am/shop/product-details/192298",
-    "key": "Yerevan City|id:192298|3290|2910"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ձեռքի պայուսակ տղ. 26х15х7",
-    "old": 3290,
-    "new": 2190,
-    "pct": 33,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1171798.png",
-    "url": "https://yerevan-city.am/shop/product-details/178143",
-    "key": "Yerevan City|id:178143|3290|2190"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ձեռքի պայուսակ տղ. 18х15х7",
-    "old": 3290,
-    "new": 1990,
-    "pct": 40,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1171797.png",
-    "url": "https://yerevan-city.am/shop/product-details/178142",
-    "key": "Yerevan City|id:178142|3290|1990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղ. «Գունդ» շամպ. 3սմx6 9հտ",
-    "old": 3290,
-    "new": 1645,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169031.png",
-    "url": "https://yerevan-city.am/shop/product-details/175402",
-    "key": "Yerevan City|id:175402|3290|1645"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղ. «Գունդ» ոսկ. 3սմx6 9հտ",
-    "old": 3290,
-    "new": 1645,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169029.png",
-    "url": "https://yerevan-city.am/shop/product-details/175400",
-    "key": "Yerevan City|id:175400|3290|1645"
-   },
    {
     "store": "Yerevan City",
     "title": "Տոնածառի խաղ. «Գունդ» կարմիր 3սմx6 9հտ",
@@ -10692,12 +10606,122 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1053504.png",
     "url": "https://yerevan-city.am/shop/product-details/8040",
     "key": "Yerevan City|id:8040|2850|2590"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոնֆետների հավաքածու «Մերսի» մուգ շոկոլադ 250գր",
+    "old": 2850,
+    "new": 1990,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1049406.png",
+    "url": "https://yerevan-city.am/shop/product-details/7456",
+    "key": "Yerevan City|id:7456|2850|1990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոնֆետների հավաքածու «Մերսի» շոկոլադե մուս 210գր",
+    "old": 2850,
+    "new": 1990,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1083742.png",
+    "url": "https://yerevan-city.am/shop/product-details/7175",
+    "key": "Yerevan City|id:7175|2850|1990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոնֆ.հավաքածու «Մերսի» կաթ.շոկոլադ 250գր",
+    "old": 2850,
+    "new": 1990,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1041638.png",
+    "url": "https://yerevan-city.am/shop/product-details/4051",
+    "key": "Yerevan City|id:4051|2850|1990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոնֆ.հավաքածու «Մերսի» Լավագույն Ընտրություն250գ",
+    "old": 2850,
+    "new": 1990,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1040144.png",
+    "url": "https://yerevan-city.am/shop/product-details/264",
+    "key": "Yerevan City|id:264|2850|1990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ալկոհոլային խմիչք «Լեգեոն» խաղողի, հնեցված 0.5լ",
+    "old": 2840,
+    "new": 2590,
+    "pct": 9,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1163162.png",
+    "url": "https://yerevan-city.am/shop/product-details/169273",
+    "key": "Yerevan City|id:169273|2840|2590"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի նռան «Իջևան» կ/քաղցր 0.75լ",
+    "old": 2840,
+    "new": 2560,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1039316.png",
+    "url": "https://yerevan-city.am/shop/product-details/14923",
+    "key": "Yerevan City|id:14923|2840|2560"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի մոշի «Իջևան» կ/քաղցր 0.75լ",
+    "old": 2840,
+    "new": 2560,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1047592.png",
+    "url": "https://yerevan-city.am/shop/product-details/14540",
+    "key": "Yerevan City|id:14540|2840|2560"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի սերկևիլի «Իջևան» կ/քաղցր 0.75լ",
+    "old": 2840,
+    "new": 2560,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1034407.png",
+    "url": "https://yerevan-city.am/shop/product-details/10200",
+    "key": "Yerevan City|id:10200|2840|2560"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սափրող սարք «Վուիլկինսոն Սվորդ» Քվատրո 4 Տիտանիում Սենսիթիվ 3հտ",
+    "old": 2840,
+    "new": 2180,
+    "pct": 23,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1085355.png",
+    "url": "https://yerevan-city.am/shop/product-details/5880",
+    "key": "Yerevan City|id:5880|2840|2180"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի հոնի «Իջևան» կ/քաղցր 0.75լ",
+    "old": 2840,
+    "new": 2560,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1088617.png",
+    "url": "https://yerevan-city.am/shop/product-details/4941",
+    "key": "Yerevan City|id:4941|2840|2560"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-22T18:17:50.473593+04:00",
+ "last_publish": "2026-12-22T18:34:23.830105+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10710,5 +10734,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-22 18:1"
+ "last_slot": "2026-12-22 18:2"
 }
