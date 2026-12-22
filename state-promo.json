@@ -3923,7 +3923,13 @@
    "SAS|id:620919|1090|890": "2027-01-17",
    "SAS|id:380646|7890|6950": "2027-01-11",
    "SAS|id:124549|1320|1170": "2027-01-03",
-   "SAS|id:80902|2190|1890": "2027-01-11"
+   "SAS|id:80902|2190|1890": "2027-01-11",
+   "SAS|id:626070|3990|2670": "2027-03-13",
+   "SAS|id:541087|2550|1270": "2027-01-18",
+   "SAS|id:112300|2930|2590": "2027-01-03",
+   "SAS|id:84518|1002690|2540": "2027-01-03",
+   "SAS|id:30723|2090|1950": "2027-01-11",
+   "SAS|id:4159|2460|1620": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -8512,7 +8518,17 @@
    "Yerevan City|id:177203|2990|2090": "2027-02-20",
    "Yerevan City|id:177215|2990|2090": "2027-02-20",
    "Yerevan City|id:177222|2990|2090": "2027-02-20",
-   "Yerevan City|id:177233|2990|2090": "2027-02-20"
+   "Yerevan City|id:177233|2990|2090": "2027-02-20",
+   "Yerevan City|id:583|2990|2630": "2027-02-20",
+   "Yerevan City|id:8524|2990|2540": "2027-02-20",
+   "Yerevan City|id:8538|2990|2540": "2027-02-20",
+   "Yerevan City|id:9797|2990|2700": "2027-02-20",
+   "Yerevan City|id:18741|2990|2490": "2027-02-20",
+   "Yerevan City|id:28789|2990|1990": "2027-02-20",
+   "Yerevan City|id:48011|2990|2390": "2027-02-20",
+   "Yerevan City|id:48016|2990|2390": "2027-02-20",
+   "Yerevan City|id:96340|2990|2230": "2027-02-20",
+   "Yerevan City|id:96350|2990|2510": "2027-02-20"
   }
  },
  "queues": {
@@ -10607,12 +10623,122 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170879.png",
     "url": "https://yerevan-city.am/shop/product-details/177233",
     "key": "Yerevan City|id:177233|2990|2090"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Երշիկ հում-ապխտած կոնյակով «Մոյա Սեմյա» 400գր",
+    "old": 2990,
+    "new": 2630,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1047681.png",
+    "url": "https://yerevan-city.am/shop/product-details/583",
+    "key": "Yerevan City|id:583|2990|2630"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոնֆետների հավաքածու «Մարկ Սևունի» Լաունջ 185գր",
+    "old": 2990,
+    "new": 2540,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1070865.png",
+    "url": "https://yerevan-city.am/shop/product-details/8524",
+    "key": "Yerevan City|id:8524|2990|2540"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոնֆետների հավաքածու «Մարկ Սևունի» Ավանգարդ 185գր",
+    "old": 2990,
+    "new": 2540,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1070864.png",
+    "url": "https://yerevan-city.am/shop/product-details/8538",
+    "key": "Yerevan City|id:8538|2990|2540"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի սպիտակ «Կանտի» Շարդոնե կ/չոր 0.75լ",
+    "old": 2990,
+    "new": 2700,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1071342.png",
+    "url": "https://yerevan-city.am/shop/product-details/9797",
+    "key": "Yerevan City|id:9797|2990|2700"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կարմիր պղպեղ քաղցր, աղացած կգ",
+    "old": 2990,
+    "new": 2490,
+    "pct": 17,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1046113.png",
+    "url": "https://yerevan-city.am/shop/product-details/18741",
+    "key": "Yerevan City|id:18741|2990|2490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Քիմիոն աղացած կգ",
+    "old": 2990,
+    "new": 1990,
+    "pct": 33,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1080817.png",
+    "url": "https://yerevan-city.am/shop/product-details/28789",
+    "key": "Yerevan City|id:28789|2990|1990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի կարմիր «Նոա» Արկուրի 0.75լ",
+    "old": 2990,
+    "new": 2390,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1105613.png",
+    "url": "https://yerevan-city.am/shop/product-details/48011",
+    "key": "Yerevan City|id:48011|2990|2390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի սպիտակ «Նոա» Արկուրի 0․75լ",
+    "old": 2990,
+    "new": 2390,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1105618.png",
+    "url": "https://yerevan-city.am/shop/product-details/48016",
+    "key": "Yerevan City|id:48016|2990|2390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Անտ.ընկույզի կրեմ «Սկավուրու» կակաո ա/գ ա/տ 200գր",
+    "old": 2990,
+    "new": 2230,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1132349.png",
+    "url": "https://yerevan-city.am/shop/product-details/96340",
+    "key": "Yerevan City|id:96340|2990|2230"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Անտառային ընկույզի կրեմ «Սկավուրու» ա/գ ա/տ 200գր",
+    "old": 2990,
+    "new": 2510,
+    "pct": 16,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1132360.png",
+    "url": "https://yerevan-city.am/shop/product-details/96350",
+    "key": "Yerevan City|id:96350|2990|2510"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-22T16:03:39.344896+04:00",
+ "last_publish": "2026-12-22T16:19:43.158344+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10625,5 +10751,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-22 16:0"
+ "last_slot": "2026-12-22 16:1"
 }
