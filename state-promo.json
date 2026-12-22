@@ -8889,116 +8889,6 @@
   "Yerevan City": [
    {
     "store": "Yerevan City",
-    "title": "Շոկոլադե կոնֆետներ «Ծիծեռնակ» կգ",
-    "old": 2720,
-    "new": 2480,
-    "pct": 9,
-    "until": "02.01.2027",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1044391.png",
-    "url": "https://yerevan-city.am/shop/product-details/17463",
-    "key": "Yerevan City|id:17463|2720|2480"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Շոկ.կոնֆետներ «Սլավյանկա» Ազարտ, նարնջի համով կգ",
-    "old": 2720,
-    "new": 2390,
-    "pct": 12,
-    "until": "06.01.2027",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1096761.png",
-    "url": "https://yerevan-city.am/shop/product-details/25531",
-    "key": "Yerevan City|id:25531|2720|2390"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գործիքների հավաքածու",
-    "old": 2720,
-    "new": 1900,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178211.png",
-    "url": "https://yerevan-city.am/shop/product-details/194432",
-    "key": "Yerevan City|id:194432|2720|1900"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Օղի «Նեմիրոֆֆ» Դելիկատ Էքստրա 0.2լ",
-    "old": 2710,
-    "new": 2380,
-    "pct": 12,
-    "until": "15.01.2027",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1124755.png",
-    "url": "https://yerevan-city.am/shop/product-details/86949",
-    "key": "Yerevan City|id:86949|2710|2380"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սուրճի պատիճ «Կոֆֆեսսո» կարամել 50գր",
-    "old": 2700,
-    "new": 1900,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1121467.png",
-    "url": "https://yerevan-city.am/shop/product-details/79183",
-    "key": "Yerevan City|id:79183|2700|1900"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սուրճի պատիճ «Կոֆֆեսսո» վանիլ 50գր",
-    "old": 2700,
-    "new": 1900,
-    "pct": 30,
-    "until": "03.01.2027",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1121468.png",
-    "url": "https://yerevan-city.am/shop/product-details/79200",
-    "key": "Yerevan City|id:79200|2700|1900"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գինի «Մուչո Մաս» սպիտակ չոր 0.75լ",
-    "old": 2700,
-    "new": 2430,
-    "pct": 10,
-    "until": "15.01.2027",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1173251.png",
-    "url": "https://yerevan-city.am/shop/product-details/179538",
-    "key": "Yerevan City|id:179538|2700|2430"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ձիթապտուղ կանաչ «Աթենա» կգ",
-    "old": 2690,
-    "new": 2290,
-    "pct": 15,
-    "until": "07.01.2027",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1105495.png",
-    "url": "https://yerevan-city.am/shop/product-details/47946",
-    "key": "Yerevan City|id:47946|2690|2290"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ձիթապտուղ կանաչ «Լատրովալիս» 101/110 810գր",
-    "old": 2690,
-    "new": 1890,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179035.png",
-    "url": "https://yerevan-city.am/shop/product-details/195225",
-    "key": "Yerevan City|id:195225|2690|1890"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Իշխան թույլ աղադրած «Այս Բերգ» կտրատած 100գր",
-    "old": 2690,
-    "new": 1990,
-    "pct": 26,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1135941.png",
-    "url": "https://yerevan-city.am/shop/product-details/101053",
-    "key": "Yerevan City|id:101053|2690|1990"
-   },
-   {
-    "store": "Yerevan City",
     "title": "Սուրճի բաժակներ «Իռոպալ» Սքրյու 130մլ 6հտ",
     "old": 2690,
     "new": 1490,
@@ -11091,7 +10981,7 @@
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-23T02:02:58.572006+04:00",
+ "last_publish": "2026-12-23T02:32:47.898107+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -11104,5 +10994,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-23 02:0"
+ "last_slot": "2026-12-23 02:2"
 }
