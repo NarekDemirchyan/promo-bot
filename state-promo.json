@@ -8316,7 +8316,13 @@
    "Yerevan City|id:70154|3490|2390": "2027-02-20",
    "Yerevan City|id:70155|3490|2390": "2027-02-20",
    "Yerevan City|id:70158|3490|2390": "2027-02-20",
-   "Yerevan City|id:70163|3490|2390": "2027-02-20"
+   "Yerevan City|id:70163|3490|2390": "2027-02-20",
+   "Yerevan City|id:94611|3490|2490": "2027-02-20",
+   "Yerevan City|id:101087|3490|2490": "2027-02-20",
+   "Yerevan City|id:179260|3490|2890": "2027-02-20",
+   "Yerevan City|id:160896|3490|2030": "2027-02-20",
+   "Yerevan City|id:160898|3490|2130": "2027-02-20",
+   "Yerevan City|id:160900|3490|2130": "2027-02-20"
   }
  },
  "queues": {
@@ -8328,7 +8334,7 @@
     "old": 4370,
     "new": 3970,
     "pct": 9,
-    "until": "",
+    "until": "02.01.2027",
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1053337.png",
     "url": "https://yerevan-city.am/shop/product-details/2363",
     "key": "Yerevan City|id:2363|4370|3970"
@@ -8339,7 +8345,7 @@
     "old": 4370,
     "new": 3290,
     "pct": 25,
-    "until": "",
+    "until": "07.01.2027",
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1054309.png",
     "url": "https://yerevan-city.am/shop/product-details/4903",
     "key": "Yerevan City|id:4903|4370|3290"
@@ -8372,7 +8378,7 @@
     "old": 4320,
     "new": 3750,
     "pct": 13,
-    "until": "",
+    "until": "06.01.2027",
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1039813.png",
     "url": "https://yerevan-city.am/shop/product-details/4773",
     "key": "Yerevan City|id:4773|4320|3750"
@@ -8383,7 +8389,7 @@
     "old": 4320,
     "new": 3630,
     "pct": 16,
-    "until": "",
+    "until": "10.01.2027",
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1069895.png",
     "url": "https://yerevan-city.am/shop/product-details/2354",
     "key": "Yerevan City|id:2354|4320|3630"
@@ -8394,7 +8400,7 @@
     "old": 4320,
     "new": 3630,
     "pct": 16,
-    "until": "",
+    "until": "10.01.2027",
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1003230.png",
     "url": "https://yerevan-city.am/shop/product-details/7334",
     "key": "Yerevan City|id:7334|4320|3630"
@@ -8405,7 +8411,7 @@
     "old": 4320,
     "new": 3630,
     "pct": 16,
-    "until": "",
+    "until": "10.01.2027",
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1089750.png",
     "url": "https://yerevan-city.am/shop/product-details/23646",
     "key": "Yerevan City|id:23646|4320|3630"
@@ -8416,7 +8422,7 @@
     "old": 4320,
     "new": 3630,
     "pct": 16,
-    "until": "",
+    "until": "10.01.2027",
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1030222.png",
     "url": "https://yerevan-city.am/shop/product-details/23669",
     "key": "Yerevan City|id:23669|4320|3630"
@@ -10411,6 +10417,72 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1114217.png",
     "url": "https://yerevan-city.am/shop/product-details/70163",
     "key": "Yerevan City|id:70163|3490|2390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Փրփրուն գինի «Մեզոն Կաստել» Կյ.Բլանշ, Բրուտ 0.75լ",
+    "old": 3490,
+    "new": 2490,
+    "pct": 29,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1131245.png",
+    "url": "https://yerevan-city.am/shop/product-details/94611",
+    "key": "Yerevan City|id:94611|3490|2490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Փրփրուն գինի վարդ. «Մեզոն Կաստել» Կյ.Բրուտ 0.75լ",
+    "old": 3490,
+    "new": 2490,
+    "pct": 29,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1135975.png",
+    "url": "https://yerevan-city.am/shop/product-details/101087",
+    "key": "Yerevan City|id:101087|3490|2490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Չիպս «Լեյս» բնական 370գր",
+    "old": 3490,
+    "new": 2890,
+    "pct": 17,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1172965.png",
+    "url": "https://yerevan-city.am/shop/product-details/179260",
+    "key": "Yerevan City|id:179260|3490|2890"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մազերի լաք «Պանտին Պրո-Վ» ուլտ.ուժ. պահ.#5 250մլ",
+    "old": 3490,
+    "new": 2030,
+    "pct": 42,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1158524.png",
+    "url": "https://yerevan-city.am/shop/product-details/160896",
+    "key": "Yerevan City|id:160896|3490|2030"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մազերի լաք «Պանտին Պրո-Վ» կատարյալ ծավալ#5 250մլ",
+    "old": 3490,
+    "new": 2130,
+    "pct": 39,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1158526.png",
+    "url": "https://yerevan-city.am/shop/product-details/160898",
+    "key": "Yerevan City|id:160898|3490|2130"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մազերի լաք «Պանտին Պրո-Վ» ճկուն ամրացում#3 250մլ",
+    "old": 3490,
+    "new": 2130,
+    "pct": 39,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1158528.png",
+    "url": "https://yerevan-city.am/shop/product-details/160900",
+    "key": "Yerevan City|id:160900|3490|2130"
    }
   ]
  },
@@ -10425,7 +10497,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 39,
+ "city_page": 40,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
