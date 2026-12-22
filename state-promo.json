@@ -8913,122 +8913,13 @@
    "Yerevan City|id:50451|2330|2160": "2027-02-21",
    "Yerevan City|id:70749|2330|2160": "2027-02-21",
    "Yerevan City|id:70750|2330|2160": "2027-02-21",
-   "Yerevan City|id:70751|2330|2160": "2027-02-21"
+   "Yerevan City|id:70751|2330|2160": "2027-02-21",
+   "Yerevan City|id:70754|2330|2160": "2027-02-21"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Վաֆլե կոնֆետներ «Ռոշեն» Ջոնի Կրոկեր, շոկոլադե կգ",
-    "old": 2680,
-    "new": 2390,
-    "pct": 11,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1045825.png",
-    "url": "https://yerevan-city.am/shop/product-details/51812",
-    "key": "Yerevan City|id:51812|2680|2390"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սուրճ լուծվող «Ժարդին» Դիփ Դարկ ա/տ 95գր",
-    "old": 2680,
-    "new": 1950,
-    "pct": 27,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1116199.png",
-    "url": "https://yerevan-city.am/shop/product-details/72924",
-    "key": "Yerevan City|id:72924|2680|1950"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Քացախ խնձորի «Պոնտի» բիո 5% 500մլ",
-    "old": 2680,
-    "new": 2390,
-    "pct": 11,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1064741.png",
-    "url": "https://yerevan-city.am/shop/product-details/1782",
-    "key": "Yerevan City|id:1782|2680|2390"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Քսուք-խնամք «Էլսև» Երազանքի երկարություն 200մլ",
-    "old": 2660,
-    "new": 2490,
-    "pct": 6,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1090337.png",
-    "url": "https://yerevan-city.am/shop/product-details/29854",
-    "key": "Yerevan City|id:29854|2660|2490"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մազերի յուղ-շիճուկ «Էլսև» Երազ.երկարություն 100մլ",
-    "old": 2660,
-    "new": 2490,
-    "pct": 6,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1131988.png",
-    "url": "https://yerevan-city.am/shop/product-details/95976",
-    "key": "Yerevan City|id:95976|2660|2490"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Լվացքի փոշի «Սավեքս» Պրեմիում ֆրեշ, ավտ. 2.25կգ",
-    "old": 2650,
-    "new": 2440,
-    "pct": 8,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1142912.png",
-    "url": "https://yerevan-city.am/shop/product-details/112061",
-    "key": "Yerevan City|id:112061|2650|2440"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Լվացքի փոշի «Սավեքս» գունավոր, ավտոմատ 2.25կգ",
-    "old": 2650,
-    "new": 2440,
-    "pct": 8,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1142913.png",
-    "url": "https://yerevan-city.am/shop/product-details/112062",
-    "key": "Yerevan City|id:112062|2650|2440"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Լվացքի փոշի «Սավեքս» սպ. և գուն., ավտ. 2.25կգ",
-    "old": 2650,
-    "new": 2440,
-    "pct": 8,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1142914.png",
-    "url": "https://yerevan-city.am/shop/product-details/112063",
-    "key": "Yerevan City|id:112063|2650|2440"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Լվացքի փոշի «Սավեքս» գույն և խնամք, ավտ. 2.25կգ",
-    "old": 2650,
-    "new": 2440,
-    "pct": 8,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1142915.png",
-    "url": "https://yerevan-city.am/shop/product-details/112064",
-    "key": "Yerevan City|id:112064|2650|2440"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գինի սպիտակ «Ոսկեվազ» 0.75լ",
-    "old": 2650,
-    "new": 2310,
-    "pct": 13,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1047088.png",
-    "url": "https://yerevan-city.am/shop/product-details/5229",
-    "key": "Yerevan City|id:5229|2650|2310"
-   },
    {
     "store": "Yerevan City",
     "title": "Գինի կարմիր «Ոսկեվազ» 0.75լ",
@@ -11107,12 +10998,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1114731.png",
     "url": "https://yerevan-city.am/shop/product-details/70751",
     "key": "Yerevan City|id:70751|2330|2160"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մազի ներկ «Լորեալ» Էքսելանց 7.11 մոխրագույն շիկ",
+    "old": 2330,
+    "new": 2160,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1114735.png",
+    "url": "https://yerevan-city.am/shop/product-details/70754",
+    "key": "Yerevan City|id:70754|2330|2160"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-23T03:16:40.344810+04:00",
+ "last_publish": "2026-12-23T03:32:03.638528+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -11125,5 +11027,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-23 03:1"
+ "last_slot": "2026-12-23 03:2"
 }
