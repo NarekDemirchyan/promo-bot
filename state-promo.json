@@ -8242,7 +8242,10 @@
    "Yerevan City|id:78731|3810|3350": "2027-02-20",
    "Yerevan City|id:16565|3795|2990": "2027-02-20",
    "Yerevan City|id:115468|3790|3420": "2027-02-20",
-   "Yerevan City|id:115473|3790|2490": "2027-02-20"
+   "Yerevan City|id:115473|3790|2490": "2027-02-20",
+   "Yerevan City|id:171670|3790|2650": "2027-02-20",
+   "Yerevan City|id:195617|3790|1895": "2027-02-20",
+   "Yerevan City|id:195618|3790|1895": "2027-02-20"
   }
  },
  "queues": {
@@ -10337,6 +10340,39 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1145605.png",
     "url": "https://yerevan-city.am/shop/product-details/115473",
     "key": "Yerevan City|id:115473|3790|2490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Խոհանոցային էլ. կշեռք «ՖՖ1976» 5կգ 14192-66Բ",
+    "old": 3790,
+    "new": 2650,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1165230.png",
+    "url": "https://yerevan-city.am/shop/product-details/171670",
+    "key": "Yerevan City|id:171670|3790|2650"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մատուցման ափսե աման. «Աստղ» կեր.կանաչ եզր. 3հտ",
+    "old": 3790,
+    "new": 1895,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179422.png",
+    "url": "https://yerevan-city.am/shop/product-details/195617",
+    "key": "Yerevan City|id:195617|3790|1895"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մատուցման ափսե աման. «Աստղ» կեր.կարմիր եզր.3հտ",
+    "old": 3790,
+    "new": 1895,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179423.png",
+    "url": "https://yerevan-city.am/shop/product-details/195618",
+    "key": "Yerevan City|id:195618|3790|1895"
    }
   ]
  },
@@ -10351,7 +10387,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 36,
+ "city_page": 37,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
