@@ -8745,122 +8745,17 @@
    "Yerevan City|id:69567|2560|2090": "2027-02-20",
    "Yerevan City|id:176828|2550|2260": "2027-02-20",
    "Yerevan City|id:176829|2550|2260": "2027-02-20",
-   "Yerevan City|id:195224|2550|1810": "2027-02-20"
+   "Yerevan City|id:195224|2550|1810": "2027-02-20",
+   "Yerevan City|id:194421|2550|1780": "2027-02-20",
+   "Yerevan City|id:1388|2550|2290": "2027-02-20",
+   "Yerevan City|id:5957|2540|2330": "2027-02-20",
+   "Yerevan City|id:192814|2530|2070": "2027-02-20",
+   "Yerevan City|id:116358|2520|2110": "2027-02-20"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Երշիկ հում-ապխտած կոնյակով «Մոյա Սեմյա» 400գր",
-    "old": 2990,
-    "new": 2630,
-    "pct": 12,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1047681.png",
-    "url": "https://yerevan-city.am/shop/product-details/583",
-    "key": "Yerevan City|id:583|2990|2630"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կոնֆետների հավաքածու «Մարկ Սևունի» Լաունջ 185գր",
-    "old": 2990,
-    "new": 2540,
-    "pct": 15,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1070865.png",
-    "url": "https://yerevan-city.am/shop/product-details/8524",
-    "key": "Yerevan City|id:8524|2990|2540"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կոնֆետների հավաքածու «Մարկ Սևունի» Ավանգարդ 185գր",
-    "old": 2990,
-    "new": 2540,
-    "pct": 15,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1070864.png",
-    "url": "https://yerevan-city.am/shop/product-details/8538",
-    "key": "Yerevan City|id:8538|2990|2540"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գինի սպիտակ «Կանտի» Շարդոնե կ/չոր 0.75լ",
-    "old": 2990,
-    "new": 2700,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1071342.png",
-    "url": "https://yerevan-city.am/shop/product-details/9797",
-    "key": "Yerevan City|id:9797|2990|2700"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կարմիր պղպեղ քաղցր, աղացած կգ",
-    "old": 2990,
-    "new": 2490,
-    "pct": 17,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1046113.png",
-    "url": "https://yerevan-city.am/shop/product-details/18741",
-    "key": "Yerevan City|id:18741|2990|2490"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Քիմիոն աղացած կգ",
-    "old": 2990,
-    "new": 1990,
-    "pct": 33,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1080817.png",
-    "url": "https://yerevan-city.am/shop/product-details/28789",
-    "key": "Yerevan City|id:28789|2990|1990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գինի կարմիր «Նոա» Արկուրի 0.75լ",
-    "old": 2990,
-    "new": 2390,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1105613.png",
-    "url": "https://yerevan-city.am/shop/product-details/48011",
-    "key": "Yerevan City|id:48011|2990|2390"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գինի սպիտակ «Նոա» Արկուրի 0․75լ",
-    "old": 2990,
-    "new": 2390,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1105618.png",
-    "url": "https://yerevan-city.am/shop/product-details/48016",
-    "key": "Yerevan City|id:48016|2990|2390"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Անտ.ընկույզի կրեմ «Սկավուրու» կակաո ա/գ ա/տ 200գր",
-    "old": 2990,
-    "new": 2230,
-    "pct": 25,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1132349.png",
-    "url": "https://yerevan-city.am/shop/product-details/96340",
-    "key": "Yerevan City|id:96340|2990|2230"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Անտառային ընկույզի կրեմ «Սկավուրու» ա/գ ա/տ 200գր",
-    "old": 2990,
-    "new": 2510,
-    "pct": 16,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1132360.png",
-    "url": "https://yerevan-city.am/shop/product-details/96350",
-    "key": "Yerevan City|id:96350|2990|2510"
-   },
    {
     "store": "Yerevan City",
     "title": "Անտառային ընկույզի կրեմ «Սկավուրու» ղադ.ա/տ 200գր",
@@ -10895,12 +10790,67 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179034.png",
     "url": "https://yerevan-city.am/shop/product-details/195224",
     "key": "Yerevan City|id:195224|2550|1810"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հավաքածու աղջ.համար «Աքսեսուարներ»",
+    "old": 2550,
+    "new": 1780,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178200.png",
+    "url": "https://yerevan-city.am/shop/product-details/194421",
+    "key": "Yerevan City|id:194421|2550|1780"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոնֆետների հավաքածու «Կուպիդո» Ռոյալ, անանուխ 200գր",
+    "old": 2550,
+    "new": 2290,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1101568.png",
+    "url": "https://yerevan-city.am/shop/product-details/1388",
+    "key": "Yerevan City|id:1388|2550|2290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գել սափրվելու համար «Ժիլետ» զգայուն մաշկի համար, հալվե 200մլ",
+    "old": 2540,
+    "new": 2330,
+    "pct": 8,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1021089.png",
+    "url": "https://yerevan-city.am/shop/product-details/5957",
+    "key": "Yerevan City|id:5957|2540|2330"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոկոսի յուղ «Կոկոնուտա» Էքս.Վիրջին, օրգանիկ 300մլ",
+    "old": 2530,
+    "new": 2070,
+    "pct": 18,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176557.png",
+    "url": "https://yerevan-city.am/shop/product-details/192814",
+    "key": "Yerevan City|id:192814|2530|2070"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Բերանի ողողիչ «Ֆորամեն» սպիտակ.խոտաբ.-հալվե 500մլ",
+    "old": 2520,
+    "new": 2110,
+    "pct": 16,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1146492.png",
+    "url": "https://yerevan-city.am/shop/product-details/116358",
+    "key": "Yerevan City|id:116358|2520|2110"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-22T22:17:25.904923+04:00",
+ "last_publish": "2026-12-22T22:32:49.711414+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10913,5 +10863,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-22 22:1"
+ "last_slot": "2026-12-22 22:2"
 }
