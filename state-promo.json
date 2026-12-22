@@ -8502,7 +8502,17 @@
    "Yerevan City|id:195107|2990|2090": "2027-02-20",
    "Yerevan City|id:195064|2990|1990": "2027-02-20",
    "Yerevan City|id:195007|2990|1990": "2027-02-20",
-   "Yerevan City|id:191638|2990|2510": "2027-02-20"
+   "Yerevan City|id:191638|2990|2510": "2027-02-20",
+   "Yerevan City|id:174022|2990|1990": "2027-02-20",
+   "Yerevan City|id:174077|2990|1495": "2027-02-20",
+   "Yerevan City|id:174328|2990|890": "2027-02-20",
+   "Yerevan City|id:176931|2990|2090": "2027-02-20",
+   "Yerevan City|id:176946|2990|2090": "2027-02-20",
+   "Yerevan City|id:177202|2990|2090": "2027-02-20",
+   "Yerevan City|id:177203|2990|2090": "2027-02-20",
+   "Yerevan City|id:177215|2990|2090": "2027-02-20",
+   "Yerevan City|id:177222|2990|2090": "2027-02-20",
+   "Yerevan City|id:177233|2990|2090": "2027-02-20"
   }
  },
  "queues": {
@@ -10597,6 +10607,116 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175361.png",
     "url": "https://yerevan-city.am/shop/product-details/191638",
     "key": "Yerevan City|id:191638|2990|2510"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Փափուկ խաղ. «Տարվա խորհրդանիշ» 22սմ",
+    "old": 2990,
+    "new": 1990,
+    "pct": 33,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167625.png",
+    "url": "https://yerevan-city.am/shop/product-details/174022",
+    "key": "Yerevan City|id:174022|2990|1990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա զարդարանք փայտե «Ցանկապատ» 12x25",
+    "old": 2990,
+    "new": 1495,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167677.png",
+    "url": "https://yerevan-city.am/shop/product-details/174077",
+    "key": "Yerevan City|id:174077|2990|1495"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառ ձյունածածկ լույսով, կանաչ 37սմ",
+    "old": 2990,
+    "new": 890,
+    "pct": 70,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167925.png",
+    "url": "https://yerevan-city.am/shop/product-details/174328",
+    "key": "Yerevan City|id:174328|2990|890"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Խաղալիք հակասթրես «Մեջիք վորմ» ԼԴ001",
+    "old": 2990,
+    "new": 2090,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170578.png",
+    "url": "https://yerevan-city.am/shop/product-details/176931",
+    "key": "Yerevan City|id:176931|2990|2090"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սեղանի խաղ Չելլենջ",
+    "old": 2990,
+    "new": 2090,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170594.png",
+    "url": "https://yerevan-city.am/shop/product-details/176946",
+    "key": "Yerevan City|id:176946|2990|2090"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոնստրուկտոր 140կտ",
+    "old": 2990,
+    "new": 2090,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170854.png",
+    "url": "https://yerevan-city.am/shop/product-details/177202",
+    "key": "Yerevan City|id:177202|2990|2090"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ավտոմեքենա իներցիոն ՋՍ195Բ",
+    "old": 2990,
+    "new": 2090,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170855.png",
+    "url": "https://yerevan-city.am/shop/product-details/177203",
+    "key": "Yerevan City|id:177203|2990|2090"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մոտոցիկլ իներցիոն ՋՍ194Ա",
+    "old": 2990,
+    "new": 2090,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170859.png",
+    "url": "https://yerevan-city.am/shop/product-details/177215",
+    "key": "Yerevan City|id:177215|2990|2090"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ավտոմեքենա մետաղ.+ ճանապարհ.նշաններ 6հտ ՄՋ3089",
+    "old": 2990,
+    "new": 2090,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170875.png",
+    "url": "https://yerevan-city.am/shop/product-details/177222",
+    "key": "Yerevan City|id:177222|2990|2090"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տիկնիկ Բեյբի սո լովելի 263-6",
+    "old": 2990,
+    "new": 2090,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170879.png",
+    "url": "https://yerevan-city.am/shop/product-details/177233",
+    "key": "Yerevan City|id:177233|2990|2090"
    }
   ]
  },
