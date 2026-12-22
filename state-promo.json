@@ -8271,116 +8271,6 @@
   "Yerevan City": [
    {
     "store": "Yerevan City",
-    "title": "Տիկնիկ 1213-11Բ",
-    "old": 4690,
-    "new": 3280,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170015.png",
-    "url": "https://yerevan-city.am/shop/product-details/176385",
-    "key": "Yerevan City|id:176385|4690|3280"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կոնյակ «Իջևան» 3տ (տուփով) 0.5լ",
-    "old": 4650,
-    "new": 4180,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1070888.png",
-    "url": "https://yerevan-city.am/shop/product-details/8578",
-    "key": "Yerevan City|id:8578|4650|4180"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կոնֆետների հավաքածու «Պարադոքս» 270գր",
-    "old": 4640,
-    "new": 4130,
-    "pct": 11,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168585.png",
-    "url": "https://yerevan-city.am/shop/product-details/174959",
-    "key": "Yerevan City|id:174959|4640|4130"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հատակմաքրիչի պահուստ «Վիլեդա» Տուրբո 2-ը 1-ում",
-    "old": 4630,
-    "new": 4190,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1065365.png",
-    "url": "https://yerevan-city.am/shop/product-details/12380",
-    "key": "Yerevan City|id:12380|4630|4190"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Անտառային ընկույզ «Սագա» կգ",
-    "old": 4590,
-    "new": 3990,
-    "pct": 13,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1038957.png",
-    "url": "https://yerevan-city.am/shop/product-details/19042",
-    "key": "Yerevan City|id:19042|4590|3990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սև պղպեղ աղացած կգ",
-    "old": 4590,
-    "new": 3990,
-    "pct": 13,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1049332.png",
-    "url": "https://yerevan-city.am/shop/product-details/28817",
-    "key": "Yerevan City|id:28817|4590|3990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գինի սպիտակ «Լուսարև» 0․75լ",
-    "old": 4590,
-    "new": 3990,
-    "pct": 13,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1115310.png",
-    "url": "https://yerevan-city.am/shop/product-details/71910",
-    "key": "Yerevan City|id:71910|4590|3990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գինի կարմիր «Լուսարև» 0.75լ",
-    "old": 4590,
-    "new": 3990,
-    "pct": 13,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1115309.png",
-    "url": "https://yerevan-city.am/shop/product-details/71911",
-    "key": "Yerevan City|id:71911|4590|3990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղալիք «Բևեռային աստղ» իմիջ",
-    "old": 4590,
-    "new": 1370,
-    "pct": 70,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1149150.png",
-    "url": "https://yerevan-city.am/shop/product-details/129363",
-    "key": "Yerevan City|id:129363|4590|1370"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառ կանաչ 120սմ ԳՍ24028-1/0826003",
-    "old": 4590,
-    "new": 2295,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1159167.png",
-    "url": "https://yerevan-city.am/shop/product-details/161527",
-    "key": "Yerevan City|id:161527|4590|2295"
-   },
-   {
-    "store": "Yerevan City",
     "title": "Կոնֆ.հավաքածու «Միրաբել» Մոցարտկուգելն 171գր",
     "old": 4590,
     "new": 4290,
@@ -10473,7 +10363,7 @@
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-22T08:51:18.797515+04:00",
+ "last_publish": "2026-12-22T09:02:51.075469+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10486,5 +10376,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-22 08:3"
+ "last_slot": "2026-12-22 09:0"
 }
