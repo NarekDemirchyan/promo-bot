@@ -3969,7 +3969,10 @@
    "SAS|id:964096|3650|1820": "2027-01-18",
    "SAS|id:964095|3650|1820": "2027-01-18",
    "SAS|id:964094|3650|1820": "2027-01-18",
-   "SAS|id:964093|3850|1920": "2027-01-18"
+   "SAS|id:964093|3850|1920": "2027-01-18",
+   "SAS|id:935306|6590|5550": "2027-01-03",
+   "SAS|id:314918|2350|2190": "2027-01-11",
+   "SAS|id:275030|8190|7750": "2027-01-11"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -8849,7 +8852,26 @@
    "Yerevan City|id:401|2390|2040": "2027-02-21",
    "Yerevan City|id:85653|2390|1250": "2027-02-21",
    "Yerevan City|id:77605|2390|1970": "2027-02-21",
-   "Yerevan City|id:106264|2380|2040": "2027-02-21"
+   "Yerevan City|id:106264|2380|2040": "2027-02-21",
+   "Yerevan City|id:106265|2380|2040": "2027-02-21",
+   "Yerevan City|id:106266|2380|2040": "2027-02-21",
+   "Yerevan City|id:157872|2380|2040": "2027-02-21",
+   "Yerevan City|id:158791|2380|2040": "2027-02-21",
+   "Yerevan City|id:167262|2380|2040": "2027-02-21",
+   "Yerevan City|id:167264|2380|2040": "2027-02-21",
+   "Yerevan City|id:167266|2380|2040": "2027-02-21",
+   "Yerevan City|id:173319|2380|2040": "2027-02-21",
+   "Yerevan City|id:173321|2380|2040": "2027-02-21",
+   "Yerevan City|id:174564|2380|2040": "2027-02-21",
+   "Yerevan City|id:191654|2380|2040": "2027-02-21",
+   "Yerevan City|id:72390|2380|2130": "2027-02-21",
+   "Yerevan City|id:177691|2380|2120": "2027-02-21",
+   "Yerevan City|id:194446|2380|1660": "2027-02-21",
+   "Yerevan City|id:194451|2380|1660": "2027-02-21",
+   "Yerevan City|id:194458|2380|1660": "2027-02-21",
+   "Yerevan City|id:167272|2380|2040": "2027-02-21",
+   "Yerevan City|id:167273|2380|2040": "2027-02-21",
+   "Yerevan City|id:74190|2380|2120": "2027-02-21"
   }
  },
  "queues": {
@@ -10845,12 +10867,221 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1139414.png",
     "url": "https://yerevan-city.am/shop/product-details/106264",
     "key": "Yerevan City|id:106264|2380|2040"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շամպուն «Հեդ ընդ Շոլդերս» դասական մաքրում 360մլ",
+    "old": 2380,
+    "new": 2040,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1139415.png",
+    "url": "https://yerevan-city.am/shop/product-details/106265",
+    "key": "Yerevan City|id:106265|2380|2040"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շամպուն «Հեդ ընդ Շոլդերս» անանուխ 360մլ",
+    "old": 2380,
+    "new": 2040,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1139416.png",
+    "url": "https://yerevan-city.am/shop/product-details/106266",
+    "key": "Yerevan City|id:106266|2380|2040"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շամպուն «Հեդ ընդ Շոլդերս» խորը խոնավ. 360մլ",
+    "old": 2380,
+    "new": 2040,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1155537.png",
+    "url": "https://yerevan-city.am/shop/product-details/157872",
+    "key": "Yerevan City|id:157872|2380|2040"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շամպուն տղ. «Հեդ ընդ Շոլդերս» ուլ.ընդ.խն.2/1 360մլ",
+    "old": 2380,
+    "new": 2040,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1156434.png",
+    "url": "https://yerevan-city.am/shop/product-details/158791",
+    "key": "Yerevan City|id:158791|2380|2040"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շամպուն «Հեդ ընդ Շոլդերս» Դերմ.հանգստ.կոմֆ.270մլ",
+    "old": 2380,
+    "new": 2040,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1162727.png",
+    "url": "https://yerevan-city.am/shop/product-details/167262",
+    "key": "Yerevan City|id:167262|2380|2040"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շամպուն «Հեդ ընդ Շոլդերս» Դերմ.խոնավ-ամրաց. 270մլ",
+    "old": 2380,
+    "new": 2040,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1162729.png",
+    "url": "https://yerevan-city.am/shop/product-details/167264",
+    "key": "Yerevan City|id:167264|2380|2040"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շամպուն «Հեդ ընդ Շոլդերս» Դերմ.վերականգ. 270մլ",
+    "old": 2380,
+    "new": 2040,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1162731.png",
+    "url": "https://yerevan-city.am/shop/product-details/167266",
+    "key": "Yerevan City|id:167266|2380|2040"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շամպուն «Հեդ ընդ Շոլդերս» անանուխ 2/1 360մլ",
+    "old": 2380,
+    "new": 2040,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1166920.png",
+    "url": "https://yerevan-city.am/shop/product-details/173319",
+    "key": "Yerevan City|id:173319|2380|2040"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շամպուն «Հեդ ընդ Շոլդերս» հարթ-մետաքս. 2/1 360մլ",
+    "old": 2380,
+    "new": 2040,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1166922.png",
+    "url": "https://yerevan-city.am/shop/product-details/173321",
+    "key": "Yerevan City|id:173321|2380|2040"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շամպուն «Հեդ ընդ Շոլդերս» մազաթափության դեմ 360մլ",
+    "old": 2380,
+    "new": 2040,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168166.png",
+    "url": "https://yerevan-city.am/shop/product-details/174564",
+    "key": "Yerevan City|id:174564|2380|2040"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շամպուն «Հեդ ընդ Շոլդերս» խիտ-ամուր, հազրեվ.360մլ",
+    "old": 2380,
+    "new": 2040,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175373.png",
+    "url": "https://yerevan-city.am/shop/product-details/191654",
+    "key": "Yerevan City|id:191654|2380|2040"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոնֆետներ ջնարակապատ «Ռոշեն» Կրոք, գետնանուշով կգ",
+    "old": 2380,
+    "new": 2130,
+    "pct": 11,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1115800.png",
+    "url": "https://yerevan-city.am/shop/product-details/72390",
+    "key": "Yerevan City|id:72390|2380|2130"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ատամի թել «Դաս Էքսպերտեն» անանուխ, վոսկ +պահ.100մ",
+    "old": 2380,
+    "new": 2120,
+    "pct": 11,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1171362.png",
+    "url": "https://yerevan-city.am/shop/product-details/177691",
+    "key": "Yerevan City|id:177691|2380|2120"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ավտոմեքենա իներցիոն",
+    "old": 2380,
+    "new": 1660,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178225.png",
+    "url": "https://yerevan-city.am/shop/product-details/194446",
+    "key": "Yerevan City|id:194446|2380|1660"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ատրճանակ փամփուշտներով 328",
+    "old": 2380,
+    "new": 1660,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178239.png",
+    "url": "https://yerevan-city.am/shop/product-details/194451",
+    "key": "Yerevan City|id:194451|2380|1660"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Խճանկար 806/8062",
+    "old": 2380,
+    "new": 1660,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178232.png",
+    "url": "https://yerevan-city.am/shop/product-details/194458",
+    "key": "Yerevan City|id:194458|2380|1660"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Բալզամ-ող. «Հեդ ընդ Շոլդերս» Դերմ.խոնավ-ամ. 220մլ",
+    "old": 2380,
+    "new": 2040,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1162737.png",
+    "url": "https://yerevan-city.am/shop/product-details/167272",
+    "key": "Yerevan City|id:167272|2380|2040"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Բալզամ-ող. «Հեդ ընդ Շոլդերս» Դերմ.վերականգ. 220մլ",
+    "old": 2380,
+    "new": 2040,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1162738.png",
+    "url": "https://yerevan-city.am/shop/product-details/167273",
+    "key": "Yerevan City|id:167273|2380|2040"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Լվացքի գել «Սանիտա» գունավոր 2լ",
+    "old": 2380,
+    "new": 2120,
+    "pct": 11,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1117222.png",
+    "url": "https://yerevan-city.am/shop/product-details/74190",
+    "key": "Yerevan City|id:74190|2380|2120"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-23T01:32:38.443238+04:00",
+ "last_publish": "2026-12-23T01:50:58.180189+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10863,5 +11094,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-23 01:2"
+ "last_slot": "2026-12-23 01:3"
 }
