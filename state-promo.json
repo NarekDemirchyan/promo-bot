@@ -8445,122 +8445,22 @@
    "Yerevan City|id:51250|3110|2750": "2027-02-20",
    "Yerevan City|id:15810|3110|2640": "2027-02-20",
    "Yerevan City|id:51801|3090|2790": "2027-02-20",
-   "Yerevan City|id:160144|3090|2760": "2027-02-20"
+   "Yerevan City|id:160144|3090|2760": "2027-02-20",
+   "Yerevan City|id:92856|3090|2590": "2027-02-20",
+   "Yerevan City|id:192438|3080|2890": "2027-02-20",
+   "Yerevan City|id:158683|3080|2890": "2027-02-20",
+   "Yerevan City|id:113378|3080|2890": "2027-02-20",
+   "Yerevan City|id:91816|3080|2890": "2027-02-20",
+   "Yerevan City|id:90358|3080|2890": "2027-02-20",
+   "Yerevan City|id:30675|3080|2890": "2027-02-20",
+   "Yerevan City|id:16558|3080|2890": "2027-02-20",
+   "Yerevan City|id:15917|3080|2890": "2027-02-20",
+   "Yerevan City|id:8567|3080|2890": "2027-02-20"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Սաղմոն սառը ապխտած «Այս Բերգ» կտրատած 100գր",
-    "old": 3850,
-    "new": 2990,
-    "pct": 22,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1120198.png",
-    "url": "https://yerevan-city.am/shop/product-details/77872",
-    "key": "Yerevan City|id:77872|3850|2990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սաղմոն թույլ աղադրած «Այս Բերգ» կտրատած 100գր",
-    "old": 3850,
-    "new": 2990,
-    "pct": 22,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1131724.png",
-    "url": "https://yerevan-city.am/shop/product-details/95676",
-    "key": "Yerevan City|id:95676|3850|2990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ծիածանափայլ իշխանի ֆիլե-կտ.ս/ա «Արտֆիշ» ա/տ 260գր",
-    "old": 3850,
-    "new": 3420,
-    "pct": 11,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170470.png",
-    "url": "https://yerevan-city.am/shop/product-details/176832",
-    "key": "Yerevan City|id:176832|3850|3420"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հնդկ.կաթ.շիլա «Սեմպեր» սալ-խնձ. ա/շ/գ 5ամս.180գր",
-    "old": 3850,
-    "new": 3080,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177642.png",
-    "url": "https://yerevan-city.am/shop/product-details/193868",
-    "key": "Yerevan City|id:193868|3850|3080"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տրյուֆել «ԱՎԿ» կաթնային կգ",
-    "old": 3810,
-    "new": 3350,
-    "pct": 12,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1039762.png",
-    "url": "https://yerevan-city.am/shop/product-details/73582",
-    "key": "Yerevan City|id:73582|3810|3350"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տրյուֆել «ԱՎԿ» օրիգինալ կգ",
-    "old": 3810,
-    "new": 3350,
-    "pct": 12,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1037877.png",
-    "url": "https://yerevan-city.am/shop/product-details/73592",
-    "key": "Yerevan City|id:73592|3810|3350"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տրյուֆել «ԱՎԿ» ընկույզի համով կգ",
-    "old": 3810,
-    "new": 3350,
-    "pct": 12,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1121042.png",
-    "url": "https://yerevan-city.am/shop/product-details/78731",
-    "key": "Yerevan City|id:78731|3810|3350"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կարագ սերուցքային «Պրեզիդենտ» 82% 400գր",
-    "old": 3795,
-    "new": 2990,
-    "pct": 21,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1042197.png",
-    "url": "https://yerevan-city.am/shop/product-details/16565",
-    "key": "Yerevan City|id:16565|3795|2990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գինի «Իջևան» մոշ, կիսաքաղցր (հուշանվեր) 0.75լ",
-    "old": 3790,
-    "new": 3420,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1145600.png",
-    "url": "https://yerevan-city.am/shop/product-details/115468",
-    "key": "Yerevan City|id:115468|3790|3420"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Անձրևանոց կանացի գույնը փոխվող, ավտ․ 3803/3810",
-    "old": 3790,
-    "new": 2490,
-    "pct": 34,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1145605.png",
-    "url": "https://yerevan-city.am/shop/product-details/115473",
-    "key": "Yerevan City|id:115473|3790|2490"
-   },
    {
     "store": "Yerevan City",
     "title": "Խոհանոցային էլ. կշեռք «ՖՖ1976» 5կգ 14192-66Բ",
@@ -10540,12 +10440,122 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1157823.png",
     "url": "https://yerevan-city.am/shop/product-details/160144",
     "key": "Yerevan City|id:160144|3090|2760"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ունիվերսալ քսուք «Նիվեա» թ/տ 250մլ",
+    "old": 3090,
+    "new": 2590,
+    "pct": 16,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1129755.png",
+    "url": "https://yerevan-city.am/shop/product-details/92856",
+    "key": "Yerevan City|id:92856|3090|2590"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մազերի սփրեյ «Էլսև» Կոլագենային ծավալ 200մլ",
+    "old": 3080,
+    "new": 2890,
+    "pct": 6,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176172.png",
+    "url": "https://yerevan-city.am/shop/product-details/192438",
+    "key": "Yerevan City|id:192438|3080|2890"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մազերի շիճուկ «Էլսև» Հիալուրոն.հավելում 150մլ",
+    "old": 3080,
+    "new": 2890,
+    "pct": 6,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1156321.png",
+    "url": "https://yerevan-city.am/shop/product-details/158683",
+    "key": "Yerevan City|id:158683|3080|2890"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մազերի շիճուկ «Էլսև» 6 յուղերի շքեղ. 10-1 150մլ",
+    "old": 3080,
+    "new": 2890,
+    "pct": 6,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1143798.png",
+    "url": "https://yerevan-city.am/shop/product-details/113378",
+    "key": "Yerevan City|id:113378|3080|2890"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մազերի դիմակ «Էլսև» 6 յուղերի շքեղություն 300մլ",
+    "old": 3080,
+    "new": 2890,
+    "pct": 6,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1128753.png",
+    "url": "https://yerevan-city.am/shop/product-details/91816",
+    "key": "Yerevan City|id:91816|3080|2890"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մազերի դիմակ «Էլսև» Հիալուրոնային հավելում 300մլ",
+    "old": 3080,
+    "new": 2890,
+    "pct": 6,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1127358.png",
+    "url": "https://yerevan-city.am/shop/product-details/90358",
+    "key": "Yerevan City|id:90358|3080|2890"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մազերի յուղ «Էլսև» 6 յուղերի շքեղություն 100մլ",
+    "old": 3080,
+    "new": 2890,
+    "pct": 6,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1063758.png",
+    "url": "https://yerevan-city.am/shop/product-details/30675",
+    "key": "Yerevan City|id:30675|3080|2890"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մազերի դիմակ «Էլսև» Լիարժեք վերականգնում 5 300մլ",
+    "old": 3080,
+    "new": 2890,
+    "pct": 6,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1036708.png",
+    "url": "https://yerevan-city.am/shop/product-details/16558",
+    "key": "Yerevan City|id:16558|3080|2890"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մազերի դիմակ «Էլսև» Երազանքի երկարություն 300մլ",
+    "old": 3080,
+    "new": 2890,
+    "pct": 6,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1090338.png",
+    "url": "https://yerevan-city.am/shop/product-details/15917",
+    "key": "Yerevan City|id:15917|3080|2890"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մազերի դիմակ «Էլսև» Գույնի փորձագետ 300մլ",
+    "old": 3080,
+    "new": 2890,
+    "pct": 6,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1015183.png",
+    "url": "https://yerevan-city.am/shop/product-details/8567",
+    "key": "Yerevan City|id:8567|3080|2890"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-22T14:17:22.486185+04:00",
+ "last_publish": "2026-12-22T14:32:36.482214+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10558,5 +10568,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-22 14:1"
+ "last_slot": "2026-12-22 14:2"
 }
