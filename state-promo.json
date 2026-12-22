@@ -8143,122 +8143,30 @@
    "Yerevan City|id:13177|4290|3900": "2027-02-20",
    "Yerevan City|id:11014|4290|3750": "2027-02-20",
    "Yerevan City|id:6310|4290|3900": "2027-02-20",
-   "Yerevan City|id:1212|4290|3830": "2027-02-20"
+   "Yerevan City|id:1212|4290|3830": "2027-02-20",
+   "Yerevan City|id:98147|4280|3490": "2027-02-20",
+   "Yerevan City|id:5007|4260|3710": "2027-02-20",
+   "Yerevan City|id:18871|4250|3710": "2027-02-20",
+   "Yerevan City|id:176869|4240|3290": "2027-02-20",
+   "Yerevan City|id:194060|4190|2990": "2027-02-20",
+   "Yerevan City|id:38482|4160|3120": "2027-02-20",
+   "Yerevan City|id:38506|4160|3120": "2027-02-20",
+   "Yerevan City|id:38521|4160|3120": "2027-02-20",
+   "Yerevan City|id:38532|4160|3120": "2027-02-20",
+   "Yerevan City|id:38558|4160|3120": "2027-02-20",
+   "Yerevan City|id:38896|4160|3120": "2027-02-20",
+   "Yerevan City|id:39052|4160|3120": "2027-02-20",
+   "Yerevan City|id:39077|4160|3120": "2027-02-20",
+   "Yerevan City|id:39090|4160|3120": "2027-02-20",
+   "Yerevan City|id:175510|4160|3890": "2027-02-20",
+   "Yerevan City|id:548|4150|3650": "2027-02-20",
+   "Yerevan City|id:101050|4150|2990": "2027-02-20",
+   "Yerevan City|id:191759|4150|3230": "2027-02-20"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Կոնյակ «Վի Ընդ Էմ» 3տ 0.5լ",
-    "old": 5050,
-    "new": 4650,
-    "pct": 8,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1151336.png",
-    "url": "https://yerevan-city.am/shop/product-details/131802",
-    "key": "Yerevan City|id:131802|5050|4650"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գինի «Իջևան» Փյուր Կարբո, կարմիր չոր 0.75լ",
-    "old": 5050,
-    "new": 4560,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1162869.png",
-    "url": "https://yerevan-city.am/shop/product-details/167489",
-    "key": "Yerevan City|id:167489|5050|4560"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կոնյակ «Մանե» 5տ (տուփով) 0.5լ",
-    "old": 5020,
-    "new": 4350,
-    "pct": 13,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1041476.png",
-    "url": "https://yerevan-city.am/shop/product-details/18121",
-    "key": "Yerevan City|id:18121|5020|4350"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սափրող սարք «Ժիլետ» Բլու3 Կոմֆորտ 9+3հտ",
-    "old": 5020,
-    "new": 3720,
-    "pct": 26,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168171.png",
-    "url": "https://yerevan-city.am/shop/product-details/174569",
-    "key": "Yerevan City|id:174569|5020|3720"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Պանիր գաուդա «Մելկովիտա» կգ",
-    "old": 4990,
-    "new": 3990,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1166109.png",
-    "url": "https://yerevan-city.am/shop/product-details/172529",
-    "key": "Yerevan City|id:172529|4990|3990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Պանիր գաուդա «Դաիլի Դաիրի» կլոր 48% կգ",
-    "old": 4990,
-    "new": 4490,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1148867.png",
-    "url": "https://yerevan-city.am/shop/product-details/129058",
-    "key": "Yerevan City|id:129058|4990|4490"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Պանիր չեդդեր «Դաիլի Դաիրի» կարմիր 48% կգ",
-    "old": 4990,
-    "new": 4690,
-    "pct": 6,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1155765.png",
-    "url": "https://yerevan-city.am/shop/product-details/158137",
-    "key": "Yerevan City|id:158137|4990|4690"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Պանիր չեդդեր «Դաիլի Դաիրի» 48% կգ",
-    "old": 4990,
-    "new": 4590,
-    "pct": 8,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1158265.png",
-    "url": "https://yerevan-city.am/shop/product-details/160645",
-    "key": "Yerevan City|id:160645|4990|4590"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Պանիր էմմենտալ «Դաիլի Դաիրի» 45% կգ",
-    "old": 4990,
-    "new": 4590,
-    "pct": 8,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1158266.png",
-    "url": "https://yerevan-city.am/shop/product-details/160646",
-    "key": "Yerevan City|id:160646|4990|4590"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ընկույզ Մակադամիա կգ",
-    "old": 4990,
-    "new": 3990,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1085022.png",
-    "url": "https://yerevan-city.am/shop/product-details/50906",
-    "key": "Yerevan City|id:50906|4990|3990"
-   },
    {
     "store": "Yerevan City",
     "title": "Խոզանակ լեզվի համար «Գրին» 48հտ",
@@ -10150,12 +10058,210 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1060488.png",
     "url": "https://yerevan-city.am/shop/product-details/1212",
     "key": "Yerevan City|id:1212|4290|3830"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Լվացվելու գել «Լիբրեդերմ» Սերացին յուղոտ մաշկ150մլ",
+    "old": 4280,
+    "new": 3490,
+    "pct": 18,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1133633.png",
+    "url": "https://yerevan-city.am/shop/product-details/98147",
+    "key": "Yerevan City|id:98147|4280|3490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոնյակ «Պռոշյան» Շնորհավորական 5տ 0.5լ",
+    "old": 4260,
+    "new": 3710,
+    "pct": 13,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1054381.png",
+    "url": "https://yerevan-city.am/shop/product-details/5007",
+    "key": "Yerevan City|id:5007|4260|3710"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի կարմիր «Կամար» Արենի Ռեզերվ 0.75լ",
+    "old": 4250,
+    "new": 3710,
+    "pct": 13,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1102232.png",
+    "url": "https://yerevan-city.am/shop/product-details/18871",
+    "key": "Yerevan City|id:18871|4250|3710"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ձիթապտղի ձեթ «Կամպանյա» ա/տ 1լ",
+    "old": 4240,
+    "new": 3290,
+    "pct": 22,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170511.png",
+    "url": "https://yerevan-city.am/shop/product-details/176869",
+    "key": "Yerevan City|id:176869|4240|3290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինու գավաթ «Դելիսոգա» 405մլ 6հտ ԴՑՋ074",
+    "old": 4190,
+    "new": 2990,
+    "pct": 29,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177826.png",
+    "url": "https://yerevan-city.am/shop/product-details/194060",
+    "key": "Yerevan City|id:194060|4190|2990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնային քսուք «Ֆլորմար» Փրֆեքթ Քավր.Մատ Թաչ 305",
+    "old": 4160,
+    "new": 3120,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1074780.png",
+    "url": "https://yerevan-city.am/shop/product-details/38482",
+    "key": "Yerevan City|id:38482|4160|3120"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնային քսուք «Ֆլորմար» Փրֆեքթ Քավր.Մատ Թաչ 303",
+    "old": 4160,
+    "new": 3120,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1074782.png",
+    "url": "https://yerevan-city.am/shop/product-details/38506",
+    "key": "Yerevan City|id:38506|4160|3120"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնային քսուք «Ֆլորմար» Փրֆեքթ Քավր.Մատ Թաչ 306",
+    "old": 4160,
+    "new": 3120,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1074779.png",
+    "url": "https://yerevan-city.am/shop/product-details/38521",
+    "key": "Yerevan City|id:38521|4160|3120"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնային քսուք «Ֆլորմար» Փրֆեքթ Քավր.Մատ Թաչ 304",
+    "old": 4160,
+    "new": 3120,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1074776.png",
+    "url": "https://yerevan-city.am/shop/product-details/38532",
+    "key": "Yerevan City|id:38532|4160|3120"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնային քսուք «Ֆլորմար» Փրֆեքթ Քավր.Մատ Թաչ 308",
+    "old": 4160,
+    "new": 3120,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1074778.png",
+    "url": "https://yerevan-city.am/shop/product-details/38558",
+    "key": "Yerevan City|id:38558|4160|3120"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնային քսուք «Ֆլորմար» Փրֆեքթ Քավրեյջ 121",
+    "old": 4160,
+    "new": 3120,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1074799.png",
+    "url": "https://yerevan-city.am/shop/product-details/38896",
+    "key": "Yerevan City|id:38896|4160|3120"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնային քսուք «Ֆլորմար» Փրֆեքթ Քավրեյջ 100",
+    "old": 4160,
+    "new": 3120,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1074784.png",
+    "url": "https://yerevan-city.am/shop/product-details/39052",
+    "key": "Yerevan City|id:39052|4160|3120"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնային քսուք «Ֆլորմար» Փրֆեքթ Քավրեյջ 102",
+    "old": 4160,
+    "new": 3120,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1074786.png",
+    "url": "https://yerevan-city.am/shop/product-details/39077",
+    "key": "Yerevan City|id:39077|4160|3120"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնային քսուք «Ֆլորմար» Փրֆեքթ Քավրեյջ 101",
+    "old": 4160,
+    "new": 3120,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1074785.png",
+    "url": "https://yerevan-city.am/shop/product-details/39090",
+    "key": "Yerevan City|id:39090|4160|3120"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ալկոհոլային խմիչք «Էվերեստ» խաղողի 0.7լ",
+    "old": 4160,
+    "new": 3890,
+    "pct": 6,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169137.png",
+    "url": "https://yerevan-city.am/shop/product-details/175510",
+    "key": "Yerevan City|id:175510|4160|3890"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շոկոլադե կոնֆետներ «ԱՎԿ» Տրուֆալյե կգ",
+    "old": 4150,
+    "new": 3650,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1040246.png",
+    "url": "https://yerevan-city.am/shop/product-details/548",
+    "key": "Yerevan City|id:548|4150|3650"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Իշխանի ֆիլե թույլ աղադրած «Այս Բերգ» 200գր",
+    "old": 4150,
+    "new": 2990,
+    "pct": 28,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1135938.png",
+    "url": "https://yerevan-city.am/shop/product-details/101050",
+    "key": "Yerevan City|id:101050|4150|2990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գունաներկում աքսեսուարներով",
+    "old": 4150,
+    "new": 3230,
+    "pct": 22,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175484.png",
+    "url": "https://yerevan-city.am/shop/product-details/191759",
+    "key": "Yerevan City|id:191759|4150|3230"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-22T05:47:24.886078+04:00",
+ "last_publish": "2026-12-22T06:02:43.113180+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10168,5 +10274,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-22 05:3"
+ "last_slot": "2026-12-22 06:0"
 }
