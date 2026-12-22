@@ -8141,122 +8141,14 @@
    "Yerevan City|id:175866|4290|2990": "2027-02-20",
    "Yerevan City|id:162640|4290|3490": "2027-02-20",
    "Yerevan City|id:13177|4290|3900": "2027-02-20",
-   "Yerevan City|id:11014|4290|3750": "2027-02-20"
+   "Yerevan City|id:11014|4290|3750": "2027-02-20",
+   "Yerevan City|id:6310|4290|3900": "2027-02-20",
+   "Yerevan City|id:1212|4290|3830": "2027-02-20"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Գինի կարմիր «Հին Արենի» 0.75լ",
-    "old": 5290,
-    "new": 4500,
-    "pct": 15,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1036628.png",
-    "url": "https://yerevan-city.am/shop/product-details/16666",
-    "key": "Yerevan City|id:16666|5290|4500"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Նուշ «22/24» կգ",
-    "old": 5290,
-    "new": 4790,
-    "pct": 9,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1051464.png",
-    "url": "https://yerevan-city.am/shop/product-details/1316",
-    "key": "Yerevan City|id:1316|5290|4790"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ամանորյա զարդ.ապակե «Գունդ» ոսկ.15լեդ 14սմ",
-    "old": 5150,
-    "new": 1540,
-    "pct": 70,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168794.png",
-    "url": "https://yerevan-city.am/shop/product-details/175169",
-    "key": "Yerevan City|id:175169|5150|1540"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կոնյակ «Շիրազ» 5տ 0.5լ",
-    "old": 5120,
-    "new": 4390,
-    "pct": 14,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1044325.png",
-    "url": "https://yerevan-city.am/shop/product-details/18187",
-    "key": "Yerevan City|id:18187|5120|4390"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ամանորյա հավաքածու «ԿիտԿատ» օրացույց ա/գ 208գր",
-    "old": 5120,
-    "new": 3620,
-    "pct": 29,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1159984.png",
-    "url": "https://yerevan-city.am/shop/product-details/162301",
-    "key": "Yerevan City|id:162301|5120|3620"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Բրենդի «Իջևան» ծիրանի 5տ (տուփով) 0.5լ",
-    "old": 5090,
-    "new": 4560,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1070894.png",
-    "url": "https://yerevan-city.am/shop/product-details/5940",
-    "key": "Yerevan City|id:5940|5090|4560"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գինի «Ակում» Կանգուն Ռեզ.սպիտ.քաղ.(տուբա) 0.375լ",
-    "old": 5090,
-    "new": 4490,
-    "pct": 12,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1159047.png",
-    "url": "https://yerevan-city.am/shop/product-details/161451",
-    "key": "Yerevan City|id:161451|5090|4490"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գինի սպիտակ «Արյաց» Ոսկեհատ 0․75լ",
-    "old": 5050,
-    "new": 3650,
-    "pct": 28,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1045657.png",
-    "url": "https://yerevan-city.am/shop/product-details/6405",
-    "key": "Yerevan City|id:6405|5050|3650"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գինի «365» ծիրան, կիսաքաղցր (տուփով) 0.75լ",
-    "old": 5050,
-    "new": 4220,
-    "pct": 16,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1069634.png",
-    "url": "https://yerevan-city.am/shop/product-details/14505",
-    "key": "Yerevan City|id:14505|5050|4220"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գինի վարդագույն «Արյաց» Արենի 0.75լ",
-    "old": 5050,
-    "new": 3990,
-    "pct": 21,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1058438.png",
-    "url": "https://yerevan-city.am/shop/product-details/54826",
-    "key": "Yerevan City|id:54826|5050|3990"
-   },
    {
     "store": "Yerevan City",
     "title": "Կոնյակ «Վի Ընդ Էմ» 3տ 0.5լ",
@@ -10236,12 +10128,34 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1068957.png",
     "url": "https://yerevan-city.am/shop/product-details/11014",
     "key": "Yerevan City|id:11014|4290|3750"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Փրփրուն գինի «Ջի.Փի. Շենե» Օրիգինալ, կ/չոր 0.75լ",
+    "old": 4290,
+    "new": 3900,
+    "pct": 9,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1053641.png",
+    "url": "https://yerevan-city.am/shop/product-details/6310",
+    "key": "Yerevan City|id:6310|4290|3900"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի սպիտակ «Վան Արդի» Կանգուն 0․75լ",
+    "old": 4290,
+    "new": 3830,
+    "pct": 11,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1060488.png",
+    "url": "https://yerevan-city.am/shop/product-details/1212",
+    "key": "Yerevan City|id:1212|4290|3830"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-22T05:32:35.570352+04:00",
+ "last_publish": "2026-12-22T05:47:24.886078+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10250,9 +10164,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 32,
+ "city_page": 33,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-22 05:2"
+ "last_slot": "2026-12-22 05:3"
 }
