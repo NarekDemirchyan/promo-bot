@@ -8554,122 +8554,25 @@
    "Yerevan City|id:160124|2980|2740": "2027-02-20",
    "Yerevan City|id:28819|2970|2390": "2027-02-20",
    "Yerevan City|id:102778|2970|2480": "2027-02-20",
-   "Yerevan City|id:167228|2970|2550": "2027-02-20"
+   "Yerevan City|id:167228|2970|2550": "2027-02-20",
+   "Yerevan City|id:194796|2960|2250": "2027-02-20",
+   "Yerevan City|id:9768|2950|2700": "2027-02-20",
+   "Yerevan City|id:9776|2950|2700": "2027-02-20",
+   "Yerevan City|id:14614|2950|2600": "2027-02-20",
+   "Yerevan City|id:23438|2950|2440": "2027-02-20",
+   "Yerevan City|id:70151|2950|2390": "2027-02-20",
+   "Yerevan City|id:70152|2950|2390": "2027-02-20",
+   "Yerevan City|id:70156|2950|2390": "2027-02-20",
+   "Yerevan City|id:70157|2950|2390": "2027-02-20",
+   "Yerevan City|id:70159|2950|2390": "2027-02-20",
+   "Yerevan City|id:70160|2950|2390": "2027-02-20",
+   "Yerevan City|id:70161|2950|2390": "2027-02-20",
+   "Yerevan City|id:94589|2950|2390": "2027-02-20"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Պղպեղ չիլի կգ",
-    "old": 3490,
-    "new": 2890,
-    "pct": 17,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1080810.png",
-    "url": "https://yerevan-city.am/shop/product-details/28796",
-    "key": "Yerevan City|id:28796|3490|2890"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սափրող սարք «Ժիլետ» Բլու3 Կոմֆորտ Սլալոմ 8հտ",
-    "old": 3460,
-    "new": 3040,
-    "pct": 12,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1154771.png",
-    "url": "https://yerevan-city.am/shop/product-details/155357",
-    "key": "Yerevan City|id:155357|3460|3040"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Արևածաղկի ձեթ «Պիետրո Կորիչելլի» Ֆրիջիամո 1լ",
-    "old": 3450,
-    "new": 1725,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1180866.png",
-    "url": "https://yerevan-city.am/shop/product-details/195937",
-    "key": "Yerevan City|id:195937|3450|1725"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Իշխանի և թառափի ֆիլե ս/ա «Արտֆիշ» կտր.150գր",
-    "old": 3450,
-    "new": 3070,
-    "pct": 11,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170469.png",
-    "url": "https://yerevan-city.am/shop/product-details/176831",
-    "key": "Yerevan City|id:176831|3450|3070"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մարտկոց «Դյուրասելլ» Օպտիմում ԱԱԱ 1.5Վ 6հտ",
-    "old": 3450,
-    "new": 2890,
-    "pct": 16,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1150902.png",
-    "url": "https://yerevan-city.am/shop/product-details/131373",
-    "key": "Yerevan City|id:131373|3450|2890"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մարտկոց «Դյուրասելլ» Օպտիմում ԱԱ 1.5Վ 6հտ",
-    "old": 3450,
-    "new": 2890,
-    "pct": 16,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1150901.png",
-    "url": "https://yerevan-city.am/shop/product-details/131372",
-    "key": "Yerevan City|id:131372|3450|2890"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գինի «Կարաս» Քեֆ Կանգուն, սպիտակ անապակ 0.75լ",
-    "old": 3450,
-    "new": 3100,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1149429.png",
-    "url": "https://yerevan-city.am/shop/product-details/129653",
-    "key": "Yerevan City|id:129653|3450|3100"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գինի «Կարաս» Քեֆ Արենի, կարմիր անապակ 0.75լ",
-    "old": 3450,
-    "new": 3100,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1149427.png",
-    "url": "https://yerevan-city.am/shop/product-details/129651",
-    "key": "Yerevan City|id:129651|3450|3100"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գինի սպիտակ «Լա Պլայա» Սավինյոն Բլան 0․75լ",
-    "old": 3450,
-    "new": 3100,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1042915.png",
-    "url": "https://yerevan-city.am/shop/product-details/18282",
-    "key": "Yerevan City|id:18282|3450|3100"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գինի սպիտակ «Լա Պլայա» Շարդոնե 0․75լ",
-    "old": 3450,
-    "new": 3100,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1051177.png",
-    "url": "https://yerevan-city.am/shop/product-details/13920",
-    "key": "Yerevan City|id:13920|3450|3100"
-   },
    {
     "store": "Yerevan City",
     "title": "Գինի կարմիր «Լա Պլայա» Կաբերնե Սավինյոն 0.75լ",
@@ -10616,12 +10519,155 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1162693.png",
     "url": "https://yerevan-city.am/shop/product-details/167228",
     "key": "Yerevan City|id:167228|2970|2550"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սուրճի պատիճ «ԼավԱզզա» էսպրեսսո, Ինտենսո 10x8գր",
+    "old": 2960,
+    "new": 2250,
+    "pct": 24,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178588.png",
+    "url": "https://yerevan-city.am/shop/product-details/194796",
+    "key": "Yerevan City|id:194796|2960|2250"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի կարմիր «Կանտի» Կաբերնե 0.75լ",
+    "old": 2950,
+    "new": 2700,
+    "pct": 8,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1071341.png",
+    "url": "https://yerevan-city.am/shop/product-details/9768",
+    "key": "Yerevan City|id:9768|2950|2700"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի կարմիր «Կանտի» Մերլո 0.75լ",
+    "old": 2950,
+    "new": 2700,
+    "pct": 8,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1071340.png",
+    "url": "https://yerevan-city.am/shop/product-details/9776",
+    "key": "Yerevan City|id:9776|2950|2700"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Փրփրուն գինի «Լա Ռոշ» կ/չոր 0.75լ",
+    "old": 2950,
+    "new": 2600,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1051817.png",
+    "url": "https://yerevan-city.am/shop/product-details/14614",
+    "key": "Yerevan City|id:14614|2950|2600"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Երշիկ կիսաապխտած լեհական «Միթ Ֆուդ» կգ",
+    "old": 2950,
+    "new": 2440,
+    "pct": 17,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1103144.png",
+    "url": "https://yerevan-city.am/shop/product-details/23438",
+    "key": "Yerevan City|id:23438|2950|2440"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի «Մեզոն Կաստել» Մերլո, վարդագույն չոր 0.75լ",
+    "old": 2950,
+    "new": 2390,
+    "pct": 19,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1114224.png",
+    "url": "https://yerevan-city.am/shop/product-details/70151",
+    "key": "Yerevan City|id:70151|2950|2390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի «Մեզոն Կաստել» Մերլո, կարմիր չոր 0.75լ",
+    "old": 2950,
+    "new": 2390,
+    "pct": 19,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1114223.png",
+    "url": "https://yerevan-city.am/shop/product-details/70152",
+    "key": "Yerevan City|id:70152|2950|2390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի «Մեզոն Կաստել» Պինո Նուար, կարմիր չոր 0.75լ",
+    "old": 2950,
+    "new": 2390,
+    "pct": 19,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1114219.png",
+    "url": "https://yerevan-city.am/shop/product-details/70156",
+    "key": "Yerevan City|id:70156|2950|2390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի սպիտակ «Մեզոն Կաստել» Շարդոնե, չոր 0.75լ",
+    "old": 2950,
+    "new": 2390,
+    "pct": 19,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1114218.png",
+    "url": "https://yerevan-city.am/shop/product-details/70157",
+    "key": "Yerevan City|id:70157|2950|2390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի «Մեզոն Կաստել» Սիրա, կարմիր չոր 0.75լ",
+    "old": 2950,
+    "new": 2390,
+    "pct": 19,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1114215.png",
+    "url": "https://yerevan-city.am/shop/product-details/70159",
+    "key": "Yerevan City|id:70159|2950|2390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի «Մեզոն Կաստել» Կաբ. Սավին., կարմ. չոր 0.75լ",
+    "old": 2950,
+    "new": 2390,
+    "pct": 19,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1114214.png",
+    "url": "https://yerevan-city.am/shop/product-details/70160",
+    "key": "Yerevan City|id:70160|2950|2390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի սպիտակ «Մեզոն Կաստել» Սավ.Բլան, չոր 0.75լ",
+    "old": 2950,
+    "new": 2390,
+    "pct": 19,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1114213.png",
+    "url": "https://yerevan-city.am/shop/product-details/70161",
+    "key": "Yerevan City|id:70161|2950|2390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի «Մեզոն Կաստել» Գրենաչե, կարմիր կ/քաղցր 0.75լ",
+    "old": 2950,
+    "new": 2390,
+    "pct": 19,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1131223.png",
+    "url": "https://yerevan-city.am/shop/product-details/94589",
+    "key": "Yerevan City|id:94589|2950|2390"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-22T17:20:59.432092+04:00",
+ "last_publish": "2026-12-22T17:32:33.379588+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10634,5 +10680,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-22 17:1"
+ "last_slot": "2026-12-22 17:2"
 }
