@@ -8750,7 +8750,17 @@
    "Yerevan City|id:1388|2550|2290": "2027-02-20",
    "Yerevan City|id:5957|2540|2330": "2027-02-20",
    "Yerevan City|id:192814|2530|2070": "2027-02-20",
-   "Yerevan City|id:116358|2520|2110": "2027-02-20"
+   "Yerevan City|id:116358|2520|2110": "2027-02-20",
+   "Yerevan City|id:4580|2520|2280": "2027-02-20",
+   "Yerevan City|id:13441|2520|2280": "2027-02-20",
+   "Yerevan City|id:193863|2500|2000": "2027-02-20",
+   "Yerevan City|id:14014|2490|1840": "2027-02-20",
+   "Yerevan City|id:174755|2490|1990": "2027-02-20",
+   "Yerevan City|id:23932|2490|2090": "2027-02-20",
+   "Yerevan City|id:99800|2490|1245": "2027-02-20",
+   "Yerevan City|id:99844|2490|1245": "2027-02-20",
+   "Yerevan City|id:130508|2490|1245": "2027-02-20",
+   "Yerevan City|id:161371|2490|1245": "2027-02-20"
   }
  },
  "queues": {
@@ -10845,6 +10855,116 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1146492.png",
     "url": "https://yerevan-city.am/shop/product-details/116358",
     "key": "Yerevan City|id:116358|2520|2110"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի սպիտակ «Իջևան» Նյու էդիշն կ/քաղցր 0.75լ",
+    "old": 2520,
+    "new": 2280,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1042345.png",
+    "url": "https://yerevan-city.am/shop/product-details/4580",
+    "key": "Yerevan City|id:4580|2520|2280"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի կարմիր «Իջևան» Նյու էդիշն, կ/քաղցր 0.75լ",
+    "old": 2520,
+    "new": 2280,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1048040.png",
+    "url": "https://yerevan-city.am/shop/product-details/13441",
+    "key": "Yerevan City|id:13441|2520|2280"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թխվածքաբլիթ «Սեմպեր» խնձոր ա/շ 12ամս. 80գր",
+    "old": 2500,
+    "new": 2000,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177635.png",
+    "url": "https://yerevan-city.am/shop/product-details/193863",
+    "key": "Yerevan City|id:193863|2500|2000"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոնֆետների հավաքածու «Տոֆֆիֆի» հավաքածու 250գր",
+    "old": 2490,
+    "new": 1840,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1046703.png",
+    "url": "https://yerevan-city.am/shop/product-details/14014",
+    "key": "Yerevan City|id:14014|2490|1840"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա հավաքածու «Միլկա» տեսականի 70գր",
+    "old": 2490,
+    "new": 1990,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168355.png",
+    "url": "https://yerevan-city.am/shop/product-details/174755",
+    "key": "Yerevan City|id:174755|2490|1990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Դդմի սերմեր մաքրած կգ",
+    "old": 2490,
+    "new": 2090,
+    "pct": 16,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1097204.png",
+    "url": "https://yerevan-city.am/shop/product-details/23932",
+    "key": "Yerevan City|id:23932|2490|2090"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Էլեկտրական գնդիկներ գուն.փայլատ, երկար.100լեդ 10մ",
+    "old": 2490,
+    "new": 1245,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1024675.png",
+    "url": "https://yerevan-city.am/shop/product-details/99800",
+    "key": "Yerevan City|id:99800|2490|1245"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թեյի բաժակ աման.կեր. «Ձմեռ պապ» կափ.և գդալով",
+    "old": 2490,
+    "new": 1245,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1135243.png",
+    "url": "https://yerevan-city.am/shop/product-details/99844",
+    "key": "Yerevan City|id:99844|2490|1245"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ափսե ամանորյա «Մարդուկ-ջարդուկ» կեր. 21սմ 1հտ",
+    "old": 2490,
+    "new": 1245,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1150152.png",
+    "url": "https://yerevan-city.am/shop/product-details/130508",
+    "key": "Yerevan City|id:130508|2490|1245"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա լույսեր տ.սպ. պղնձե արծ.լար 200լեդ 2մ",
+    "old": 2490,
+    "new": 1245,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1159008.png",
+    "url": "https://yerevan-city.am/shop/product-details/161371",
+    "key": "Yerevan City|id:161371|2490|1245"
    }
   ]
  },
