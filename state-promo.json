@@ -8455,122 +8455,19 @@
    "Yerevan City|id:30675|3080|2890": "2027-02-20",
    "Yerevan City|id:16558|3080|2890": "2027-02-20",
    "Yerevan City|id:15917|3080|2890": "2027-02-20",
-   "Yerevan City|id:8567|3080|2890": "2027-02-20"
+   "Yerevan City|id:8567|3080|2890": "2027-02-20",
+   "Yerevan City|id:158443|3050|2730": "2027-02-20",
+   "Yerevan City|id:51009|3050|2650": "2027-02-20",
+   "Yerevan City|id:13704|3050|2650": "2027-02-20",
+   "Yerevan City|id:9755|3050|2750": "2027-02-20",
+   "Yerevan City|id:172126|3040|2360": "2027-02-20",
+   "Yerevan City|id:195118|3030|2420": "2027-02-20",
+   "Yerevan City|id:158922|3030|2400": "2027-02-20"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Խոհանոցային էլ. կշեռք «ՖՖ1976» 5կգ 14192-66Բ",
-    "old": 3790,
-    "new": 2650,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1165230.png",
-    "url": "https://yerevan-city.am/shop/product-details/171670",
-    "key": "Yerevan City|id:171670|3790|2650"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մատուցման ափսե աման. «Աստղ» կեր.կանաչ եզր. 3հտ",
-    "old": 3790,
-    "new": 1895,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179422.png",
-    "url": "https://yerevan-city.am/shop/product-details/195617",
-    "key": "Yerevan City|id:195617|3790|1895"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մատուցման ափսե աման. «Աստղ» կեր.կարմիր եզր.3հտ",
-    "old": 3790,
-    "new": 1895,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179423.png",
-    "url": "https://yerevan-city.am/shop/product-details/195618",
-    "key": "Yerevan City|id:195618|3790|1895"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սրճաղաց «Հալեյ» 300Վտ ՀԸ-2109Ա",
-    "old": 3750,
-    "new": 2990,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1164302.png",
-    "url": "https://yerevan-city.am/shop/product-details/170586",
-    "key": "Yerevan City|id:170586|3750|2990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Շոկոլադե կոնֆետներ «Դոնիտո» Բալ կգ",
-    "old": 3750,
-    "new": 2990,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1059850.png",
-    "url": "https://yerevan-city.am/shop/product-details/17455",
-    "key": "Yerevan City|id:17455|3750|2990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Շոկոլադե կոնֆետներ «Դոնիտո» կաթնային կգ",
-    "old": 3750,
-    "new": 2990,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1059848.png",
-    "url": "https://yerevan-city.am/shop/product-details/17500",
-    "key": "Yerevan City|id:17500|3750|2990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Խաղալիք «Սուրճի սարք»",
-    "old": 3740,
-    "new": 2610,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178192.png",
-    "url": "https://yerevan-city.am/shop/product-details/194413",
-    "key": "Yerevan City|id:194413|3740|2610"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ամանորյա հավ. «Ըդվենթ օրացույց» 200գր",
-    "old": 3720,
-    "new": 3080,
-    "pct": 17,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182700.png",
-    "url": "https://yerevan-city.am/shop/product-details/197442",
-    "key": "Yerevan City|id:197442|3720|3080"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Դիմափոշի «Ֆլորմար» Լուզ Ինվիզիբլ",
-    "old": 3700,
-    "new": 2950,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1074824.png",
-    "url": "https://yerevan-city.am/shop/product-details/37607",
-    "key": "Yerevan City|id:37607|3700|2950"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Եղեսպակ կգ",
-    "old": 3690,
-    "new": 2990,
-    "pct": 19,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1156256.png",
-    "url": "https://yerevan-city.am/shop/product-details/158618",
-    "key": "Yerevan City|id:158618|3690|2990"
-   },
    {
     "store": "Yerevan City",
     "title": "Խոհանոցային հավաքածու ՔԲ181-63",
@@ -10550,12 +10447,89 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1015183.png",
     "url": "https://yerevan-city.am/shop/product-details/8567",
     "key": "Yerevan City|id:8567|3080|2890"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոնյակ «Արմա» 3տ 0.5լ",
+    "old": 3050,
+    "new": 2730,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1156079.png",
+    "url": "https://yerevan-city.am/shop/product-details/158443",
+    "key": "Yerevan City|id:158443|3050|2730"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի կարմիր «Կամար» Արենի 0.75լ",
+    "old": 3050,
+    "new": 2650,
+    "pct": 13,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1099699.png",
+    "url": "https://yerevan-city.am/shop/product-details/51009",
+    "key": "Yerevan City|id:51009|3050|2650"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի նռան «Կամար» կ/քաղցր, օրգանիկ 0.75լ",
+    "old": 3050,
+    "new": 2650,
+    "pct": 13,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1085413.png",
+    "url": "https://yerevan-city.am/shop/product-details/13704",
+    "key": "Yerevan City|id:13704|3050|2650"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շոկոլադե կոնֆետներ «Մարսիանկա» միքս կգ",
+    "old": 3050,
+    "new": 2750,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1039856.png",
+    "url": "https://yerevan-city.am/shop/product-details/9755",
+    "key": "Yerevan City|id:9755|3050|2750"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շոկ.սալիկ պրոտ. «Չիկալաբ» Սպորտ, պիստ-ղադ.ա/շ100գր",
+    "old": 3040,
+    "new": 2360,
+    "pct": 22,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1165684.png",
+    "url": "https://yerevan-city.am/shop/product-details/172126",
+    "key": "Yerevan City|id:172126|3040|2360"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Լվացքի միջոց-բարձիկ «Արիել» ունիվերսալ 10հտ",
+    "old": 3030,
+    "new": 2420,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178898.png",
+    "url": "https://yerevan-city.am/shop/product-details/195118",
+    "key": "Yerevan City|id:195118|3030|2420"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Միցելային ջուր «Լիրեն» մագնոլիա, հարթեցնող 400մլ",
+    "old": 3030,
+    "new": 2400,
+    "pct": 21,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1156565.png",
+    "url": "https://yerevan-city.am/shop/product-details/158922",
+    "key": "Yerevan City|id:158922|3030|2400"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-22T14:32:36.482214+04:00",
+ "last_publish": "2026-12-22T14:47:21.017284+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10564,9 +10538,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 44,
+ "city_page": 45,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-22 14:2"
+ "last_slot": "2026-12-22 14:3"
 }
