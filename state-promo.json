@@ -8111,122 +8111,16 @@
    "Yerevan City|id:197546|4480|3590": "2027-02-20",
    "Yerevan City|id:5946|4450|3990": "2027-02-20",
    "Yerevan City|id:91392|4450|3890": "2027-02-20",
-   "Yerevan City|id:54659|4450|3290": "2027-02-20"
+   "Yerevan City|id:54659|4450|3290": "2027-02-20",
+   "Yerevan City|id:1775|4420|3790": "2027-02-20",
+   "Yerevan City|id:101595|4410|3040": "2027-02-20",
+   "Yerevan City|id:108711|4410|3040": "2027-02-20",
+   "Yerevan City|id:53476|4390|3650": "2027-02-20"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Շոկոլադե կոնֆետներ «Կրասնայա Շապոչկա» կգ",
-    "old": 5410,
-    "new": 4910,
-    "pct": 9,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1046031.png",
-    "url": "https://yerevan-city.am/shop/product-details/15204",
-    "key": "Yerevan City|id:15204|5410|4910"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Օղի «Արխանգելսկայա» սեվերնայա վիդերժկա 0.5լ",
-    "old": 5390,
-    "new": 4750,
-    "pct": 12,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1093673.png",
-    "url": "https://yerevan-city.am/shop/product-details/4196",
-    "key": "Yerevan City|id:4196|5390|4750"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Փրփրուն գինի «Կարաս» Դյութիչ, քաղցր 0.75լ",
-    "old": 5390,
-    "new": 4950,
-    "pct": 8,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1049127.png",
-    "url": "https://yerevan-city.am/shop/product-details/2649",
-    "key": "Yerevan City|id:2649|5390|4950"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Փրփրուն գինի «Կարաս» Էքստրա բրուտ 0.75լ",
-    "old": 5390,
-    "new": 4950,
-    "pct": 8,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1053457.png",
-    "url": "https://yerevan-city.am/shop/product-details/7637",
-    "key": "Yerevan City|id:7637|5390|4950"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գինի սպիտակ «Կարաս» 0․75լ",
-    "old": 5390,
-    "new": 4950,
-    "pct": 8,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1048265.png",
-    "url": "https://yerevan-city.am/shop/product-details/16606",
-    "key": "Yerevan City|id:16606|5390|4950"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գինի կարմիր «Կարաս» 0.75լ",
-    "old": 5390,
-    "new": 4950,
-    "pct": 8,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1042128.png",
-    "url": "https://yerevan-city.am/shop/product-details/16607",
-    "key": "Yerevan City|id:16607|5390|4950"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Խոզենի «Մոյա Սեմյա» կգ",
-    "old": 5390,
-    "new": 4590,
-    "pct": 15,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1041301.png",
-    "url": "https://yerevan-city.am/shop/product-details/23995",
-    "key": "Yerevan City|id:23995|5390|4590"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կոնյակ «Այվազովսկի» 5տ (տուփով) 0.5լ",
-    "old": 5390,
-    "new": 4990,
-    "pct": 7,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1113451.png",
-    "url": "https://yerevan-city.am/shop/product-details/68542",
-    "key": "Yerevan City|id:68542|5390|4990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գինի սպիտակ «Կարաս» Մուսկատ 0․75լ",
-    "old": 5390,
-    "new": 4950,
-    "pct": 8,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1114611.png",
-    "url": "https://yerevan-city.am/shop/product-details/70619",
-    "key": "Yerevan City|id:70619|5390|4950"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գինի կարմիր «Կարաս» Արենի 0.75լ",
-    "old": 5390,
-    "new": 4950,
-    "pct": 8,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1116416.png",
-    "url": "https://yerevan-city.am/shop/product-details/73235",
-    "key": "Yerevan City|id:73235|5390|4950"
-   },
    {
     "store": "Yerevan City",
     "title": "Գինի «Կարաս» Կանգուն, սպիտակ անապակ 0.75լ",
@@ -10206,12 +10100,56 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1108891.png",
     "url": "https://yerevan-city.am/shop/product-details/54659",
     "key": "Yerevan City|id:54659|4450|3290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոնյակ «Շիրազ» 3տ (տուփով) 0.5լ",
+    "old": 4420,
+    "new": 3790,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1046290.png",
+    "url": "https://yerevan-city.am/shop/product-details/1775",
+    "key": "Yerevan City|id:1775|4420|3790"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սուրճ լուծվող «Նեսկաֆե» Կրեմա ա/տ 190գր",
+    "old": 4410,
+    "new": 3040,
+    "pct": 31,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1136486.png",
+    "url": "https://yerevan-city.am/shop/product-details/101595",
+    "key": "Yerevan City|id:101595|4410|3040"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սուրճ լուծվող «Նեսկաֆե» դասական ա/տ 190գր",
+    "old": 4410,
+    "new": 3040,
+    "pct": 31,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1141446.png",
+    "url": "https://yerevan-city.am/shop/product-details/108711",
+    "key": "Yerevan City|id:108711|4410|3040"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի սպիտակ «Ազեվեդու» Լոուրեյրու Ալբար. 0․75լ",
+    "old": 4390,
+    "new": 3650,
+    "pct": 17,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1108021.png",
+    "url": "https://yerevan-city.am/shop/product-details/53476",
+    "key": "Yerevan City|id:53476|4390|3650"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-22T04:47:37.906361+04:00",
+ "last_publish": "2026-12-22T05:04:31.636312+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10220,9 +10158,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 31,
+ "city_page": 32,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-22 04:3"
+ "last_slot": "2026-12-22 05:0"
 }
