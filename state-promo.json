@@ -8791,122 +8791,14 @@
    "Yerevan City|id:129707|2490|1245": "2027-02-20",
    "Yerevan City|id:77246|2490|1990": "2027-02-20",
    "Yerevan City|id:198229|2480|2190": "2027-02-20",
-   "Yerevan City|id:99149|2480|1240": "2027-02-20"
+   "Yerevan City|id:99149|2480|1240": "2027-02-20",
+   "Yerevan City|id:180810|2490|990": "2027-02-21",
+   "Yerevan City|id:192292|2490|2200": "2027-02-21"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Մազերի արդուկ",
-    "old": 2900,
-    "new": 1450,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183252.png",
-    "url": "https://yerevan-city.am/shop/product-details/197994",
-    "key": "Yerevan City|id:197994|2900|1450"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սուրճի բաժակներ սպիտակ 6հտ կֆ-դ",
-    "old": 2890,
-    "new": 1790,
-    "pct": 38,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1171908.png",
-    "url": "https://yerevan-city.am/shop/product-details/178239",
-    "key": "Yerevan City|id:178239|2890|1790"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Լուծվող սուրճի բաժակներ «ՄՏՀ» 6հտ 8.5x6.5 ա/ա",
-    "old": 2890,
-    "new": 1950,
-    "pct": 33,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178344.png",
-    "url": "https://yerevan-city.am/shop/product-details/194562",
-    "key": "Yerevan City|id:194562|2890|1950"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Դեմքի տոնիկ «Լորեալ» Ռեվիտալիֆտ, հիալուրոն 200մլ",
-    "old": 2890,
-    "new": 2330,
-    "pct": 19,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1146122.png",
-    "url": "https://yerevan-city.am/shop/product-details/116002",
-    "key": "Yerevan City|id:116002|2890|2330"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Չորահաց բրնձե «Լե Փեյն դե Ֆլեր» Բիո, ոսպ ա/գ 150գր",
-    "old": 2890,
-    "new": 2490,
-    "pct": 14,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1157215.png",
-    "url": "https://yerevan-city.am/shop/product-details/159542",
-    "key": "Yerevan City|id:159542|2890|2490"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Դեմքի քսուք «Լիրեն» կոլագեն, հարթեցնող 50+ 50մլ",
-    "old": 2880,
-    "new": 2290,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1156550.png",
-    "url": "https://yerevan-city.am/shop/product-details/158907",
-    "key": "Yerevan City|id:158907|2880|2290"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Դեմքի քսուք «Լիրեն» կոլագեն, ամրացնող 60+ 50մլ",
-    "old": 2880,
-    "new": 2290,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1156551.png",
-    "url": "https://yerevan-city.am/shop/product-details/158908",
-    "key": "Yerevan City|id:158908|2880|2290"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Դեմքի քսուք «Լիրեն» կոլագեն, վերականգնող 70+ 50մլ",
-    "old": 2880,
-    "new": 2290,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1156552.png",
-    "url": "https://yerevan-city.am/shop/product-details/158909",
-    "key": "Yerevan City|id:158909|2880|2290"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սննդային փաթեթ շղթայով «Ալյուֆիքս» 6լ 27x42սմ 7հտ",
-    "old": 2880,
-    "new": 2130,
-    "pct": 26,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1173404.png",
-    "url": "https://yerevan-city.am/shop/product-details/179685",
-    "key": "Yerevan City|id:179685|2880|2130"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Դեմքի հակաօքսիդանտ քսուք «Լիբրեդերմ» վիտամ.Ե 50մլ",
-    "old": 2870,
-    "new": 2350,
-    "pct": 18,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1119920.png",
-    "url": "https://yerevan-city.am/shop/product-details/77559",
-    "key": "Yerevan City|id:77559|2870|2350"
-   },
    {
     "store": "Yerevan City",
     "title": "Օղու գավաթ ոսկեգույն եզրով 6հտ Ֆ197-2",
@@ -10886,12 +10778,34 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1134594.png",
     "url": "https://yerevan-city.am/shop/product-details/99149",
     "key": "Yerevan City|id:99149|2480|1240"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տարա «Մոլինո» կլոր 12սմ",
+    "old": 2490,
+    "new": 990,
+    "pct": 60,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174544.png",
+    "url": "https://yerevan-city.am/shop/product-details/180810",
+    "key": "Yerevan City|id:180810|2490|990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գետնանուշի կարագ «Ամերիքեն Գարդեն» փափ.ա/գ 340գր",
+    "old": 2490,
+    "new": 2200,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176014.png",
+    "url": "https://yerevan-city.am/shop/product-details/192292",
+    "key": "Yerevan City|id:192292|2490|2200"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-22T23:47:42.338230+04:00",
+ "last_publish": "2026-12-23T00:02:45.122361+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -10900,9 +10814,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 56,
+ "city_page": 57,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-22 23:3"
+ "last_slot": "2026-12-23 00:0"
 }
