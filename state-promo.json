@@ -3980,7 +3980,10 @@
    "SAS|id:32142|7750|6750": "2027-01-03",
    "SAS|id:85389|480|420": "2027-01-10",
    "SAS|id:593545|10810|9890": "2027-01-11",
-   "SAS|id:2679|1120|850": "2027-01-03"
+   "SAS|id:2679|1120|850": "2027-01-03",
+   "SAS|id:822354|5450|4890": "2027-01-03",
+   "SAS|id:109645|4690|4170": "2027-01-03",
+   "SAS|id:6804|1940|1570": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -9182,122 +9185,59 @@
    "Yerevan City|id:167030|1990|1760": "2027-02-21",
    "Yerevan City|id:178316|1990|1490": "2027-02-21",
    "Yerevan City|id:191606|1990|1640": "2027-02-21",
-   "Yerevan City|id:192730|1990|1640": "2027-02-21"
+   "Yerevan City|id:192730|1990|1640": "2027-02-21",
+   "Yerevan City|id:259|1990|1710": "2027-02-21",
+   "Yerevan City|id:956|1990|1790": "2027-02-21",
+   "Yerevan City|id:2096|1990|1690": "2027-02-21",
+   "Yerevan City|id:2804|1990|1490": "2027-02-21",
+   "Yerevan City|id:4306|1990|1640": "2027-02-21",
+   "Yerevan City|id:5827|1990|1490": "2027-02-21",
+   "Yerevan City|id:6384|1990|1640": "2027-02-21",
+   "Yerevan City|id:6825|1990|1490": "2027-02-21",
+   "Yerevan City|id:7380|1990|1710": "2027-02-21",
+   "Yerevan City|id:7567|1990|995": "2027-02-21"
   }
  },
  "queues": {
-  "SAS": [],
-  "Yerevan City": [
+  "SAS": [
    {
-    "store": "Yerevan City",
-    "title": "Մազի ներկ «Քրիմ Սուփրեմե» 6.0 մուգ շիկահեր",
-    "old": 2250,
-    "new": 1990,
-    "pct": 12,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178166.png",
-    "url": "https://yerevan-city.am/shop/product-details/194392",
-    "key": "Yerevan City|id:194392|2250|1990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մազի ներկ «Քրիմ Սուփրեմե» 5.1 սառը շագանակագույն",
-    "old": 2250,
-    "new": 1990,
-    "pct": 12,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178165.png",
-    "url": "https://yerevan-city.am/shop/product-details/194391",
-    "key": "Yerevan City|id:194391|2250|1990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մազի ներկ «Քրիմ Սուփրեմե» 10.0 էկստրա բաց բլոնդ",
-    "old": 2250,
-    "new": 1990,
-    "pct": 12,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178164.png",
-    "url": "https://yerevan-city.am/shop/product-details/194390",
-    "key": "Yerevan City|id:194390|2250|1990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Խոզապուխտ բդից «Դիմով» 400գր",
-    "old": 2250,
-    "new": 1125,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1102888.png",
-    "url": "https://yerevan-city.am/shop/product-details/22212",
-    "key": "Yerevan City|id:22212|2250|1125"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ծամվող կոնֆետներ «Բի ընդ Բի» Մուսիկի, խառնուրդ կգ",
-    "old": 2250,
-    "new": 2020,
+    "store": "SAS",
+    "title": "Շոկոլադե կոնֆետների հավաքածու «Mirabell Mozarttaler» 182գ",
+    "old": 5450,
+    "new": 4890,
     "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1101934.png",
-    "url": "https://yerevan-city.am/shop/product-details/12739",
-    "key": "Yerevan City|id:12739|2250|2020"
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/nabory_konfet/822354/",
+    "unit": "",
+    "key": "SAS|id:822354|5450|4890"
    },
    {
-    "store": "Yerevan City",
-    "title": "Գարեջուր «Բալտիկա» 7 թ/տ 0.45լ 4հտ",
-    "old": 2250,
-    "new": 1900,
-    "pct": 16,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1088220.png",
-    "url": "https://yerevan-city.am/shop/product-details/1632",
-    "key": "Yerevan City|id:1632|2250|1900"
+    "store": "SAS",
+    "title": "Շոկոլադե կոնֆետների հավաքածու «Cupido» 250գ",
+    "old": 4690,
+    "new": 4170,
+    "pct": 11,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/nabory_konfet/109645/",
+    "unit": "",
+    "key": "SAS|id:109645|4690|4170"
    },
    {
-    "store": "Yerevan City",
-    "title": "Ունիվերսալ քսուք «Նիվեա» թ/տ 150մլ",
-    "old": 2240,
-    "new": 1850,
-    "pct": 17,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1031436.png",
-    "url": "https://yerevan-city.am/shop/product-details/4173",
-    "key": "Yerevan City|id:4173|2240|1850"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Նրբաբլիթ տավարի մսով «Ալեն 11» 800գր",
-    "old": 2240,
-    "new": 1790,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1164292.png",
-    "url": "https://yerevan-city.am/shop/product-details/170576",
-    "key": "Yerevan City|id:170576|2240|1790"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հյութ «Կանաչ» խնձոր, առանց շաքար 3լ",
-    "old": 2230,
-    "new": 1960,
-    "pct": 12,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1113642.png",
-    "url": "https://yerevan-city.am/shop/product-details/68883",
-    "key": "Yerevan City|id:68883|2230|1960"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սոուս «Ամ. Գարդեն» բարբեքյու, ծխ.հիկորի ա/գ 510գր",
-    "old": 2230,
-    "new": 1970,
-    "pct": 12,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176004.png",
-    "url": "https://yerevan-city.am/shop/product-details/192272",
-    "key": "Yerevan City|id:192272|2230|1970"
-   },
+    "store": "SAS",
+    "title": "Հակաքրտինքային աէրոզոլային միջոց «Nivea Extra Невидимый» 150մլ",
+    "old": 1940,
+    "new": 1570,
+    "pct": 19,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/antiperspirantt/6804/",
+    "unit": "",
+    "key": "SAS|id:6804|1940|1570"
+   }
+  ],
+  "Yerevan City": [
    {
     "store": "Yerevan City",
     "title": "Սոուս «Ամերիքան Գարդեն» բարբեքյու, չիլի ա/գ 510գր",
@@ -11277,12 +11217,122 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176460.png",
     "url": "https://yerevan-city.am/shop/product-details/192730",
     "key": "Yerevan City|id:192730|1990|1640"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մազերի մուս «Վելլաֆլեքս» փայլ և ֆիքսում №5 200մլ",
+    "old": 1990,
+    "new": 1710,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1014786.png",
+    "url": "https://yerevan-city.am/shop/product-details/259",
+    "key": "Yerevan City|id:259|1990|1710"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մակարոն-գալար «Բարիլլա» եգիպ-դարչ.բրինձ ա/գ 400գր",
+    "old": 1990,
+    "new": 1790,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1094265.png",
+    "url": "https://yerevan-city.am/shop/product-details/956",
+    "key": "Yerevan City|id:956|1990|1790"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մակարոն-փետ. «Բարիլլա» եգիպ-դարչ.բրինձ ա/գ 400գր",
+    "old": 1990,
+    "new": 1690,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1091296.png",
+    "url": "https://yerevan-city.am/shop/product-details/2096",
+    "key": "Yerevan City|id:2096|1990|1690"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պանիր բրինզա «Պրեզիդենտ» 250գր",
+    "old": 1990,
+    "new": 1490,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1049081.png",
+    "url": "https://yerevan-city.am/shop/product-details/2804",
+    "key": "Yerevan City|id:2804|1990|1490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սոուս տոմատի «Բարիլլա» բոլոնեզ ա/գ 400գր",
+    "old": 1990,
+    "new": 1640,
+    "pct": 18,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1044616.png",
+    "url": "https://yerevan-city.am/shop/product-details/4306",
+    "key": "Yerevan City|id:4306|1990|1640"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մազերի լաք «Վելլաֆլեքս» սուպեր ուժեղ ֆիք.№5 250մլ",
+    "old": 1990,
+    "new": 1490,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1032232.png",
+    "url": "https://yerevan-city.am/shop/product-details/5827",
+    "key": "Yerevan City|id:5827|1990|1490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սոուս տոմատի «Բարիլլա» նապոլետանա 400գր",
+    "old": 1990,
+    "new": 1640,
+    "pct": 18,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1045642.png",
+    "url": "https://yerevan-city.am/shop/product-details/6384",
+    "key": "Yerevan City|id:6384|1990|1640"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մազերի լաք «Վելլաֆլեքս» փայլ և ֆիքսում #5 250մլ",
+    "old": 1990,
+    "new": 1490,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1009585.png",
+    "url": "https://yerevan-city.am/shop/product-details/6825",
+    "key": "Yerevan City|id:6825|1990|1490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մազերի մուս «Վելլաֆլեքս» ծավալ մինչև 2օր №4 200մլ",
+    "old": 1990,
+    "new": 1710,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1009456.png",
+    "url": "https://yerevan-city.am/shop/product-details/7380",
+    "key": "Yerevan City|id:7380|1990|1710"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոնֆետներ «Ազովսկայա» Կովիկ, կաթնային կգ",
+    "old": 1990,
+    "new": 995,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1053447.png",
+    "url": "https://yerevan-city.am/shop/product-details/7567",
+    "key": "Yerevan City|id:7567|1990|995"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-23T10:47:03.010041+04:00",
+ "last_publish": "2026-12-23T11:03:58.420954+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -11295,5 +11345,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-23 10:3"
+ "last_slot": "2026-12-23 11:0"
 }
