@@ -8958,122 +8958,22 @@
    "Yerevan City|id:115435|2290|1650": "2027-02-21",
    "Yerevan City|id:130464|2290|1145": "2027-02-21",
    "Yerevan City|id:173453|2290|1390": "2027-02-21",
-   "Yerevan City|id:176153|2290|1600": "2027-02-21"
+   "Yerevan City|id:176153|2290|1600": "2027-02-21",
+   "Yerevan City|id:176186|2290|1600": "2027-02-21",
+   "Yerevan City|id:176493|2290|1600": "2027-02-21",
+   "Yerevan City|id:194407|2290|1600": "2027-02-21",
+   "Yerevan City|id:196593|2290|1145": "2027-02-21",
+   "Yerevan City|id:196628|2290|1145": "2027-02-21",
+   "Yerevan City|id:196639|2290|1145": "2027-02-21",
+   "Yerevan City|id:196718|2290|1490": "2027-02-21",
+   "Yerevan City|id:196774|2290|1490": "2027-02-21",
+   "Yerevan City|id:196776|2290|1145": "2027-02-21",
+   "Yerevan City|id:196990|2290|1145": "2027-02-21"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Թխվածքաբլիթ «Սեմպեր» խնձոր ա/շ 12ամս. 80գր",
-    "old": 2500,
-    "new": 2000,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177635.png",
-    "url": "https://yerevan-city.am/shop/product-details/193863",
-    "key": "Yerevan City|id:193863|2500|2000"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կոնֆետների հավաքածու «Տոֆֆիֆի» հավաքածու 250գր",
-    "old": 2490,
-    "new": 1840,
-    "pct": 26,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1046703.png",
-    "url": "https://yerevan-city.am/shop/product-details/14014",
-    "key": "Yerevan City|id:14014|2490|1840"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ամանորյա հավաքածու «Միլկա» տեսականի 70գր",
-    "old": 2490,
-    "new": 1990,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168355.png",
-    "url": "https://yerevan-city.am/shop/product-details/174755",
-    "key": "Yerevan City|id:174755|2490|1990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Դդմի սերմեր մաքրած կգ",
-    "old": 2490,
-    "new": 2090,
-    "pct": 16,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1097204.png",
-    "url": "https://yerevan-city.am/shop/product-details/23932",
-    "key": "Yerevan City|id:23932|2490|2090"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Էլեկտրական գնդիկներ գուն.փայլատ, երկար.100լեդ 10մ",
-    "old": 2490,
-    "new": 1245,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1024675.png",
-    "url": "https://yerevan-city.am/shop/product-details/99800",
-    "key": "Yerevan City|id:99800|2490|1245"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Թեյի բաժակ աման.կեր. «Ձմեռ պապ» կափ.և գդալով",
-    "old": 2490,
-    "new": 1245,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1135243.png",
-    "url": "https://yerevan-city.am/shop/product-details/99844",
-    "key": "Yerevan City|id:99844|2490|1245"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ափսե ամանորյա «Մարդուկ-ջարդուկ» կեր. 21սմ 1հտ",
-    "old": 2490,
-    "new": 1245,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1150152.png",
-    "url": "https://yerevan-city.am/shop/product-details/130508",
-    "key": "Yerevan City|id:130508|2490|1245"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ամանորյա լույսեր տ.սպ. պղնձե արծ.լար 200լեդ 2մ",
-    "old": 2490,
-    "new": 1245,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1159008.png",
-    "url": "https://yerevan-city.am/shop/product-details/161371",
-    "key": "Yerevan City|id:161371|2490|1245"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գործիքների հավաքածու 623-312",
-    "old": 2490,
-    "new": 1740,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1163009.png",
-    "url": "https://yerevan-city.am/shop/product-details/167978",
-    "key": "Yerevan City|id:167978|2490|1740"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մարմնի սկրաբ «Տուլիպ մանիա» շոկ.թխվածքաբլիթ 300գր",
-    "old": 2490,
-    "new": 1650,
-    "pct": 34,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1165165.png",
-    "url": "https://yerevan-city.am/shop/product-details/171610",
-    "key": "Yerevan City|id:171610|2490|1650"
-   },
    {
     "store": "Yerevan City",
     "title": "Մարմնի սկրաբ «Տուլիպ մանիա» մարակույա 300գր",
@@ -11053,12 +10953,122 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169768.png",
     "url": "https://yerevan-city.am/shop/product-details/176153",
     "key": "Yerevan City|id:176153|2290|1600"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տիկնիկ «Լիթլ Միլի» 92009-Գ",
+    "old": 2290,
+    "new": 1600,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169816.png",
+    "url": "https://yerevan-city.am/shop/product-details/176186",
+    "key": "Yerevan City|id:176186|2290|1600"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տիկնիկ «Լիթլ Միլի» 92009-Ջ",
+    "old": 2290,
+    "new": 1600,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170124.png",
+    "url": "https://yerevan-city.am/shop/product-details/176493",
+    "key": "Yerevan City|id:176493|2290|1600"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տիկնիկ «ՄայՄայ» 24սմ Ա202",
+    "old": 2290,
+    "new": 1600,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178186.png",
+    "url": "https://yerevan-city.am/shop/product-details/194407",
+    "key": "Yerevan City|id:194407|2290|1600"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք ապակե «Սիրտ» ոսկ. 9հտ",
+    "old": 2290,
+    "new": 1145,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181710.png",
+    "url": "https://yerevan-city.am/shop/product-details/196593",
+    "key": "Yerevan City|id:196593|2290|1145"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք ապակե «Սիրտ» կարմիր 9հտ",
+    "old": 2290,
+    "new": 1145,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181848.png",
+    "url": "https://yerevan-city.am/shop/product-details/196628",
+    "key": "Yerevan City|id:196628|2290|1145"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա զարդ.կեր. «Ձի ճոճաթոռով» 13սմ",
+    "old": 2290,
+    "new": 1145,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181755.png",
+    "url": "https://yerevan-city.am/shop/product-details/196639",
+    "key": "Yerevan City|id:196639|2290|1145"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մոմ ամանորյա «Տոնածառ» կանաչ, լույսով 11սմ",
+    "old": 2290,
+    "new": 1490,
+    "pct": 35,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181957.png",
+    "url": "https://yerevan-city.am/shop/product-details/196718",
+    "key": "Yerevan City|id:196718|2290|1490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մոմ ամանորյա «Տոնածառ» ոսկե.լույսով 11սմ",
+    "old": 2290,
+    "new": 1490,
+    "pct": 35,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182025.png",
+    "url": "https://yerevan-city.am/shop/product-details/196774",
+    "key": "Yerevan City|id:196774|2290|1490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա զարդ. կեր. «Թռչուն» 16սմ",
+    "old": 2290,
+    "new": 1145,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182027.png",
+    "url": "https://yerevan-city.am/shop/product-details/196776",
+    "key": "Yerevan City|id:196776|2290|1145"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պիալա ամանորյա կեր. «Փաթիլ» Տոնածառ 21х23սմ",
+    "old": 2290,
+    "new": 1145,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182241.png",
+    "url": "https://yerevan-city.am/shop/product-details/196990",
+    "key": "Yerevan City|id:196990|2290|1145"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-23T04:47:27.491962+04:00",
+ "last_publish": "2026-12-23T05:03:26.304677+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -11071,5 +11081,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-23 04:3"
+ "last_slot": "2026-12-23 05:0"
 }
