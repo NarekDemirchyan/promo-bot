@@ -9605,122 +9605,15 @@
    "Yerevan City|id:6893|1670|1560": "2027-02-21",
    "Yerevan City|id:194999|1660|1480": "2027-02-21",
    "Yerevan City|id:194998|1660|1520": "2027-02-21",
-   "Yerevan City|id:194997|1660|1520": "2027-02-21"
+   "Yerevan City|id:194997|1660|1520": "2027-02-21",
+   "Yerevan City|id:194996|1660|1480": "2027-02-21",
+   "Yerevan City|id:162537|1660|1570": "2027-02-21",
+   "Yerevan City|id:196284|1650|1390": "2027-02-21"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Մարտկոց «Էներջայզեր» Մաքս պլյուս ԱԱԱ 1.5Վ 3+1հտ",
-    "old": 1880,
-    "new": 940,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1087412.png",
-    "url": "https://yerevan-city.am/shop/product-details/17889",
-    "key": "Yerevan City|id:17889|1880|940"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ձեռքերի քսուք «Նիվեա» սնուցում և խնամք, նուշի յուղով 100մլ",
-    "old": 1880,
-    "new": 1580,
-    "pct": 16,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1071154.png",
-    "url": "https://yerevan-city.am/shop/product-details/38380",
-    "key": "Yerevan City|id:38380|1880|1580"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ատամի խոզանակ «Գամ» Ակտիվիտալ սոֆտ, կափարիչով",
-    "old": 1880,
-    "new": 1490,
-    "pct": 21,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1119654.png",
-    "url": "https://yerevan-city.am/shop/product-details/77199",
-    "key": "Yerevan City|id:77199|1880|1490"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ատամի խոզանակ «Գամ» Ակտիվիտալ մեդիում կափարիչով",
-    "old": 1880,
-    "new": 1490,
-    "pct": 21,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1119645.png",
-    "url": "https://yerevan-city.am/shop/product-details/77206",
-    "key": "Yerevan City|id:77206|1880|1490"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Բալ սառեցված «Պլանետա վիտամինով» 250գր",
-    "old": 1880,
-    "new": 1390,
-    "pct": 26,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1160247.png",
-    "url": "https://yerevan-city.am/shop/product-details/162568",
-    "key": "Yerevan City|id:162568|1880|1390"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Պրոտ.պանիր «Զոլոտո Եվրոպի» Բարձր Պրոտեին 125գր",
-    "old": 1875,
-    "new": 1700,
-    "pct": 9,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177055.png",
-    "url": "https://yerevan-city.am/shop/product-details/193305",
-    "key": "Yerevan City|id:193305|1875|1700"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հիգիենիկ շրթներկ «Լիբրեդերմ» այեվիտ յուղոտ 4գր",
-    "old": 1870,
-    "new": 1490,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1120008.png",
-    "url": "https://yerevan-city.am/shop/product-details/77655",
-    "key": "Yerevan City|id:77655|1870|1490"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տիկնիկ",
-    "old": 1870,
-    "new": 1300,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178187.png",
-    "url": "https://yerevan-city.am/shop/product-details/194408",
-    "key": "Yerevan City|id:194408|1870|1300"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Նկարչական տախտակ 16 գունավոր 400",
-    "old": 1870,
-    "new": 1300,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178231.png",
-    "url": "https://yerevan-city.am/shop/product-details/194457",
-    "key": "Yerevan City|id:194457|1870|1300"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գինի «Վեդի Ալկո» Գ.Վերնաշեն, վարդ.կ/քաղցր 0.75լ",
-    "old": 1870,
-    "new": 1690,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1164004.png",
-    "url": "https://yerevan-city.am/shop/product-details/170272",
-    "key": "Yerevan City|id:170272|1870|1690"
-   },
    {
     "store": "Yerevan City",
     "title": "Եգիպտացորենի ձեթ «Գոլետո» 1լ",
@@ -11700,12 +11593,45 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178805.png",
     "url": "https://yerevan-city.am/shop/product-details/194997",
     "key": "Yerevan City|id:194997|1660|1520"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ձիթապտուղ կանաչ «Օտ Գուրմանա» կորնիշոն. ա/տ 370մլ",
+    "old": 1660,
+    "new": 1480,
+    "pct": 11,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178804.png",
+    "url": "https://yerevan-city.am/shop/product-details/194996",
+    "key": "Yerevan City|id:194996|1660|1480"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մուրաբա «Իջևան» ծիրանի 600գր",
+    "old": 1660,
+    "new": 1570,
+    "pct": 5,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1160214.png",
+    "url": "https://yerevan-city.am/shop/product-details/162537",
+    "key": "Yerevan City|id:162537|1660|1570"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հոտազերծիչ տղ. «Նիվեա» Էպիկ նայթ, սև-սպիտակ 150մլ",
+    "old": 1650,
+    "new": 1390,
+    "pct": 16,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181399.png",
+    "url": "https://yerevan-city.am/shop/product-details/196284",
+    "key": "Yerevan City|id:196284|1650|1390"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-23T23:02:45.130739+04:00",
+ "last_publish": "2026-12-23T23:17:29.193058+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -11714,9 +11640,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 82,
+ "city_page": 83,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-23 23:0"
+ "last_slot": "2026-12-23 23:1"
 }
