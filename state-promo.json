@@ -9152,122 +9152,22 @@
    "Yerevan City|id:194338|2050|1910": "2027-02-21",
    "Yerevan City|id:194337|2050|1910": "2027-02-21",
    "Yerevan City|id:192437|2050|1910": "2027-02-21",
-   "Yerevan City|id:192435|2050|1910": "2027-02-21"
+   "Yerevan City|id:192435|2050|1910": "2027-02-21",
+   "Yerevan City|id:100106|2070|1390": "2027-02-21",
+   "Yerevan City|id:14060|2050|1910": "2027-02-21",
+   "Yerevan City|id:14947|2050|1910": "2027-02-21",
+   "Yerevan City|id:16087|2050|1910": "2027-02-21",
+   "Yerevan City|id:16398|2050|1490": "2027-02-21",
+   "Yerevan City|id:90349|2050|1910": "2027-02-21",
+   "Yerevan City|id:90388|2050|1910": "2027-02-21",
+   "Yerevan City|id:172746|2050|1720": "2027-02-21",
+   "Yerevan City|id:172747|2050|1720": "2027-02-21",
+   "Yerevan City|id:179686|2050|1410": "2027-02-21"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Տիկնիկ «Լիթլ Միլի» 92009-Ջ",
-    "old": 2290,
-    "new": 1600,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170124.png",
-    "url": "https://yerevan-city.am/shop/product-details/176493",
-    "key": "Yerevan City|id:176493|2290|1600"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տիկնիկ «ՄայՄայ» 24սմ Ա202",
-    "old": 2290,
-    "new": 1600,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178186.png",
-    "url": "https://yerevan-city.am/shop/product-details/194407",
-    "key": "Yerevan City|id:194407|2290|1600"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղալիք ապակե «Սիրտ» ոսկ. 9հտ",
-    "old": 2290,
-    "new": 1145,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181710.png",
-    "url": "https://yerevan-city.am/shop/product-details/196593",
-    "key": "Yerevan City|id:196593|2290|1145"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղալիք ապակե «Սիրտ» կարմիր 9հտ",
-    "old": 2290,
-    "new": 1145,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181848.png",
-    "url": "https://yerevan-city.am/shop/product-details/196628",
-    "key": "Yerevan City|id:196628|2290|1145"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ամանորյա զարդ.կեր. «Ձի ճոճաթոռով» 13սմ",
-    "old": 2290,
-    "new": 1145,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181755.png",
-    "url": "https://yerevan-city.am/shop/product-details/196639",
-    "key": "Yerevan City|id:196639|2290|1145"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մոմ ամանորյա «Տոնածառ» կանաչ, լույսով 11սմ",
-    "old": 2290,
-    "new": 1490,
-    "pct": 35,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181957.png",
-    "url": "https://yerevan-city.am/shop/product-details/196718",
-    "key": "Yerevan City|id:196718|2290|1490"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մոմ ամանորյա «Տոնածառ» ոսկե.լույսով 11սմ",
-    "old": 2290,
-    "new": 1490,
-    "pct": 35,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182025.png",
-    "url": "https://yerevan-city.am/shop/product-details/196774",
-    "key": "Yerevan City|id:196774|2290|1490"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ամանորյա զարդ. կեր. «Թռչուն» 16սմ",
-    "old": 2290,
-    "new": 1145,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182027.png",
-    "url": "https://yerevan-city.am/shop/product-details/196776",
-    "key": "Yerevan City|id:196776|2290|1145"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Պիալա ամանորյա կեր. «Փաթիլ» Տոնածառ 21х23սմ",
-    "old": 2290,
-    "new": 1145,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182241.png",
-    "url": "https://yerevan-city.am/shop/product-details/196990",
-    "key": "Yerevan City|id:196990|2290|1145"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մարտկոց «Դյուրասելլ» 9Վ 1հտ",
-    "old": 2270,
-    "new": 1910,
-    "pct": 16,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1021105.png",
-    "url": "https://yerevan-city.am/shop/product-details/6045",
-    "key": "Yerevan City|id:6045|2270|1910"
-   },
    {
     "store": "Yerevan City",
     "title": "Մարտկոց «Էներջայզեր» Մաքս ԱԱԱ 1.5Վ 4+2հտ",
@@ -11247,12 +11147,122 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176169.png",
     "url": "https://yerevan-city.am/shop/product-details/192435",
     "key": "Yerevan City|id:192435|2050|1910"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ձիթապտուղ կանաչ «Ֆեդերիչի» խոշոր, ա/կ 300գր",
+    "old": 2070,
+    "new": 1390,
+    "pct": 33,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1135346.png",
+    "url": "https://yerevan-city.am/shop/product-details/100106",
+    "key": "Yerevan City|id:100106|2070|1390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շամպուն «Էլսև» Գույնի փորձագետ 400մլ",
+    "old": 2050,
+    "new": 1910,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1035043.png",
+    "url": "https://yerevan-city.am/shop/product-details/14060",
+    "key": "Yerevan City|id:14060|2050|1910"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շամպուն «Էլսև» 6 յուղերի շքեղություն 400մլ",
+    "old": 2050,
+    "new": 1910,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1011462.png",
+    "url": "https://yerevan-city.am/shop/product-details/14947",
+    "key": "Yerevan City|id:14947|2050|1910"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շամպուն «Էլսև» Ուլտրա ճկուն 400մլ",
+    "old": 2050,
+    "new": 1910,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1033169.png",
+    "url": "https://yerevan-city.am/shop/product-details/16087",
+    "key": "Yerevan City|id:16087|2050|1910"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կտավատի ձեթ «Մասլյանի Կորոլ» 0.35լ",
+    "old": 2050,
+    "new": 1490,
+    "pct": 27,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1048149.png",
+    "url": "https://yerevan-city.am/shop/product-details/16398",
+    "key": "Yerevan City|id:16398|2050|1490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շամպուն «Էլսև» Հիալուրոնային հավելում 400մլ",
+    "old": 2050,
+    "new": 1910,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1127351.png",
+    "url": "https://yerevan-city.am/shop/product-details/90349",
+    "key": "Yerevan City|id:90349|2050|1910"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շամպուն «Էլսև» Լիարժեք վերականգնում 5 400մլ",
+    "old": 2050,
+    "new": 1910,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1000605.png",
+    "url": "https://yerevan-city.am/shop/product-details/90388",
+    "key": "Yerevan City|id:90388|2050|1910"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շամպուն «Պանտին Պրո-Վ» հարթ և մետաքսյա 3/1 325մլ",
+    "old": 2050,
+    "new": 1720,
+    "pct": 16,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1166336.png",
+    "url": "https://yerevan-city.am/shop/product-details/172746",
+    "key": "Yerevan City|id:172746|2050|1720"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շամպուն «Պանտին Պրո-Վ» հիմնական սնուց. 3/1 325մլ",
+    "old": 2050,
+    "new": 1720,
+    "pct": 16,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1166337.png",
+    "url": "https://yerevan-city.am/shop/product-details/172747",
+    "key": "Yerevan City|id:172747|2050|1720"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թուղթ թխուկի համար «Ալյուֆիքս» 33x42սմ 50լ",
+    "old": 2050,
+    "new": 1410,
+    "pct": 31,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1173405.png",
+    "url": "https://yerevan-city.am/shop/product-details/179686",
+    "key": "Yerevan City|id:179686|2050|1410"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-23T10:02:46.634579+04:00",
+ "last_publish": "2026-12-23T10:17:29.359817+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -11265,5 +11275,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-23 10:0"
+ "last_slot": "2026-12-23 10:1"
 }
