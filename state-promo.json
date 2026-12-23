@@ -9089,122 +9089,22 @@
    "Yerevan City|id:174280|2125|1930": "2027-02-21",
    "Yerevan City|id:162567|2120|1590": "2027-02-21",
    "Yerevan City|id:11599|2120|1790": "2027-02-21",
-   "Yerevan City|id:9459|2110|1890": "2027-02-21"
+   "Yerevan City|id:9459|2110|1890": "2027-02-21",
+   "Yerevan City|id:197250|2110|1680": "2027-02-21",
+   "Yerevan City|id:196456|2110|1680": "2027-02-21",
+   "Yerevan City|id:174557|2110|1680": "2027-02-21",
+   "Yerevan City|id:174559|2110|1680": "2027-02-21",
+   "Yerevan City|id:174560|2110|1680": "2027-02-21",
+   "Yerevan City|id:1193|2100|1890": "2027-02-21",
+   "Yerevan City|id:171691|2100|1960": "2027-02-21",
+   "Yerevan City|id:171692|2100|1960": "2027-02-21",
+   "Yerevan City|id:78825|2090|1650": "2027-02-21",
+   "Yerevan City|id:51001|2090|1510": "2027-02-21"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Մազի ներկ «Լորեալ» Էքսելանց 10.21 շիկահեր-սադափ",
-    "old": 2330,
-    "new": 2160,
-    "pct": 7,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1089045.png",
-    "url": "https://yerevan-city.am/shop/product-details/13274",
-    "key": "Yerevan City|id:13274|2330|2160"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մազի ներկ «Լորեալ» Էքսելանց 600 մուգ բլոնդ",
-    "old": 2330,
-    "new": 2160,
-    "pct": 7,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1089044.png",
-    "url": "https://yerevan-city.am/shop/product-details/13299",
-    "key": "Yerevan City|id:13299|2330|2160"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ներկ մազերի համար «Լորեալ» Էքսելանց 100 սև",
-    "old": 2330,
-    "new": 2160,
-    "pct": 7,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1089040.png",
-    "url": "https://yerevan-city.am/shop/product-details/29754",
-    "key": "Yerevan City|id:29754|2330|2160"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մազի ներկ «Լորեալ» Էքսելանց 200 մուգ դարչնագույն",
-    "old": 2330,
-    "new": 2160,
-    "pct": 7,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1089041.png",
-    "url": "https://yerevan-city.am/shop/product-details/29756",
-    "key": "Yerevan City|id:29756|2330|2160"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մազի ներկ «Լորեալ» Էքսելանց 4.15 սառցե շոկոլադ",
-    "old": 2330,
-    "new": 2160,
-    "pct": 7,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1089046.png",
-    "url": "https://yerevan-city.am/shop/product-details/29769",
-    "key": "Yerevan City|id:29769|2330|2160"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ներկ մազերի համար «Լորեալ» Էքսելանց 400 շագանակ",
-    "old": 2330,
-    "new": 2160,
-    "pct": 7,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1089042.png",
-    "url": "https://yerevan-city.am/shop/product-details/48711",
-    "key": "Yerevan City|id:48711|2330|2160"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մազի ներկ «Լորեալ» Էքսելանց 500 բաց շագանակագ.",
-    "old": 2330,
-    "new": 2160,
-    "pct": 7,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1089043.png",
-    "url": "https://yerevan-city.am/shop/product-details/48725",
-    "key": "Yerevan City|id:48725|2330|2160"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մազի ներկ «Լորեալ» Էքսելանց 03 բաց մոխրագ. բլոնդ",
-    "old": 2330,
-    "new": 2160,
-    "pct": 7,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1106165.png",
-    "url": "https://yerevan-city.am/shop/product-details/48728",
-    "key": "Yerevan City|id:48728|2330|2160"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մազի ներկ «Լորեալ» Էքսելանց 300 մուգ շագանակագ.",
-    "old": 2330,
-    "new": 2160,
-    "pct": 7,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1106166.png",
-    "url": "https://yerevan-city.am/shop/product-details/48729",
-    "key": "Yerevan City|id:48729|2330|2160"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մազի ներկ «Լորեալ» Էքսելանց 4.02 պտղատու շագանակ",
-    "old": 2330,
-    "new": 2160,
-    "pct": 7,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1106167.png",
-    "url": "https://yerevan-city.am/shop/product-details/48730",
-    "key": "Yerevan City|id:48730|2330|2160"
-   },
    {
     "store": "Yerevan City",
     "title": "Մազի ներկ «Լորեալ» Էքսելանց 4.54 հարուստ պղնձագ",
@@ -11184,12 +11084,122 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1071175.png",
     "url": "https://yerevan-city.am/shop/product-details/9459",
     "key": "Yerevan City|id:9459|2110|1890"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Եղեսպակի սերմեր «Գուրմետ» 350գր",
+    "old": 2110,
+    "new": 1680,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182504.png",
+    "url": "https://yerevan-city.am/shop/product-details/197250",
+    "key": "Yerevan City|id:197250|2110|1680"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սպիտակեղենի կոնդից. «Լենոր» Բալենու ծաղիկ 675մլ",
+    "old": 2110,
+    "new": 1680,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181570.png",
+    "url": "https://yerevan-city.am/shop/product-details/196456",
+    "key": "Yerevan City|id:196456|2110|1680"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սպիտակեղենի կոնդ. «Լենոր» գարնան զարթոնք 798մլ",
+    "old": 2110,
+    "new": 1680,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168149.png",
+    "url": "https://yerevan-city.am/shop/product-details/174557",
+    "key": "Yerevan City|id:174557|2110|1680"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սպիտակեղենի կոնդ. «Լենոր» լոտոս-ադամ.թուզ 675մլ",
+    "old": 2110,
+    "new": 1680,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168161.png",
+    "url": "https://yerevan-city.am/shop/product-details/174559",
+    "key": "Yerevan City|id:174559|2110|1680"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մանկ.սպիտակ.կոնդ. «Լենոր» զգայուն մաշկի 798մլ",
+    "old": 2110,
+    "new": 1680,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168162.png",
+    "url": "https://yerevan-city.am/shop/product-details/174560",
+    "key": "Yerevan City|id:174560|2110|1680"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սինյուգա եփած ռուսական «ԲիԷլլա» կգ",
+    "old": 2100,
+    "new": 1890,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1084849.png",
+    "url": "https://yerevan-city.am/shop/product-details/1193",
+    "key": "Yerevan City|id:1193|2100|1890"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ձիթապտուղ սև «Ակորսա» ա/տ 950գր",
+    "old": 2100,
+    "new": 1960,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1165244.png",
+    "url": "https://yerevan-city.am/shop/product-details/171691",
+    "key": "Yerevan City|id:171691|2100|1960"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ձիթապտուղ կանաչ «Ակորսա» ա/տ 950գր",
+    "old": 2100,
+    "new": 1960,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1165245.png",
+    "url": "https://yerevan-city.am/shop/product-details/171692",
+    "key": "Yerevan City|id:171692|2100|1960"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պանիր բրի «Իլ դե Ֆրանս» կտրատած 150գր",
+    "old": 2090,
+    "new": 1650,
+    "pct": 21,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1093290.png",
+    "url": "https://yerevan-city.am/shop/product-details/78825",
+    "key": "Yerevan City|id:78825|2090|1650"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սև պղպեղ «Կոտանի» (աղացով) 36գր",
+    "old": 2090,
+    "new": 1510,
+    "pct": 28,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1044836.png",
+    "url": "https://yerevan-city.am/shop/product-details/51001",
+    "key": "Yerevan City|id:51001|2090|1510"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-23T08:02:45.774385+04:00",
+ "last_publish": "2026-12-23T08:17:27.978828+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -11202,5 +11212,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-23 08:0"
+ "last_slot": "2026-12-23 08:1"
 }
