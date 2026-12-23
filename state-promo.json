@@ -9069,7 +9069,12 @@
    "Yerevan City|id:70503|2150|1990": "2027-02-21",
    "Yerevan City|id:162533|2150|2040": "2027-02-21",
    "Yerevan City|id:162535|2150|2040": "2027-02-21",
-   "Yerevan City|id:162536|2150|2040": "2027-02-21"
+   "Yerevan City|id:162536|2150|2040": "2027-02-21",
+   "Yerevan City|id:169266|2150|1970": "2027-02-21",
+   "Yerevan City|id:169267|2150|1970": "2027-02-21",
+   "Yerevan City|id:466|2150|1990": "2027-02-21",
+   "Yerevan City|id:173965|2150|1490": "2027-02-21",
+   "Yerevan City|id:8236|2140|1070": "2027-02-21"
   }
  },
  "queues": {
@@ -11164,6 +11169,61 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1160213.png",
     "url": "https://yerevan-city.am/shop/product-details/162536",
     "key": "Yerevan City|id:162536|2150|2040"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի «Արտաշատ» սպիտակ անապակ 0.75լ",
+    "old": 2150,
+    "new": 1970,
+    "pct": 8,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1163153.png",
+    "url": "https://yerevan-city.am/shop/product-details/169266",
+    "key": "Yerevan City|id:169266|2150|1970"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի կարմիր «Արտաշատ» 0.75լ",
+    "old": 2150,
+    "new": 1970,
+    "pct": 8,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1163154.png",
+    "url": "https://yerevan-city.am/shop/product-details/169267",
+    "key": "Yerevan City|id:169267|2150|1970"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հարելու սերուցք «Մաստեր Մարտինի» Դեկոր Ափ 27% 1լ",
+    "old": 2150,
+    "new": 1990,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1033671.png",
+    "url": "https://yerevan-city.am/shop/product-details/466",
+    "key": "Yerevan City|id:466|2150|1990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Երաժշտական մեքենա «Դինոզավր» ՍՏ1201-10",
+    "old": 2150,
+    "new": 1490,
+    "pct": 31,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167567.png",
+    "url": "https://yerevan-city.am/shop/product-details/173965",
+    "key": "Yerevan City|id:173965|2150|1490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մարտկոց «Էներջայզեր» Ալկալայն Փաուեր Ց 1.5Վ 2հտ",
+    "old": 2140,
+    "new": 1070,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1070788.png",
+    "url": "https://yerevan-city.am/shop/product-details/8236",
+    "key": "Yerevan City|id:8236|2140|1070"
    }
   ]
  },
@@ -11178,7 +11238,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 66,
+ "city_page": 67,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
