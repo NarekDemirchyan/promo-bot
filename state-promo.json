@@ -9431,60 +9431,19 @@
    "Yerevan City|id:5754|1790|1590": "2027-02-21",
    "Yerevan City|id:6012|1790|990": "2027-02-21",
    "Yerevan City|id:9024|1790|1490": "2027-02-21",
-   "Yerevan City|id:71976|1790|890": "2027-02-21"
+   "Yerevan City|id:71976|1790|890": "2027-02-21",
+   "Yerevan City|id:74233|1790|990": "2027-02-21",
+   "Yerevan City|id:108578|1790|1370": "2027-02-21",
+   "Yerevan City|id:108582|1790|1370": "2027-02-21",
+   "Yerevan City|id:130206|1790|895": "2027-02-21",
+   "Yerevan City|id:154218|1790|1390": "2027-02-21",
+   "Yerevan City|id:155205|1790|1150": "2027-02-21",
+   "Yerevan City|id:158466|1790|1650": "2027-02-21",
+   "Yerevan City|id:159538|1790|1490": "2027-02-21"
   }
  },
  "queues": {
-  "SAS": [
-   {
-    "store": "SAS",
-    "title": "Շոկոլադե կոնֆետների հավաքածու «Baratti & Milano Cremino Classico» 40գ",
-    "old": 8750,
-    "new": 6130,
-    "pct": 30,
-    "until": "30.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/nabory_konfet/907697/",
-    "unit": "",
-    "key": "SAS|id:907697|8750|6130"
-   },
-   {
-    "store": "SAS",
-    "title": "Մակարոն «Delverde Pennoni №31» 500գ",
-    "old": 870,
-    "new": 820,
-    "pct": 6,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/makaronyy/768907/",
-    "unit": "",
-    "key": "SAS|id:768907|870|820"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամենօրյա միջադիրներ «Libresse Light» 32հատ",
-    "old": 1190,
-    "new": 1050,
-    "pct": 12,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/dlya_intimnoy_gigieny2/145226/",
-    "unit": "",
-    "key": "SAS|id:145226|1190|1050"
-   },
-   {
-    "store": "SAS",
-    "title": "Նեկտար մրգային «Սիս» 1.65լ",
-    "old": 950,
-    "new": 870,
-    "pct": 8,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/sok/4288/",
-    "unit": "",
-    "key": "SAS|id:4288|950|870"
-   }
-  ],
+  "SAS": [],
   "Yerevan City": [
    {
     "store": "Yerevan City",
@@ -11575,12 +11534,100 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1115360.png",
     "url": "https://yerevan-city.am/shop/product-details/71976",
     "key": "Yerevan City|id:71976|1790|890"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տղամարդու վարտիք «Ալեքս» բորդո 2ԻքսԼ Մ1104",
+    "old": 1790,
+    "new": 990,
+    "pct": 45,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1033120.png",
+    "url": "https://yerevan-city.am/shop/product-details/74233",
+    "key": "Yerevan City|id:74233|1790|990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հոտազերծիչ սթիք «Նիվեա» փոշու էֆֆեկտ, թարմություն 50մլ",
+    "old": 1790,
+    "new": 1370,
+    "pct": 23,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1141315.png",
+    "url": "https://yerevan-city.am/shop/product-details/108578",
+    "key": "Yerevan City|id:108578|1790|1370"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հոտազերծիչ սթիք «Նիվեա» սև և սպիտակ, մաքրություն 50մլ",
+    "old": 1790,
+    "new": 1370,
+    "pct": 23,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1141319.png",
+    "url": "https://yerevan-city.am/shop/product-details/108582",
+    "key": "Yerevan City|id:108582|1790|1370"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա զարդարանք «Ճտքակոշիկ» պատկերներով 45սմ",
+    "old": 1790,
+    "new": 895,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1149981.png",
+    "url": "https://yerevan-city.am/shop/product-details/130206",
+    "key": "Yerevan City|id:130206|1790|895"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Լվացքի հեղուկ «ԷյԲիՍԻ» գուն.հագուստի համ. 1500մլ",
+    "old": 1790,
+    "new": 1390,
+    "pct": 22,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1154344.png",
+    "url": "https://yerevan-city.am/shop/product-details/154218",
+    "key": "Yerevan City|id:154218|1790|1390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Չիպս «Լեյս» վարունգ 90գր",
+    "old": 1790,
+    "new": 1150,
+    "pct": 36,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1154618.png",
+    "url": "https://yerevan-city.am/shop/product-details/155205",
+    "key": "Yerevan City|id:155205|1790|1150"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոնյակ «Արմա» 5տ 0.25լ",
+    "old": 1790,
+    "new": 1650,
+    "pct": 8,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1156102.png",
+    "url": "https://yerevan-city.am/shop/product-details/158466",
+    "key": "Yerevan City|id:158466|1790|1650"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Չորահաց բրնձե «Մա ՎԻ» Բիո ա/գ 130գր",
+    "old": 1790,
+    "new": 1490,
+    "pct": 17,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1157210.png",
+    "url": "https://yerevan-city.am/shop/product-details/159538",
+    "key": "Yerevan City|id:159538|1790|1490"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-23T18:04:37.054209+04:00",
+ "last_publish": "2026-12-23T18:18:05.568131+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -11589,9 +11636,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 77,
+ "city_page": 78,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-23 18:0"
+ "last_slot": "2026-12-23 18:1"
 }
