@@ -9586,126 +9586,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Խաղալիք-կոնստրուկտոր «Lego Speed Campions Bugatti»",
-    "old": 17430,
-    "new": 11850,
-    "pct": 32,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/poznavatelnye_intellektualnye_igry/923123/",
-    "unit": "",
-    "key": "SAS|id:923123|17430|11850"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա լույսեր 3մ",
-    "old": 2390,
-    "new": 1670,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/853922/",
-    "unit": "",
-    "key": "SAS|id:853922|2390|1670"
-   },
-   {
-    "store": "SAS",
-    "title": "Շոկոլադե կոնֆետների հավաքածու «Paradox» 80գ±5",
-    "old": 5250,
-    "new": 4090,
-    "pct": 22,
-    "until": "07.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/nabory_konfet/842023/",
-    "unit": "",
-    "key": "SAS|id:842023|5250|4090"
-   },
-   {
-    "store": "SAS",
-    "title": "Սպասք լվանալու հեղուկ «Շոլասսի» 500մլ",
-    "old": 920,
-    "new": 690,
-    "pct": 25,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/sredstva_dlya_posudy/674278/",
-    "unit": "",
-    "key": "SAS|id:674278|920|690"
-   },
-   {
-    "store": "SAS",
-    "title": "Օղի «Чистая Капля» 0.5լ",
-    "old": 5450,
-    "new": 5150,
-    "pct": 6,
-    "until": "08.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/importnoe/619071/",
-    "unit": "",
-    "key": "SAS|id:619071|5450|5150"
-   },
-   {
-    "store": "SAS",
-    "title": "Պատիճ սուրճի «Coffesso Vanilla Gusto» 10 հատ, 50գ",
-    "old": 2370,
-    "new": 2250,
-    "pct": 5,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/drugoy/384722/",
-    "unit": "",
-    "key": "SAS|id:384722|2370|2250"
-   },
-   {
-    "store": "SAS",
-    "title": "Լվացքի փոշի սպիտակ «Ariel Touch of Lenor» 450գ",
-    "old": 1050,
-    "new": 860,
-    "pct": 18,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/stiralnyy_poroshok/142845/",
-    "unit": "",
-    "key": "SAS|id:142845|1050|860"
-   },
-   {
-    "store": "SAS",
-    "title": "Ատամի մածուկ «Parodontax» 50մլ",
-    "old": 2250,
-    "new": 1780,
-    "pct": 21,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/dlya_polosti_rta/129724/",
-    "unit": "",
-    "key": "SAS|id:129724|2250|1780"
-   },
-   {
-    "store": "SAS",
-    "title": "Շոկոլադե կոնֆետների հավաքածու «Մարկ Սևունի Ավանգարդ» 185գ",
-    "old": 3570,
-    "new": 2990,
-    "pct": 16,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/nabory_konfet/111468/",
-    "unit": "",
-    "key": "SAS|id:111468|3570|2990"
-   },
-   {
-    "store": "SAS",
-    "title": "Շոկոլադե կոնֆետների հավաքածու «Hamlet» 500գ",
-    "old": 14400,
-    "new": 12700,
-    "pct": 12,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/nabory_konfet/111227/",
-    "unit": "",
-    "key": "SAS|id:111227|14400|12700"
-   },
-   {
-    "store": "SAS",
     "title": "Էլեկտրական մարտկոց «Energizer Maximum Active Energy AAA» 2հատ",
     "old": 990,
     "new": 690,
@@ -11922,7 +11802,7 @@
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-23T21:34:29.805474+04:00",
+ "last_publish": "2026-12-23T21:47:11.483944+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -11935,5 +11815,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-23 21:2"
+ "last_slot": "2026-12-23 21:3"
 }
