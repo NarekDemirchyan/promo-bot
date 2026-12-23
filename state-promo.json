@@ -9608,122 +9608,29 @@
    "Yerevan City|id:194997|1660|1520": "2027-02-21",
    "Yerevan City|id:194996|1660|1480": "2027-02-21",
    "Yerevan City|id:162537|1660|1570": "2027-02-21",
-   "Yerevan City|id:196284|1650|1390": "2027-02-21"
+   "Yerevan City|id:196284|1650|1390": "2027-02-21",
+   "Yerevan City|id:193155|1650|790": "2027-02-21",
+   "Yerevan City|id:181074|1650|1090": "2027-02-21",
+   "Yerevan City|id:181073|1650|1090": "2027-02-21",
+   "Yerevan City|id:173706|1650|825": "2027-02-21",
+   "Yerevan City|id:170031|1650|1390": "2027-02-21",
+   "Yerevan City|id:170028|1650|1390": "2027-02-21",
+   "Yerevan City|id:162623|1650|950": "2027-02-21",
+   "Yerevan City|id:162622|1650|950": "2027-02-21",
+   "Yerevan City|id:161377|1650|825": "2027-02-21",
+   "Yerevan City|id:141774|1650|950": "2027-02-21",
+   "Yerevan City|id:141773|1650|950": "2027-02-21",
+   "Yerevan City|id:92775|1650|1160": "2027-02-21",
+   "Yerevan City|id:67343|1650|1390": "2027-02-21",
+   "Yerevan City|id:66689|1650|1390": "2027-02-21",
+   "Yerevan City|id:32910|1650|1450": "2027-02-21",
+   "Yerevan City|id:24231|1650|1390": "2027-02-21",
+   "Yerevan City|id:24230|1650|1390": "2027-02-21"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Եգիպտացորենի ձեթ «Գոլետո» 1լ",
-    "old": 1870,
-    "new": 1670,
-    "pct": 11,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1127323.png",
-    "url": "https://yerevan-city.am/shop/product-details/90134",
-    "key": "Yerevan City|id:90134|1870|1670"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գինի կարմիր «Վեդի Ալկո» Գ.Վերնաշեն, կ/քաղցր 0.75",
-    "old": 1870,
-    "new": 1690,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1050139.png",
-    "url": "https://yerevan-city.am/shop/product-details/8875",
-    "key": "Yerevan City|id:8875|1870|1690"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գինի կարմիր «Վեդի Ալկո» Արենի 0.75լ",
-    "old": 1870,
-    "new": 1630,
-    "pct": 13,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1037520.png",
-    "url": "https://yerevan-city.am/shop/product-details/7158",
-    "key": "Yerevan City|id:7158|1870|1630"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գինի «Պռոշյան» մոշ կիսաքաղցր 0.75լ",
-    "old": 1860,
-    "new": 1620,
-    "pct": 13,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167946.png",
-    "url": "https://yerevan-city.am/shop/product-details/174349",
-    "key": "Yerevan City|id:174349|1860|1620"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մարտկոց «Դյուրասելլ» ԱԱԱ 1.5Վ 4հտ",
-    "old": 1860,
-    "new": 1390,
-    "pct": 25,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1027618.png",
-    "url": "https://yerevan-city.am/shop/product-details/17373",
-    "key": "Yerevan City|id:17373|1860|1390"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մարտկոց «Դյուրասելլ» ԱԱ 1.5Վ 4հտ",
-    "old": 1860,
-    "new": 1390,
-    "pct": 25,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1021100.png",
-    "url": "https://yerevan-city.am/shop/product-details/5945",
-    "key": "Yerevan City|id:5945|1860|1390"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ամանորյա լույսեր «Լամպեր» դեղ-սպ.երկար.32լեդ 5.5մ",
-    "old": 1850,
-    "new": 925,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178970.png",
-    "url": "https://yerevan-city.am/shop/product-details/195167",
-    "key": "Yerevan City|id:195167|1850|925"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Լուսանկարի շրջանակ մանկական",
-    "old": 1850,
-    "new": 1190,
-    "pct": 36,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175888.png",
-    "url": "https://yerevan-city.am/shop/product-details/192158",
-    "key": "Yerevan City|id:192158|1850|1190"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Լուսանկարի շրջանակ մանկական",
-    "old": 1850,
-    "new": 1190,
-    "pct": 36,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175886.png",
-    "url": "https://yerevan-city.am/shop/product-details/192156",
-    "key": "Yerevan City|id:192156|1850|1190"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ամանորյա լույսեր տ.սպ. պղնձե կան.լար 100լեդ 10մ",
-    "old": 1850,
-    "new": 925,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167139.png",
-    "url": "https://yerevan-city.am/shop/product-details/173627",
-    "key": "Yerevan City|id:173627|1850|925"
-   },
    {
     "store": "Yerevan City",
     "title": "Ամանորյա լույսեր դեղին, երկարացվող 100լեդ 10մ",
@@ -11626,12 +11533,199 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181399.png",
     "url": "https://yerevan-city.am/shop/product-details/196284",
     "key": "Yerevan City|id:196284|1650|1390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գրչատուփ պլաստմասե բազմաֆունկցիոնալ 7035/36",
+    "old": 1650,
+    "new": 790,
+    "pct": 52,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176905.png",
+    "url": "https://yerevan-city.am/shop/product-details/193155",
+    "key": "Yerevan City|id:193155|1650|790"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ափսե «ՍԴՑ» ճյուղեր, կլոր 26.5սմ 1հտ ՍԴՏ041-1",
+    "old": 1650,
+    "new": 1090,
+    "pct": 34,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174808.png",
+    "url": "https://yerevan-city.am/shop/product-details/181074",
+    "key": "Yerevan City|id:181074|1650|1090"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ափսե «ՍԴՑ» ներկ, կլոր 26.5սմ 1հտ ՍԴՏ043-1",
+    "old": 1650,
+    "new": 1090,
+    "pct": 34,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174807.png",
+    "url": "https://yerevan-city.am/shop/product-details/181073",
+    "key": "Yerevan City|id:181073|1650|1090"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառ ձյունածածկ, փայտե տակդիրով 30սմ",
+    "old": 1650,
+    "new": 825,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167273.png",
+    "url": "https://yerevan-city.am/shop/product-details/173706",
+    "key": "Yerevan City|id:173706|1650|825"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հոտազերծիչ տղ. «Նիվեա» թարմ.զգացում 150մլ",
+    "old": 1650,
+    "new": 1390,
+    "pct": 16,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1163760.png",
+    "url": "https://yerevan-city.am/shop/product-details/170031",
+    "key": "Yerevan City|id:170031|1650|1390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հոտազերծիչ տղամարդու «Նիվեա» ուլտրա էքստրիմ 150մլ",
+    "old": 1650,
+    "new": 1390,
+    "pct": 16,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1163761.png",
+    "url": "https://yerevan-city.am/shop/product-details/170028",
+    "key": "Yerevan City|id:170028|1650|1390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Լոգանքի գել տղ. «Ադիդաս» Փ.բուսթեր 3ը 1ում 250մլ",
+    "old": 1650,
+    "new": 950,
+    "pct": 42,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1159185.png",
+    "url": "https://yerevan-city.am/shop/product-details/162623",
+    "key": "Yerevan City|id:162623|1650|950"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Լոգանքի գել տղ. «Ադիդաս» Ակտ.ստարտ 3ը 1ում 250մլ",
+    "old": 1650,
+    "new": 950,
+    "pct": 42,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1159184.png",
+    "url": "https://yerevan-city.am/shop/product-details/162622",
+    "key": "Yerevan City|id:162622|1650|950"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառ ձյունածածկ, փայտե տակդիրով 27սմ",
+    "old": 1650,
+    "new": 825,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1159011.png",
+    "url": "https://yerevan-city.am/shop/product-details/161377",
+    "key": "Yerevan City|id:161377|1650|825"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Լոգանքի գել տղ․ «Ադիդաս» Վիքթ․լիգ 3ը 1ում 250մլ",
+    "old": 1650,
+    "new": 950,
+    "pct": 42,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1153764.png",
+    "url": "https://yerevan-city.am/shop/product-details/141774",
+    "key": "Yerevan City|id:141774|1650|950"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Լոգանքի գել տղ․ «Ադիդաս» Թիմ ֆորս 3ը 1ում 250մլ",
+    "old": 1650,
+    "new": 950,
+    "pct": 42,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1153763.png",
+    "url": "https://yerevan-city.am/shop/product-details/141773",
+    "key": "Yerevan City|id:141773|1650|950"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ատամի խոզանակ «Դաս Էքսպերտեն» ինտենսիվ, փափուկ",
+    "old": 1650,
+    "new": 1160,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1129681.png",
+    "url": "https://yerevan-city.am/shop/product-details/92775",
+    "key": "Yerevan City|id:92775|1650|1160"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հոտազերծիչ տղամարդու «Նիվեա» սև և սպիտակ, էքստրա 150մլ",
+    "old": 1650,
+    "new": 1390,
+    "pct": 16,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1112711.png",
+    "url": "https://yerevan-city.am/shop/product-details/67343",
+    "key": "Yerevan City|id:67343|1650|1390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հոտազերծիչ տղամարդու «Նիվեա» թարմության լիցք 150մլ",
+    "old": 1650,
+    "new": 1390,
+    "pct": 16,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1018990.png",
+    "url": "https://yerevan-city.am/shop/product-details/66689",
+    "key": "Yerevan City|id:66689|1650|1390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պանիր մասկարպոնե «Բոնֆեստո» 250գր",
+    "old": 1650,
+    "new": 1450,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1104777.png",
+    "url": "https://yerevan-city.am/shop/product-details/32910",
+    "key": "Yerevan City|id:32910|1650|1450"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հոտազերծիչ տղամարդու «Նիվեա» արկտիկական օվկիանոս 150մլ",
+    "old": 1650,
+    "new": 1390,
+    "pct": 16,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1095363.png",
+    "url": "https://yerevan-city.am/shop/product-details/24231",
+    "key": "Yerevan City|id:24231|1650|1390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հոտազերծիչ տղամարդու «Նիվեա» արկտիկական թարմություն 150մլ",
+    "old": 1650,
+    "new": 1390,
+    "pct": 16,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1095362.png",
+    "url": "https://yerevan-city.am/shop/product-details/24230",
+    "key": "Yerevan City|id:24230|1650|1390"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-23T23:17:29.193058+04:00",
+ "last_publish": "2026-12-23T23:32:41.654888+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -11644,5 +11738,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-23 23:1"
+ "last_slot": "2026-12-23 23:2"
 }
