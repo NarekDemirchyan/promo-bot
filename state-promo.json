@@ -9162,122 +9162,18 @@
    "Yerevan City|id:90388|2050|1910": "2027-02-21",
    "Yerevan City|id:172746|2050|1720": "2027-02-21",
    "Yerevan City|id:172747|2050|1720": "2027-02-21",
-   "Yerevan City|id:179686|2050|1410": "2027-02-21"
+   "Yerevan City|id:179686|2050|1410": "2027-02-21",
+   "Yerevan City|id:15858|2050|1910": "2027-02-21",
+   "Yerevan City|id:158681|2050|1910": "2027-02-21",
+   "Yerevan City|id:192431|2050|1910": "2027-02-21",
+   "Yerevan City|id:192432|2050|1910": "2027-02-21",
+   "Yerevan City|id:192433|2050|1910": "2027-02-21",
+   "Yerevan City|id:192434|2050|1910": "2027-02-21"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Մարտկոց «Էներջայզեր» Մաքս ԱԱԱ 1.5Վ 4+2հտ",
-    "old": 2270,
-    "new": 1135,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1100764.png",
-    "url": "https://yerevan-city.am/shop/product-details/29889",
-    "key": "Yerevan City|id:29889|2270|1135"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Շամպուն «Պանտին Պրո-Վ» պաշտ.մոլեկ.մակարդ. 250մլ",
-    "old": 2270,
-    "new": 1910,
-    "pct": 16,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1157822.png",
-    "url": "https://yerevan-city.am/shop/product-details/160143",
-    "key": "Yerevan City|id:160143|2270|1910"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Շամպուն «Պանտին Պրո-Վ» խոնավացում և փայլ 250մլ",
-    "old": 2270,
-    "new": 1910,
-    "pct": 16,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1157825.png",
-    "url": "https://yerevan-city.am/shop/product-details/160146",
-    "key": "Yerevan City|id:160146|2270|1910"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սոուս «Բարիլլա» պեստո ջենովեզ ա/գ 190գր",
-    "old": 2270,
-    "new": 1730,
-    "pct": 24,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1047164.png",
-    "url": "https://yerevan-city.am/shop/product-details/5638",
-    "key": "Yerevan City|id:5638|2270|1730"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սոուս «Բարիլա» պեստո ռեհան և ռուկոլա 190գր",
-    "old": 2270,
-    "new": 1670,
-    "pct": 26,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1095029.png",
-    "url": "https://yerevan-city.am/shop/product-details/23066",
-    "key": "Yerevan City|id:23066|2270|1670"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սոուս «Բարիլա» պեստո պեպերոնչինո 195գր",
-    "old": 2270,
-    "new": 1670,
-    "pct": 26,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1129811.png",
-    "url": "https://yerevan-city.am/shop/product-details/92917",
-    "key": "Yerevan City|id:92917|2270|1670"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սոուս «Բարիլա» պեստո ռեհան և պիստակ 190գր",
-    "old": 2270,
-    "new": 1740,
-    "pct": 23,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1141413.png",
-    "url": "https://yerevan-city.am/shop/product-details/108678",
-    "key": "Yerevan City|id:108678|2270|1740"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սոուս «Բարիլա» պեստո ռիկոտտա և ընկույզ ա/գ 190գր",
-    "old": 2270,
-    "new": 1670,
-    "pct": 26,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1157996.png",
-    "url": "https://yerevan-city.am/shop/product-details/160379",
-    "key": "Yerevan City|id:160379|2270|1670"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սոուս «Բարիլա» պեստո մոցարելլա ա/գ 190գր",
-    "old": 2270,
-    "new": 1670,
-    "pct": 26,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176963.png",
-    "url": "https://yerevan-city.am/shop/product-details/193208",
-    "key": "Yerevan City|id:193208|2270|1670"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մարտկոց «Էներջայզեր» Մաքս ԱԱ 1.5Վ 4+2հտ",
-    "old": 2270,
-    "new": 1135,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1100762.png",
-    "url": "https://yerevan-city.am/shop/product-details/29925",
-    "key": "Yerevan City|id:29925|2270|1135"
-   },
    {
     "store": "Yerevan City",
     "title": "Սառնաշաքար փայտիկով «Չուպա Չուպս» Մինի կգ",
@@ -11257,12 +11153,78 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1173405.png",
     "url": "https://yerevan-city.am/shop/product-details/179686",
     "key": "Yerevan City|id:179686|2050|1410"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շամպուն «Էլսև» Երազանքի երկարություն 400մլ",
+    "old": 2050,
+    "new": 1910,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1090342.png",
+    "url": "https://yerevan-city.am/shop/product-details/15858",
+    "key": "Yerevan City|id:15858|2050|1910"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շամպուն «Էլսև» Հիալուրոնային բալանս 400մլ",
+    "old": 2050,
+    "new": 1910,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1156319.png",
+    "url": "https://yerevan-city.am/shop/product-details/158681",
+    "key": "Yerevan City|id:158681|2050|1910"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Բալզամ «Էլսև» Կոլագենային ծավալ 300մլ",
+    "old": 2050,
+    "new": 1910,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176165.png",
+    "url": "https://yerevan-city.am/shop/product-details/192431",
+    "key": "Yerevan City|id:192431|2050|1910"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Բալզամ «Էլսև» Գույնի փորձագետ 300մլ",
+    "old": 2050,
+    "new": 1910,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176166.png",
+    "url": "https://yerevan-city.am/shop/product-details/192432",
+    "key": "Yerevan City|id:192432|2050|1910"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Բալզամ «Էլսև» Լիաժեք վերականգնում 5 300մլ",
+    "old": 2050,
+    "new": 1910,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176167.png",
+    "url": "https://yerevan-city.am/shop/product-details/192433",
+    "key": "Yerevan City|id:192433|2050|1910"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Բալզամ «Էլսև» Հիալուրոնային հավելում 300մլ",
+    "old": 2050,
+    "new": 1910,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176168.png",
+    "url": "https://yerevan-city.am/shop/product-details/192434",
+    "key": "Yerevan City|id:192434|2050|1910"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-23T10:17:29.359817+04:00",
+ "last_publish": "2026-12-23T10:32:18.458056+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -11271,9 +11233,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 69,
+ "city_page": 70,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-23 10:1"
+ "last_slot": "2026-12-23 10:2"
 }
