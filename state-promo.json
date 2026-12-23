@@ -9723,7 +9723,11 @@
    "Yerevan City|id:197370|1590|795": "2027-02-22",
    "Yerevan City|id:198269|1590|795": "2027-02-22",
    "Yerevan City|id:198271|1590|795": "2027-02-22",
-   "Yerevan City|id:174445|1590|1150": "2027-02-22"
+   "Yerevan City|id:174445|1590|1150": "2027-02-22",
+   "Yerevan City|id:114870|1590|1420": "2027-02-22",
+   "Yerevan City|id:165784|1590|1290": "2027-02-22",
+   "Yerevan City|id:191603|1590|1290": "2027-02-22",
+   "Yerevan City|id:191605|1590|1210": "2027-02-22"
   }
  },
  "queues": {
@@ -11818,6 +11822,50 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168050.png",
     "url": "https://yerevan-city.am/shop/product-details/174445",
     "key": "Yerevan City|id:174445|1590|1150"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոճակներ զուգարանակոնքի համար «Բրեֆ» օվկ. 2հտ",
+    "old": 1590,
+    "new": 1420,
+    "pct": 11,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1031162.png",
+    "url": "https://yerevan-city.am/shop/product-details/114870",
+    "key": "Yerevan City|id:114870|1590|1420"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սոուս «Դևելեյ» սխտորի 410գր",
+    "old": 1590,
+    "new": 1290,
+    "pct": 19,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1161521.png",
+    "url": "https://yerevan-city.am/shop/product-details/165784",
+    "key": "Yerevan City|id:165784|1590|1290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կետչուպ «Պուդլիսզկի» տոմատի, երեխաների համար 275գր",
+    "old": 1590,
+    "new": 1290,
+    "pct": 19,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175330.png",
+    "url": "https://yerevan-city.am/shop/product-details/191603",
+    "key": "Yerevan City|id:191603|1590|1290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սոուս «Հայնց» ծովամթերքի համար, հազար կղզի 225գր",
+    "old": 1590,
+    "new": 1210,
+    "pct": 24,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175332.png",
+    "url": "https://yerevan-city.am/shop/product-details/191605",
+    "key": "Yerevan City|id:191605|1590|1210"
    }
   ]
  },
@@ -11832,7 +11880,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 86,
+ "city_page": 87,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
