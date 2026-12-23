@@ -3978,7 +3978,9 @@
    "SAS|id:482720|580|430": "2026-12-31",
    "SAS|id:192470|2970|2750": "2027-01-08",
    "SAS|id:32142|7750|6750": "2027-01-03",
-   "SAS|id:85389|480|420": "2027-01-10"
+   "SAS|id:85389|480|420": "2027-01-10",
+   "SAS|id:593545|10810|9890": "2027-01-11",
+   "SAS|id:2679|1120|850": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -9134,7 +9136,23 @@
    "Yerevan City|id:20222|2080|1830": "2027-02-21",
    "Yerevan City|id:94840|2070|1840": "2027-02-21",
    "Yerevan City|id:94841|2070|1840": "2027-02-21",
-   "Yerevan City|id:100105|2070|1390": "2027-02-21"
+   "Yerevan City|id:100105|2070|1390": "2027-02-21",
+   "Yerevan City|id:191443|2060|1830": "2027-02-21",
+   "Yerevan City|id:191442|2060|1830": "2027-02-21",
+   "Yerevan City|id:191441|2060|1830": "2027-02-21",
+   "Yerevan City|id:191440|2060|1830": "2027-02-21",
+   "Yerevan City|id:130867|2060|1780": "2027-02-21",
+   "Yerevan City|id:31576|2060|1650": "2027-02-21",
+   "Yerevan City|id:17454|2060|1030": "2027-02-21",
+   "Yerevan City|id:16581|2060|1790": "2027-02-21",
+   "Yerevan City|id:15973|2060|1220": "2027-02-21",
+   "Yerevan City|id:14452|2060|1790": "2027-02-21",
+   "Yerevan City|id:197245|2050|1650": "2027-02-21",
+   "Yerevan City|id:194339|2050|1910": "2027-02-21",
+   "Yerevan City|id:194338|2050|1910": "2027-02-21",
+   "Yerevan City|id:194337|2050|1910": "2027-02-21",
+   "Yerevan City|id:192437|2050|1910": "2027-02-21",
+   "Yerevan City|id:192435|2050|1910": "2027-02-21"
   }
  },
  "queues": {
@@ -11163,12 +11181,188 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1135345.png",
     "url": "https://yerevan-city.am/shop/product-details/100105",
     "key": "Yerevan City|id:100105|2070|1390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Չերի պղպեղ «Դելիկատո» լցոնված թունայով 220գր",
+    "old": 2060,
+    "new": 1830,
+    "pct": 11,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175160.png",
+    "url": "https://yerevan-city.am/shop/product-details/191443",
+    "key": "Yerevan City|id:191443|2060|1830"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Չերի պղպեղ «Դելիկատո» լցոնված անչոուս-կապ. 220գր",
+    "old": 2060,
+    "new": 1830,
+    "pct": 11,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175159.png",
+    "url": "https://yerevan-city.am/shop/product-details/191442",
+    "key": "Yerevan City|id:191442|2060|1830"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Չերի պղպեղ «Դելիկատո» լցոնված կրեմ-պանրով 220գր",
+    "old": 2060,
+    "new": 1830,
+    "pct": 11,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175158.png",
+    "url": "https://yerevan-city.am/shop/product-details/191441",
+    "key": "Yerevan City|id:191441|2060|1830"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Չերի պղպեղ «Դելիկատո» լցոնված պանրով 220գր",
+    "old": 2060,
+    "new": 1830,
+    "pct": 11,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175157.png",
+    "url": "https://yerevan-city.am/shop/product-details/191440",
+    "key": "Yerevan City|id:191440|2060|1830"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հյութ «Կանաչ» մասուր 3լ",
+    "old": 2060,
+    "new": 1780,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1150436.png",
+    "url": "https://yerevan-city.am/shop/product-details/130867",
+    "key": "Yerevan City|id:130867|2060|1780"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ատամի մածուկ «Գամ» Աքտիվիտալ 75մլ",
+    "old": 2060,
+    "new": 1650,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1075989.png",
+    "url": "https://yerevan-city.am/shop/product-details/31576",
+    "key": "Yerevan City|id:31576|2060|1650"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մարտկոց «Էներջայզեր» Ալկալայն Փաուեր 9Վ 1հտ",
+    "old": 2060,
+    "new": 1030,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1023390.png",
+    "url": "https://yerevan-city.am/shop/product-details/17454",
+    "key": "Yerevan City|id:17454|2060|1030"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ձիթապտուղ կանաչ «Կորդոլիվա» ա/տ 940գր",
+    "old": 2060,
+    "new": 1790,
+    "pct": 13,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1071719.png",
+    "url": "https://yerevan-city.am/shop/product-details/16581",
+    "key": "Yerevan City|id:16581|2060|1790"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սուրճ լուծվող «Նեսկաֆե» Գոլդ ա/տ 47.5գր",
+    "old": 2060,
+    "new": 1220,
+    "pct": 41,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1079784.png",
+    "url": "https://yerevan-city.am/shop/product-details/15973",
+    "key": "Yerevan City|id:15973|2060|1220"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ձիթապտուղ սև «Կորդոլիվա» ա/տ 940գր",
+    "old": 2060,
+    "new": 1790,
+    "pct": 13,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1069599.png",
+    "url": "https://yerevan-city.am/shop/product-details/14452",
+    "key": "Yerevan City|id:14452|2060|1790"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սագախոտ «Գուրմետ» 350գր",
+    "old": 2050,
+    "new": 1650,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182499.png",
+    "url": "https://yerevan-city.am/shop/product-details/197245",
+    "key": "Yerevan City|id:197245|2050|1650"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Բալզամ «Էլսև» Ուլտրա ճկուն 300մլ",
+    "old": 2050,
+    "new": 1910,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178113.png",
+    "url": "https://yerevan-city.am/shop/product-details/194339",
+    "key": "Yerevan City|id:194339|2050|1910"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Բալզամ «Էլսև» 6 յուղերի շքեղություն 300մլ",
+    "old": 2050,
+    "new": 1910,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178112.png",
+    "url": "https://yerevan-city.am/shop/product-details/194338",
+    "key": "Yerevan City|id:194338|2050|1910"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Բալզամ «Էլսև» Երազանքի երկարություն 300մլ",
+    "old": 2050,
+    "new": 1910,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178111.png",
+    "url": "https://yerevan-city.am/shop/product-details/194337",
+    "key": "Yerevan City|id:194337|2050|1910"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շամպուն «Էլսև» Կոլագենային ծավալ 400մլ",
+    "old": 2050,
+    "new": 1910,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176171.png",
+    "url": "https://yerevan-city.am/shop/product-details/192437",
+    "key": "Yerevan City|id:192437|2050|1910"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Բալզամ «Էլսև» Հիալուրոնային բալանս 300մլ",
+    "old": 2050,
+    "new": 1910,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176169.png",
+    "url": "https://yerevan-city.am/shop/product-details/192435",
+    "key": "Yerevan City|id:192435|2050|1910"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-23T09:32:45.198782+04:00",
+ "last_publish": "2026-12-23T09:49:32.072033+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -11181,5 +11375,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-23 09:2"
+ "last_slot": "2026-12-23 09:3"
 }
