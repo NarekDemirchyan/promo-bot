@@ -3977,7 +3977,8 @@
    "SAS|id:817101|1840|1590": "2027-01-03",
    "SAS|id:482720|580|430": "2026-12-31",
    "SAS|id:192470|2970|2750": "2027-01-08",
-   "SAS|id:32142|7750|6750": "2027-01-03"
+   "SAS|id:32142|7750|6750": "2027-01-03",
+   "SAS|id:85389|480|420": "2027-01-10"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -9103,7 +9104,23 @@
    "Yerevan City|id:51003|2090|1510": "2027-02-21",
    "Yerevan City|id:51019|2090|1510": "2027-02-21",
    "Yerevan City|id:51031|2090|1510": "2027-02-21",
-   "Yerevan City|id:51189|2090|1510": "2027-02-21"
+   "Yerevan City|id:51189|2090|1510": "2027-02-21",
+   "Yerevan City|id:54622|2090|1510": "2027-02-21",
+   "Yerevan City|id:54660|2090|1510": "2027-02-21",
+   "Yerevan City|id:54662|2090|1510": "2027-02-21",
+   "Yerevan City|id:54754|2090|1510": "2027-02-21",
+   "Yerevan City|id:2377|2090|1590": "2027-02-21",
+   "Yerevan City|id:160381|2090|1670": "2027-02-21",
+   "Yerevan City|id:68582|2090|1680": "2027-02-21",
+   "Yerevan City|id:14677|2090|1045": "2027-02-21",
+   "Yerevan City|id:17895|2090|1045": "2027-02-21",
+   "Yerevan City|id:17990|2090|1045": "2027-02-21",
+   "Yerevan City|id:17996|2090|1045": "2027-02-21",
+   "Yerevan City|id:6362|2090|1290": "2027-02-21",
+   "Yerevan City|id:10823|2090|1790": "2027-02-21",
+   "Yerevan City|id:18426|2090|1390": "2027-02-21",
+   "Yerevan City|id:51163|2090|1510": "2027-02-21",
+   "Yerevan City|id:109149|2080|1920": "2027-02-21"
   }
  },
  "queues": {
@@ -11132,12 +11149,188 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1050702.png",
     "url": "https://yerevan-city.am/shop/product-details/51189",
     "key": "Yerevan City|id:51189|2090|1510"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Համեմունք «Կոտանի» սթեյքի պղպեղ․համար աղացով 45գ",
+    "old": 2090,
+    "new": 1510,
+    "pct": 28,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1108888.png",
+    "url": "https://yerevan-city.am/shop/product-details/54622",
+    "key": "Yerevan City|id:54622|2090|1510"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Համեմունք «Կոտանի» ֆրանս․խոտաբույսեր աղացով 33գր",
+    "old": 2090,
+    "new": 1510,
+    "pct": 28,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1051116.png",
+    "url": "https://yerevan-city.am/shop/product-details/54660",
+    "key": "Yerevan City|id:54660|2090|1510"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Համեմունք «Կոտանի» Տոսկանա իտալ․խոհ․աղացով 32գր",
+    "old": 2090,
+    "new": 1510,
+    "pct": 28,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1044589.png",
+    "url": "https://yerevan-city.am/shop/product-details/54662",
+    "key": "Yerevan City|id:54662|2090|1510"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պղպեղների խառնուրդ «Կոտանի» (աղացով) 35գր",
+    "old": 2090,
+    "new": 1510,
+    "pct": 28,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1108970.png",
+    "url": "https://yerevan-city.am/shop/product-details/54754",
+    "key": "Yerevan City|id:54754|2090|1510"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Արևածաղկի ձեթ «Օլիտալիա» 1լ",
+    "old": 2090,
+    "new": 1590,
+    "pct": 24,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1053320.png",
+    "url": "https://yerevan-city.am/shop/product-details/2377",
+    "key": "Yerevan City|id:2377|2090|1590"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սոուս «Բարիլա» պեստո ռուս.միջերկրածով. ա/գ 200գր",
+    "old": 2090,
+    "new": 1670,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1157998.png",
+    "url": "https://yerevan-city.am/shop/product-details/160381",
+    "key": "Yerevan City|id:160381|2090|1670"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թղթե սրբիչ «Զեվա» Էքսպերտ Վիշ ընդ Վեգ, երկշերտ 2հտ",
+    "old": 2090,
+    "new": 1680,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1113488.png",
+    "url": "https://yerevan-city.am/shop/product-details/68582",
+    "key": "Yerevan City|id:68582|2090|1680"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մարտկոց «Էներջայզեր» Ալկալայն Ա27 12Վ 2հտ",
+    "old": 2090,
+    "new": 1045,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1030600.png",
+    "url": "https://yerevan-city.am/shop/product-details/14677",
+    "key": "Yerevan City|id:14677|2090|1045"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մարտկոց «Էներջայզեր» Լիթիում ՑՌ2016 3Վ 2հտ",
+    "old": 2090,
+    "new": 1045,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1087417.png",
+    "url": "https://yerevan-city.am/shop/product-details/17895",
+    "key": "Yerevan City|id:17895|2090|1045"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մարտկոց «Էներջայզեր» Լիթիում ՑՌ2032 3Վ 2հտ",
+    "old": 2090,
+    "new": 1045,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1087419.png",
+    "url": "https://yerevan-city.am/shop/product-details/17990",
+    "key": "Yerevan City|id:17990|2090|1045"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մարտկոց «Էներջայզեր» Լիթիում ՑՌ2025 3Վ 2հտ",
+    "old": 2090,
+    "new": 1045,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1087418.png",
+    "url": "https://yerevan-city.am/shop/product-details/17996",
+    "key": "Yerevan City|id:17996|2090|1045"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սուրճ լուծվող «Ժոկեյ» Տրիումֆ ա/տ 95գր",
+    "old": 2090,
+    "new": 1290,
+    "pct": 38,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1045710.png",
+    "url": "https://yerevan-city.am/shop/product-details/6362",
+    "key": "Yerevan City|id:6362|2090|1290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պանիր կամամբեր «Պրեզիդենտ» փափուկ 125գր",
+    "old": 2090,
+    "new": 1790,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1053713.png",
+    "url": "https://yerevan-city.am/shop/product-details/10823",
+    "key": "Yerevan City|id:10823|2090|1790"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սերուցք «Պարմալատ» 23% 500գր",
+    "old": 2090,
+    "new": 1390,
+    "pct": 33,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1099618.png",
+    "url": "https://yerevan-city.am/shop/product-details/18426",
+    "key": "Yerevan City|id:18426|2090|1390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Համեմունք հավի համար «Կոտանի» (աղացով) 52գր",
+    "old": 2090,
+    "new": 1510,
+    "pct": 28,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1047947.png",
+    "url": "https://yerevan-city.am/shop/product-details/51163",
+    "key": "Yerevan City|id:51163|2090|1510"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ատամի մածուկ «Գրասս» Քրիսփի, ինտենսիվ սպիտակեցում 250մլ",
+    "old": 2080,
+    "new": 1920,
+    "pct": 8,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1141718.png",
+    "url": "https://yerevan-city.am/shop/product-details/109149",
+    "key": "Yerevan City|id:109149|2080|1920"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-23T08:33:38.333686+04:00",
+ "last_publish": "2026-12-23T08:49:10.252255+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -11150,5 +11343,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-23 08:2"
+ "last_slot": "2026-12-23 08:3"
 }
