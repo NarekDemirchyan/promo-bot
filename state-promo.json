@@ -9074,122 +9074,17 @@
    "Yerevan City|id:169267|2150|1970": "2027-02-21",
    "Yerevan City|id:466|2150|1990": "2027-02-21",
    "Yerevan City|id:173965|2150|1490": "2027-02-21",
-   "Yerevan City|id:8236|2140|1070": "2027-02-21"
+   "Yerevan City|id:8236|2140|1070": "2027-02-21",
+   "Yerevan City|id:130282|2140|1710": "2027-02-21",
+   "Yerevan City|id:160137|2140|1710": "2027-02-21",
+   "Yerevan City|id:63627|2140|1350": "2027-02-21",
+   "Yerevan City|id:113193|2140|1890": "2027-02-21",
+   "Yerevan City|id:113194|2140|1890": "2027-02-21"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Փրփուր սափրվելու համար «Նիվեա» արծաթյա պաշպանություն 200մլ",
-    "old": 2360,
-    "new": 1660,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1020327.png",
-    "url": "https://yerevan-city.am/shop/product-details/7634",
-    "key": "Yerevan City|id:7634|2360|1660"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Փրփուր սափրվելու համար «Նիվեա» խոնավեցնող, պաշտպանություն և խնամք 200մլ",
-    "old": 2360,
-    "new": 1660,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1006707.png",
-    "url": "https://yerevan-city.am/shop/product-details/8256",
-    "key": "Yerevan City|id:8256|2360|1660"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Փրփուր սափրվելու համար «Նիվեա» հանգստացնող, զգայուն մաշկի համար 200մլ",
-    "old": 2360,
-    "new": 1660,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1012966.png",
-    "url": "https://yerevan-city.am/shop/product-details/12573",
-    "key": "Yerevan City|id:12573|2360|1660"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Փրփուր սափրվելու համար «Նիվեա» սառեցնող, զգայուն մաշկի համար 200մլ",
-    "old": 2360,
-    "new": 1660,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1005372.png",
-    "url": "https://yerevan-city.am/shop/product-details/16012",
-    "key": "Yerevan City|id:16012|2360|1660"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Փրփուր սափրվելու համար «Նիվեա» Դիփ, ածուխ 200մլ",
-    "old": 2360,
-    "new": 1660,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1173760.png",
-    "url": "https://yerevan-city.am/shop/product-details/180041",
-    "key": "Yerevan City|id:180041|2360|1660"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սուրճ աղացած «Կարտ Նուար» արաբիկա 200գր",
-    "old": 2350,
-    "new": 1990,
-    "pct": 15,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1151868.png",
-    "url": "https://yerevan-city.am/shop/product-details/132412",
-    "key": "Yerevan City|id:132412|2350|1990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ձիթապտուղ սև «Դելֆի» ա/տ 700գր",
-    "old": 2350,
-    "new": 1980,
-    "pct": 16,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1071714.png",
-    "url": "https://yerevan-city.am/shop/product-details/16634",
-    "key": "Yerevan City|id:16634|2350|1980"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Բերանի ողողիչ «Ռիվաժ» ածուխ 500մլ",
-    "old": 2350,
-    "new": 1420,
-    "pct": 40,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1164433.png",
-    "url": "https://yerevan-city.am/shop/product-details/170767",
-    "key": "Yerevan City|id:170767|2350|1420"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ձիթապտուղ կանաչ «Դելֆի» ա/տ 700գր",
-    "old": 2350,
-    "new": 1980,
-    "pct": 16,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1071713.png",
-    "url": "https://yerevan-city.am/shop/product-details/16641",
-    "key": "Yerevan City|id:16641|2350|1980"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մարտկոց «Դյուրասելլ» Ց 1.5Վ 2հտ",
-    "old": 2340,
-    "new": 1960,
-    "pct": 16,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1012113.png",
-    "url": "https://yerevan-city.am/shop/product-details/814",
-    "key": "Yerevan City|id:814|2340|1960"
-   },
    {
     "store": "Yerevan City",
     "title": "Մազերի սփրեյ «Եվա ՆՅՍ» 10-ը 1-ում 60մլ",
@@ -11224,12 +11119,67 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1070788.png",
     "url": "https://yerevan-city.am/shop/product-details/8236",
     "key": "Yerevan City|id:8236|2140|1070"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Լվացքի գել «Բոլշայա Ստիրկա» հիպոալերգ.ուն.1200գր",
+    "old": 2140,
+    "new": 1710,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1150046.png",
+    "url": "https://yerevan-city.am/shop/product-details/130282",
+    "key": "Yerevan City|id:130282|2140|1710"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Լվացքի գել «Բոլշայա Ստիրկա» սպիտակ 1200գր",
+    "old": 2140,
+    "new": 1710,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1157816.png",
+    "url": "https://yerevan-city.am/shop/product-details/160137",
+    "key": "Yerevan City|id:160137|2140|1710"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սոուս «Ֆեդերիչի» պեստո, առանց սխտոր 190գր",
+    "old": 2140,
+    "new": 1350,
+    "pct": 37,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1111125.png",
+    "url": "https://yerevan-city.am/shop/product-details/63627",
+    "key": "Yerevan City|id:63627|2140|1350"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ջեմ «Ստ.Դալֆոուր» 4 հատապտուղ, առանց գլյուտեն ա/տ 284գր",
+    "old": 2140,
+    "new": 1890,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1143658.png",
+    "url": "https://yerevan-city.am/shop/product-details/113193",
+    "key": "Yerevan City|id:113193|2140|1890"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ջեմ «Ստ.Դալֆոուր» արքայախնձոր և մանգո, առանց գլյուտեն ա/տ 284գր",
+    "old": 2140,
+    "new": 1890,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1143659.png",
+    "url": "https://yerevan-city.am/shop/product-details/113194",
+    "key": "Yerevan City|id:113194|2140|1890"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-23T07:32:39.601345+04:00",
+ "last_publish": "2026-12-23T07:47:20.143355+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -11242,5 +11192,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-23 07:2"
+ "last_slot": "2026-12-23 07:3"
 }
