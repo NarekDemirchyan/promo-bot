@@ -9099,122 +9099,16 @@
    "Yerevan City|id:171691|2100|1960": "2027-02-21",
    "Yerevan City|id:171692|2100|1960": "2027-02-21",
    "Yerevan City|id:78825|2090|1650": "2027-02-21",
-   "Yerevan City|id:51001|2090|1510": "2027-02-21"
+   "Yerevan City|id:51001|2090|1510": "2027-02-21",
+   "Yerevan City|id:51003|2090|1510": "2027-02-21",
+   "Yerevan City|id:51019|2090|1510": "2027-02-21",
+   "Yerevan City|id:51031|2090|1510": "2027-02-21",
+   "Yerevan City|id:51189|2090|1510": "2027-02-21"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Մազի ներկ «Լորեալ» Էքսելանց 4.54 հարուստ պղնձագ",
-    "old": 2330,
-    "new": 2160,
-    "pct": 7,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1106168.png",
-    "url": "https://yerevan-city.am/shop/product-details/48731",
-    "key": "Yerevan City|id:48731|2330|2160"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մազի ներկ «Լորեալ» Էքսելանց 6.41 էլեգանտ պղնձագ",
-    "old": 2330,
-    "new": 2160,
-    "pct": 7,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1106171.png",
-    "url": "https://yerevan-city.am/shop/product-details/48734",
-    "key": "Yerevan City|id:48734|2330|2160"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մազի ներկ «Լորեալ» Էքսելանց 10.13 լեգենդար շիկ.",
-    "old": 2330,
-    "new": 2160,
-    "pct": 7,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1106176.png",
-    "url": "https://yerevan-city.am/shop/product-details/48739",
-    "key": "Yerevan City|id:48739|2330|2160"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մազի ներկ «Լորեալ» Էքսելանց 6.32 ոսկե մուգ շիկ.",
-    "old": 2330,
-    "new": 2160,
-    "pct": 7,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1106170.png",
-    "url": "https://yerevan-city.am/shop/product-details/48742",
-    "key": "Yerevan City|id:48742|2330|2160"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ներկ մազերի համար «Լորեալ» Էքսելանց 7 շիկահեր",
-    "old": 2330,
-    "new": 2160,
-    "pct": 7,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1075344.png",
-    "url": "https://yerevan-city.am/shop/product-details/50451",
-    "key": "Yerevan City|id:50451|2330|2160"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մազի ներկ «Լորեալ» Էքսելանց 5.11մոխր.բաց շագանակ",
-    "old": 2330,
-    "new": 2160,
-    "pct": 7,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1114733.png",
-    "url": "https://yerevan-city.am/shop/product-details/70749",
-    "key": "Yerevan City|id:70749|2330|2160"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մազի ներկ «Լորեալ» Էքսելանց 4.11 մոխրագույն շագ",
-    "old": 2330,
-    "new": 2160,
-    "pct": 7,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1114732.png",
-    "url": "https://yerevan-city.am/shop/product-details/70750",
-    "key": "Yerevan City|id:70750|2330|2160"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մազի ներկ «Լորեալ» Էքսելանց 3.11 մոխրա-շագանակ.",
-    "old": 2330,
-    "new": 2160,
-    "pct": 7,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1114731.png",
-    "url": "https://yerevan-city.am/shop/product-details/70751",
-    "key": "Yerevan City|id:70751|2330|2160"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մազի ներկ «Լորեալ» Էքսելանց 7.11 մոխրագույն շիկ",
-    "old": 2330,
-    "new": 2160,
-    "pct": 7,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1114735.png",
-    "url": "https://yerevan-city.am/shop/product-details/70754",
-    "key": "Yerevan City|id:70754|2330|2160"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մազի ներկ «Լորեալ» Էքսելանց 6.11 մոխրա-մուգ շիկ",
-    "old": 2330,
-    "new": 2160,
-    "pct": 7,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1114734.png",
-    "url": "https://yerevan-city.am/shop/product-details/70761",
-    "key": "Yerevan City|id:70761|2330|2160"
-   },
    {
     "store": "Yerevan City",
     "title": "Մազի ներկ «Լորեալ» Էքսելանց 8.11 մոխրա-բաց շիկ.",
@@ -11194,12 +11088,56 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1044836.png",
     "url": "https://yerevan-city.am/shop/product-details/51001",
     "key": "Yerevan City|id:51001|2090|1510"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պղպեղ 4 տեսակի «Կոտանի» (աղացով) 35գր",
+    "old": 2090,
+    "new": 1510,
+    "pct": 28,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1045041.png",
+    "url": "https://yerevan-city.am/shop/product-details/51003",
+    "key": "Yerevan City|id:51003|2090|1510"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սխտոր հատիկավոր «Կոտանի» (աղացով) 48գր",
+    "old": 2090,
+    "new": 1510,
+    "pct": 28,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1041607.png",
+    "url": "https://yerevan-city.am/shop/product-details/51019",
+    "key": "Yerevan City|id:51019|2090|1510"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Աղ-պղպեղ «Կոտանի» (աղացով) 65գր",
+    "old": 2090,
+    "new": 1510,
+    "pct": 28,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1038701.png",
+    "url": "https://yerevan-city.am/shop/product-details/51031",
+    "key": "Yerevan City|id:51031|2090|1510"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Չիլի կծու «Կոտանի» (աղացով) 35գր",
+    "old": 2090,
+    "new": 1510,
+    "pct": 28,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1050702.png",
+    "url": "https://yerevan-city.am/shop/product-details/51189",
+    "key": "Yerevan City|id:51189|2090|1510"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-23T08:17:27.978828+04:00",
+ "last_publish": "2026-12-23T08:33:38.333686+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -11208,9 +11146,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 67,
+ "city_page": 68,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-23 08:1"
+ "last_slot": "2026-12-23 08:2"
 }
