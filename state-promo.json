@@ -9660,122 +9660,19 @@
    "Yerevan City|id:7459|1640|1280": "2027-02-22",
    "Yerevan City|id:31471|1640|1280": "2027-02-22",
    "Yerevan City|id:95810|1640|1280": "2027-02-22",
-   "Yerevan City|id:3643|1630|1380": "2027-02-22"
+   "Yerevan City|id:3643|1630|1380": "2027-02-22",
+   "Yerevan City|id:12034|1630|1380": "2027-02-22",
+   "Yerevan City|id:23726|1630|1380": "2027-02-22",
+   "Yerevan City|id:23728|1630|1380": "2027-02-22",
+   "Yerevan City|id:13280|1630|1390": "2027-02-22",
+   "Yerevan City|id:96028|1620|1430": "2027-02-22",
+   "Yerevan City|id:96029|1620|1430": "2027-02-22",
+   "Yerevan City|id:111242|1620|1430": "2027-02-22"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Ապուր-կրեմ տոմատով «Հայնց» 400գր",
-    "old": 1790,
-    "new": 1420,
-    "pct": 21,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1161382.png",
-    "url": "https://yerevan-city.am/shop/product-details/165645",
-    "key": "Yerevan City|id:165645|1790|1420"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սոուս «Դևելեյ» համբուրգերի 410գր",
-    "old": 1790,
-    "new": 1550,
-    "pct": 13,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1161519.png",
-    "url": "https://yerevan-city.am/shop/product-details/165782",
-    "key": "Yerevan City|id:165782|1790|1550"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մանանեխ «Դևելեյ» դիժոնյան ա/գ 270գր",
-    "old": 1790,
-    "new": 1420,
-    "pct": 21,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1161520.png",
-    "url": "https://yerevan-city.am/shop/product-details/165783",
-    "key": "Yerevan City|id:165783|1790|1420"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սոուս «Դևելեյ» թթու-քաղցր 460գր",
-    "old": 1790,
-    "new": 1550,
-    "pct": 13,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1161522.png",
-    "url": "https://yerevan-city.am/shop/product-details/165785",
-    "key": "Yerevan City|id:165785|1790|1550"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սոուս «Դևելեյ» մեքսիկական ա/գ 300գր",
-    "old": 1790,
-    "new": 1550,
-    "pct": 13,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1161524.png",
-    "url": "https://yerevan-city.am/shop/product-details/165787",
-    "key": "Yerevan City|id:165787|1790|1550"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մայոնեզային սոուս «Դևելեյ» կծու շրիրաչա ա/գ 300գր",
-    "old": 1790,
-    "new": 1550,
-    "pct": 13,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1161717.png",
-    "url": "https://yerevan-city.am/shop/product-details/166032",
-    "key": "Yerevan City|id:166032|1790|1550"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սոուս «Դևելեյ» քունջութով, սամուրայ ա/գ 300գր",
-    "old": 1790,
-    "new": 1550,
-    "pct": 13,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1161721.png",
-    "url": "https://yerevan-city.am/shop/product-details/166033",
-    "key": "Yerevan City|id:166033|1790|1550"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սոուս «Դևելեյ» քաղցր չիլի ա/գ 300գր",
-    "old": 1790,
-    "new": 1550,
-    "pct": 13,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1161718.png",
-    "url": "https://yerevan-city.am/shop/product-details/166035",
-    "key": "Yerevan City|id:166035|1790|1550"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մազերի լաք «Ռիվաժ» սուպեր ուժեղ ֆիք. 420մլ",
-    "old": 1790,
-    "new": 990,
-    "pct": 45,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1164412.png",
-    "url": "https://yerevan-city.am/shop/product-details/170746",
-    "key": "Yerevan City|id:170746|1790|990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Վոսկով շերտեր «Ռիվաժ» բամբուկե ածուխ 20հտ",
-    "old": 1790,
-    "new": 1090,
-    "pct": 39,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1164425.png",
-    "url": "https://yerevan-city.am/shop/product-details/170759",
-    "key": "Yerevan City|id:170759|1790|1090"
-   },
    {
     "store": "Yerevan City",
     "title": "Դեմքի կաթիկ «Ռիվաժ» 3ը 1ում 150մլ",
@@ -11755,12 +11652,89 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1042446.png",
     "url": "https://yerevan-city.am/shop/product-details/3643",
     "key": "Yerevan City|id:3643|1630|1380"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոնֆետների հավաքածու «Բելլիսսա» Ռոսսո 250գր",
+    "old": 1630,
+    "new": 1380,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1049637.png",
+    "url": "https://yerevan-city.am/shop/product-details/12034",
+    "key": "Yerevan City|id:12034|1630|1380"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Երշիկ հում-ապխտած պիկանտ «Միթ Ֆուդ» 200գր",
+    "old": 1630,
+    "new": 1380,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1103154.png",
+    "url": "https://yerevan-city.am/shop/product-details/23726",
+    "key": "Yerevan City|id:23726|1630|1380"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Երշիկ հում-ապխտած կոնյակով «Միթ Ֆուդ» 200գր",
+    "old": 1630,
+    "new": 1380,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1103156.png",
+    "url": "https://yerevan-city.am/shop/product-details/23728",
+    "key": "Yerevan City|id:23728|1630|1380"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հյութ «Հեփփի դեյ» նարինջ 1լ",
+    "old": 1630,
+    "new": 1390,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1051032.png",
+    "url": "https://yerevan-city.am/shop/product-details/13280",
+    "key": "Yerevan City|id:13280|1630|1390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Դրաժե «Մարկ Սևունի» նուշ շոկոլադում 160գր",
+    "old": 1620,
+    "new": 1430,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1132043.png",
+    "url": "https://yerevan-city.am/shop/product-details/96028",
+    "key": "Yerevan City|id:96028|1620|1430"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Դրաժե «Մարկ Սևունի» անտ.ընկույզ շոկոլադում 160գր",
+    "old": 1620,
+    "new": 1430,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1132044.png",
+    "url": "https://yerevan-city.am/shop/product-details/96029",
+    "key": "Yerevan City|id:96029|1620|1430"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Դրաժե «Մարկ Սևունի» աղով բոված նուշ կար.շոկ.150գ",
+    "old": 1620,
+    "new": 1430,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1142182.png",
+    "url": "https://yerevan-city.am/shop/product-details/111242",
+    "key": "Yerevan City|id:111242|1620|1430"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-24T00:32:37.586163+04:00",
+ "last_publish": "2026-12-24T00:47:29.505503+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -11769,9 +11743,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 84,
+ "city_page": 85,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-24 00:2"
+ "last_slot": "2026-12-24 00:3"
 }
