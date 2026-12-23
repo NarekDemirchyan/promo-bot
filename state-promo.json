@@ -9585,122 +9585,16 @@
    "Yerevan City|id:155206|1690|1150": "2027-02-21",
    "Yerevan City|id:132418|1690|1290": "2027-02-21",
    "Yerevan City|id:117171|1690|1530": "2027-02-21",
-   "Yerevan City|id:114350|1690|1490": "2027-02-21"
+   "Yerevan City|id:114350|1690|1490": "2027-02-21",
+   "Yerevan City|id:113004|1690|1290": "2027-02-21",
+   "Yerevan City|id:70293|1690|845": "2027-02-21",
+   "Yerevan City|id:70292|1690|845": "2027-02-21",
+   "Yerevan City|id:5266|1690|1390": "2027-02-21"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Շամպուն տղ. «Քլեար» մազաթափության դեմ 315մլ",
-    "old": 1890,
-    "new": 1390,
-    "pct": 26,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1133919.png",
-    "url": "https://yerevan-city.am/shop/product-details/98440",
-    "key": "Yerevan City|id:98440|1890|1390"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Շամպուն տղ․ «Քլեար» խ․մաքր. փայտած․ցիտր․315մլ",
-    "old": 1890,
-    "new": 1390,
-    "pct": 26,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1133920.png",
-    "url": "https://yerevan-city.am/shop/product-details/98441",
-    "key": "Yerevan City|id:98441|1890|1390"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Պանիր էմմենտալ «Վելդուզեն» կտրատած 150գր",
-    "old": 1890,
-    "new": 1290,
-    "pct": 32,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1140238.png",
-    "url": "https://yerevan-city.am/shop/product-details/107387",
-    "key": "Yerevan City|id:107387|1890|1290"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սերուցք սոուսի համար «Պրեզիդենտ» 23% 500գր",
-    "old": 1890,
-    "new": 1290,
-    "pct": 32,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1156927.png",
-    "url": "https://yerevan-city.am/shop/product-details/159265",
-    "key": "Yerevan City|id:159265|1890|1290"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կոնֆետների հավաքածու «Միլլեննիում» Էլենգանս 143գր",
-    "old": 1890,
-    "new": 990,
-    "pct": 48,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168432.png",
-    "url": "https://yerevan-city.am/shop/product-details/174821",
-    "key": "Yerevan City|id:174821|1890|990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Չխկչխկան խաղալիք «ՉիմՍթար» Փիղ 503-20",
-    "old": 1890,
-    "new": 1320,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169690.png",
-    "url": "https://yerevan-city.am/shop/product-details/176063",
-    "key": "Yerevan City|id:176063|1890|1320"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Երաժշտական խաղալիք «ՉիմՍթար» Հեռադիտակ ՔՖ366-048",
-    "old": 1890,
-    "new": 1320,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169788.png",
-    "url": "https://yerevan-city.am/shop/product-details/176157",
-    "key": "Yerevan City|id:176157|1890|1320"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Չիպս «Լեյս» Ստաքս, ավոկադո և մանանեխ 90գր",
-    "old": 1890,
-    "new": 1390,
-    "pct": 26,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175391.png",
-    "url": "https://yerevan-city.am/shop/product-details/191676",
-    "key": "Yerevan City|id:191676|1890|1390"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Չիպս «Լեյս» Ստաքս, շոգեխաշած խոզի միս 90գր",
-    "old": 1890,
-    "new": 945,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175397.png",
-    "url": "https://yerevan-city.am/shop/product-details/191681",
-    "key": "Yerevan City|id:191681|1890|945"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Պանիր էմենտալ «Իլ դե Ֆրանս» կտրատած 150գր",
-    "old": 1890,
-    "new": 1650,
-    "pct": 13,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176714.png",
-    "url": "https://yerevan-city.am/shop/product-details/193012",
-    "key": "Yerevan City|id:193012|1890|1650"
-   },
    {
     "store": "Yerevan City",
     "title": "Բատոնչիկ պրոտ. «Սնիկերս» անտ.ընկ.քիչ շաքար 57գր",
@@ -11746,12 +11640,56 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1144535.png",
     "url": "https://yerevan-city.am/shop/product-details/114350",
     "key": "Yerevan City|id:114350|1690|1490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կետչուպ «Հայնց» գրիլի և խորովածի 800գր",
+    "old": 1690,
+    "new": 1290,
+    "pct": 24,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1143386.png",
+    "url": "https://yerevan-city.am/shop/product-details/113004",
+    "key": "Yerevan City|id:113004|1690|1290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սոուս «Նանդո՛ս» պերի-պերի, կծու ա/գ ա/տ 125գր",
+    "old": 1690,
+    "new": 845,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1114359.png",
+    "url": "https://yerevan-city.am/shop/product-details/70293",
+    "key": "Yerevan City|id:70293|1690|845"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սոուս «Նանդո՛ս» պերի-պերի, մեդիում ա/գ ա/տ 125գր",
+    "old": 1690,
+    "new": 845,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1114360.png",
+    "url": "https://yerevan-city.am/shop/product-details/70292",
+    "key": "Yerevan City|id:70292|1690|845"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պանիր «Վալիո» Օլտերմանի ա/լ 250գր",
+    "old": 1690,
+    "new": 1390,
+    "pct": 18,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1039690.png",
+    "url": "https://yerevan-city.am/shop/product-details/5266",
+    "key": "Yerevan City|id:5266|1690|1390"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-23T22:17:09.955059+04:00",
+ "last_publish": "2026-12-23T22:32:32.698976+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -11764,5 +11702,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-23 22:1"
+ "last_slot": "2026-12-23 22:2"
 }
