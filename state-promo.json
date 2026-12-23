@@ -9160,116 +9160,6 @@
   "Yerevan City": [
    {
     "store": "Yerevan City",
-    "title": "Զսպանակ «Սլինկի» 5+",
-    "old": 2290,
-    "new": 1590,
-    "pct": 31,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174275.png",
-    "url": "https://yerevan-city.am/shop/product-details/180571",
-    "key": "Yerevan City|id:180571|2290|1590"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Շոկոլադե կոնֆետ «Ֆեռռերո» Դուպլո, Ձ.Պապ 75գր",
-    "old": 2290,
-    "new": 1790,
-    "pct": 22,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169110.png",
-    "url": "https://yerevan-city.am/shop/product-details/175487",
-    "key": "Yerevan City|id:175487|2290|1790"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Դանակների հավաքածու «Սոլինգեն» 3հտ",
-    "old": 2290,
-    "new": 1250,
-    "pct": 45,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174559.png",
-    "url": "https://yerevan-city.am/shop/product-details/180824",
-    "key": "Yerevan City|id:180824|2290|1250"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Լվացքի միջոց-բարձիկ «Մեգա Քլին» ունիվերսալ 24հտ",
-    "old": 2290,
-    "new": 1990,
-    "pct": 13,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178130.png",
-    "url": "https://yerevan-city.am/shop/product-details/194352",
-    "key": "Yerevan City|id:194352|2290|1990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Զանգակ ոսկեգույն 11սմ",
-    "old": 2290,
-    "new": 1145,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1118194.png",
-    "url": "https://yerevan-city.am/shop/product-details/75284",
-    "key": "Yerevan City|id:75284|2290|1145"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Վիսկիի բաժակներ «Լանգ Սու» 300մլ 6հտ",
-    "old": 2290,
-    "new": 1650,
-    "pct": 28,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1145566.png",
-    "url": "https://yerevan-city.am/shop/product-details/115435",
-    "key": "Yerevan City|id:115435|2290|1650"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Թեյի բաժակ ամանորյա «Մարդուկ-ջարդուկ» կերամիկական",
-    "old": 2290,
-    "new": 1145,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1150106.png",
-    "url": "https://yerevan-city.am/shop/product-details/130464",
-    "key": "Yerevan City|id:130464|2290|1145"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կոկտեյլի բաժակներ 350մլ 6հտ",
-    "old": 2290,
-    "new": 1390,
-    "pct": 39,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167053.png",
-    "url": "https://yerevan-city.am/shop/product-details/173453",
-    "key": "Yerevan City|id:173453|2290|1390"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Երաժշ․ խաղալիք «ՉիմՍթար» Վանկա վստանկա բադ 503-23",
-    "old": 2290,
-    "new": 1600,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169768.png",
-    "url": "https://yerevan-city.am/shop/product-details/176153",
-    "key": "Yerevan City|id:176153|2290|1600"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տիկնիկ «Լիթլ Միլի» 92009-Գ",
-    "old": 2290,
-    "new": 1600,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169816.png",
-    "url": "https://yerevan-city.am/shop/product-details/176186",
-    "key": "Yerevan City|id:176186|2290|1600"
-   },
-   {
-    "store": "Yerevan City",
     "title": "Տիկնիկ «Լիթլ Միլի» 92009-Ջ",
     "old": 2290,
     "new": 1600,
@@ -11362,7 +11252,7 @@
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-23T09:49:32.072033+04:00",
+ "last_publish": "2026-12-23T10:02:46.634579+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -11375,5 +11265,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-23 09:3"
+ "last_slot": "2026-12-23 10:0"
 }
