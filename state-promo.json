@@ -9579,24 +9579,17 @@
    "Yerevan City|id:177714|1690|1380": "2027-02-21",
    "Yerevan City|id:171699|1690|1290": "2027-02-21",
    "Yerevan City|id:162673|1690|1460": "2027-02-21",
-   "Yerevan City|id:160374|1690|1290": "2027-02-21"
+   "Yerevan City|id:160374|1690|1290": "2027-02-21",
+   "Yerevan City|id:159540|1690|1290": "2027-02-21",
+   "Yerevan City|id:158240|1690|1290": "2027-02-21",
+   "Yerevan City|id:155206|1690|1150": "2027-02-21",
+   "Yerevan City|id:132418|1690|1290": "2027-02-21",
+   "Yerevan City|id:117171|1690|1530": "2027-02-21",
+   "Yerevan City|id:114350|1690|1490": "2027-02-21"
   }
  },
  "queues": {
-  "SAS": [
-   {
-    "store": "SAS",
-    "title": "Էլեկտրական մարտկոց «Energizer Maximum Active Energy AAA» 2հատ",
-    "old": 990,
-    "new": 690,
-    "pct": 30,
-    "until": "04.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/batareyka/20358/",
-    "unit": "",
-    "key": "SAS|id:20358|990|690"
-   }
-  ],
+  "SAS": [],
   "Yerevan City": [
    {
     "store": "Yerevan City",
@@ -11687,12 +11680,78 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1157991.png",
     "url": "https://yerevan-city.am/shop/product-details/160374",
     "key": "Yerevan City|id:160374|1690|1290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Չորահաց եգիպտ. «Լե Փեյն դե Ֆլեր» Բիո ա/գ 150գր",
+    "old": 1690,
+    "new": 1290,
+    "pct": 24,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1157213.png",
+    "url": "https://yerevan-city.am/shop/product-details/159540",
+    "key": "Yerevan City|id:159540|1690|1290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մարինացված վարունգ «Երևան Սիթի» 3-6սմ 1500մլ",
+    "old": 1690,
+    "new": 1290,
+    "pct": 24,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1155873.png",
+    "url": "https://yerevan-city.am/shop/product-details/158240",
+    "key": "Yerevan City|id:158240|1690|1290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Չիպս «Լեյս» Ստաքս, լոլիկ 90գր",
+    "old": 1690,
+    "new": 1150,
+    "pct": 32,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1154619.png",
+    "url": "https://yerevan-city.am/shop/product-details/155206",
+    "key": "Yerevan City|id:155206|1690|1150"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կետչուպ «Հայնց» տոմատի 800գր",
+    "old": 1690,
+    "new": 1290,
+    "pct": 24,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1151874.png",
+    "url": "https://yerevan-city.am/shop/product-details/132418",
+    "key": "Yerevan City|id:132418|1690|1290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Չորացրած լոլիկ «Գուրմե Լաբ» ձեթի մեջ 340գր",
+    "old": 1690,
+    "new": 1530,
+    "pct": 9,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1147165.png",
+    "url": "https://yerevan-city.am/shop/product-details/117171",
+    "key": "Yerevan City|id:117171|1690|1530"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի «Մատեուշ» Օրիգինալ, վարդագույն չոր 0.25լ",
+    "old": 1690,
+    "new": 1490,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1144535.png",
+    "url": "https://yerevan-city.am/shop/product-details/114350",
+    "key": "Yerevan City|id:114350|1690|1490"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-23T22:02:37.233966+04:00",
+ "last_publish": "2026-12-23T22:17:09.955059+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -11701,9 +11760,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 81,
+ "city_page": 82,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-23 22:0"
+ "last_slot": "2026-12-23 22:1"
 }
