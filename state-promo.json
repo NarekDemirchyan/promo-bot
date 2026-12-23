@@ -9237,122 +9237,22 @@
    "Yerevan City|id:176491|1990|1390": "2027-02-21",
    "Yerevan City|id:175490|1990|1590": "2027-02-21",
    "Yerevan City|id:175449|1990|1690": "2027-02-21",
-   "Yerevan City|id:174751|1990|995": "2027-02-21"
+   "Yerevan City|id:174751|1990|995": "2027-02-21",
+   "Yerevan City|id:70145|1990|1690": "2027-02-21",
+   "Yerevan City|id:70147|1990|1690": "2027-02-21",
+   "Yerevan City|id:70148|1990|1690": "2027-02-21",
+   "Yerevan City|id:70149|1990|1690": "2027-02-21",
+   "Yerevan City|id:71958|1990|1490": "2027-02-21",
+   "Yerevan City|id:75393|1990|590": "2027-02-21",
+   "Yerevan City|id:75402|1990|590": "2027-02-21",
+   "Yerevan City|id:77606|1990|1490": "2027-02-21",
+   "Yerevan City|id:77734|1990|1690": "2027-02-21",
+   "Yerevan City|id:87431|1990|1340": "2027-02-21"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Շոկ.սալիկ «Միլկա» կոճապղպեղի թխվածքաբլիթով 300գր",
-    "old": 2190,
-    "new": 1750,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181273.png",
-    "url": "https://yerevan-city.am/shop/product-details/196162",
-    "key": "Yerevan City|id:196162|2190|1750"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Անտ.ընկույզի մածուկ «Նոցիոլատա» Բիո, սպ.ա/գ 250գր",
-    "old": 2190,
-    "new": 1695,
-    "pct": 23,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176178.png",
-    "url": "https://yerevan-city.am/shop/product-details/192444",
-    "key": "Yerevan City|id:192444|2190|1695"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Պանիր պարմիջանո ռեջանո «Ֆեռարինի» թերթիկներ 80գր",
-    "old": 2190,
-    "new": 1790,
-    "pct": 18,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178044.png",
-    "url": "https://yerevan-city.am/shop/product-details/194272",
-    "key": "Yerevan City|id:194272|2190|1790"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սոուս «Օլդ էլ պասո» գուակամոլե 240գր",
-    "old": 2190,
-    "new": 1095,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176449.png",
-    "url": "https://yerevan-city.am/shop/product-details/192724",
-    "key": "Yerevan City|id:192724|2190|1095"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սոուս «Օլդ էլ պասո» սալսա խոշոր կտորներով 238գր",
-    "old": 2190,
-    "new": 1760,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183423.png",
-    "url": "https://yerevan-city.am/shop/product-details/198179",
-    "key": "Yerevan City|id:198179|2190|1760"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մարինացված վարունգ «Արտֆուդ» պիկ. 1-4սմ 1500գր",
-    "old": 2180,
-    "new": 1960,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175116.png",
-    "url": "https://yerevan-city.am/shop/product-details/181402",
-    "key": "Yerevan City|id:181402|2180|1960"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Պանիր մոցարելլա «Գալբանի» 250գր",
-    "old": 2180,
-    "new": 1290,
-    "pct": 41,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1069986.png",
-    "url": "https://yerevan-city.am/shop/product-details/2313",
-    "key": "Yerevan City|id:2313|2180|1290"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կոնֆետ.հավաքածու «Մ.Տրյուֆո» Մոցարտ, սալիկ.200գր",
-    "old": 2170,
-    "new": 1990,
-    "pct": 8,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1075530.png",
-    "url": "https://yerevan-city.am/shop/product-details/13098",
-    "key": "Yerevan City|id:13098|2170|1990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ունիվերսալ քսուք «Նիվեա» Սոֆթ խոնավ.ՍՊՖ15 100մլ",
-    "old": 2170,
-    "new": 1810,
-    "pct": 17,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169069.png",
-    "url": "https://yerevan-city.am/shop/product-details/175439",
-    "key": "Yerevan City|id:175439|2170|1810"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հոտազերծիչ սթիք տղամարդու «Օլդ Սփայս» Վոլֆտորն 50մլ",
-    "old": 2160,
-    "new": 1890,
-    "pct": 12,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1087968.png",
-    "url": "https://yerevan-city.am/shop/product-details/35031",
-    "key": "Yerevan City|id:35031|2160|1890"
-   },
    {
     "store": "Yerevan City",
     "title": "Հոտազերծիչ սթիք տղամարդու «Օլդ Սփայս» Վայթվոթեր 50մլ",
@@ -11332,12 +11232,122 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168352.png",
     "url": "https://yerevan-city.am/shop/product-details/174751",
     "key": "Yerevan City|id:174751|1990|995"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի «Վյու Պապ» Մերլո, վարդագույն չոր 0.75լ",
+    "old": 1990,
+    "new": 1690,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1114212.png",
+    "url": "https://yerevan-city.am/shop/product-details/70145",
+    "key": "Yerevan City|id:70145|1990|1690"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի «Վյու Պապ» Ռուժ, կարմիր չոր 0.75լ",
+    "old": 1990,
+    "new": 1690,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1114210.png",
+    "url": "https://yerevan-city.am/shop/product-details/70147",
+    "key": "Yerevan City|id:70147|1990|1690"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի «Վյու Պապ» վարդագույն չոր 0.75լ",
+    "old": 1990,
+    "new": 1690,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1114209.png",
+    "url": "https://yerevan-city.am/shop/product-details/70148",
+    "key": "Yerevan City|id:70148|1990|1690"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի սպիտակ «Վյու Պապ» Շարդոնե, չոր 0.75լ",
+    "old": 1990,
+    "new": 1690,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1114208.png",
+    "url": "https://yerevan-city.am/shop/product-details/70149",
+    "key": "Yerevan City|id:70149|1990|1690"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պանիր մասկարպոնե «Ունագրանդե» ա/գլյուտեն 250գր",
+    "old": 1990,
+    "new": 1490,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1115350.png",
+    "url": "https://yerevan-city.am/shop/product-details/71958",
+    "key": "Yerevan City|id:71958|1990|1490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք ապակե «Մեջիք Թայմ» գունդ, երկիր 1հտ",
+    "old": 1990,
+    "new": 590,
+    "pct": 70,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1118320.png",
+    "url": "https://yerevan-city.am/shop/product-details/75393",
+    "key": "Yerevan City|id:75393|1990|590"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք ապակե «Մեջիք Թայմ» գիրք 1հտ",
+    "old": 1990,
+    "new": 590,
+    "pct": 70,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1118307.png",
+    "url": "https://yerevan-city.am/shop/product-details/75402",
+    "key": "Yerevan City|id:75402|1990|590"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Դեմքի և մարմնի քսուք «Լիբրեդերմ» վիտամին Ֆ 50մլ",
+    "old": 1990,
+    "new": 1490,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1119960.png",
+    "url": "https://yerevan-city.am/shop/product-details/77606",
+    "key": "Yerevan City|id:77606|1990|1490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ծովատառեխ մարինացված կգ",
+    "old": 1990,
+    "new": 1690,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/9001006.png",
+    "url": "https://yerevan-city.am/shop/product-details/77734",
+    "key": "Yerevan City|id:77734|1990|1690"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պանիր մաազդամ «Վելդուզեն» կտրատած 150գր",
+    "old": 1990,
+    "new": 1340,
+    "pct": 33,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1125080.png",
+    "url": "https://yerevan-city.am/shop/product-details/87431",
+    "key": "Yerevan City|id:87431|1990|1340"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-23T12:32:35.931354+04:00",
+ "last_publish": "2026-12-23T12:47:24.290338+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -11350,5 +11360,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-23 12:2"
+ "last_slot": "2026-12-23 12:3"
 }
