@@ -9733,122 +9733,22 @@
    "Yerevan City|id:158254|1590|1290": "2027-02-22",
    "Yerevan City|id:167715|1590|1140": "2027-02-22",
    "Yerevan City|id:15272|1580|1140": "2027-02-22",
-   "Yerevan City|id:12193|1580|1220": "2027-02-22"
+   "Yerevan City|id:12193|1580|1220": "2027-02-22",
+   "Yerevan City|id:155476|1580|1360": "2027-02-22",
+   "Yerevan City|id:155478|1580|1360": "2027-02-22",
+   "Yerevan City|id:8511|1580|1390": "2027-02-22",
+   "Yerevan City|id:4888|1570|1240": "2027-02-22",
+   "Yerevan City|id:49221|1560|1250": "2027-02-22",
+   "Yerevan City|id:49224|1560|1250": "2027-02-22",
+   "Yerevan City|id:71536|1560|1250": "2027-02-22",
+   "Yerevan City|id:174885|1560|1250": "2027-02-22",
+   "Yerevan City|id:85676|1560|1050": "2027-02-22",
+   "Yerevan City|id:117249|1560|1160": "2027-02-22"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Լոգանքի գել տղամարդու «Նիվեա» սառնություն 250մլ",
-    "old": 1730,
-    "new": 1250,
-    "pct": 28,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1026178.png",
-    "url": "https://yerevan-city.am/shop/product-details/30079",
-    "key": "Yerevan City|id:30079|1730|1250"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Լոգանքի գել տղամարդու «Նիվեա» արթնացնող 250մլ",
-    "old": 1730,
-    "new": 1250,
-    "pct": 28,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1027819.png",
-    "url": "https://yerevan-city.am/shop/product-details/30002",
-    "key": "Yerevan City|id:30002|1730|1250"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Լոգանքի գել տղամարդու «Նիվեա» ուլտրա 250մլ",
-    "old": 1730,
-    "new": 1250,
-    "pct": 28,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1084343.png",
-    "url": "https://yerevan-city.am/shop/product-details/23638",
-    "key": "Yerevan City|id:23638|1730|1250"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ամենօրյա միջադիրներ «Օլվեյզ» Ֆրեշ, նորմալ 30հտ",
-    "old": 1730,
-    "new": 1560,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1099115.png",
-    "url": "https://yerevan-city.am/shop/product-details/16960",
-    "key": "Yerevan City|id:16960|1730|1560"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Չիր տանձի «Գուրմե Լաբ» առանց շաքար 200գր",
-    "old": 1720,
-    "new": 1540,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1149186.png",
-    "url": "https://yerevan-city.am/shop/product-details/129400",
-    "key": "Yerevan City|id:129400|1720|1540"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Չիր դեղձի «Գուրմե Լաբ» առանց շաքար 200գր",
-    "old": 1720,
-    "new": 1540,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1149185.png",
-    "url": "https://yerevan-city.am/shop/product-details/129399",
-    "key": "Yerevan City|id:129399|1720|1540"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Դեմքի քսուք տղամարդու «Նիվեա» 75մլ",
-    "old": 1720,
-    "new": 1440,
-    "pct": 16,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1061444.png",
-    "url": "https://yerevan-city.am/shop/product-details/67017",
-    "key": "Yerevan City|id:67017|1720|1440"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Շամպուն «Բիոս» բոլոր տեսակի մազերի համար 500մլ",
-    "old": 1720,
-    "new": 1540,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1091759.png",
-    "url": "https://yerevan-city.am/shop/product-details/6854",
-    "key": "Yerevan City|id:6854|1720|1540"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ձիթապտղի ձեթ «Գոլետո» Էքստրա Վիրջին ա/տ 0.25լ",
-    "old": 1710,
-    "new": 1510,
-    "pct": 12,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1127326.png",
-    "url": "https://yerevan-city.am/shop/product-details/90137",
-    "key": "Yerevan City|id:90137|1710|1510"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սուրճ աղացած «Ժոկեյ» 200գր",
-    "old": 1710,
-    "new": 1240,
-    "pct": 27,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1040754.png",
-    "url": "https://yerevan-city.am/shop/product-details/14693",
-    "key": "Yerevan City|id:14693|1710|1240"
-   },
    {
     "store": "Yerevan City",
     "title": "Զենքի հավաքածու 10-183",
@@ -11828,12 +11728,122 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1075165.png",
     "url": "https://yerevan-city.am/shop/product-details/12193",
     "key": "Yerevan City|id:12193|1580|1220"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թյունոսի ֆիլե «Ֆեդերիչի» արևածաղկի ձեթով 160գր",
+    "old": 1580,
+    "new": 1360,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1154893.png",
+    "url": "https://yerevan-city.am/shop/product-details/155476",
+    "key": "Yerevan City|id:155476|1580|1360"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թյունոսի ֆիլե «Ֆեդերիչի» իր հյութի մեջ 160գր",
+    "old": 1580,
+    "new": 1360,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1154895.png",
+    "url": "https://yerevan-city.am/shop/product-details/155478",
+    "key": "Yerevan City|id:155478|1580|1360"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մարինացված ղանձիլ «Արտֆուդ» 670գր",
+    "old": 1580,
+    "new": 1390,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1035968.png",
+    "url": "https://yerevan-city.am/shop/product-details/8511",
+    "key": "Yerevan City|id:8511|1580|1390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Եգիպտացորենի փաթիլներ «Նեսթլե» Խրուտկա 700գր",
+    "old": 1570,
+    "new": 1240,
+    "pct": 21,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1101793.png",
+    "url": "https://yerevan-city.am/shop/product-details/4888",
+    "key": "Yerevan City|id:4888|1570|1240"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ատամի խոզանակ «Սպլատ» Սպիտակեցնող",
+    "old": 1560,
+    "new": 1250,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1006849.png",
+    "url": "https://yerevan-city.am/shop/product-details/49221",
+    "key": "Yerevan City|id:49221|1560|1250"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ատամի խոզանակ «Սպլատ» ուլտրա զգայուն, միջին",
+    "old": 1560,
+    "new": 1250,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1032951.png",
+    "url": "https://yerevan-city.am/shop/product-details/49224",
+    "key": "Yerevan City|id:49224|1560|1250"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ատամի խոզանակ «Սպլատ» վայթենինգ հարդ",
+    "old": 1560,
+    "new": 1250,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1025038.png",
+    "url": "https://yerevan-city.am/shop/product-details/71536",
+    "key": "Yerevan City|id:71536|1560|1250"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ատամի խոզանակ «Սպլատ» ուլտրա զգայուն, փափուկ",
+    "old": 1560,
+    "new": 1250,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168498.png",
+    "url": "https://yerevan-city.am/shop/product-details/174885",
+    "key": "Yerevan City|id:174885|1560|1250"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թխվածքաբլիթ «Միլկա» Կովիկ, շոկոլադով 200գր",
+    "old": 1560,
+    "new": 1050,
+    "pct": 33,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1124233.png",
+    "url": "https://yerevan-city.am/shop/product-details/85676",
+    "key": "Yerevan City|id:85676|1560|1050"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մարինացված կոճղասունկ «Լորադո» 580մլ",
+    "old": 1560,
+    "new": 1160,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1147205.png",
+    "url": "https://yerevan-city.am/shop/product-details/117249",
+    "key": "Yerevan City|id:117249|1560|1160"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-24T02:32:33.251060+04:00",
+ "last_publish": "2026-12-24T02:47:17.170167+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -11846,5 +11856,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-24 02:2"
+ "last_slot": "2026-12-24 02:3"
 }
