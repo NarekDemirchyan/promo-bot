@@ -3973,7 +3973,11 @@
    "SAS|id:935306|6590|5550": "2027-01-03",
    "SAS|id:314918|2350|2190": "2027-01-11",
    "SAS|id:275030|8190|7750": "2027-01-11",
-   "SAS|id:654313|1050|850": "2027-01-01"
+   "SAS|id:654313|1050|850": "2027-01-01",
+   "SAS|id:817101|1840|1590": "2027-01-03",
+   "SAS|id:482720|580|430": "2026-12-31",
+   "SAS|id:192470|2970|2750": "2027-01-08",
+   "SAS|id:32142|7750|6750": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -8934,7 +8938,16 @@
    "Yerevan City|id:57246|2310|1910": "2027-02-21",
    "Yerevan City|id:309|2310|1620": "2027-02-21",
    "Yerevan City|id:9665|2310|1790": "2027-02-21",
-   "Yerevan City|id:3528|2310|1590": "2027-02-21"
+   "Yerevan City|id:3528|2310|1590": "2027-02-21",
+   "Yerevan City|id:77650|2310|1770": "2027-02-21",
+   "Yerevan City|id:250|2310|2090": "2027-02-21",
+   "Yerevan City|id:23384|2290|1750": "2027-02-21",
+   "Yerevan City|id:32998|2290|1930": "2027-02-21",
+   "Yerevan City|id:172859|2290|1890": "2027-02-21",
+   "Yerevan City|id:107230|2290|1490": "2027-02-21",
+   "Yerevan City|id:107231|2290|1490": "2027-02-21",
+   "Yerevan City|id:107232|2290|1490": "2027-02-21",
+   "Yerevan City|id:180528|2290|1920": "2027-02-21"
   }
  },
  "queues": {
@@ -11029,12 +11042,111 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1002583.png",
     "url": "https://yerevan-city.am/shop/product-details/3528",
     "key": "Yerevan City|id:3528|2310|1590"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շրթունքների յուղ «Աեվիտ» 7գր",
+    "old": 2310,
+    "new": 1770,
+    "pct": 23,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1120009.png",
+    "url": "https://yerevan-city.am/shop/product-details/77650",
+    "key": "Yerevan City|id:77650|2310|1770"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի կարմիր «Իջևան» Կագոր աղանդեր․քաղցր 0.75լ",
+    "old": 2310,
+    "new": 2090,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1040173.png",
+    "url": "https://yerevan-city.am/shop/product-details/250",
+    "key": "Yerevan City|id:250|2310|2090"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Երշիկ եփած բժշկական «Միթ Ֆուդ» կգ",
+    "old": 2290,
+    "new": 1750,
+    "pct": 24,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1103131.png",
+    "url": "https://yerevan-city.am/shop/product-details/23384",
+    "key": "Yerevan City|id:23384|2290|1750"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կարագ սերուցքային «Կաթնառատ» 82.5% 500գր",
+    "old": 2290,
+    "new": 1930,
+    "pct": 16,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1104810.png",
+    "url": "https://yerevan-city.am/shop/product-details/32998",
+    "key": "Yerevan City|id:32998|2290|1930"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ձիթապտղի ձեթ «Կամպանյա» ա/տ 0.5լ",
+    "old": 2290,
+    "new": 1890,
+    "pct": 17,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1166440.png",
+    "url": "https://yerevan-city.am/shop/product-details/172859",
+    "key": "Yerevan City|id:172859|2290|1890"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սուրճի պատիճ «Յակոբս» Էսպ.Ինտենսո Լունգո 8 52գր",
+    "old": 2290,
+    "new": 1490,
+    "pct": 35,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1140129.png",
+    "url": "https://yerevan-city.am/shop/product-details/107230",
+    "key": "Yerevan City|id:107230|2290|1490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սուրճի պատիճ «Յակոբս» Էսպրեսսո, Ինտենսո 10 52գր",
+    "old": 2290,
+    "new": 1490,
+    "pct": 35,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1140130.png",
+    "url": "https://yerevan-city.am/shop/product-details/107231",
+    "key": "Yerevan City|id:107231|2290|1490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սուրճի պատիճ «Յակոբս» Էսպրեսսո, դասական 7 52գր",
+    "old": 2290,
+    "new": 1490,
+    "pct": 35,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1140131.png",
+    "url": "https://yerevan-city.am/shop/product-details/107232",
+    "key": "Yerevan City|id:107232|2290|1490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կետչուպ «Հայնց» տոմատի, բիո 580գր",
+    "old": 2290,
+    "new": 1920,
+    "pct": 16,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174255.png",
+    "url": "https://yerevan-city.am/shop/product-details/180528",
+    "key": "Yerevan City|id:180528|2290|1920"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-23T04:02:28.876209+04:00",
+ "last_publish": "2026-12-23T04:19:36.515360+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -11043,9 +11155,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 61,
+ "city_page": 62,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-23 04:0"
+ "last_slot": "2026-12-23 04:1"
 }
