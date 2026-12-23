@@ -9492,122 +9492,19 @@
    "Yerevan City|id:6176|1770|1350": "2027-02-21",
    "Yerevan City|id:29959|1770|885": "2027-02-21",
    "Yerevan City|id:29961|1770|885": "2027-02-21",
-   "Yerevan City|id:165466|1770|1430": "2027-02-21"
+   "Yerevan City|id:165466|1770|1430": "2027-02-21",
+   "Yerevan City|id:4155|1760|1390": "2027-02-21",
+   "Yerevan City|id:30732|1750|1320": "2027-02-21",
+   "Yerevan City|id:45147|1750|1320": "2027-02-21",
+   "Yerevan City|id:175437|1750|1320": "2027-02-21",
+   "Yerevan City|id:175438|1750|1320": "2027-02-21",
+   "Yerevan City|id:3925|1750|1550": "2027-02-21",
+   "Yerevan City|id:162754|1750|520": "2027-02-21"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Ծովախեցգետնի ձողիկների նմանակում կգ",
-    "old": 1990,
-    "new": 1640,
-    "pct": 18,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1141976.png",
-    "url": "https://yerevan-city.am/shop/product-details/110988",
-    "key": "Yerevan City|id:110988|1990|1640"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մանկական շապիկ «Այ Լավ Արմենիա» տպագրված 40",
-    "old": 1990,
-    "new": 1690,
-    "pct": 15,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1141161.png",
-    "url": "https://yerevan-city.am/shop/product-details/108395",
-    "key": "Yerevan City|id:108395|1990|1690"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մանկական շապիկ «Այ Լավ Արմենիա» տպագրված 38",
-    "old": 1990,
-    "new": 1690,
-    "pct": 15,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1141160.png",
-    "url": "https://yerevan-city.am/shop/product-details/108394",
-    "key": "Yerevan City|id:108394|1990|1690"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մանկական շապիկ «Այ Լավ Արմենիա» տպագրված 36",
-    "old": 1990,
-    "new": 1690,
-    "pct": 15,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1141159.png",
-    "url": "https://yerevan-city.am/shop/product-details/108393",
-    "key": "Yerevan City|id:108393|1990|1690"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մանկական շապիկ «Այ Լավ Արմենիա» տպագրված 34",
-    "old": 1990,
-    "new": 1690,
-    "pct": 15,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1141158.png",
-    "url": "https://yerevan-city.am/shop/product-details/108392",
-    "key": "Yerevan City|id:108392|1990|1690"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մանկական շապիկ «Այ Լավ Արմենիա» տպագրված 32",
-    "old": 1990,
-    "new": 1690,
-    "pct": 15,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1141156.png",
-    "url": "https://yerevan-city.am/shop/product-details/108389",
-    "key": "Yerevan City|id:108389|1990|1690"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սոուս «Օլդ էլ պասո» պանրի ա/տ 200գր",
-    "old": 1990,
-    "new": 1590,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1138858.png",
-    "url": "https://yerevan-city.am/shop/product-details/105518",
-    "key": "Yerevan City|id:105518|1990|1590"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սոուս «Օլդ էլ պասո» սալսա ա/տ 190գր",
-    "old": 1990,
-    "new": 1590,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1138855.png",
-    "url": "https://yerevan-city.am/shop/product-details/105515",
-    "key": "Yerevan City|id:105515|1990|1590"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գինի սպիտակ «Վյու Պապ» Բլան, չոր 0.75լ",
-    "old": 1990,
-    "new": 1690,
-    "pct": 15,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1131261.png",
-    "url": "https://yerevan-city.am/shop/product-details/94627",
-    "key": "Yerevan City|id:94627|1990|1690"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սոուս «Բարիլա» պեստո ջենովեզ, առանց սխտորի 190գր",
-    "old": 1990,
-    "new": 1590,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1129814.png",
-    "url": "https://yerevan-city.am/shop/product-details/92920",
-    "key": "Yerevan City|id:92920|1990|1590"
-   },
    {
     "store": "Yerevan City",
     "title": "Մազերի մուս «Վելաֆլեքս» սուպեր ուժեղ ֆիքսում №5 200մլ",
@@ -11587,12 +11484,89 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1161201.png",
     "url": "https://yerevan-city.am/shop/product-details/165466",
     "key": "Yerevan City|id:165466|1770|1430"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ունիվերսալ քսուք «Նիվեա» Սոֆթ, ինտենսիվ խոնավեցում 75մլ",
+    "old": 1760,
+    "new": 1390,
+    "pct": 21,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1019200.png",
+    "url": "https://yerevan-city.am/shop/product-details/4155",
+    "key": "Yerevan City|id:4155|1760|1390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շրթունքների բալզամ «Նիվեա» Մրգային փայլ, բալ 4.8գր",
+    "old": 1750,
+    "new": 1320,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1034132.png",
+    "url": "https://yerevan-city.am/shop/product-details/30732",
+    "key": "Yerevan City|id:30732|1750|1320"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շրթունքների բալզամ «Նիվեա» սկզբնական խնամք 4.8գր",
+    "old": 1750,
+    "new": 1320,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1074369.png",
+    "url": "https://yerevan-city.am/shop/product-details/45147",
+    "key": "Yerevan City|id:45147|1750|1320"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շրթունքների բալզամ «Նիվեա» մոշ 4.8գր",
+    "old": 1750,
+    "new": 1320,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169067.png",
+    "url": "https://yerevan-city.am/shop/product-details/175437",
+    "key": "Yerevan City|id:175437|1750|1320"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շրթունքների բալզամ «Նիվեա» ձմերուկ 4.8գր",
+    "old": 1750,
+    "new": 1320,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169068.png",
+    "url": "https://yerevan-city.am/shop/product-details/175438",
+    "key": "Yerevan City|id:175438|1750|1320"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Արևածաղկի ձեթ «Դորինա» 1լ",
+    "old": 1750,
+    "new": 1550,
+    "pct": 11,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1043159.png",
+    "url": "https://yerevan-city.am/shop/product-details/3925",
+    "key": "Yerevan City|id:3925|1750|1550"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Պատկերներ» ոսկեգույն",
+    "old": 1750,
+    "new": 520,
+    "pct": 70,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1160393.png",
+    "url": "https://yerevan-city.am/shop/product-details/162754",
+    "key": "Yerevan City|id:162754|1750|520"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-23T19:46:56.112036+04:00",
+ "last_publish": "2026-12-23T20:02:17.594623+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -11601,9 +11575,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 79,
+ "city_page": 80,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-23 19:3"
+ "last_slot": "2026-12-23 20:0"
 }
