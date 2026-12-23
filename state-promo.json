@@ -9026,122 +9026,25 @@
    "Yerevan City|id:62808|2190|1700": "2027-02-21",
    "Yerevan City|id:98001|2190|1590": "2027-02-21",
    "Yerevan City|id:98002|2190|1590": "2027-02-21",
-   "Yerevan City|id:105459|2190|1810": "2027-02-21"
+   "Yerevan City|id:105459|2190|1810": "2027-02-21",
+   "Yerevan City|id:105460|2190|1810": "2027-02-21",
+   "Yerevan City|id:105974|2190|1690": "2027-02-21",
+   "Yerevan City|id:107385|2190|1490": "2027-02-21",
+   "Yerevan City|id:128259|2190|895": "2027-02-21",
+   "Yerevan City|id:129259|2190|895": "2027-02-21",
+   "Yerevan City|id:129272|2190|895": "2027-02-21",
+   "Yerevan City|id:159522|2190|1690": "2027-02-21",
+   "Yerevan City|id:166004|2190|1790": "2027-02-21",
+   "Yerevan City|id:180008|2190|2070": "2027-02-21",
+   "Yerevan City|id:180149|2190|1890": "2027-02-21",
+   "Yerevan City|id:180540|2190|990": "2027-02-21",
+   "Yerevan City|id:180854|2190|1490": "2027-02-21",
+   "Yerevan City|id:192443|2190|1695": "2027-02-21"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղալիք «Գագաթ» Աստղ, արծաթ. 25х30սմ",
-    "old": 2390,
-    "new": 710,
-    "pct": 70,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169229.png",
-    "url": "https://yerevan-city.am/shop/product-details/175604",
-    "key": "Yerevan City|id:175604|2390|710"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Թեյի բաժակ ամանորյա կեր. «Երեխաներ»",
-    "old": 2390,
-    "new": 1195,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167268.png",
-    "url": "https://yerevan-city.am/shop/product-details/173674",
-    "key": "Yerevan City|id:173674|2390|1195"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Երաժշտական խաղալիք «Կապիտան Ամերիկա» պարող ՌԲ10",
-    "old": 2390,
-    "new": 1670,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1160916.png",
-    "url": "https://yerevan-city.am/shop/product-details/165185",
-    "key": "Yerevan City|id:165185|2390|1670"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Շոկ.սալիկ «Կաոկա» Բիո, մուգ.շոկ. 70% 100գր",
-    "old": 2390,
-    "new": 2190,
-    "pct": 8,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1157261.png",
-    "url": "https://yerevan-city.am/shop/product-details/159588",
-    "key": "Yerevan City|id:159588|2390|2190"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գինի վարդագույն «Օրրան» Արենի Մալբեկ 0.75լ",
-    "old": 2390,
-    "new": 2190,
-    "pct": 8,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1152381.png",
-    "url": "https://yerevan-city.am/shop/product-details/132963",
-    "key": "Yerevan City|id:132963|2390|2190"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Բահիկ տորթի համար «Բրաբանտիա»",
-    "old": 2390,
-    "new": 1690,
-    "pct": 29,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1146564.png",
-    "url": "https://yerevan-city.am/shop/product-details/116429",
-    "key": "Yerevan City|id:116429|2390|1690"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Փրփրուն գինի «Իջևան» սպիտակ, կիսաքաղցր 0.75լ",
-    "old": 2390,
-    "new": 2090,
-    "pct": 13,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1145602.png",
-    "url": "https://yerevan-city.am/shop/product-details/115470",
-    "key": "Yerevan City|id:115470|2390|2090"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Երշիկ հում-ապխտած պիկանտ «Բաբիկ» 310գր",
-    "old": 2390,
-    "new": 1890,
-    "pct": 21,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1041985.png",
-    "url": "https://yerevan-city.am/shop/product-details/32384",
-    "key": "Yerevan City|id:32384|2390|1890"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Երշիկ հում-ապխտած կոնյակով «Բաբիկ» 310գր",
-    "old": 2390,
-    "new": 1890,
-    "pct": 21,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1044952.png",
-    "url": "https://yerevan-city.am/shop/product-details/32426",
-    "key": "Yerevan City|id:32426|2390|1890"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գինի սպիտակ «Օրրան» Կանգուն Վիոնիե 0․75լ",
-    "old": 2390,
-    "new": 2190,
-    "pct": 8,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1110992.png",
-    "url": "https://yerevan-city.am/shop/product-details/63355",
-    "key": "Yerevan City|id:63355|2390|2190"
-   },
    {
     "store": "Yerevan City",
     "title": "Գինի կարմիր «Օրրան» Արենի Մալբեկ 0.75լ",
@@ -11088,12 +10991,155 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1138799.png",
     "url": "https://yerevan-city.am/shop/product-details/105459",
     "key": "Yerevan City|id:105459|2190|1810"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մայոնեզ «Հայնց» կիտրոն և սև պղպեղ 215գր",
+    "old": 2190,
+    "new": 1810,
+    "pct": 17,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1138800.png",
+    "url": "https://yerevan-city.am/shop/product-details/105460",
+    "key": "Yerevan City|id:105460|2190|1810"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մոժոժ խոզի տոտիկներից «Գեղամա» 1կգ",
+    "old": 2190,
+    "new": 1690,
+    "pct": 23,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1139183.png",
+    "url": "https://yerevan-city.am/shop/product-details/105974",
+    "key": "Yerevan City|id:105974|2190|1690"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պանիր չեդդեր «Վելդուզեն» կտրատած 150գր",
+    "old": 2190,
+    "new": 1490,
+    "pct": 32,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1140236.png",
+    "url": "https://yerevan-city.am/shop/product-details/107385",
+    "key": "Yerevan City|id:107385|2190|1490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Նրբերշիկ կաթնային հնդկահավի «Ինդի Լայտ» 440գր",
+    "old": 2190,
+    "new": 895,
+    "pct": 59,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1148106.png",
+    "url": "https://yerevan-city.am/shop/product-details/128259",
+    "key": "Yerevan City|id:128259|2190|895"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Նրբերշիկ սերուցքային հնդկահավի «Ինդի Լայտ» 440գր",
+    "old": 2190,
+    "new": 895,
+    "pct": 59,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1149050.png",
+    "url": "https://yerevan-city.am/shop/product-details/129259",
+    "key": "Yerevan City|id:129259|2190|895"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Նրբերշիկ պանրով, հնդկահավի «Ինդի Լայտ» 440գր",
+    "old": 2190,
+    "new": 895,
+    "pct": 59,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1149046.png",
+    "url": "https://yerevan-city.am/shop/product-details/129272",
+    "key": "Yerevan City|id:129272|2190|895"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Լազանյա «Պրիմեալ» Բիո 250գր",
+    "old": 2190,
+    "new": 1690,
+    "pct": 23,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1157194.png",
+    "url": "https://yerevan-city.am/shop/product-details/159522",
+    "key": "Yerevan City|id:159522|2190|1690"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մայոնեզ «Հայնց» դասական, վեգան 215գր",
+    "old": 2190,
+    "new": 1790,
+    "pct": 18,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1161693.png",
+    "url": "https://yerevan-city.am/shop/product-details/166004",
+    "key": "Yerevan City|id:166004|2190|1790"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մուրաբա «Իջևան» ելակի 600գր",
+    "old": 2190,
+    "new": 2070,
+    "pct": 5,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1173727.png",
+    "url": "https://yerevan-city.am/shop/product-details/180008",
+    "key": "Yerevan City|id:180008|2190|2070"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Քացախ-բալզամիկ «Ֆատորիա Եստենսե» 250մլ Լ5298",
+    "old": 2190,
+    "new": 1890,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1173868.png",
+    "url": "https://yerevan-city.am/shop/product-details/180149",
+    "key": "Yerevan City|id:180149|2190|1890"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սոուս «Բուլս Այ» բարբեքյու, կծու սխտոր 310գր",
+    "old": 2190,
+    "new": 990,
+    "pct": 55,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174273.png",
+    "url": "https://yerevan-city.am/shop/product-details/180540",
+    "key": "Yerevan City|id:180540|2190|990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հրակայուն ապ. սպասք «Բորարտ» քառ. 27.4սմ",
+    "old": 2190,
+    "new": 1490,
+    "pct": 32,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174585.png",
+    "url": "https://yerevan-city.am/shop/product-details/180854",
+    "key": "Yerevan City|id:180854|2190|1490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Անտ.ընկույզի մածուկ «Նոցիոլատա» Բիո, խրթ.ա/գ 250գր",
+    "old": 2190,
+    "new": 1695,
+    "pct": 23,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176177.png",
+    "url": "https://yerevan-city.am/shop/product-details/192443",
+    "key": "Yerevan City|id:192443|2190|1695"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-23T06:34:22.783399+04:00",
+ "last_publish": "2026-12-23T06:47:28.327399+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -11106,5 +11152,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-23 06:2"
+ "last_slot": "2026-12-23 06:3"
 }
