@@ -8977,122 +8977,24 @@
    "Yerevan City|id:23066|2270|1670": "2027-02-21",
    "Yerevan City|id:92917|2270|1670": "2027-02-21",
    "Yerevan City|id:108678|2270|1740": "2027-02-21",
-   "Yerevan City|id:160379|2270|1670": "2027-02-21"
+   "Yerevan City|id:160379|2270|1670": "2027-02-21",
+   "Yerevan City|id:193208|2270|1670": "2027-02-21",
+   "Yerevan City|id:29925|2270|1135": "2027-02-21",
+   "Yerevan City|id:96008|2250|1590": "2027-02-21",
+   "Yerevan City|id:194381|2250|1990": "2027-02-21",
+   "Yerevan City|id:194382|2250|1990": "2027-02-21",
+   "Yerevan City|id:194383|2250|1990": "2027-02-21",
+   "Yerevan City|id:194384|2250|1990": "2027-02-21",
+   "Yerevan City|id:194385|2250|1990": "2027-02-21",
+   "Yerevan City|id:194386|2250|1990": "2027-02-21",
+   "Yerevan City|id:194387|2250|1990": "2027-02-21",
+   "Yerevan City|id:194388|2250|1990": "2027-02-21",
+   "Yerevan City|id:194389|2250|1990": "2027-02-21"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Ձմեռ Պապ փափուկ, գլուխ 45սմ",
-    "old": 2490,
-    "new": 1245,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181547.png",
-    "url": "https://yerevan-city.am/shop/product-details/196440",
-    "key": "Yerevan City|id:196440|2490|1245"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Չորանոց սպասքի համար «Հոբի լայֆ» 37x46սմ",
-    "old": 2490,
-    "new": 1650,
-    "pct": 34,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1131366.png",
-    "url": "https://yerevan-city.am/shop/product-details/94755",
-    "key": "Yerevan City|id:94755|2490|1650"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գետնանուշի կարագ «Ամերիքեն Գարդեն» խրթ.ա/գ 340գր",
-    "old": 2490,
-    "new": 2200,
-    "pct": 12,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176015.png",
-    "url": "https://yerevan-city.am/shop/product-details/192293",
-    "key": "Yerevan City|id:192293|2490|2200"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Պանիր հալած «Պրեզիդենտ» սերուցքային 400գր",
-    "old": 2490,
-    "new": 1490,
-    "pct": 40,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1040090.png",
-    "url": "https://yerevan-city.am/shop/product-details/15592",
-    "key": "Yerevan City|id:15592|2490|1490"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Երշիկ եփած հնդկահավի ֆիլեից «Ինդի Լայտ» 400գր",
-    "old": 2490,
-    "new": 1750,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1157008.png",
-    "url": "https://yerevan-city.am/shop/product-details/159344",
-    "key": "Yerevan City|id:159344|2490|1750"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Երշիկ եփած հնդկ.ֆիլ. «Ինդի Լայտ» կաթնային 400գր",
-    "old": 2490,
-    "new": 1245,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1173290.png",
-    "url": "https://yerevan-city.am/shop/product-details/179577",
-    "key": "Yerevan City|id:179577|2490|1245"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հավի թարմ ֆարշ կգ",
-    "old": 2490,
-    "new": 1990,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/9001000.png",
-    "url": "https://yerevan-city.am/shop/product-details/75867",
-    "key": "Yerevan City|id:75867|2490|1990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Պանիր ֆետա «Մեվգալ» 200գր",
-    "old": 2490,
-    "new": 1980,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1164503.png",
-    "url": "https://yerevan-city.am/shop/product-details/170837",
-    "key": "Yerevan City|id:170837|2490|1980"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սոուս տոմատի «Բարիլա» ռիկոտտա ա/գ 400գր",
-    "old": 2490,
-    "new": 1920,
-    "pct": 23,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1158001.png",
-    "url": "https://yerevan-city.am/shop/product-details/160384",
-    "key": "Yerevan City|id:160384|2490|1920"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մակարոն-գալար «Մա Վի» Բիո, կանաչ ոլոռ ա/գ 250գր",
-    "old": 2490,
-    "new": 2090,
-    "pct": 16,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1157203.png",
-    "url": "https://yerevan-city.am/shop/product-details/159531",
-    "key": "Yerevan City|id:159531|2490|2090"
-   },
    {
     "store": "Yerevan City",
     "title": "Մակարոն-գալար «Մա Վի» Բիո, կարմիր ոսպ ա/գ 250գր",
@@ -11050,12 +10952,144 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1157996.png",
     "url": "https://yerevan-city.am/shop/product-details/160379",
     "key": "Yerevan City|id:160379|2270|1670"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սոուս «Բարիլա» պեստո մոցարելլա ա/գ 190գր",
+    "old": 2270,
+    "new": 1670,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176963.png",
+    "url": "https://yerevan-city.am/shop/product-details/193208",
+    "key": "Yerevan City|id:193208|2270|1670"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մարտկոց «Էներջայզեր» Մաքս ԱԱ 1.5Վ 4+2հտ",
+    "old": 2270,
+    "new": 1135,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1100762.png",
+    "url": "https://yerevan-city.am/shop/product-details/29925",
+    "key": "Yerevan City|id:29925|2270|1135"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սառնաշաքար փայտիկով «Չուպա Չուպս» Մինի կգ",
+    "old": 2250,
+    "new": 1590,
+    "pct": 29,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1132023.png",
+    "url": "https://yerevan-city.am/shop/product-details/96008",
+    "key": "Yerevan City|id:96008|2250|1590"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մազի ներկ «Քրիմ Սուփրեմե» 5.0 բաց շագանակագույն",
+    "old": 2250,
+    "new": 1990,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178153.png",
+    "url": "https://yerevan-city.am/shop/product-details/194381",
+    "key": "Yerevan City|id:194381|2250|1990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մազի ներկ «Քրիմ Սուփրեմե» 7.16 մոխրախարտյաշ",
+    "old": 2250,
+    "new": 1990,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178155.png",
+    "url": "https://yerevan-city.am/shop/product-details/194382",
+    "key": "Yerevan City|id:194382|2250|1990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մազի ներկ «Քրիմ Սուփրեմե» 7.0 բնական շիկահեր",
+    "old": 2250,
+    "new": 1990,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178157.png",
+    "url": "https://yerevan-city.am/shop/product-details/194383",
+    "key": "Yerevan City|id:194383|2250|1990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մազի ներկ «Քրիմ Սուփրեմե» 4.0 բն. շագանակագույն",
+    "old": 2250,
+    "new": 1990,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178158.png",
+    "url": "https://yerevan-city.am/shop/product-details/194384",
+    "key": "Yerevan City|id:194384|2250|1990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մազի ներկ «Քրիմ Սուփրեմե» 9.0 բաց դլոնդ",
+    "old": 2250,
+    "new": 1990,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178159.png",
+    "url": "https://yerevan-city.am/shop/product-details/194385",
+    "key": "Yerevan City|id:194385|2250|1990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մազի ներկ «Քրիմ Սուփրեմե» 3.0 մուգ շագանակագույն",
+    "old": 2250,
+    "new": 1990,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178160.png",
+    "url": "https://yerevan-city.am/shop/product-details/194386",
+    "key": "Yerevan City|id:194386|2250|1990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մազի ներկ «Քրիմ Սուփրեմե» 8.0 բաց շիկահեր",
+    "old": 2250,
+    "new": 1990,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178161.png",
+    "url": "https://yerevan-city.am/shop/product-details/194387",
+    "key": "Yerevan City|id:194387|2250|1990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մազի ներկ «Քրիմ Սուփրեմե» 5.60 շոկ.շականակագույն",
+    "old": 2250,
+    "new": 1990,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178162.png",
+    "url": "https://yerevan-city.am/shop/product-details/194388",
+    "key": "Yerevan City|id:194388|2250|1990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մազի ներկ «Քրիմ Սուփրեմե» 1.0 բնական սև",
+    "old": 2250,
+    "new": 1990,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178163.png",
+    "url": "https://yerevan-city.am/shop/product-details/194389",
+    "key": "Yerevan City|id:194389|2250|1990"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-23T05:17:24.291341+04:00",
+ "last_publish": "2026-12-23T05:34:02.111088+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -11068,5 +11102,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-23 05:1"
+ "last_slot": "2026-12-23 05:2"
 }
