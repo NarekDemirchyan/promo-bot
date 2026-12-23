@@ -9247,122 +9247,22 @@
    "Yerevan City|id:75402|1990|590": "2027-02-21",
    "Yerevan City|id:77606|1990|1490": "2027-02-21",
    "Yerevan City|id:77734|1990|1690": "2027-02-21",
-   "Yerevan City|id:87431|1990|1340": "2027-02-21"
+   "Yerevan City|id:87431|1990|1340": "2027-02-21",
+   "Yerevan City|id:117373|1990|1390": "2027-02-21",
+   "Yerevan City|id:128903|1990|995": "2027-02-21",
+   "Yerevan City|id:130462|1990|995": "2027-02-21",
+   "Yerevan City|id:162850|1990|995": "2027-02-21",
+   "Yerevan City|id:174750|1990|995": "2027-02-21",
+   "Yerevan City|id:195006|1990|990": "2027-02-21",
+   "Yerevan City|id:195104|1990|1390": "2027-02-21",
+   "Yerevan City|id:195105|1990|1390": "2027-02-21",
+   "Yerevan City|id:195691|1990|1390": "2027-02-21",
+   "Yerevan City|id:195819|1990|995": "2027-02-21"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Հոտազերծիչ սթիք տղամարդու «Օլդ Սփայս» Վայթվոթեր 50մլ",
-    "old": 2160,
-    "new": 1890,
-    "pct": 12,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1090916.png",
-    "url": "https://yerevan-city.am/shop/product-details/48661",
-    "key": "Yerevan City|id:48661|2160|1890"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հոտազերծիչ սթիք տղամարդու «Օլդ Սփայս» Բիերգլով 50մլ",
-    "old": 2160,
-    "new": 1890,
-    "pct": 12,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1108921.png",
-    "url": "https://yerevan-city.am/shop/product-details/54696",
-    "key": "Yerevan City|id:54696|2160|1890"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հոտազերծիչ սթիք տղամարդու «Օլդ Սփայս» Քեփիթեյն 50մլ",
-    "old": 2160,
-    "new": 1890,
-    "pct": 12,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1090914.png",
-    "url": "https://yerevan-city.am/shop/product-details/54704",
-    "key": "Yerevan City|id:54704|2160|1890"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հոտազերծիչ սթիք տղ. «Օլդ Սփայս» Էպիկ Լեգենդ 50մլ",
-    "old": 2160,
-    "new": 1890,
-    "pct": 12,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1165065.png",
-    "url": "https://yerevan-city.am/shop/product-details/171523",
-    "key": "Yerevan City|id:171523|2160|1890"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Շամպուն «Պանտին Պրո-Վ» ինտենսիվ վերականգնում 400մլ",
-    "old": 2160,
-    "new": 1810,
-    "pct": 16,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1015086.png",
-    "url": "https://yerevan-city.am/shop/product-details/435",
-    "key": "Yerevan City|id:435|2160|1810"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Շամպուն «Պանտին Պրո-Վ» գույնի պայծառություն 400մլ",
-    "old": 2160,
-    "new": 1810,
-    "pct": 16,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1019380.png",
-    "url": "https://yerevan-city.am/shop/product-details/4047",
-    "key": "Yerevan City|id:4047|2160|1810"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Բալզամ «Վելլա» Պրո Սերիես, վառ գույն 500մլ",
-    "old": 2160,
-    "new": 1770,
-    "pct": 18,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1083800.png",
-    "url": "https://yerevan-city.am/shop/product-details/5700",
-    "key": "Yerevan City|id:5700|2160|1770"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Բալզամ «Վելլա» Պրո Սերիես խորը վերականգնում 500մլ",
-    "old": 2160,
-    "new": 1770,
-    "pct": 18,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1083801.png",
-    "url": "https://yerevan-city.am/shop/product-details/5726",
-    "key": "Yerevan City|id:5726|2160|1770"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Շամպուն «Պանտին Պրո-Վ» մազաթափության դեմ 400մլ",
-    "old": 2160,
-    "new": 1810,
-    "pct": 16,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1005549.png",
-    "url": "https://yerevan-city.am/shop/product-details/15905",
-    "key": "Yerevan City|id:15905|2160|1810"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Շամպուն «Պանտին Պրո-Վ» փարթամ և ուժեղ 400մլ",
-    "old": 2160,
-    "new": 1810,
-    "pct": 16,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1071169.png",
-    "url": "https://yerevan-city.am/shop/product-details/38410",
-    "key": "Yerevan City|id:38410|2160|1810"
-   },
    {
     "store": "Yerevan City",
     "title": "Մարինացված սինդրիկ «Արտֆուդ» 720մլ",
@@ -11342,12 +11242,122 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1125080.png",
     "url": "https://yerevan-city.am/shop/product-details/87431",
     "key": "Yerevan City|id:87431|1990|1340"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հացաման հյուսած, կլոր, 3 տեղանի 24x5սմ",
+    "old": 1990,
+    "new": 1390,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1147319.png",
+    "url": "https://yerevan-city.am/shop/product-details/117373",
+    "key": "Yerevan City|id:117373|1990|1390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա զարդարանք «Ծաղկեպսակ» 30սմ",
+    "old": 1990,
+    "new": 995,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1148718.png",
+    "url": "https://yerevan-city.am/shop/product-details/128903",
+    "key": "Yerevan City|id:128903|1990|995"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թեյի բաժակ ամանորյա «Մ.Քրիսթմս» կերամիկական",
+    "old": 1990,
+    "new": 995,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1150104.png",
+    "url": "https://yerevan-city.am/shop/product-details/130462",
+    "key": "Yerevan City|id:130462|1990|995"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառ ոսկեգույն 30լեդ 40սմ",
+    "old": 1990,
+    "new": 995,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1160487.png",
+    "url": "https://yerevan-city.am/shop/product-details/162850",
+    "key": "Yerevan City|id:162850|1990|995"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պիալա ամանորյա կեր. «Փաթիլ» Տոնածառ 16х17սմ",
+    "old": 1990,
+    "new": 995,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168351.png",
+    "url": "https://yerevan-city.am/shop/product-details/174750",
+    "key": "Yerevan City|id:174750|1990|995"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սփռոց ամանորյա սպիտակ 110х150սմ",
+    "old": 1990,
+    "new": 990,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178776.png",
+    "url": "https://yerevan-city.am/shop/product-details/195006",
+    "key": "Yerevan City|id:195006|1990|990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Բժշկական հավաքածու",
+    "old": 1990,
+    "new": 1390,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178910.png",
+    "url": "https://yerevan-city.am/shop/product-details/195104",
+    "key": "Yerevan City|id:195104|1990|1390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Բժշկական հավաքածու",
+    "old": 1990,
+    "new": 1390,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178911.png",
+    "url": "https://yerevan-city.am/shop/product-details/195105",
+    "key": "Yerevan City|id:195105|1990|1390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թևնոց պատրաստելու հավաքածու 843-1",
+    "old": 1990,
+    "new": 1390,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179517.png",
+    "url": "https://yerevan-city.am/shop/product-details/195691",
+    "key": "Yerevan City|id:195691|1990|1390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թեյի բաժակ ամանորյա կեր. «Երեխաներ» ԼՑ002/203",
+    "old": 1990,
+    "new": 995,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1180039.png",
+    "url": "https://yerevan-city.am/shop/product-details/195819",
+    "key": "Yerevan City|id:195819|1990|995"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-23T12:47:24.290338+04:00",
+ "last_publish": "2026-12-23T13:02:45.031073+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -11360,5 +11370,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-23 12:3"
+ "last_slot": "2026-12-23 13:0"
 }
