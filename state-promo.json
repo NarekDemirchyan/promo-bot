@@ -9763,122 +9763,22 @@
    "Yerevan City|id:157567|1540|1370": "2027-02-22",
    "Yerevan City|id:6248|1540|1380": "2027-02-22",
    "Yerevan City|id:162548|1540|1460": "2027-02-22",
-   "Yerevan City|id:131371|1530|1290": "2027-02-22"
+   "Yerevan City|id:131371|1530|1290": "2027-02-22",
+   "Yerevan City|id:194459|1530|1070": "2027-02-22",
+   "Yerevan City|id:194460|1530|1070": "2027-02-22",
+   "Yerevan City|id:166697|1520|1045": "2027-02-22",
+   "Yerevan City|id:19778|1520|1270": "2027-02-22",
+   "Yerevan City|id:19792|1520|1270": "2027-02-22",
+   "Yerevan City|id:170018|1520|1270": "2027-02-22",
+   "Yerevan City|id:170019|1520|1270": "2027-02-22",
+   "Yerevan City|id:12393|1520|1310": "2027-02-22",
+   "Yerevan City|id:14863|1520|1350": "2027-02-22",
+   "Yerevan City|id:15327|1520|1350": "2027-02-22"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Գինի կարմիր «Իջևան» Արենի Պրեմիեր 0.75լ",
-    "old": 1690,
-    "new": 1520,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1039749.png",
-    "url": "https://yerevan-city.am/shop/product-details/5496",
-    "key": "Yerevan City|id:5496|1690|1520"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գինի կարմիր «Իջևան» Արենի Պրեմիեր, կ/քաղցր 0.75",
-    "old": 1690,
-    "new": 1520,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1038932.png",
-    "url": "https://yerevan-city.am/shop/product-details/8903",
-    "key": "Yerevan City|id:8903|1690|1520"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ոսպ «Մառանիկ» 1կգ",
-    "old": 1690,
-    "new": 1490,
-    "pct": 12,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1053784.png",
-    "url": "https://yerevan-city.am/shop/product-details/10691",
-    "key": "Yerevan City|id:10691|1690|1490"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գինի վարդագույն «Սան Սիմոն» Մոնաստրել 0.75լ",
-    "old": 1690,
-    "new": 1520,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1039319.png",
-    "url": "https://yerevan-city.am/shop/product-details/14753",
-    "key": "Yerevan City|id:14753|1690|1520"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գինի կարմիր «Սան Սիմոն» Մոնաստրել 0.75լ",
-    "old": 1690,
-    "new": 1520,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1041482.png",
-    "url": "https://yerevan-city.am/shop/product-details/17946",
-    "key": "Yerevan City|id:17946|1690|1520"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գինի սպիտակ «Սան Սիմոն» Մակաբեո, 0.75լ",
-    "old": 1690,
-    "new": 1520,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1044318.png",
-    "url": "https://yerevan-city.am/shop/product-details/18199",
-    "key": "Yerevan City|id:18199|1690|1520"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մատուցման ափսե բամբուկ, քառակուսի 25սմ",
-    "old": 1690,
-    "new": 1290,
-    "pct": 24,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1098607.png",
-    "url": "https://yerevan-city.am/shop/product-details/28235",
-    "key": "Yerevan City|id:28235|1690|1290"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սոուս «Տաբասկո» չիպոտլե 60մլ",
-    "old": 1690,
-    "new": 1420,
-    "pct": 16,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1061342.png",
-    "url": "https://yerevan-city.am/shop/product-details/30885",
-    "key": "Yerevan City|id:30885|1690|1420"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սոուս «Տաբասկո» հալապենո 60մլ",
-    "old": 1690,
-    "new": 1420,
-    "pct": 16,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1061343.png",
-    "url": "https://yerevan-city.am/shop/product-details/30896",
-    "key": "Yerevan City|id:30896|1690|1420"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սոուս «Տաբասկո» հաբաներո 60մլ",
-    "old": 1690,
-    "new": 1420,
-    "pct": 16,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1061344.png",
-    "url": "https://yerevan-city.am/shop/product-details/30905",
-    "key": "Yerevan City|id:30905|1690|1420"
-   },
    {
     "store": "Yerevan City",
     "title": "Բիսքվիթ «Ֆրեդդի» Մ.Օֆ Դը Յունիվերս, ելակ 8x25գր",
@@ -11858,12 +11758,122 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1150900.png",
     "url": "https://yerevan-city.am/shop/product-details/131371",
     "key": "Yerevan City|id:131371|1530|1290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Վայրի կենդանիների հավաքածու 6հտ 222",
+    "old": 1530,
+    "new": 1070,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178233.png",
+    "url": "https://yerevan-city.am/shop/product-details/194459",
+    "key": "Yerevan City|id:194459|1530|1070"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Վայրի կենդանիների հավաքածու 6հտ 111",
+    "old": 1530,
+    "new": 1070,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178234.png",
+    "url": "https://yerevan-city.am/shop/product-details/194460",
+    "key": "Yerevan City|id:194460|1530|1070"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շամպինիոն «Լորադո» ամբողջական 850մլ",
+    "old": 1520,
+    "new": 1045,
+    "pct": 31,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1162311.png",
+    "url": "https://yerevan-city.am/shop/product-details/166697",
+    "key": "Yerevan City|id:166697|1520|1045"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Լոգանքի գել «Նիվեա» բալինյան ծաղիկ և յուղ 250մլ",
+    "old": 1520,
+    "new": 1270,
+    "pct": 16,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1007886.png",
+    "url": "https://yerevan-city.am/shop/product-details/19778",
+    "key": "Yerevan City|id:19778|1520|1270"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Լոգանքի գել «Նիվեա» կիտրոնախոտ և յուղ 250մլ",
+    "old": 1520,
+    "new": 1270,
+    "pct": 16,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1014093.png",
+    "url": "https://yerevan-city.am/shop/product-details/19792",
+    "key": "Yerevan City|id:19792|1520|1270"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Լոգանքի գել «Նիվեա» հալվեի թարմություն 250մլ",
+    "old": 1520,
+    "new": 1270,
+    "pct": 16,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1163756.png",
+    "url": "https://yerevan-city.am/shop/product-details/170018",
+    "key": "Yerevan City|id:170018|1520|1270"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Լոգանքի գել «Նիվեա» մաքրություն և խնամք 250մլ",
+    "old": 1520,
+    "new": 1270,
+    "pct": 16,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1163757.png",
+    "url": "https://yerevan-city.am/shop/product-details/170019",
+    "key": "Yerevan City|id:170019|1520|1270"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի կարմիր «Պռոշյան» սև Քիշմիշ, կ/քաղցր 0.7լ",
+    "old": 1520,
+    "new": 1310,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1037781.png",
+    "url": "https://yerevan-city.am/shop/product-details/12393",
+    "key": "Yerevan City|id:12393|1520|1310"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի նռան «ՄԱՊ» սեղանի կ/քաղցր 0.75լ",
+    "old": 1520,
+    "new": 1350,
+    "pct": 11,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1043552.png",
+    "url": "https://yerevan-city.am/shop/product-details/14863",
+    "key": "Yerevan City|id:14863|1520|1350"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի կարմիր «ՄԱՊ» Արենի 0.75լ",
+    "old": 1520,
+    "new": 1350,
+    "pct": 11,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1046459.png",
+    "url": "https://yerevan-city.am/shop/product-details/15327",
+    "key": "Yerevan City|id:15327|1520|1350"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-24T03:17:33.184130+04:00",
+ "last_publish": "2026-12-24T03:35:04.014919+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -11876,5 +11886,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-24 03:1"
+ "last_slot": "2026-12-24 03:2"
 }
