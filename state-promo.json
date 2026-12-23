@@ -9335,122 +9335,24 @@
    "Yerevan City|id:192299|1930|1710": "2027-02-21",
    "Yerevan City|id:157952|1930|1370": "2027-02-21",
    "Yerevan City|id:113138|1930|1370": "2027-02-21",
-   "Yerevan City|id:110719|1930|1370": "2027-02-21"
+   "Yerevan City|id:110719|1930|1370": "2027-02-21",
+   "Yerevan City|id:104177|1930|1370": "2027-02-21",
+   "Yerevan City|id:17498|1930|1510": "2027-02-21",
+   "Yerevan City|id:8309|1930|1510": "2027-02-21",
+   "Yerevan City|id:193098|1920|1790": "2027-02-21",
+   "Yerevan City|id:169901|1920|1790": "2027-02-21",
+   "Yerevan City|id:78688|1920|1640": "2027-02-21",
+   "Yerevan City|id:66339|1920|1710": "2027-02-21",
+   "Yerevan City|id:22867|1920|1650": "2027-02-21",
+   "Yerevan City|id:22866|1920|1650": "2027-02-21",
+   "Yerevan City|id:12294|1920|1750": "2027-02-21",
+   "Yerevan City|id:10129|1920|1750": "2027-02-21",
+   "Yerevan City|id:7327|1920|1790": "2027-02-21"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Ատամի մածուկ «Գրասս» Քրիսփի, ամբողջ.խնամք 250մլ",
-    "old": 2080,
-    "new": 1920,
-    "pct": 8,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1173303.png",
-    "url": "https://yerevan-city.am/shop/product-details/179590",
-    "key": "Yerevan City|id:179590|2080|1920"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Լվացվելու քսուք-գել «Լիրեն» Դ-պանտենոլ-նուշ 150մլ",
-    "old": 2080,
-    "new": 1650,
-    "pct": 21,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1156528.png",
-    "url": "https://yerevan-city.am/shop/product-details/158885",
-    "key": "Yerevan City|id:158885|2080|1650"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Լվացվելու գել «Լիրեն» սև հաղարջի յուղ, խոնավ.150մլ",
-    "old": 2080,
-    "new": 1650,
-    "pct": 21,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1156537.png",
-    "url": "https://yerevan-city.am/shop/product-details/158894",
-    "key": "Yerevan City|id:158894|2080|1650"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Դեմքի քսուք «Լիրեն» հալվե, վերականգնող 50մլ",
-    "old": 2080,
-    "new": 1650,
-    "pct": 21,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1156541.png",
-    "url": "https://yerevan-city.am/shop/product-details/158898",
-    "key": "Yerevan City|id:158898|2080|1650"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Դեմքի քսուք «Լիրեն» բալ, խոնավեցնող 50մլ",
-    "old": 2080,
-    "new": 1650,
-    "pct": 21,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1156544.png",
-    "url": "https://yerevan-city.am/shop/product-details/158901",
-    "key": "Yerevan City|id:158901|2080|1650"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Դեմքի քսուք «Լիրեն» ավոկադո, հարթեցնող 50մլ",
-    "old": 2080,
-    "new": 1650,
-    "pct": 21,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1156549.png",
-    "url": "https://yerevan-city.am/shop/product-details/158906",
-    "key": "Yerevan City|id:158906|2080|1650"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Լվացվելու գել-սկրաբ «Լիրեն» անան-բամբ-ածուխ 150մլ",
-    "old": 2080,
-    "new": 1650,
-    "pct": 21,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1156585.png",
-    "url": "https://yerevan-city.am/shop/product-details/158939",
-    "key": "Yerevan City|id:158939|2080|1650"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Օղու գավաթ «Ուայթ» 65մլ 6հտ ՍՀԲ33-1-2",
-    "old": 2080,
-    "new": 1590,
-    "pct": 24,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1159158.png",
-    "url": "https://yerevan-city.am/shop/product-details/161505",
-    "key": "Yerevan City|id:161505|2080|1590"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մարինացված վարունգ «Արտֆուդ» մանր 3-6սմ 1500մլ",
-    "old": 2080,
-    "new": 1870,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1042071.png",
-    "url": "https://yerevan-city.am/shop/product-details/12098",
-    "key": "Yerevan City|id:12098|2080|1870"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ներդիրներ «Օ.Բ.» Պրո կոմֆորտ, սուպեր 16հտ",
-    "old": 2080,
-    "new": 1830,
-    "pct": 12,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1036549.png",
-    "url": "https://yerevan-city.am/shop/product-details/16614",
-    "key": "Yerevan City|id:16614|2080|1830"
-   },
    {
     "store": "Yerevan City",
     "title": "Ներդիրներ «Օ.Բ.» Պրո կոմֆորտ, սուպեր պլյուս 16հտ",
@@ -11408,12 +11310,144 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1141729.png",
     "url": "https://yerevan-city.am/shop/product-details/110719",
     "key": "Yerevan City|id:110719|1930|1370"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Լոգանքի գել և փրփուր «Մալիցիա» մոշ և մուշկ 1լ",
+    "old": 1930,
+    "new": 1370,
+    "pct": 29,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1010850.png",
+    "url": "https://yerevan-city.am/shop/product-details/104177",
+    "key": "Yerevan City|id:104177|1930|1370"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ատամի մածուկ «Լակալուտ» Ակտիվ 75մլ",
+    "old": 1930,
+    "new": 1510,
+    "pct": 22,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1023381.png",
+    "url": "https://yerevan-city.am/shop/product-details/17498",
+    "key": "Yerevan City|id:17498|1930|1510"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ատամի մածուկ «Լակալուտ» Սենսիթիվ 75մլ",
+    "old": 1930,
+    "new": 1510,
+    "pct": 22,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1006765.png",
+    "url": "https://yerevan-city.am/shop/product-details/8309",
+    "key": "Yerevan City|id:8309|1930|1510"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ատամի մածուկ «Քոլգեյթ» Մաքս Ու.մանուշակ.տեխ.75մլ",
+    "old": 1920,
+    "new": 1790,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176851.png",
+    "url": "https://yerevan-city.am/shop/product-details/193098",
+    "key": "Yerevan City|id:193098|1920|1790"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ատամի մածուկ «Քոլգեյթ» Օ.Վայթ, ածուխ 75մլ",
+    "old": 1920,
+    "new": 1790,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1163635.png",
+    "url": "https://yerevan-city.am/shop/product-details/169901",
+    "key": "Yerevan City|id:169901|1920|1790"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մարինացված վարունգ «Օտ Գուրմանա» չիլի 3-6սմ1330գ",
+    "old": 1920,
+    "new": 1640,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1120985.png",
+    "url": "https://yerevan-city.am/shop/product-details/78688",
+    "key": "Yerevan City|id:78688|1920|1640"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կարամել սառնաշաք․ «Բի ընդ Բի» Մեղու մինի, խառ․ կ",
+    "old": 1920,
+    "new": 1710,
+    "pct": 11,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1112424.png",
+    "url": "https://yerevan-city.am/shop/product-details/66339",
+    "key": "Yerevan City|id:66339|1920|1710"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սպասք լվանալու հեղուկ «Ֆերի» խնձոր 1.5լ",
+    "old": 1920,
+    "new": 1650,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1100586.png",
+    "url": "https://yerevan-city.am/shop/product-details/22867",
+    "key": "Yerevan City|id:22867|1920|1650"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սպասք լվանալու հեղուկ «Ֆերի» կիտրոն 1.5լ",
+    "old": 1920,
+    "new": 1650,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1100585.png",
+    "url": "https://yerevan-city.am/shop/product-details/22866",
+    "key": "Yerevan City|id:22866|1920|1650"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Փրփրուն գինի «Արմենիա» Բրուտ 0.75լ",
+    "old": 1920,
+    "new": 1750,
+    "pct": 9,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1052974.png",
+    "url": "https://yerevan-city.am/shop/product-details/12294",
+    "key": "Yerevan City|id:12294|1920|1750"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Փրփրուն գինի «Արմենիա» կիսաքաղցր 0.75լ",
+    "old": 1920,
+    "new": 1750,
+    "pct": 9,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1039256.png",
+    "url": "https://yerevan-city.am/shop/product-details/10129",
+    "key": "Yerevan City|id:10129|1920|1750"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ատամի մածուկ «Քոլգեյթ» Օպտիկ վայթ 75մլ",
+    "old": 1920,
+    "new": 1790,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1003179.png",
+    "url": "https://yerevan-city.am/shop/product-details/7327",
+    "key": "Yerevan City|id:7327|1920|1790"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-23T15:33:50.405778+04:00",
+ "last_publish": "2026-12-23T15:47:41.828638+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -11426,5 +11460,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-23 15:2"
+ "last_slot": "2026-12-23 15:3"
 }
