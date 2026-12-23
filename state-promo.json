@@ -9528,84 +9528,14 @@
    "Yerevan City|id:67017|1720|1440": "2027-02-21",
    "Yerevan City|id:6854|1720|1540": "2027-02-21",
    "Yerevan City|id:90137|1710|1510": "2027-02-21",
-   "Yerevan City|id:14693|1710|1240": "2027-02-21"
+   "Yerevan City|id:14693|1710|1240": "2027-02-21",
+   "Yerevan City|id:194431|1700|1190": "2027-02-21",
+   "Yerevan City|id:196186|1690|845": "2027-02-21",
+   "Yerevan City|id:195546|1690|845": "2027-02-21"
   }
  },
  "queues": {
-  "SAS": [
-   {
-    "store": "SAS",
-    "title": "Մազերի մուս «Wella Wellaflex Extra Strong» 200մլ",
-    "old": 2170,
-    "new": 1990,
-    "pct": 8,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/maska_konditsioner_dlya_volos/913519/",
-    "unit": "",
-    "key": "SAS|id:913519|2170|1990"
-   },
-   {
-    "store": "SAS",
-    "title": "Շոկոլադե կոնֆետների հավաքածու «Մարկ Սևունի Օրիենտալ» 400գ",
-    "old": 5970,
-    "new": 5090,
-    "pct": 15,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/nabory_konfet/864113/",
-    "unit": "",
-    "key": "SAS|id:864113|5970|5090"
-   },
-   {
-    "store": "SAS",
-    "title": "Գինի կարմիր «Սարգիս» 0․75լ",
-    "old": 3950,
-    "new": 3590,
-    "pct": 9,
-    "until": "08.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/armyanskoe_vino/765703/",
-    "unit": "",
-    "key": "SAS|id:765703|3950|3590"
-   },
-   {
-    "store": "SAS",
-    "title": "Գինի կարմիր «Նարեկ» 0․75լ",
-    "old": 6290,
-    "new": 5690,
-    "pct": 10,
-    "until": "08.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/armyanskoe_vino/765702/",
-    "unit": "",
-    "key": "SAS|id:765702|6290|5690"
-   },
-   {
-    "store": "SAS",
-    "title": "Անձեռոցիկ «Simply» 80հատ",
-    "old": 250,
-    "new": 210,
-    "pct": 16,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/326/099/0992043771934042.webp",
-    "url": "https://www.sas.am/catalog/salfetki/601245/",
-    "unit": "",
-    "key": "SAS|id:601245|250|210"
-   },
-   {
-    "store": "SAS",
-    "title": "Շամպայն «Perrier-Jouët Grand Brut» 750 մլ",
-    "old": 33600,
-    "new": 27100,
-    "pct": 19,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/shampanskoe_igristoe_vino/202778/",
-    "unit": "",
-    "key": "SAS|id:202778|33600|27100"
-   }
-  ],
+  "SAS": [],
   "Yerevan City": [
    {
     "store": "Yerevan City",
@@ -11696,12 +11626,45 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1040754.png",
     "url": "https://yerevan-city.am/shop/product-details/14693",
     "key": "Yerevan City|id:14693|1710|1240"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Զենքի հավաքածու 10-183",
+    "old": 1700,
+    "new": 1190,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178210.png",
+    "url": "https://yerevan-city.am/shop/product-details/194431",
+    "key": "Yerevan City|id:194431|1700|1190"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա զարդ. «Եղնիկ» սպիտակ, փայլերով 31.5սմ",
+    "old": 1690,
+    "new": 845,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181292.png",
+    "url": "https://yerevan-city.am/shop/product-details/196186",
+    "key": "Yerevan City|id:196186|1690|845"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ. «Գունդ» արծաթ. փշերով 10սմ 2հտ",
+    "old": 1690,
+    "new": 845,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179356.png",
+    "url": "https://yerevan-city.am/shop/product-details/195546",
+    "key": "Yerevan City|id:195546|1690|845"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-23T20:34:36.133375+04:00",
+ "last_publish": "2026-12-23T20:47:29.425709+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -11710,9 +11673,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 80,
+ "city_page": 81,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-23 20:2"
+ "last_slot": "2026-12-23 20:3"
 }
