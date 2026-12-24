@@ -10220,122 +10220,14 @@
    "Yerevan City|id:886|1160|990": "2027-02-22",
    "Yerevan City|id:469|1160|950": "2027-02-22",
    "Yerevan City|id:198278|1150|575": "2027-02-22",
-   "Yerevan City|id:198270|1150|575": "2027-02-22"
+   "Yerevan City|id:198270|1150|575": "2027-02-22",
+   "Yerevan City|id:197347|1150|575": "2027-02-22",
+   "Yerevan City|id:197346|1150|575": "2027-02-22"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Հյութ պար.ըմպելիք «Զուեգգ» կարմիր մրգեր 1լ",
-    "old": 1350,
-    "new": 1090,
-    "pct": 19,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181091.png",
-    "url": "https://yerevan-city.am/shop/product-details/195998",
-    "key": "Yerevan City|id:195998|1350|1090"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կրեմ-պանիր «Կալլեհ» Վիլլի 350գր",
-    "old": 1350,
-    "new": 1190,
-    "pct": 12,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1164772.png",
-    "url": "https://yerevan-city.am/shop/product-details/171105",
-    "key": "Yerevan City|id:171105|1350|1190"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սպասք լվանալու հեղուկ «Ֆերի» խնձոր 1լ",
-    "old": 1340,
-    "new": 990,
-    "pct": 26,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1019202.png",
-    "url": "https://yerevan-city.am/shop/product-details/22861",
-    "key": "Yerevan City|id:22861|1340|990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սպասք լվանալու հեղուկ «Ֆերի» կիտրոնի 1լ",
-    "old": 1340,
-    "new": 990,
-    "pct": 26,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1020325.png",
-    "url": "https://yerevan-city.am/shop/product-details/22862",
-    "key": "Yerevan City|id:22862|1340|990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ատամի մածուկ «Սպլատ» Բուժիչ խոտաբույսեր 100մլ",
-    "old": 1340,
-    "new": 1140,
-    "pct": 15,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1037672.png",
-    "url": "https://yerevan-city.am/shop/product-details/24665",
-    "key": "Yerevan City|id:24665|1340|1140"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ատամի մածուկ «Սպլատ» Ուլտրակոմպլեքս 100մլ",
-    "old": 1340,
-    "new": 1140,
-    "pct": 15,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1036235.png",
-    "url": "https://yerevan-city.am/shop/product-details/24763",
-    "key": "Yerevan City|id:24763|1340|1140"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ատամի մածուկ «Սպլատ» Սպիտակեցում պլյուս 100մլ",
-    "old": 1340,
-    "new": 1140,
-    "pct": 15,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1023820.png",
-    "url": "https://yerevan-city.am/shop/product-details/24870",
-    "key": "Yerevan City|id:24870|1340|1140"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ատամի մածուկ «Սպլատ» Բիոկալցիում 100մլ",
-    "old": 1340,
-    "new": 1140,
-    "pct": 15,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1029632.png",
-    "url": "https://yerevan-city.am/shop/product-details/24887",
-    "key": "Yerevan City|id:24887|1340|1140"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ատամի մածուկ «Սպլատ» Ակտիվ 100մլ",
-    "old": 1340,
-    "new": 1140,
-    "pct": 15,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1016915.png",
-    "url": "https://yerevan-city.am/shop/product-details/25043",
-    "key": "Yerevan City|id:25043|1340|1140"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ատամի մածուկ «Սպլատ» երկար թարմություն 100մլ",
-    "old": 1340,
-    "new": 1140,
-    "pct": 15,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1158759.png",
-    "url": "https://yerevan-city.am/shop/product-details/161119",
-    "key": "Yerevan City|id:161119|1340|1140"
-   },
    {
     "store": "Yerevan City",
     "title": "Շոկ.սալիկ «Ռիթր Սպորտ» կաթ-ամբ.անտ.ընկույզ 100գր ընկույզ 100գր",
@@ -12315,12 +12207,34 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183541.png",
     "url": "https://yerevan-city.am/shop/product-details/198270",
     "key": "Yerevan City|id:198270|1150|575"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ. «Գունդ» կապուչ. 8սմ 6հտ ՍՅՔԶԳ-2605",
+    "old": 1150,
+    "new": 575,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182601.png",
+    "url": "https://yerevan-city.am/shop/product-details/197347",
+    "key": "Yerevan City|id:197347|1150|575"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ. «Գունդ» կարմիր 8սմ 6հտ ՍՅՔԶԳ-2602",
+    "old": 1150,
+    "new": 575,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182589.png",
+    "url": "https://yerevan-city.am/shop/product-details/197346",
+    "key": "Yerevan City|id:197346|1150|575"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-24T16:02:52.712721+04:00",
+ "last_publish": "2026-12-24T16:17:49.839887+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -12329,9 +12243,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 105,
+ "city_page": 106,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-24 16:0"
+ "last_slot": "2026-12-24 16:1"
 }
