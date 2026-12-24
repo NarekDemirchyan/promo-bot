@@ -10727,131 +10727,12 @@
    "Yerevan City|id:196463|990|495": "2027-02-23",
    "Yerevan City|id:196462|990|495": "2027-02-23",
    "Yerevan City|id:196461|990|495": "2027-02-23",
-   "Yerevan City|id:196460|990|495": "2027-02-23"
+   "Yerevan City|id:196460|990|495": "2027-02-23",
+   "Yerevan City|id:194882|990|842": "2027-02-23"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Մարմնի խնամքի հավաքածու «Baylis & Harding» 5 հատ",
-    "old": 15900,
-    "new": 11100,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/showergell/970611/",
-    "unit": "",
-    "key": "SAS|id:970611|15900|11100"
-   },
-   {
-    "store": "SAS",
-    "title": "Մարմնի խնամքի հավաքածու «Baylis & Harding» 5 հատ",
-    "old": 23900,
-    "new": 15900,
-    "pct": 33,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/showergell/970610/",
-    "unit": "",
-    "key": "SAS|id:970610|23900|15900"
-   },
-   {
-    "store": "SAS",
-    "title": "Մարմնի խնամքի հավաքածու «Baylis & Harding» 3 հատ",
-    "old": 9750,
-    "new": 6790,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/543/934/93448318183297.webp",
-    "url": "https://www.sas.am/catalog/showergell/970609/",
-    "unit": "",
-    "key": "SAS|id:970609|9750|6790"
-   },
-   {
-    "store": "SAS",
-    "title": "Մարմնի խնամքի հավաքածու «Baylis & Harding» 3 հատ",
-    "old": 17900,
-    "new": 12500,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/showergell/970608/",
-    "unit": "",
-    "key": "SAS|id:970608|17900|12500"
-   },
-   {
-    "store": "SAS",
-    "title": "Մարմնի խնամքի հավաքածու «Baylis & Harding» 3 հատ",
-    "old": 17900,
-    "new": 12500,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/showergell/970607/",
-    "unit": "",
-    "key": "SAS|id:970607|17900|12500"
-   },
-   {
-    "store": "SAS",
-    "title": "Ոտքերի խնամքի հավաքածու «Baylis & Harding» 3 հատ",
-    "old": 6350,
-    "new": 4440,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/vse_dlya_ukhoda_za_nogami_ustarelo/970606/",
-    "unit": "",
-    "key": "SAS|id:970606|6350|4440"
-   },
-   {
-    "store": "SAS",
-    "title": "Լոգանքի բյուրեղներ «Baylis & Harding» 5 հատ",
-    "old": 4950,
-    "new": 3450,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/showergell/970601/",
-    "unit": "",
-    "key": "SAS|id:970601|4950|3450"
-   },
-   {
-    "store": "SAS",
-    "title": "Մարմնի խնամքի հավաքածու «Baylis & Harding» 6 հատ",
-    "old": 8950,
-    "new": 6250,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/showergell/970600/",
-    "unit": "",
-    "key": "SAS|id:970600|8950|6250"
-   },
-   {
-    "store": "SAS",
-    "title": "Մարմնի խնամքի հավաքածու «Baylis & Harding» 4 հատ",
-    "old": 9950,
-    "new": 6950,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/showergell/970599/",
-    "unit": "",
-    "key": "SAS|id:970599|9950|6950"
-   },
-   {
-    "store": "SAS",
-    "title": "Մարմնի խնամքի հավաքածու «Baylis & Harding» 4 հատ",
-    "old": 14900,
-    "new": 9950,
-    "pct": 33,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/showergell/970598/",
-    "unit": "",
-    "key": "SAS|id:970598|14900|9950"
-   },
    {
     "store": "SAS",
     "title": "Մարմնի խնամքի հավաքածու «Baylis & Harding» 3 հատ",
@@ -14575,12 +14456,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181567.png",
     "url": "https://yerevan-city.am/shop/product-details/196460",
     "key": "Yerevan City|id:196460|990|495"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Լոլիկ սեփական հյութում «Անուշ» մաքրած 710գր",
+    "old": 990,
+    "new": 842,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178655.png",
+    "url": "https://yerevan-city.am/shop/product-details/194882",
+    "key": "Yerevan City|id:194882|990|842"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-25T03:02:39.829642+04:00",
+ "last_publish": "2026-12-25T03:17:23.577584+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -14589,9 +14481,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 117,
+ "city_page": 118,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-25 03:0"
+ "last_slot": "2026-12-25 03:1"
 }
