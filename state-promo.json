@@ -9795,122 +9795,22 @@
    "Yerevan City|id:177880|1490|990": "2027-02-22",
    "Yerevan City|id:180009|1490|1410": "2027-02-22",
    "Yerevan City|id:194278|1490|990": "2027-02-22",
-   "Yerevan City|id:197799|1490|1260": "2027-02-22"
+   "Yerevan City|id:197799|1490|1260": "2027-02-22",
+   "Yerevan City|id:197349|1490|745": "2027-02-22",
+   "Yerevan City|id:196858|1490|745": "2027-02-22",
+   "Yerevan City|id:196856|1490|745": "2027-02-22",
+   "Yerevan City|id:196855|1490|745": "2027-02-22",
+   "Yerevan City|id:196844|1490|745": "2027-02-22",
+   "Yerevan City|id:196842|1490|745": "2027-02-22",
+   "Yerevan City|id:196841|1490|745": "2027-02-22",
+   "Yerevan City|id:196834|1490|745": "2027-02-22",
+   "Yerevan City|id:196833|1490|745": "2027-02-22",
+   "Yerevan City|id:196828|1490|745": "2027-02-22"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Ատամի մածուկ «Քոլգեյթ» Մաքս Փայլ ածուխ 100մլ",
-    "old": 1670,
-    "new": 1560,
-    "pct": 7,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1155354.png",
-    "url": "https://yerevan-city.am/shop/product-details/157686",
-    "key": "Yerevan City|id:157686|1670|1560"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ատամի մածուկ «Քոլգեյթ» Մաքս Ֆրեշ կանաչ թեյ 100մլ",
-    "old": 1670,
-    "new": 1560,
-    "pct": 7,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1155352.png",
-    "url": "https://yerevan-city.am/shop/product-details/157685",
-    "key": "Yerevan City|id:157685|1670|1560"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ատամի մածուկ «Քոլգեյթ» Մաքս Բլեսկ 100մլ",
-    "old": 1670,
-    "new": 1560,
-    "pct": 7,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1021629.png",
-    "url": "https://yerevan-city.am/shop/product-details/15211",
-    "key": "Yerevan City|id:15211|1670|1560"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ատամի մածուկ «Քոլգեյթ» Մաքս Ֆրեշ անանուխ 100մլ",
-    "old": 1670,
-    "new": 1560,
-    "pct": 7,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1031437.png",
-    "url": "https://yerevan-city.am/shop/product-details/7167",
-    "key": "Yerevan City|id:7167|1670|1560"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ատամի մածուկ «Քոլգեյթ» Մաքս Ֆրեշ անանուխ 100մլ",
-    "old": 1670,
-    "new": 1560,
-    "pct": 7,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1029444.png",
-    "url": "https://yerevan-city.am/shop/product-details/6893",
-    "key": "Yerevan City|id:6893|1670|1560"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ձիթապտուղ կանաչ «Օտ Գուրմանա» կծու չիլի 370մլ",
-    "old": 1660,
-    "new": 1480,
-    "pct": 11,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178807.png",
-    "url": "https://yerevan-city.am/shop/product-details/194999",
-    "key": "Yerevan City|id:194999|1660|1480"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ձիթապտուղ կանաչ «Օտ Գուրմանա» նուշով ա/տ 370մլ",
-    "old": 1660,
-    "new": 1520,
-    "pct": 8,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178806.png",
-    "url": "https://yerevan-city.am/shop/product-details/194998",
-    "key": "Yerevan City|id:194998|1660|1520"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ձիթապտուղ կանաչ «Օտ Գուրմանա» կիտրոնով ա/տ 370մլ",
-    "old": 1660,
-    "new": 1520,
-    "pct": 8,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178805.png",
-    "url": "https://yerevan-city.am/shop/product-details/194997",
-    "key": "Yerevan City|id:194997|1660|1520"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ձիթապտուղ կանաչ «Օտ Գուրմանա» կորնիշոն. ա/տ 370մլ",
-    "old": 1660,
-    "new": 1480,
-    "pct": 11,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178804.png",
-    "url": "https://yerevan-city.am/shop/product-details/194996",
-    "key": "Yerevan City|id:194996|1660|1480"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մուրաբա «Իջևան» ծիրանի 600գր",
-    "old": 1660,
-    "new": 1570,
-    "pct": 5,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1160214.png",
-    "url": "https://yerevan-city.am/shop/product-details/162537",
-    "key": "Yerevan City|id:162537|1660|1570"
-   },
    {
     "store": "Yerevan City",
     "title": "Հոտազերծիչ տղ. «Նիվեա» Էպիկ նայթ, սև-սպիտակ 150մլ",
@@ -11890,12 +11790,122 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183050.png",
     "url": "https://yerevan-city.am/shop/product-details/197799",
     "key": "Yerevan City|id:197799|1490|1260"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ. «Գունդ» կապ. անփայլ-փայլ. 10սմ 2հտ",
+    "old": 1490,
+    "new": 745,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182602.png",
+    "url": "https://yerevan-city.am/shop/product-details/197349",
+    "key": "Yerevan City|id:197349|1490|745"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք ապակե «Լամպ» ոսկե.նախշ. 15սմ",
+    "old": 1490,
+    "new": 745,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182103.png",
+    "url": "https://yerevan-city.am/shop/product-details/196858",
+    "key": "Yerevan City|id:196858|1490|745"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք ապակե «Լամպ» կարմ.նախշ. 15սմ",
+    "old": 1490,
+    "new": 745,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182101.png",
+    "url": "https://yerevan-city.am/shop/product-details/196856",
+    "key": "Yerevan City|id:196856|1490|745"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք ապակե «Լամպ» կարմ.նախշ. 16սմ",
+    "old": 1490,
+    "new": 745,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182100.png",
+    "url": "https://yerevan-city.am/shop/product-details/196855",
+    "key": "Yerevan City|id:196855|1490|745"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ.ապ. «Հոլ» շամպայն նախշ.15սմ 1հտ",
+    "old": 1490,
+    "new": 745,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182094.png",
+    "url": "https://yerevan-city.am/shop/product-details/196844",
+    "key": "Yerevan City|id:196844|1490|745"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ.ապ. «Հոլ» կար.նախշ.15սմ 1հտ",
+    "old": 1490,
+    "new": 745,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182092.png",
+    "url": "https://yerevan-city.am/shop/product-details/196842",
+    "key": "Yerevan City|id:196842|1490|745"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ.ապ. «Գունդ» ոսկե.նախշ.10սմ 1հտ",
+    "old": 1490,
+    "new": 745,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182091.png",
+    "url": "https://yerevan-city.am/shop/product-details/196841",
+    "key": "Yerevan City|id:196841|1490|745"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ.ապ. «Գունդ» կար.նախշ.10սմ 1հտ",
+    "old": 1490,
+    "new": 745,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182069.png",
+    "url": "https://yerevan-city.am/shop/product-details/196834",
+    "key": "Yerevan City|id:196834|1490|745"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք ապ. «Կոն» մանր, կարմիր 14սմ",
+    "old": 1490,
+    "new": 745,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182068.png",
+    "url": "https://yerevan-city.am/shop/product-details/196833",
+    "key": "Yerevan City|id:196833|1490|745"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք ապակե «Կոնֆետ» կարմիր 9.5սմ",
+    "old": 1490,
+    "new": 745,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182067.png",
+    "url": "https://yerevan-city.am/shop/product-details/196828",
+    "key": "Yerevan City|id:196828|1490|745"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-24T04:02:56.872338+04:00",
+ "last_publish": "2026-12-24T04:17:23.059975+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -11908,5 +11918,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-24 04:0"
+ "last_slot": "2026-12-24 04:1"
 }
