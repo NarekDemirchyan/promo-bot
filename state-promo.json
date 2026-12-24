@@ -9945,122 +9945,22 @@
    "Yerevan City|id:196992|1390|695": "2027-02-22",
    "Yerevan City|id:158131|1390|990": "2027-02-22",
    "Yerevan City|id:192695|1390|1190": "2027-02-22",
-   "Yerevan City|id:159514|1390|1090": "2027-02-22"
+   "Yerevan City|id:159514|1390|1090": "2027-02-22",
+   "Yerevan City|id:195060|1390|1040": "2027-02-22",
+   "Yerevan City|id:159293|1390|1190": "2027-02-22",
+   "Yerevan City|id:158118|1390|990": "2027-02-22",
+   "Yerevan City|id:158122|1390|990": "2027-02-22",
+   "Yerevan City|id:158128|1390|990": "2027-02-22",
+   "Yerevan City|id:158129|1390|1090": "2027-02-22",
+   "Yerevan City|id:18812|1390|1090": "2027-02-22",
+   "Yerevan City|id:180735|1390|1110": "2027-02-22",
+   "Yerevan City|id:180736|1390|1110": "2027-02-22",
+   "Yerevan City|id:180737|1390|1110": "2027-02-22"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Ատամի խոզանակ «Գամ» Օրթո փափուկ",
-    "old": 1550,
-    "new": 1230,
-    "pct": 21,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1075925.png",
-    "url": "https://yerevan-city.am/shop/product-details/31579",
-    "key": "Yerevan City|id:31579|1550|1230"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մարտկոց «Էներջայզեր» Ալկալայն Փաու․ԱԱ 1.5Վ 3+1հտ",
-    "old": 1550,
-    "new": 775,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1097896.png",
-    "url": "https://yerevan-city.am/shop/product-details/30145",
-    "key": "Yerevan City|id:30145|1550|775"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Միջադիրներ «Լիբրես» մաքսի, գիշերային 2x10հտ",
-    "old": 1540,
-    "new": 1370,
-    "pct": 11,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1116157.png",
-    "url": "https://yerevan-city.am/shop/product-details/72792",
-    "key": "Yerevan City|id:72792|1540|1370"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Խոնավ անձեռոցիկներ հատակի համար «Փարֆիքս» 50հտ",
-    "old": 1540,
-    "new": 1090,
-    "pct": 29,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176549.png",
-    "url": "https://yerevan-city.am/shop/product-details/192807",
-    "key": "Yerevan City|id:192807|1540|1090"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գել սափրվելու համար «Արկո» հանգ.կանեփ 2/1 200մլ",
-    "old": 1540,
-    "new": 1370,
-    "pct": 11,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1155228.png",
-    "url": "https://yerevan-city.am/shop/product-details/157567",
-    "key": "Yerevan City|id:157567|1540|1370"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Միջադիրներ «Օլվեյզ» Պլատինում, ուլտրա նորմալ պլյուս 16հտ",
-    "old": 1540,
-    "new": 1380,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1071002.png",
-    "url": "https://yerevan-city.am/shop/product-details/6248",
-    "key": "Yerevan City|id:6248|1540|1380"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տոմատի մածուկ «Իջևան» 700գր",
-    "old": 1540,
-    "new": 1460,
-    "pct": 5,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1160234.png",
-    "url": "https://yerevan-city.am/shop/product-details/162548",
-    "key": "Yerevan City|id:162548|1540|1460"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մարտկոց «Դյուրասելլ» ԴԼ/ՑՌ2032 3Վ 2հտ",
-    "old": 1530,
-    "new": 1290,
-    "pct": 16,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1150900.png",
-    "url": "https://yerevan-city.am/shop/product-details/131371",
-    "key": "Yerevan City|id:131371|1530|1290"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Վայրի կենդանիների հավաքածու 6հտ 222",
-    "old": 1530,
-    "new": 1070,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178233.png",
-    "url": "https://yerevan-city.am/shop/product-details/194459",
-    "key": "Yerevan City|id:194459|1530|1070"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Վայրի կենդանիների հավաքածու 6հտ 111",
-    "old": 1530,
-    "new": 1070,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178234.png",
-    "url": "https://yerevan-city.am/shop/product-details/194460",
-    "key": "Yerevan City|id:194460|1530|1070"
-   },
    {
     "store": "Yerevan City",
     "title": "Շամպինիոն «Լորադո» ամբողջական 850մլ",
@@ -12040,12 +11940,122 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1157186.png",
     "url": "https://yerevan-city.am/shop/product-details/159514",
     "key": "Yerevan City|id:159514|1390|1090"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոմատի մածուկ «Եմմի» 1050գր",
+    "old": 1390,
+    "new": 1040,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178870.png",
+    "url": "https://yerevan-city.am/shop/product-details/195060",
+    "key": "Yerevan City|id:195060|1390|1040"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինի «Մատեուշ» Օրիգինալ, վարդ.կ/չոր թ/տ 0.25լ",
+    "old": 1390,
+    "new": 1190,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1156955.png",
+    "url": "https://yerevan-city.am/shop/product-details/159293",
+    "key": "Yerevan City|id:159293|1390|1190"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պանիր էմմենտալ «Դաիլի Դաիրի» 45% կտրատած 140գր",
+    "old": 1390,
+    "new": 990,
+    "pct": 29,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1155745.png",
+    "url": "https://yerevan-city.am/shop/product-details/158118",
+    "key": "Yerevan City|id:158118|1390|990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պանիր չեդդեր «Դաիլի Դաիրի» 48% կտրատած 140գր",
+    "old": 1390,
+    "new": 990,
+    "pct": 29,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1155749.png",
+    "url": "https://yerevan-city.am/shop/product-details/158122",
+    "key": "Yerevan City|id:158122|1390|990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պանիր չեդդեր «Դաիլի Դաիրի» կար.50% կտրատած 140գր",
+    "old": 1390,
+    "new": 990,
+    "pct": 29,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1155750.png",
+    "url": "https://yerevan-city.am/shop/product-details/158128",
+    "key": "Yerevan City|id:158128|1390|990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պանիր ապխտած «Դաիլի Դաիրի» 45% կտրատած 140գր",
+    "old": 1390,
+    "new": 1090,
+    "pct": 22,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1155751.png",
+    "url": "https://yerevan-city.am/shop/product-details/158129",
+    "key": "Yerevan City|id:158129|1390|1090"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թխվածքաբլիթ «Լայբնիզ» կաթնային կրեմով 190գր",
+    "old": 1390,
+    "new": 1090,
+    "pct": 22,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1101552.png",
+    "url": "https://yerevan-city.am/shop/product-details/18812",
+    "key": "Yerevan City|id:18812|1390|1090"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հեղուկ կրեմ-օճ. «Տեսորի դՕրիենտե» լոտ-շի յուղ300մլ",
+    "old": 1390,
+    "new": 1110,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174467.png",
+    "url": "https://yerevan-city.am/shop/product-details/180735",
+    "key": "Yerevan City|id:180735|1390|1110"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հեղուկ կրեմ-օճ. «Տեսորի դՕրիենտե» ար.յուղ-նար300մլ",
+    "old": 1390,
+    "new": 1110,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174468.png",
+    "url": "https://yerevan-city.am/shop/product-details/180736",
+    "key": "Yerevan City|id:180736|1390|1110"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հեղուկ կրեմ-օճ. «Տեսորի դՕրիենտե» սպիտ.մուշկ 300մլ",
+    "old": 1390,
+    "new": 1110,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174469.png",
+    "url": "https://yerevan-city.am/shop/product-details/180737",
+    "key": "Yerevan City|id:180737|1390|1110"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-24T07:47:23.190781+04:00",
+ "last_publish": "2026-12-24T08:02:45.515432+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -12058,5 +12068,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-24 07:3"
+ "last_slot": "2026-12-24 08:0"
 }
