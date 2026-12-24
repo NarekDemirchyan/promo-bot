@@ -10064,96 +10064,20 @@
    "Yerevan City|id:195875|1290|645": "2027-02-22",
    "Yerevan City|id:67572|1290|490": "2027-02-22",
    "Yerevan City|id:109205|1290|490": "2027-02-22",
-   "Yerevan City|id:129343|1290|380": "2027-02-22"
+   "Yerevan City|id:129343|1290|380": "2027-02-22",
+   "Yerevan City|id:129559|1290|645": "2027-02-22",
+   "Yerevan City|id:129646|1290|645": "2027-02-22",
+   "Yerevan City|id:134226|1290|890": "2027-02-22",
+   "Yerevan City|id:162325|1290|645": "2027-02-22",
+   "Yerevan City|id:166698|1290|970": "2027-02-22",
+   "Yerevan City|id:175064|1290|645": "2027-02-22",
+   "Yerevan City|id:175067|1290|645": "2027-02-22",
+   "Yerevan City|id:175118|1290|645": "2027-02-22",
+   "Yerevan City|id:175163|1290|645": "2027-02-22"
   }
  },
  "queues": {
-  "SAS": [
-   {
-    "store": "SAS",
-    "title": "Շոկոլադե կոնֆետների հավաքածու «Mirabell Mozartkugeln» 234գ",
-    "old": 9190,
-    "new": 8170,
-    "pct": 11,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/nabory_konfet/822351/",
-    "unit": "",
-    "key": "SAS|id:822351|9190|8170"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա մատուցաման 1 հատ",
-    "old": 2490,
-    "new": 1740,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/prinadlezhnosti_dlya_dekoratsii_stola/670190/",
-    "unit": "",
-    "key": "SAS|id:670190|2490|1740"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա ժապավեն 1 հատ",
-    "old": 990,
-    "new": 690,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/667571/",
-    "unit": "",
-    "key": "SAS|id:667571|990|690"
-   },
-   {
-    "store": "SAS",
-    "title": "Կոնյակ «Նոյ Առասպել» 0.7լ",
-    "old": 8390,
-    "new": 7590,
-    "pct": 10,
-    "until": "08.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/armyanskiy_konyak/81492/",
-    "unit": "",
-    "key": "SAS|id:81492|8390|7590"
-   },
-   {
-    "store": "SAS",
-    "title": "Օղի «Օհանյան» 0.5լ",
-    "old": 7080,
-    "new": 6200,
-    "pct": 12,
-    "until": "08.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/armyanskoe_vodka/32464/",
-    "unit": "",
-    "key": "SAS|id:32464|7080|6200"
-   },
-   {
-    "store": "SAS",
-    "title": "Կոնյակ և բաժակ «Hennessy Henny-Rita» 700մլ+ 2 բաժակ",
-    "old": 26500,
-    "new": 23500,
-    "pct": 11,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/importnyy_konyak_brendi/984326/",
-    "unit": "",
-    "key": "SAS|id:984326|26500|23500"
-   },
-   {
-    "store": "SAS",
-    "title": "Լիկյոր «Sheridan's» 700մլ",
-    "old": 17900,
-    "new": 16500,
-    "pct": 8,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/liker/983235/",
-    "unit": "",
-    "key": "SAS|id:983235|17900|16500"
-   }
-  ],
+  "SAS": [],
   "Yerevan City": [
    {
     "store": "Yerevan City",
@@ -12244,12 +12168,111 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1149130.png",
     "url": "https://yerevan-city.am/shop/product-details/129343",
     "key": "Yerevan City|id:129343|1290|380"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք կեր. «Բու» 10սմ",
+    "old": 1290,
+    "new": 645,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1149341.png",
+    "url": "https://yerevan-city.am/shop/product-details/129559",
+    "key": "Yerevan City|id:129559|1290|645"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք ապակե «Հավաքածու» կարմիր 12հտ",
+    "old": 1290,
+    "new": 645,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1149414.png",
+    "url": "https://yerevan-city.am/shop/product-details/129646",
+    "key": "Yerevan City|id:129646|1290|645"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Խոհանոցային էլեկտրական կշեռք 10կգ 14191-2094Բ",
+    "old": 1290,
+    "new": 890,
+    "pct": 31,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1153290.png",
+    "url": "https://yerevan-city.am/shop/product-details/134226",
+    "key": "Yerevan City|id:134226|1290|890"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա զարդարանք «Ճյուղ» մարգարիտներով 50սմ",
+    "old": 1290,
+    "new": 645,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1159915.png",
+    "url": "https://yerevan-city.am/shop/product-details/162325",
+    "key": "Yerevan City|id:162325|1290|645"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շամպինիոն «Լորադո» կտրատած 850մլ",
+    "old": 1290,
+    "new": 970,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1162312.png",
+    "url": "https://yerevan-city.am/shop/product-details/166698",
+    "key": "Yerevan City|id:166698|1290|970"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ. «Գունդ» կարմիր 6սմ 12հտ",
+    "old": 1290,
+    "new": 645,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168678.png",
+    "url": "https://yerevan-city.am/shop/product-details/175064",
+    "key": "Yerevan City|id:175064|1290|645"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ. «Գունդ» արծաթ. 6սմ 12հտ",
+    "old": 1290,
+    "new": 645,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168691.png",
+    "url": "https://yerevan-city.am/shop/product-details/175067",
+    "key": "Yerevan City|id:175067|1290|645"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ.կեր. «Թզուկ» 13սմ",
+    "old": 1290,
+    "new": 645,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168736.png",
+    "url": "https://yerevan-city.am/shop/product-details/175118",
+    "key": "Yerevan City|id:175118|1290|645"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա զարդ.կեր. «Ջրագունդ» Պատկերներ",
+    "old": 1290,
+    "new": 645,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168786.png",
+    "url": "https://yerevan-city.am/shop/product-details/175163",
+    "key": "Yerevan City|id:175163|1290|645"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-24T11:06:13.818760+04:00",
+ "last_publish": "2026-12-24T11:17:28.960940+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -12258,9 +12281,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 99,
+ "city_page": 100,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-24 11:0"
+ "last_slot": "2026-12-24 11:1"
 }
