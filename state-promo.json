@@ -9845,122 +9845,22 @@
    "Yerevan City|id:90883|1490|1120": "2027-02-22",
    "Yerevan City|id:96375|1490|1180": "2027-02-22",
    "Yerevan City|id:180535|1490|1210": "2027-02-22",
-   "Yerevan City|id:180536|1490|1210": "2027-02-22"
+   "Yerevan City|id:180536|1490|1210": "2027-02-22",
+   "Yerevan City|id:116959|1490|770": "2027-02-22",
+   "Yerevan City|id:166989|1490|990": "2027-02-22",
+   "Yerevan City|id:170798|1490|890": "2027-02-22",
+   "Yerevan City|id:174732|1490|745": "2027-02-22",
+   "Yerevan City|id:176018|1490|1040": "2027-02-22",
+   "Yerevan City|id:176100|1490|1040": "2027-02-22",
+   "Yerevan City|id:177136|1490|990": "2027-02-22",
+   "Yerevan City|id:181118|1490|690": "2027-02-22",
+   "Yerevan City|id:181421|1490|1150": "2027-02-22",
+   "Yerevan City|id:192598|1490|790": "2027-02-22"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Լոգանքի գել տղամարդու «Փալմոլիվ» արկտիկական քամի 250մլ",
-    "old": 1640,
-    "new": 1530,
-    "pct": 7,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1128868.png",
-    "url": "https://yerevan-city.am/shop/product-details/91930",
-    "key": "Yerevan City|id:91930|1640|1530"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Լոգանքի գել տղ. «Փալմոլիվ» Սպորտ 3-ը 1-ում 250մլ",
-    "old": 1640,
-    "new": 1530,
-    "pct": 7,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1061069.png",
-    "url": "https://yerevan-city.am/shop/product-details/91999",
-    "key": "Yerevan City|id:91999|1640|1530"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կիսավարտիք տղամարդու «Ալեքս» սև ԻքսԷլ Մ1103",
-    "old": 1640,
-    "new": 1280,
-    "pct": 22,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1030685.png",
-    "url": "https://yerevan-city.am/shop/product-details/4566",
-    "key": "Yerevan City|id:4566|1640|1280"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կիսավարտիք տղամարդու «Ալեքս» սև Լ Մ1103",
-    "old": 1640,
-    "new": 1280,
-    "pct": 22,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1010080.png",
-    "url": "https://yerevan-city.am/shop/product-details/6021",
-    "key": "Yerevan City|id:6021|1640|1280"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կիսավարտիք տղամարդու «Ալեքս» սև Մ Մ1103",
-    "old": 1640,
-    "new": 1280,
-    "pct": 22,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1009501.png",
-    "url": "https://yerevan-city.am/shop/product-details/7459",
-    "key": "Yerevan City|id:7459|1640|1280"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կիսավարտիք տղամարդու «Ալեքս» սև 2ԻքսԼ Մ1103",
-    "old": 1640,
-    "new": 1280,
-    "pct": 22,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1006417.png",
-    "url": "https://yerevan-city.am/shop/product-details/31471",
-    "key": "Yerevan City|id:31471|1640|1280"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կիսավարտիք տղամարդու «Ալեքս» սև 3ԻքսԷլ Մ1103",
-    "old": 1640,
-    "new": 1280,
-    "pct": 22,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1131824.png",
-    "url": "https://yerevan-city.am/shop/product-details/95810",
-    "key": "Yerevan City|id:95810|1640|1280"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կոնֆետների հավաքածու «Բելլիսսա» Ազզուրրո 250գր",
-    "old": 1630,
-    "new": 1380,
-    "pct": 15,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1042446.png",
-    "url": "https://yerevan-city.am/shop/product-details/3643",
-    "key": "Yerevan City|id:3643|1630|1380"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կոնֆետների հավաքածու «Բելլիսսա» Ռոսսո 250գր",
-    "old": 1630,
-    "new": 1380,
-    "pct": 15,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1049637.png",
-    "url": "https://yerevan-city.am/shop/product-details/12034",
-    "key": "Yerevan City|id:12034|1630|1380"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Երշիկ հում-ապխտած պիկանտ «Միթ Ֆուդ» 200գր",
-    "old": 1630,
-    "new": 1380,
-    "pct": 15,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1103154.png",
-    "url": "https://yerevan-city.am/shop/product-details/23726",
-    "key": "Yerevan City|id:23726|1630|1380"
-   },
    {
     "store": "Yerevan City",
     "title": "Երշիկ հում-ապխտած կոնյակով «Միթ Ֆուդ» 200գր",
@@ -11940,12 +11840,122 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174259.png",
     "url": "https://yerevan-city.am/shop/product-details/180536",
     "key": "Yerevan City|id:180536|1490|1210"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Զուգագուլպա 120դեն",
+    "old": 1490,
+    "new": 770,
+    "pct": 48,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1147000.png",
+    "url": "https://yerevan-city.am/shop/product-details/116959",
+    "key": "Yerevan City|id:116959|1490|770"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սեղանի լամպ մանկական ՔՍ008",
+    "old": 1490,
+    "new": 990,
+    "pct": 34,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1162607.png",
+    "url": "https://yerevan-city.am/shop/product-details/166989",
+    "key": "Yerevan City|id:166989|1490|990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Դեմքի կտորե դիմակ «Ռիվաժ» ածուխ, սպիտակ. 3հտ",
+    "old": 1490,
+    "new": 890,
+    "pct": 40,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1164464.png",
+    "url": "https://yerevan-city.am/shop/product-details/170798",
+    "key": "Yerevan City|id:170798|1490|890"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մոմակալ ամանորյա կեր. «Տնակ»",
+    "old": 1490,
+    "new": 745,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168333.png",
+    "url": "https://yerevan-city.am/shop/product-details/174732",
+    "key": "Yerevan City|id:174732|1490|745"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Խաղ «Քոդերյակեր» 999-153",
+    "old": 1490,
+    "new": 1040,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169644.png",
+    "url": "https://yerevan-city.am/shop/product-details/176018",
+    "key": "Yerevan City|id:176018|1490|1040"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ավտոմեքենա կոլեկցիոն, բաց․դռներով 1։32 324-419",
+    "old": 1490,
+    "new": 1040,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169742.png",
+    "url": "https://yerevan-city.am/shop/product-details/176100",
+    "key": "Yerevan City|id:176100|1490|1040"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Բարձ աթոռի համար 40x40սմ 330գր",
+    "old": 1490,
+    "new": 990,
+    "pct": 34,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170793.png",
+    "url": "https://yerevan-city.am/shop/product-details/177136",
+    "key": "Yerevan City|id:177136|1490|990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Լողի կոշիկ մանկական",
+    "old": 1490,
+    "new": 690,
+    "pct": 54,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174839.png",
+    "url": "https://yerevan-city.am/shop/product-details/181118",
+    "key": "Yerevan City|id:181118|1490|690"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սափոր «ԲԵՍ» 18սմ 01",
+    "old": 1490,
+    "new": 1150,
+    "pct": 23,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175141.png",
+    "url": "https://yerevan-city.am/shop/product-details/181421",
+    "key": "Yerevan City|id:181421|1490|1150"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գրչատուփ կտորից «Շայն»",
+    "old": 1490,
+    "new": 790,
+    "pct": 47,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176330.png",
+    "url": "https://yerevan-city.am/shop/product-details/192598",
+    "key": "Yerevan City|id:192598|1490|790"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-24T05:17:30.015778+04:00",
+ "last_publish": "2026-12-24T05:32:33.942278+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -11958,5 +11968,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-24 05:1"
+ "last_slot": "2026-12-24 05:2"
 }
