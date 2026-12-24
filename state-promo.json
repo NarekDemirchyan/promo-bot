@@ -9976,24 +9976,18 @@
    "Yerevan City|id:129398|1360|1220": "2027-02-22",
    "Yerevan City|id:129406|1360|1220": "2027-02-22",
    "Yerevan City|id:4042|1360|1080": "2027-02-22",
-   "Yerevan City|id:172897|1360|950": "2027-02-22"
+   "Yerevan City|id:172897|1360|950": "2027-02-22",
+   "Yerevan City|id:194456|1360|950": "2027-02-22",
+   "Yerevan City|id:54415|1360|1210": "2027-02-22",
+   "Yerevan City|id:5555|1360|910": "2027-02-22",
+   "Yerevan City|id:8409|1360|1190": "2027-02-22",
+   "Yerevan City|id:11705|1360|910": "2027-02-22",
+   "Yerevan City|id:96188|1360|1190": "2027-02-22",
+   "Yerevan City|id:86783|1360|1190": "2027-02-22"
   }
  },
  "queues": {
-  "SAS": [
-   {
-    "store": "SAS",
-    "title": "Հյութ լոլիկի «Sunny Amare From Armenia» 750մլ",
-    "old": 990,
-    "new": 930,
-    "pct": 6,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/sok/6039/",
-    "unit": "",
-    "key": "SAS|id:6039|990|930"
-   }
-  ],
+  "SAS": [],
   "Yerevan City": [
    {
     "store": "Yerevan City",
@@ -12084,12 +12078,89 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1166477.png",
     "url": "https://yerevan-city.am/shop/product-details/172897",
     "key": "Yerevan City|id:172897|1360|950"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Նկարչական տախտակ",
+    "old": 1360,
+    "new": 950,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178230.png",
+    "url": "https://yerevan-city.am/shop/product-details/194456",
+    "key": "Yerevan City|id:194456|1360|950"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Լաթ մանրաթել․ «Ստելլա» ապակիների համար 1հտ ԳԲ-571",
+    "old": 1360,
+    "new": 1210,
+    "pct": 11,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1016961.png",
+    "url": "https://yerevan-city.am/shop/product-details/54415",
+    "key": "Yerevan City|id:54415|1360|1210"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Զուգարանի թուղթ «Սելպակ» բուրավետ, 3շերտ 4հտ",
+    "old": 1360,
+    "new": 910,
+    "pct": 33,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1017450.png",
+    "url": "https://yerevan-city.am/shop/product-details/5555",
+    "key": "Yerevan City|id:5555|1360|910"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մաքրող քսուք «Սիֆ» ակտիվ ֆրեշ 500մլ",
+    "old": 1360,
+    "new": 1190,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1065106.png",
+    "url": "https://yerevan-city.am/shop/product-details/8409",
+    "key": "Yerevan City|id:8409|1360|1190"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Զուգարանի թուղթ «Սելպակ» Սուպեր փափուկ, 3շերտ 4հտ",
+    "old": 1360,
+    "new": 910,
+    "pct": 33,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1013282.png",
+    "url": "https://yerevan-city.am/shop/product-details/11705",
+    "key": "Yerevan City|id:11705|1360|910"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մաքրող քսուք «Սիֆ» կիտրոն 500մլ",
+    "old": 1360,
+    "new": 1190,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1132199.png",
+    "url": "https://yerevan-city.am/shop/product-details/96188",
+    "key": "Yerevan City|id:96188|1360|1190"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կրեկեր «Ձկնիկներ» կգ",
+    "old": 1360,
+    "new": 1190,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1038981.png",
+    "url": "https://yerevan-city.am/shop/product-details/86783",
+    "key": "Yerevan City|id:86783|1360|1190"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-24T08:37:47.286433+04:00",
+ "last_publish": "2026-12-24T08:47:44.593545+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -12098,9 +12169,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 96,
+ "city_page": 97,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-24 08:2"
+ "last_slot": "2026-12-24 08:3"
 }
