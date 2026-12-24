@@ -4184,7 +4184,10 @@
    "SAS|id:983958|5950|3950": "2027-01-18",
    "SAS|id:983957|5950|3950": "2027-01-18",
    "SAS|id:983956|5950|3950": "2027-01-18",
-   "SAS|id:983955|5950|3950": "2027-01-18"
+   "SAS|id:983955|5950|3950": "2027-01-18",
+   "SAS|id:541111|5950|2970": "2027-01-18",
+   "SAS|id:541089|6950|3470": "2027-01-18",
+   "SAS|id:173908|390|280": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -10499,131 +10502,21 @@
    "Yerevan City|id:110944|1020|860": "2027-02-22",
    "Yerevan City|id:72241|1020|810": "2027-02-22",
    "Yerevan City|id:72240|1020|810": "2027-02-22",
-   "Yerevan City|id:72235|1020|810": "2027-02-22"
+   "Yerevan City|id:72235|1020|810": "2027-02-22",
+   "Yerevan City|id:72232|1020|810": "2027-02-22",
+   "Yerevan City|id:72228|1020|810": "2027-02-22",
+   "Yerevan City|id:67408|1020|790": "2027-02-22",
+   "Yerevan City|id:66089|1020|820": "2027-02-22",
+   "Yerevan City|id:65704|1020|820": "2027-02-22",
+   "Yerevan City|id:63985|1020|850": "2027-02-22",
+   "Yerevan City|id:30045|1020|820": "2027-02-22",
+   "Yerevan City|id:23760|1020|820": "2027-02-22",
+   "Yerevan City|id:15988|1020|910": "2027-02-22",
+   "Yerevan City|id:6863|1020|910": "2027-02-22"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Շուրթերի բալզամ «Accentra Romantic Dreams» 4գ",
-    "old": 990,
-    "new": 690,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/vse_dlya_gub/984098/",
-    "unit": "",
-    "key": "SAS|id:984098|990|690"
-   },
-   {
-    "store": "SAS",
-    "title": "Հեղուկ օճառ «Accentra Snowflake» 500մլ",
-    "old": 2450,
-    "new": 1650,
-    "pct": 33,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/liqsoup/984096/",
-    "unit": "",
-    "key": "SAS|id:984096|2450|1650"
-   },
-   {
-    "store": "SAS",
-    "title": "Հեղուկ օճառ «Accentra Star» 500մլ",
-    "old": 2450,
-    "new": 1650,
-    "pct": 33,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/liqsoup/984095/",
-    "unit": "",
-    "key": "SAS|id:984095|2450|1650"
-   },
-   {
-    "store": "SAS",
-    "title": "Հեղուկ օճառ «Accentra Gingerbread Man» 320մլ",
-    "old": 2050,
-    "new": 1190,
-    "pct": 42,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/liqsoup/984094/",
-    "unit": "",
-    "key": "SAS|id:984094|2050|1190"
-   },
-   {
-    "store": "SAS",
-    "title": "Հեղուկ օճառ «Accentra Santa» 320մլ",
-    "old": 2050,
-    "new": 1190,
-    "pct": 42,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/liqsoup/984093/",
-    "unit": "",
-    "key": "SAS|id:984093|2050|1190"
-   },
-   {
-    "store": "SAS",
-    "title": "Հեղուկ օճառ «Accentra Angel» 320մլ",
-    "old": 2050,
-    "new": 1190,
-    "pct": 42,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/283/200/200310591477666.webp",
-    "url": "https://www.sas.am/catalog/liqsoup/984092/",
-    "unit": "",
-    "key": "SAS|id:984092|2050|1190"
-   },
-   {
-    "store": "SAS",
-    "title": "Ձեռքերի խնամքի հավաքածու «Accentra Winter Glamour» 4 հատ",
-    "old": 4100,
-    "new": 2750,
-    "pct": 33,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/vse_dlya_ukhoda_za_rukami_ustarelo/984076/",
-    "unit": "",
-    "key": "SAS|id:984076|4100|2750"
-   },
-   {
-    "store": "SAS",
-    "title": "Ոտքերի խնամքի հավաքածու «Accentra Winter Glamour» 2 հատ",
-    "old": 3220,
-    "new": 1990,
-    "pct": 38,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/vse_dlya_ukhoda_za_nogami_ustarelo/984075/",
-    "unit": "",
-    "key": "SAS|id:984075|3220|1990"
-   },
-   {
-    "store": "SAS",
-    "title": "Լոգանքի հավաքածու «Accentra Winter Spa» 5 հատ",
-    "old": 5800,
-    "new": 3950,
-    "pct": 32,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/showergell/984071/",
-    "unit": "",
-    "key": "SAS|id:984071|5800|3950"
-   },
-   {
-    "store": "SAS",
-    "title": "Լոգանքի հավաքածու «Accentra Winter Spa» 3 հատ",
-    "old": 5800,
-    "new": 3950,
-    "pct": 32,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/showergell/984070/",
-    "unit": "",
-    "key": "SAS|id:984070|5800|3950"
-   },
    {
     "store": "SAS",
     "title": "Լոգանքի հավաքածու «Accentra Winter Glamour» 5 հատ",
@@ -11355,6 +11248,42 @@
     "url": "https://www.sas.am/catalog/showergell/983955/",
     "unit": "",
     "key": "SAS|id:983955|5950|3950"
+   },
+   {
+    "store": "SAS",
+    "title": "Ամանորյա լույսեր 8մ",
+    "old": 5950,
+    "new": 2970,
+    "pct": 50,
+    "until": "15.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/541111/",
+    "unit": "",
+    "key": "SAS|id:541111|5950|2970"
+   },
+   {
+    "store": "SAS",
+    "title": "Ամանորյա լույսեր 4մ",
+    "old": 6950,
+    "new": 3470,
+    "pct": 50,
+    "until": "15.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/541089/",
+    "unit": "",
+    "key": "SAS|id:541089|6950|3470"
+   },
+   {
+    "store": "SAS",
+    "title": "Սափրող սարք «Wilkinson Sword Extra 2 Sensitive»",
+    "old": 390,
+    "new": 280,
+    "pct": 28,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/stanok_dlya_britya/173908/",
+    "unit": "",
+    "key": "SAS|id:173908|390|280"
    }
   ],
   "Yerevan City": [
@@ -13447,12 +13376,122 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1115660.png",
     "url": "https://yerevan-city.am/shop/product-details/72235",
     "key": "Yerevan City|id:72235|1020|810"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գնդիկավոր հոտազերծիչ տղամարդու «Դեոնիկա» Ակտիվ պաշտպանություն 48ժ 50մլ",
+    "old": 1020,
+    "new": 810,
+    "pct": 21,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1115644.png",
+    "url": "https://yerevan-city.am/shop/product-details/72232",
+    "key": "Yerevan City|id:72232|1020|810"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գնդիկավոր հոտազերծիչ տղամարդու «Դեոնիկա» անտեսանելի 48ժ 50մլ",
+    "old": 1020,
+    "new": 810,
+    "pct": 21,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1115642.png",
+    "url": "https://yerevan-city.am/shop/product-details/72228",
+    "key": "Yerevan City|id:72228|1020|810"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թխվածքաբլիթ «Բահլսեն» Հիթ, ընկույզի կրեմով 220գր",
+    "old": 1020,
+    "new": 790,
+    "pct": 23,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1065287.png",
+    "url": "https://yerevan-city.am/shop/product-details/67408",
+    "key": "Yerevan City|id:67408|1020|790"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Դեմքի փրփուր-գել «Բ.Ժարդին» Յանգ ընդ Հեփ.200մլ",
+    "old": 1020,
+    "new": 820,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1000358.png",
+    "url": "https://yerevan-city.am/shop/product-details/66089",
+    "key": "Yerevan City|id:66089|1020|820"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Լվացվելու գել «Բ.Ժարդին» Էսենց Նատ.հալվե 200մլ",
+    "old": 1020,
+    "new": 820,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1013887.png",
+    "url": "https://yerevan-city.am/shop/product-details/65704",
+    "key": "Yerevan City|id:65704|1020|820"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թղթե սրբիչ «Էկկա» Դելյուքս, եռաշերտ 1հտ",
+    "old": 1020,
+    "new": 850,
+    "pct": 17,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1111352.png",
+    "url": "https://yerevan-city.am/shop/product-details/63985",
+    "key": "Yerevan City|id:63985|1020|850"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնիկ-կաթիկ «Բ.Ժարդին» Յանգ ընդ Հեփփի 200մլ",
+    "old": 1020,
+    "new": 820,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1029527.png",
+    "url": "https://yerevan-city.am/shop/product-details/30045",
+    "key": "Yerevan City|id:30045|1020|820"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Դեմքի և մարմնի սկրաբ-պիլինգ «Բ.Ժարդին» Էսենց Նատուրել, նուռ 200մլ",
+    "old": 1020,
+    "new": 820,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1011781.png",
+    "url": "https://yerevan-city.am/shop/product-details/23760",
+    "key": "Yerevan City|id:23760|1020|820"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Միջադիրներ «Օլվեյզ» Ուլտրա, նայթ 7հտ",
+    "old": 1020,
+    "new": 910,
+    "pct": 11,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1021552.png",
+    "url": "https://yerevan-city.am/shop/product-details/15988",
+    "key": "Yerevan City|id:15988|1020|910"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Միջադիրներ «Օլվեյզ» Ուլտրա, սուպեր 8հտ",
+    "old": 1020,
+    "new": 910,
+    "pct": 11,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1029457.png",
+    "url": "https://yerevan-city.am/shop/product-details/6863",
+    "key": "Yerevan City|id:6863|1020|910"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-24T21:32:33.602805+04:00",
+ "last_publish": "2026-12-24T21:49:31.796791+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13465,5 +13504,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-24 21:2"
+ "last_slot": "2026-12-24 21:3"
 }
