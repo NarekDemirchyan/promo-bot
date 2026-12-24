@@ -4064,7 +4064,15 @@
    "SAS|id:549386|1190|590": "2027-01-18",
    "SAS|id:27466|1050|930": "2027-01-10",
    "SAS|id:3522|6790|5450": "2027-01-03",
-   "SAS|id:984151|2090|1050": "2027-01-02"
+   "SAS|id:984151|2090|1050": "2027-01-02",
+   "SAS|id:906556|640|590": "2027-01-08",
+   "SAS|id:854211|2950|1470": "2027-01-18",
+   "SAS|id:760106|5060|4730": "2027-01-03",
+   "SAS|id:549724|6950|4860": "2027-01-18",
+   "SAS|id:481580|5650|4470": "2027-01-11",
+   "SAS|id:332477|5650|4470": "2027-01-11",
+   "SAS|id:148847|1590|1490": "2026-12-28",
+   "SAS|id:144607|2470|1790": "2026-12-31"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -10173,118 +10181,105 @@
   }
  },
  "queues": {
-  "SAS": [],
-  "Yerevan City": [
+  "SAS": [
    {
-    "store": "Yerevan City",
-    "title": "Մակարոն-ռոժկի «Պրիմեալ» Բիո, կիսաամբողջ.հաց.500գր",
-    "old": 1390,
-    "new": 1190,
-    "pct": 14,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1157185.png",
-    "url": "https://yerevan-city.am/shop/product-details/159513",
-    "key": "Yerevan City|id:159513|1390|1190"
+    "store": "SAS",
+    "title": "Ըմպելիք թույլ ալկոհոլային «Оболонь Смак Джин Тоник» 0.33լ",
+    "old": 640,
+    "new": 590,
+    "pct": 8,
+    "until": "05.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/kokteyl_energeticheskiy_napitok/906556/",
+    "unit": "",
+    "key": "SAS|id:906556|640|590"
    },
    {
-    "store": "Yerevan City",
-    "title": "Սպագետտի «Պրիմեալ» Բիո, կիսաամբողջ.հաց. 500գր",
-    "old": 1390,
-    "new": 1190,
-    "pct": 14,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1157187.png",
-    "url": "https://yerevan-city.am/shop/product-details/159515",
-    "key": "Yerevan City|id:159515|1390|1190"
+    "store": "SAS",
+    "title": "Ամանորյա նվերի տուփ 1 հատ",
+    "old": 2950,
+    "new": 1470,
+    "pct": 50,
+    "until": "15.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/podarochnye_aksessuary/854211/",
+    "unit": "",
+    "key": "SAS|id:854211|2950|1470"
    },
    {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղ.մետաղ. «Փոստարկղ»",
-    "old": 1390,
-    "new": 410,
-    "pct": 71,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168769.png",
-    "url": "https://yerevan-city.am/shop/product-details/175142",
-    "key": "Yerevan City|id:175142|1390|410"
+    "store": "SAS",
+    "title": "Օդը թարմացնող միջոց և ավտոմատ սարք «Air Wick Lavanta» 250մլ",
+    "old": 5060,
+    "new": 4730,
+    "pct": 7,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/osvezhiteli/760106/",
+    "unit": "",
+    "key": "SAS|id:760106|5060|4730"
    },
    {
-    "store": "Yerevan City",
-    "title": "Ավտոմեքենա կոլեկցիոն, բացվող դռներով1:32 Կ174Ա70",
-    "old": 1390,
-    "new": 970,
+    "store": "SAS",
+    "title": "Ամանորյա մատուցաման 5 հատ",
+    "old": 6950,
+    "new": 4860,
     "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170382.png",
-    "url": "https://yerevan-city.am/shop/product-details/176737",
-    "key": "Yerevan City|id:176737|1390|970"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հյութի բաժակներ «Լաուրել» 6հտ 102ՀՎ",
-    "old": 1390,
-    "new": 990,
-    "pct": 29,
     "until": "15.01.2027",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177212.png",
-    "url": "https://yerevan-city.am/shop/product-details/193461",
-    "key": "Yerevan City|id:193461|1390|990"
+    "img": "",
+    "url": "https://www.sas.am/catalog/prinadlezhnosti_dlya_dekoratsii_stola/549724/",
+    "unit": "",
+    "key": "SAS|id:549724|6950|4860"
    },
    {
-    "store": "Yerevan City",
-    "title": "Ծովախեցգետնի ձողիկներ «Վիչի» 500գր",
-    "old": 1380,
-    "new": 1090,
+    "store": "SAS",
+    "title": "Գինի կարմիր «Մեյրոն Միլաղ» 0.75լ",
+    "old": 5650,
+    "new": 4470,
     "pct": 21,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1077145.png",
-    "url": "https://yerevan-city.am/shop/product-details/2513",
-    "key": "Yerevan City|id:2513|1380|1090"
+    "until": "08.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/armyanskoe_vino/481580/",
+    "unit": "",
+    "key": "SAS|id:481580|5650|4470"
    },
    {
-    "store": "Yerevan City",
-    "title": "Ուրոլոգ.միջադիրներ «Տենա Լեդի» Սլիմ, էքստրա 10հտ",
-    "old": 1380,
-    "new": 1220,
-    "pct": 12,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1143999.png",
-    "url": "https://yerevan-city.am/shop/product-details/113642",
-    "key": "Yerevan City|id:113642|1380|1220"
+    "store": "SAS",
+    "title": "Գինի կարմիր «Մեյրոն Արենի» 0.75լ",
+    "old": 5650,
+    "new": 4470,
+    "pct": 21,
+    "until": "08.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/armyanskoe_vino/332477/",
+    "unit": "",
+    "key": "SAS|id:332477|5650|4470"
    },
    {
-    "store": "Yerevan City",
-    "title": "Շամպուն «Հեդ ընդ Շոլդերս» անանուխ 2-ը 1-ում 200մլ",
-    "old": 1380,
-    "new": 1190,
-    "pct": 14,
-    "until": "15.01.2027",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1022626.png",
-    "url": "https://yerevan-city.am/shop/product-details/4837",
-    "key": "Yerevan City|id:4837|1380|1190"
+    "store": "SAS",
+    "title": "Բրինձ երկարահատիկ «Ярмарка» 700գ",
+    "old": 1590,
+    "new": 1490,
+    "pct": 6,
+    "until": "25.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/ris/148847/",
+    "unit": "",
+    "key": "SAS|id:148847|1590|1490"
    },
    {
-    "store": "Yerevan City",
-    "title": "Շամպուն «Հեդ ընդ Շոլդերս» հիմն.խնամք 2-1 200մլ",
-    "old": 1380,
-    "new": 1190,
-    "pct": 14,
-    "until": "15.01.2027",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1023035.png",
-    "url": "https://yerevan-city.am/shop/product-details/5122",
-    "key": "Yerevan City|id:5122|1380|1190"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Շամպուն «Հեդ ընդ Շոլդերս» ցիտրուսային թարմ. 200մ",
-    "old": 1380,
-    "new": 1190,
-    "pct": 14,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1036456.png",
-    "url": "https://yerevan-city.am/shop/product-details/13360",
-    "key": "Yerevan City|id:13360|1380|1190"
-   },
+    "store": "SAS",
+    "title": "Պղպեղ հատիկավոր «Kotanyi» 35գ",
+    "old": 2470,
+    "new": 1790,
+    "pct": 28,
+    "until": "28.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/spicess/144607/",
+    "unit": "",
+    "key": "SAS|id:144607|2470|1790"
+   }
+  ],
+  "Yerevan City": [
    {
     "store": "Yerevan City",
     "title": "Պանիր ստրաչատելլա «Երեմյան Փրոդաքթս» 200գր",
@@ -12379,7 +12374,7 @@
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-24T14:01:27.512646+04:00",
+ "last_publish": "2026-12-24T14:35:18.254440+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -12392,5 +12387,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-24 14:0"
+ "last_slot": "2026-12-24 14:2"
 }
