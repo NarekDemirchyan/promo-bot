@@ -10320,122 +10320,13 @@
    "Yerevan City|id:193799|1090|870": "2027-02-22",
    "Yerevan City|id:193718|1090|990": "2027-02-22",
    "Yerevan City|id:193717|1090|990": "2027-02-22",
-   "Yerevan City|id:193713|1090|990": "2027-02-22"
+   "Yerevan City|id:193713|1090|990": "2027-02-22",
+   "Yerevan City|id:50947|1090|880": "2027-02-22"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Կարագ սերուցքային «Վալիո» 82% 200գր",
-    "old": 1290,
-    "new": 1170,
-    "pct": 9,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1053044.png",
-    "url": "https://yerevan-city.am/shop/product-details/16979",
-    "key": "Yerevan City|id:16979|1290|1170"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կաթ «Պարմալատ» ուլտրապաստերիզացված 0.5% 1լ",
-    "old": 1290,
-    "new": 890,
-    "pct": 31,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1038549.png",
-    "url": "https://yerevan-city.am/shop/product-details/16950",
-    "key": "Yerevan City|id:16950|1290|890"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կաթ «Լակտել» ուլտրապաստերիզացված 3.2% 1լ",
-    "old": 1290,
-    "new": 990,
-    "pct": 23,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1052417.png",
-    "url": "https://yerevan-city.am/shop/product-details/16727",
-    "key": "Yerevan City|id:16727|1290|990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Նեկտար «Սանտալ» կեռաս 1լ",
-    "old": 1290,
-    "new": 990,
-    "pct": 23,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1090055.png",
-    "url": "https://yerevan-city.am/shop/product-details/13970",
-    "key": "Yerevan City|id:13970|1290|990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սայրա «Տրալ Ֆլոտ» յուղով 240գր",
-    "old": 1290,
-    "new": 280,
-    "pct": 78,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1084021.png",
-    "url": "https://yerevan-city.am/shop/product-details/12445",
-    "key": "Yerevan City|id:12445|1290|280"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Նեկտար «Սոչնիյ» նարինջ 1.95լ",
-    "old": 1290,
-    "new": 1190,
-    "pct": 8,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1085440.png",
-    "url": "https://yerevan-city.am/shop/product-details/11003",
-    "key": "Yerevan City|id:11003|1290|1190"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ապակի մաքրելու հեղուկ «Սանո» կապույտ 1լ",
-    "old": 1290,
-    "new": 990,
-    "pct": 23,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1008059.png",
-    "url": "https://yerevan-city.am/shop/product-details/10724",
-    "key": "Yerevan City|id:10724|1290|990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կոնֆետների հավաքածու «Ռոշեն» Շութերս Բրենդի 150գր",
-    "old": 1290,
-    "new": 1160,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1071232.png",
-    "url": "https://yerevan-city.am/shop/product-details/9232",
-    "key": "Yerevan City|id:9232|1290|1160"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հոտազերծիչ տղամարդու «Ռեքսոնա» կոբալտ 72ժ 150մլ",
-    "old": 1240,
-    "new": 940,
-    "pct": 24,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1000129.png",
-    "url": "https://yerevan-city.am/shop/product-details/4302",
-    "key": "Yerevan City|id:4302|1240|940"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հոտազերծիչ «Ռեքսոնա» բամբակի թեթև. 72ժ 150մլ",
-    "old": 1240,
-    "new": 940,
-    "pct": 24,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1019064.png",
-    "url": "https://yerevan-city.am/shop/product-details/2631",
-    "key": "Yerevan City|id:2631|1240|940"
-   },
    {
     "store": "Yerevan City",
     "title": "Հոտազերծիչ «Ռեքսոնա» անտես. սև-սպիտակ 72ժ 150մլ",
@@ -12415,12 +12306,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177482.png",
     "url": "https://yerevan-city.am/shop/product-details/193713",
     "key": "Yerevan City|id:193713|1090|990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ջեմ «Մախեև» անտառային հատապտուղների, ա/բ 400գր",
+    "old": 1090,
+    "new": 880,
+    "pct": 19,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1101566.png",
+    "url": "https://yerevan-city.am/shop/product-details/50947",
+    "key": "Yerevan City|id:50947|1090|880"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-24T18:47:31.274440+04:00",
+ "last_publish": "2026-12-24T19:02:49.796545+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -12429,9 +12331,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 108,
+ "city_page": 109,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-24 18:3"
+ "last_slot": "2026-12-24 19:0"
 }
