@@ -9895,7 +9895,14 @@
    "Yerevan City|id:18581|1440|1290": "2027-02-22",
    "Yerevan City|id:70429|1440|990": "2027-02-22",
    "Yerevan City|id:90348|1440|1340": "2027-02-22",
-   "Yerevan City|id:158680|1440|1340": "2027-02-22"
+   "Yerevan City|id:158680|1440|1340": "2027-02-22",
+   "Yerevan City|id:192436|1440|1340": "2027-02-22",
+   "Yerevan City|id:194449|1440|1000": "2027-02-22",
+   "Yerevan City|id:196457|1440|1260": "2027-02-22",
+   "Yerevan City|id:174888|1430|1140": "2027-02-22",
+   "Yerevan City|id:7125|1430|1190": "2027-02-22",
+   "Yerevan City|id:18154|1430|1190": "2027-02-22",
+   "Yerevan City|id:77267|1430|1140": "2027-02-22"
   }
  },
  "queues": {
@@ -11990,6 +11997,83 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1156318.png",
     "url": "https://yerevan-city.am/shop/product-details/158680",
     "key": "Yerevan City|id:158680|1440|1340"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շամպուն «Էլսև» Կոլագենային ծավալ 250մլ",
+    "old": 1440,
+    "new": 1340,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176170.png",
+    "url": "https://yerevan-city.am/shop/product-details/192436",
+    "key": "Yerevan City|id:192436|1440|1340"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Խաղալիք-Հերոս «Սփայդեր մեն»",
+    "old": 1440,
+    "new": 1000,
+    "pct": 31,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178237.png",
+    "url": "https://yerevan-city.am/shop/product-details/194449",
+    "key": "Yerevan City|id:194449|1440|1000"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մանկ.խոնավ անձեռոցիկներ «Պամպերս» Ակվա սոֆթ 60հտ",
+    "old": 1440,
+    "new": 1260,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181571.png",
+    "url": "https://yerevan-city.am/shop/product-details/196457",
+    "key": "Yerevan City|id:196457|1440|1260"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ատամի խոզանակ մանկ. «Սպլատ» Ջ.Լաբ 6+ փափուկ",
+    "old": 1430,
+    "new": 1140,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168500.png",
+    "url": "https://yerevan-city.am/shop/product-details/174888",
+    "key": "Yerevan City|id:174888|1430|1140"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շամպուն «Պանտին Պրո-Վ» ինտենսիվ վերականգնում250մ",
+    "old": 1430,
+    "new": 1190,
+    "pct": 17,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1000428.png",
+    "url": "https://yerevan-city.am/shop/product-details/7125",
+    "key": "Yerevan City|id:7125|1430|1190"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շամպուն «Պանտին Պրո-Վ» սնուցում և փայլ 250մլ",
+    "old": 1430,
+    "new": 1190,
+    "pct": 17,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1036791.png",
+    "url": "https://yerevan-city.am/shop/product-details/18154",
+    "key": "Yerevan City|id:18154|1430|1190"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Օրթոդոնտալ վոսկ «Գամ» Օրթո վաքս 30հտ",
+    "old": 1430,
+    "new": 1140,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1119701.png",
+    "url": "https://yerevan-city.am/shop/product-details/77267",
+    "key": "Yerevan City|id:77267|1430|1140"
    }
   ]
  },
@@ -12004,7 +12088,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 93,
+ "city_page": 94,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
