@@ -4187,7 +4187,17 @@
    "SAS|id:983955|5950|3950": "2027-01-18",
    "SAS|id:541111|5950|2970": "2027-01-18",
    "SAS|id:541089|6950|3470": "2027-01-18",
-   "SAS|id:173908|390|280": "2027-01-03"
+   "SAS|id:173908|390|280": "2027-01-03",
+   "SAS|id:970593|5550|3880": "2027-01-18",
+   "SAS|id:970576|5950|3950": "2027-01-18",
+   "SAS|id:950871|2390|2100": "2027-01-03",
+   "SAS|id:950617|2950|2060": "2027-01-18",
+   "SAS|id:948577|99500|49750": "2027-01-18",
+   "SAS|id:667427|2870|1430": "2027-01-18",
+   "SAS|id:549790|1350|670": "2027-01-18",
+   "SAS|id:540352|1990|990": "2027-01-18",
+   "SAS|id:180047|2990|2350": "2027-01-03",
+   "SAS|id:132988|710|560": "2027-01-18"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -10526,7 +10536,13 @@
    "Yerevan City|id:198279|990|495": "2027-02-22",
    "Yerevan City|id:197443|990|820": "2027-02-22",
    "Yerevan City|id:197381|990|495": "2027-02-22",
-   "Yerevan City|id:197380|990|495": "2027-02-22"
+   "Yerevan City|id:197380|990|495": "2027-02-22",
+   "Yerevan City|id:113673|990|495": "2027-02-22",
+   "Yerevan City|id:130665|990|890": "2027-02-22",
+   "Yerevan City|id:171723|990|820": "2027-02-22",
+   "Yerevan City|id:171787|990|295": "2027-02-22",
+   "Yerevan City|id:173744|990|690": "2027-02-22",
+   "Yerevan City|id:175002|990|710": "2027-02-22"
   }
  },
  "queues": {
@@ -11058,119 +11074,129 @@
     "url": "https://www.sas.am/catalog/stanok_dlya_britya/173908/",
     "unit": "",
     "key": "SAS|id:173908|390|280"
+   },
+   {
+    "store": "SAS",
+    "title": "Ձեռքի կրեմների հավաքածու «Baylis & Harding» 3 հատ",
+    "old": 5550,
+    "new": 3880,
+    "pct": 30,
+    "until": "15.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/vse_dlya_ukhoda_za_rukami_ustarelo/970593/",
+    "unit": "",
+    "key": "SAS|id:970593|5550|3880"
+   },
+   {
+    "store": "SAS",
+    "title": "Ձեռքերի խնամքի հավաքածու «Baylis & Harding» 2 հատ",
+    "old": 5950,
+    "new": 3950,
+    "pct": 34,
+    "until": "15.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/vse_dlya_ukhoda_za_rukami_ustarelo/970576/",
+    "unit": "",
+    "key": "SAS|id:970576|5950|3950"
+   },
+   {
+    "store": "SAS",
+    "title": "Շամպուն «Dove Keratin Damage Expert» 375մլ",
+    "old": 2390,
+    "new": 2100,
+    "pct": 12,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/dlya_volos2/950871/",
+    "unit": "",
+    "key": "SAS|id:950871|2390|2100"
+   },
+   {
+    "store": "SAS",
+    "title": "Ամանորյա դեկորացիա 6 հատ",
+    "old": 2950,
+    "new": 2060,
+    "pct": 30,
+    "until": "15.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/950617/",
+    "unit": "",
+    "key": "SAS|id:950617|2950|2060"
+   },
+   {
+    "store": "SAS",
+    "title": "Ամանորյա եղևնի 215սմ",
+    "old": 99500,
+    "new": 49750,
+    "pct": 50,
+    "until": "15.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/novogodnyaya_elka/948577/",
+    "unit": "",
+    "key": "SAS|id:948577|99500|49750"
+   },
+   {
+    "store": "SAS",
+    "title": "Ամանորյա մոմ 4 հատ",
+    "old": 2870,
+    "new": 1430,
+    "pct": 50,
+    "until": "15.01.2027",
+    "img": "https://www.sas.am/upload/Sh/imageCache/427/432/4320244077680671.webp",
+    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/667427/",
+    "unit": "",
+    "key": "SAS|id:667427|2870|1430"
+   },
+   {
+    "store": "SAS",
+    "title": "Արհեստական ձյուն 150մլ",
+    "old": 1350,
+    "new": 670,
+    "pct": 50,
+    "until": "15.01.2027",
+    "img": "https://www.sas.am/upload/Sh/imageCache/148/495/4950053671563207.webp",
+    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/549790/",
+    "unit": "",
+    "key": "SAS|id:549790|1350|670"
+   },
+   {
+    "store": "SAS",
+    "title": "Ամանորյա հուշանվեր 1 հատ",
+    "old": 1990,
+    "new": 990,
+    "pct": 50,
+    "until": "15.01.2027",
+    "img": "https://www.sas.am/upload/Sh/imageCache/213/930/9308121048962974.webp",
+    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/540352/",
+    "unit": "",
+    "key": "SAS|id:540352|1990|990"
+   },
+   {
+    "store": "SAS",
+    "title": "Պանիր այծի «President» 200գ",
+    "old": 2990,
+    "new": 2350,
+    "pct": 21,
+    "until": "31.12.2026",
+    "img": "https://www.sas.am/upload/Sh/imageCache/196/121/1214171935068089.webp",
+    "url": "https://www.sas.am/catalog/importnyy_syr/180047/",
+    "unit": "",
+    "key": "SAS|id:180047|2990|2350"
+   },
+   {
+    "store": "SAS",
+    "title": "Թխվածքաբլիթ շոկոլադե միջուկով «Bahlsen Hit» 134գ",
+    "old": 710,
+    "new": 560,
+    "pct": 21,
+    "until": "15.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/pechene_pryaniki/132988/",
+    "unit": "",
+    "key": "SAS|id:132988|710|560"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղ. «Գունդ» կապուչ. 8սմ 6հտ ՍՅՔԶԳ-2605",
-    "old": 1150,
-    "new": 575,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182601.png",
-    "url": "https://yerevan-city.am/shop/product-details/197347",
-    "key": "Yerevan City|id:197347|1150|575"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղ. «Գունդ» կարմիր 8սմ 6հտ ՍՅՔԶԳ-2602",
-    "old": 1150,
-    "new": 575,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182589.png",
-    "url": "https://yerevan-city.am/shop/product-details/197346",
-    "key": "Yerevan City|id:197346|1150|575"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Պանիր հալած «Պրեզիդենտ» մաազդամ 150գր",
-    "old": 1150,
-    "new": 690,
-    "pct": 40,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1037972.png",
-    "url": "https://yerevan-city.am/shop/product-details/16424",
-    "key": "Yerevan City|id:16424|1150|690"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ատամի գել մանկ. «Ֆորամեն» ելակ, ա/գլյուտեն 75մլ",
-    "old": 1150,
-    "new": 960,
-    "pct": 17,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1128338.png",
-    "url": "https://yerevan-city.am/shop/product-details/91374",
-    "key": "Yerevan City|id:91374|1150|960"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տիկնիկ «Ֆրոզեն» 2հտ ՈւայԻքս1016/596367",
-    "old": 1150,
-    "new": 790,
-    "pct": 31,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1136288.png",
-    "url": "https://yerevan-city.am/shop/product-details/101397",
-    "key": "Yerevan City|id:101397|1150|790"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Պանիր էդամ «Դաիլի Դաիրի» 40% կտրատած 140գր",
-    "old": 1150,
-    "new": 890,
-    "pct": 23,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1144551.png",
-    "url": "https://yerevan-city.am/shop/product-details/114366",
-    "key": "Yerevan City|id:114366|1150|890"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հարած սերուցք «Մայ Դեյ» Կրեմիո 20% 250գր",
-    "old": 1150,
-    "new": 870,
-    "pct": 24,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1147227.png",
-    "url": "https://yerevan-city.am/shop/product-details/117272",
-    "key": "Yerevan City|id:117272|1150|870"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ձկնկիթ կառուցվածք. «Լունսկոյե մորե» սև ա/տ 100գր",
-    "old": 1150,
-    "new": 880,
-    "pct": 23,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1148432.png",
-    "url": "https://yerevan-city.am/shop/product-details/128629",
-    "key": "Yerevan City|id:128629|1150|880"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Բատոնչիկ «ԿիտԿատ» Ֆեսթիվ Ֆրենդս 65գր",
-    "old": 1150,
-    "new": 780,
-    "pct": 32,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1150326.png",
-    "url": "https://yerevan-city.am/shop/product-details/130697",
-    "key": "Yerevan City|id:130697|1150|780"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Բատոնչիկ «ԿիտԿատ» Սանտա 3x29գր",
-    "old": 1150,
-    "new": 780,
-    "pct": 32,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1150329.png",
-    "url": "https://yerevan-city.am/shop/product-details/130701",
-    "key": "Yerevan City|id:130701|1150|780"
-   },
    {
     "store": "Yerevan City",
     "title": "Պանիր գաուդա «Դեյլի Դեյրի» 48% կտրատած 140գր",
@@ -13194,12 +13220,78 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182633.png",
     "url": "https://yerevan-city.am/shop/product-details/197380",
     "key": "Yerevan City|id:197380|990|495"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Արքայախնձոր օշարակում «Կրասնայա Լինիյա» կտոր565գ",
+    "old": 990,
+    "new": 495,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1144029.png",
+    "url": "https://yerevan-city.am/shop/product-details/113673",
+    "key": "Yerevan City|id:113673|990|495"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թթվասեր «Պարմալատ» Կոմֆորտ ա/լ 15% 300գր",
+    "old": 990,
+    "new": 890,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1150297.png",
+    "url": "https://yerevan-city.am/shop/product-details/130665",
+    "key": "Yerevan City|id:130665|990|890"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շոկ.սալիկ «Ալպեն Գոլդ» պայթ.կար-մարմելադ-թխ.130գր",
+    "old": 990,
+    "new": 820,
+    "pct": 17,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1165276.png",
+    "url": "https://yerevan-city.am/shop/product-details/171723",
+    "key": "Yerevan City|id:171723|990|820"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կիտրոն տրորած շաքարով «Կուբանոչկա» 500գր",
+    "old": 990,
+    "new": 295,
+    "pct": 70,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1165339.png",
+    "url": "https://yerevan-city.am/shop/product-details/171787",
+    "key": "Yerevan City|id:171787|990|295"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պանիր կաթնաշոռային «Պրետտո» չորացրած լոլիկ 140գր",
+    "old": 990,
+    "new": 690,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167347.png",
+    "url": "https://yerevan-city.am/shop/product-details/173744",
+    "key": "Yerevan City|id:173744|990|690"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կարագ քաղցրա-սերուցքային «7 Ուտրա» 82.5% 180գր",
+    "old": 990,
+    "new": 710,
+    "pct": 28,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168625.png",
+    "url": "https://yerevan-city.am/shop/product-details/175002",
+    "key": "Yerevan City|id:175002|990|710"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-24T22:47:23.274197+04:00",
+ "last_publish": "2026-12-24T23:07:25.789970+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13212,5 +13304,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-24 22:3"
+ "last_slot": "2026-12-24 23:0"
 }
