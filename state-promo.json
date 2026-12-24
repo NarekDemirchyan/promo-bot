@@ -10084,122 +10084,22 @@
    "Yerevan City|id:196054|1290|645": "2027-02-22",
    "Yerevan City|id:196236|1290|850": "2027-02-22",
    "Yerevan City|id:196479|1290|645": "2027-02-22",
-   "Yerevan City|id:196480|1290|645": "2027-02-22"
+   "Yerevan City|id:196480|1290|645": "2027-02-22",
+   "Yerevan City|id:17601|1290|990": "2027-02-22",
+   "Yerevan City|id:20752|1290|1190": "2027-02-22",
+   "Yerevan City|id:20902|1290|1190": "2027-02-22",
+   "Yerevan City|id:21434|1290|1190": "2027-02-22",
+   "Yerevan City|id:74485|1290|990": "2027-02-22",
+   "Yerevan City|id:93482|1290|645": "2027-02-22",
+   "Yerevan City|id:105466|1290|1070": "2027-02-22",
+   "Yerevan City|id:128267|1290|880": "2027-02-22",
+   "Yerevan City|id:158828|1290|990": "2027-02-22",
+   "Yerevan City|id:159824|1290|890": "2027-02-22"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Շամպուն «Էլսև» Ուլտրա ճկուն 250մլ",
-    "old": 1440,
-    "new": 1340,
-    "pct": 7,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1025277.png",
-    "url": "https://yerevan-city.am/shop/product-details/4976",
-    "key": "Yerevan City|id:4976|1440|1340"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Շամպուն «Էլսև» Գույնի փորձագետ 250մլ",
-    "old": 1440,
-    "new": 1340,
-    "pct": 7,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1021104.png",
-    "url": "https://yerevan-city.am/shop/product-details/6026",
-    "key": "Yerevan City|id:6026|1440|1340"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Շամպուն «Էլսև» Լիարժեք վերականգնում 5 250մլ",
-    "old": 1440,
-    "new": 1340,
-    "pct": 7,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1000552.png",
-    "url": "https://yerevan-city.am/shop/product-details/7208",
-    "key": "Yerevan City|id:7208|1440|1340"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կարամել «Ռոշեն» Ցիտրուսային խառնուրդ կգ",
-    "old": 1440,
-    "new": 1280,
-    "pct": 11,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1044949.png",
-    "url": "https://yerevan-city.am/shop/product-details/10610",
-    "key": "Yerevan City|id:10610|1440|1280"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Շամպուն «Էլսև» Երազանքի երկարություն 250մլ",
-    "old": 1440,
-    "new": 1340,
-    "pct": 7,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1090340.png",
-    "url": "https://yerevan-city.am/shop/product-details/15893",
-    "key": "Yerevan City|id:15893|1440|1340"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գինի կարմիր «Պռոշյան» Արենի Ռեզերվ 0.7լ",
-    "old": 1440,
-    "new": 1250,
-    "pct": 13,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1066627.png",
-    "url": "https://yerevan-city.am/shop/product-details/15915",
-    "key": "Yerevan City|id:15915|1440|1250"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կոնֆետներ դոնդողային «Ռոշեն» Ջելլի կգ",
-    "old": 1440,
-    "new": 1290,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1050079.png",
-    "url": "https://yerevan-city.am/shop/product-details/18581",
-    "key": "Yerevan City|id:18581|1440|1290"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կետչուպ «Հայնց» տոմատի 460գր",
-    "old": 1440,
-    "new": 990,
-    "pct": 31,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1114438.png",
-    "url": "https://yerevan-city.am/shop/product-details/70429",
-    "key": "Yerevan City|id:70429|1440|990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Շամպուն «Էլսև» Հիալուրոնային հավելում 250մլ",
-    "old": 1440,
-    "new": 1340,
-    "pct": 7,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1127350.png",
-    "url": "https://yerevan-city.am/shop/product-details/90348",
-    "key": "Yerevan City|id:90348|1440|1340"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Շամպուն «Էլսև» Հիալուրոնային բալանս 250մլ",
-    "old": 1440,
-    "new": 1340,
-    "pct": 7,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1156318.png",
-    "url": "https://yerevan-city.am/shop/product-details/158680",
-    "key": "Yerevan City|id:158680|1440|1340"
-   },
    {
     "store": "Yerevan City",
     "title": "Շամպուն «Էլսև» Կոլագենային ծավալ 250մլ",
@@ -12179,12 +12079,122 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181597.png",
     "url": "https://yerevan-city.am/shop/product-details/196480",
     "key": "Yerevan City|id:196480|1290|645"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հյութ պարունակող ըմպելիք «Սանտալ» կարմիր բալ 1լ",
+    "old": 1290,
+    "new": 990,
+    "pct": 23,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1090053.png",
+    "url": "https://yerevan-city.am/shop/product-details/17601",
+    "key": "Yerevan City|id:17601|1290|990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Նեկտար «Սոչնիյ» արքայախնձոր 1.95լ",
+    "old": 1290,
+    "new": 1190,
+    "pct": 8,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1085436.png",
+    "url": "https://yerevan-city.am/shop/product-details/20752",
+    "key": "Yerevan City|id:20752|1290|1190"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Նեկտար «Սոչնիյ» մուլտիֆրուտ 1.95լ",
+    "old": 1290,
+    "new": 1190,
+    "pct": 8,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1085730.png",
+    "url": "https://yerevan-city.am/shop/product-details/20902",
+    "key": "Yerevan City|id:20902|1290|1190"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հյութ «Սոչնիյ» կանաչ խնձոր 1.95լ",
+    "old": 1290,
+    "new": 1190,
+    "pct": 8,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1087926.png",
+    "url": "https://yerevan-city.am/shop/product-details/21434",
+    "key": "Yerevan City|id:21434|1290|1190"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կաթ «Լակտել» ուլտրապաստեր.1.5% ա/լ 1000գր",
+    "old": 1290,
+    "new": 990,
+    "pct": 23,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1117475.png",
+    "url": "https://yerevan-city.am/shop/product-details/74485",
+    "key": "Yerevan City|id:74485|1290|990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Անձեռոցիկներ ունիվերսալ «Մոթեքսիզ» 20հտ Մ.121",
+    "old": 1290,
+    "new": 645,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1130386.png",
+    "url": "https://yerevan-city.am/shop/product-details/93482",
+    "key": "Yerevan City|id:93482|1290|645"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սոուս «Հայնց» Վորչեստեր, թթու-քաղցր ա/տ 150մլ",
+    "old": 1290,
+    "new": 1070,
+    "pct": 17,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1138806.png",
+    "url": "https://yerevan-city.am/shop/product-details/105466",
+    "key": "Yerevan City|id:105466|1290|1070"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ձիթապտուղ սև «Դել Մոնթե» ա/տ 460գր",
+    "old": 1290,
+    "new": 880,
+    "pct": 32,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1148116.png",
+    "url": "https://yerevan-city.am/shop/product-details/128267",
+    "key": "Yerevan City|id:128267|1290|880"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Եգիպտացորենի ձող. «Չիտոս» Քրանչ.քաղցր չիլի 165գր",
+    "old": 1290,
+    "new": 990,
+    "pct": 23,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1156471.png",
+    "url": "https://yerevan-city.am/shop/product-details/158828",
+    "key": "Yerevan City|id:158828|1290|990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Չիպս «Դորիտոս» կծու եգիպտացորեն 100գր",
+    "old": 1290,
+    "new": 890,
+    "pct": 31,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1157495.png",
+    "url": "https://yerevan-city.am/shop/product-details/159824",
+    "key": "Yerevan City|id:159824|1290|890"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-24T11:47:26.767389+04:00",
+ "last_publish": "2026-12-24T12:02:42.001576+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -12197,5 +12207,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-24 11:3"
+ "last_slot": "2026-12-24 12:0"
 }
