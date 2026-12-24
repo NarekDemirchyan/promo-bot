@@ -9825,122 +9825,22 @@
    "Yerevan City|id:56204|1490|1390": "2027-02-22",
    "Yerevan City|id:87607|1490|1390": "2027-02-22",
    "Yerevan City|id:87608|1490|1390": "2027-02-22",
-   "Yerevan City|id:87609|1490|1390": "2027-02-22"
+   "Yerevan City|id:87609|1490|1390": "2027-02-22",
+   "Yerevan City|id:129510|1490|745": "2027-02-22",
+   "Yerevan City|id:9620|1490|840": "2027-02-22",
+   "Yerevan City|id:8739|1490|745": "2027-02-22",
+   "Yerevan City|id:160864|1490|1090": "2027-02-22",
+   "Yerevan City|id:160869|1490|1090": "2027-02-22",
+   "Yerevan City|id:160870|1490|1090": "2027-02-22",
+   "Yerevan City|id:160871|1490|1090": "2027-02-22",
+   "Yerevan City|id:11032|1490|1070": "2027-02-22",
+   "Yerevan City|id:192860|1490|1150": "2027-02-22",
+   "Yerevan City|id:192861|1490|1150": "2027-02-22"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Հոտազերծիչ տղամարդու «Նիվեա» արծաթե պաշտպանություն 150մլ",
-    "old": 1650,
-    "new": 1390,
-    "pct": 16,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1034631.png",
-    "url": "https://yerevan-city.am/shop/product-details/9237",
-    "key": "Yerevan City|id:9237|1650|1390"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կոնֆետներ դոնդողային «Ռոշեն» Բեշեննայա պչոլկա կգ",
-    "old": 1650,
-    "new": 1470,
-    "pct": 11,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1049276.png",
-    "url": "https://yerevan-city.am/shop/product-details/10627",
-    "key": "Yerevan City|id:10627|1650|1470"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հոտազերծիչ տղամարդու «Նիվեա» սև և սպիտակ, ֆրեշ 150մլ",
-    "old": 1650,
-    "new": 1390,
-    "pct": 16,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1066387.png",
-    "url": "https://yerevan-city.am/shop/product-details/16072",
-    "key": "Yerevan City|id:16072|1650|1390"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հոտազերծիչ տղամարդու «Նիվեա» սև և սպիտակ, օրիգինալ 150մլ",
-    "old": 1650,
-    "new": 1390,
-    "pct": 16,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1008329.png",
-    "url": "https://yerevan-city.am/shop/product-details/16128",
-    "key": "Yerevan City|id:16128|1650|1390"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հոտազերծիչ տղամարդու «Նիվեա» ուլտրա 150մլ",
-    "old": 1650,
-    "new": 1390,
-    "pct": 16,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1084342.png",
-    "url": "https://yerevan-city.am/shop/product-details/17749",
-    "key": "Yerevan City|id:17749|1650|1390"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սուրճ լուծվող «Կաֆե Պելե» թ/տ 100գր",
-    "old": 1650,
-    "new": 1480,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1046579.png",
-    "url": "https://yerevan-city.am/shop/product-details/19845",
-    "key": "Yerevan City|id:19845|1650|1480"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կիսավարտիք տղամարդու «Ալեքս» սև Ս Մ1103",
-    "old": 1640,
-    "new": 1280,
-    "pct": 22,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1022405.png",
-    "url": "https://yerevan-city.am/shop/product-details/368",
-    "key": "Yerevan City|id:368|1640|1280"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Բալզամ «Գլիս Կուր» Գույնի և փայլի պահպանում 200մլ",
-    "old": 1640,
-    "new": 1440,
-    "pct": 12,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1014603.png",
-    "url": "https://yerevan-city.am/shop/product-details/1095",
-    "key": "Yerevan City|id:1095|1640|1440"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Զուգարանի թուղթ «Զեմմա» Օնլի1, քառաշերտ 4հտ",
-    "old": 1660,
-    "new": 1460,
-    "pct": 12,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1131700.png",
-    "url": "https://yerevan-city.am/shop/product-details/95649",
-    "key": "Yerevan City|id:95649|1660|1460"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Պանիր «Ֆիլադելֆիա» թեթև 30% 175գր",
-    "old": 1650,
-    "new": 1155,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1045987.png",
-    "url": "https://yerevan-city.am/shop/product-details/3080",
-    "key": "Yerevan City|id:3080|1650|1155"
-   },
    {
     "store": "Yerevan City",
     "title": "Բալզամ «Գլիս Կուր» Էքստրեմալ վերականգնում 200մլ",
@@ -11920,12 +11820,122 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1020491.png",
     "url": "https://yerevan-city.am/shop/product-details/87609",
     "key": "Yerevan City|id:87609|1490|1390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մատուցման ափսե «Լեմոջիս» Սվիթ ուղղ․ 30x16 129-Ս",
+    "old": 1490,
+    "new": 745,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1149293.png",
+    "url": "https://yerevan-city.am/shop/product-details/129510",
+    "key": "Yerevan City|id:129510|1490|745"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մաքրող փոշի «Սանո» Իքս, կիտրոն 600գր",
+    "old": 1490,
+    "new": 840,
+    "pct": 44,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1018090.png",
+    "url": "https://yerevan-city.am/shop/product-details/9620",
+    "key": "Yerevan City|id:9620|1490|840"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մարտկոց «Էներջայզեր» Լիթիում ՑՌ1620 3Վ 1հտ",
+    "old": 1490,
+    "new": 745,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1077741.png",
+    "url": "https://yerevan-city.am/shop/product-details/8739",
+    "key": "Yerevan City|id:8739|1490|745"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Բերանի ողողիչ «Լիստերին» սառեցնող անանուխ 250մլ",
+    "old": 1490,
+    "new": 1090,
+    "pct": 27,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1158490.png",
+    "url": "https://yerevan-city.am/shop/product-details/160864",
+    "key": "Yerevan City|id:160864|1490|1090"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Բերանի ողողիչ «Լիստերին» թարմ պոռթկում 250մլ",
+    "old": 1490,
+    "new": 1090,
+    "pct": 27,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1158495.png",
+    "url": "https://yerevan-city.am/shop/product-details/160869",
+    "key": "Yerevan City|id:160869|1490|1090"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Բերանի ողողիչ «Լիստերին» օրիգինալ 250մլ",
+    "old": 1490,
+    "new": 1090,
+    "pct": 27,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1158496.png",
+    "url": "https://yerevan-city.am/shop/product-details/160870",
+    "key": "Yerevan City|id:160870|1490|1090"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Բերանի ողողիչ «Լիստերին» զրո 250մլ",
+    "old": 1490,
+    "new": 1090,
+    "pct": 27,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1158497.png",
+    "url": "https://yerevan-city.am/shop/product-details/160871",
+    "key": "Yerevan City|id:160871|1490|1090"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մարինացված վարունգ «Լորադո» 1-4սմ 720մլ",
+    "old": 1490,
+    "new": 1070,
+    "pct": 28,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1045896.png",
+    "url": "https://yerevan-city.am/shop/product-details/11032",
+    "key": "Yerevan City|id:11032|1490|1070"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ձիթապտուղ կանաչ «Տրոֆիկո» կիտրոնով ա/տ 320գր",
+    "old": 1490,
+    "new": 1150,
+    "pct": 23,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176611.png",
+    "url": "https://yerevan-city.am/shop/product-details/192860",
+    "key": "Yerevan City|id:192860|1490|1150"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ձիթապտուղ կանաչ «Տրոֆիկո» նարնջով ա/տ 320գր",
+    "old": 1490,
+    "new": 1150,
+    "pct": 23,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176612.png",
+    "url": "https://yerevan-city.am/shop/product-details/192861",
+    "key": "Yerevan City|id:192861|1490|1150"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-24T04:49:47.963737+04:00",
+ "last_publish": "2026-12-24T05:02:47.908864+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -11934,9 +11944,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 89,
+ "city_page": 90,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-24 04:3"
+ "last_slot": "2026-12-24 05:0"
 }
