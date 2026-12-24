@@ -10615,131 +10615,19 @@
    "Yerevan City|id:9381|990|850": "2027-02-23",
    "Yerevan City|id:10207|990|890": "2027-02-23",
    "Yerevan City|id:133759|990|640": "2027-02-23",
-   "Yerevan City|id:165788|990|810": "2027-02-23"
+   "Yerevan City|id:165788|990|810": "2027-02-23",
+   "Yerevan City|id:166220|990|820": "2027-02-23",
+   "Yerevan City|id:166221|990|820": "2027-02-23",
+   "Yerevan City|id:166223|990|820": "2027-02-23",
+   "Yerevan City|id:172863|990|495": "2027-02-23",
+   "Yerevan City|id:174016|990|495": "2027-02-23",
+   "Yerevan City|id:174226|990|495": "2027-02-23",
+   "Yerevan City|id:174228|990|495": "2027-02-23",
+   "Yerevan City|id:174230|990|495": "2027-02-23"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Լոգանքի հավաքածու «Accentra Hello Winter» 3 հատ",
-    "old": 4750,
-    "new": 3290,
-    "pct": 31,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/showergell/983978/",
-    "unit": "",
-    "key": "SAS|id:983978|4750|3290"
-   },
-   {
-    "store": "SAS",
-    "title": "Լոգանքի հավաքածու «Accentra Body Luxury» 3 հատ",
-    "old": 7200,
-    "new": 4850,
-    "pct": 33,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/showergell/983976/",
-    "unit": "",
-    "key": "SAS|id:983976|7200|4850"
-   },
-   {
-    "store": "SAS",
-    "title": "Լոգանքի հավաքածու «Accentra Body Luxury» 2 հատ",
-    "old": 6150,
-    "new": 3950,
-    "pct": 36,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/showergell/983975/",
-    "unit": "",
-    "key": "SAS|id:983975|6150|3950"
-   },
-   {
-    "store": "SAS",
-    "title": "Լոգանքի հավաքածու «Accentra Body Luxury» 2 հատ",
-    "old": 2950,
-    "new": 1990,
-    "pct": 33,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/showergell/983973/",
-    "unit": "",
-    "key": "SAS|id:983973|2950|1990"
-   },
-   {
-    "store": "SAS",
-    "title": "Լոգանքի հավաքածու «Accentra Body Luxury» 3 հատ",
-    "old": 3850,
-    "new": 2590,
-    "pct": 33,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/showergell/983972/",
-    "unit": "",
-    "key": "SAS|id:983972|3850|2590"
-   },
-   {
-    "store": "SAS",
-    "title": "Լոգանքի աղ «Accentra Hello Winter» 90գ",
-    "old": 1270,
-    "new": 690,
-    "pct": 46,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/showergell/983962/",
-    "unit": "",
-    "key": "SAS|id:983962|1270|690"
-   },
-   {
-    "store": "SAS",
-    "title": "Լոգանքի աղ «Accentra Body Luxury» 100գ",
-    "old": 1750,
-    "new": 1220,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/showergell/983961/",
-    "unit": "",
-    "key": "SAS|id:983961|1750|1220"
-   },
-   {
-    "store": "SAS",
-    "title": "Լոգանքի հավաքածու «Accentra Winter Glamour» 3 հատ",
-    "old": 5950,
-    "new": 3950,
-    "pct": 34,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/showergell/983958/",
-    "unit": "",
-    "key": "SAS|id:983958|5950|3950"
-   },
-   {
-    "store": "SAS",
-    "title": "Լոգանքի հավաքածու «Accentra Romantic Dreams» 3 հատ",
-    "old": 5950,
-    "new": 3950,
-    "pct": 34,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/showergell/983957/",
-    "unit": "",
-    "key": "SAS|id:983957|5950|3950"
-   },
-   {
-    "store": "SAS",
-    "title": "Լոգանքի հավաքածու «Accentra Hello Winter» 3 հատ",
-    "old": 5950,
-    "new": 3950,
-    "pct": 34,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/showergell/983956/",
-    "unit": "",
-    "key": "SAS|id:983956|5950|3950"
-   },
    {
     "store": "SAS",
     "title": "Լոգանքի հավաքածու «Accentra Body Luxury» 3 հատ",
@@ -14319,12 +14207,100 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1161525.png",
     "url": "https://yerevan-city.am/shop/product-details/165788",
     "key": "Yerevan City|id:165788|990|810"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Օդի թարմացուցիչ «Էյր Վիք» մագ.-ծաղկած բալ 300մլ",
+    "old": 990,
+    "new": 820,
+    "pct": 17,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1161912.png",
+    "url": "https://yerevan-city.am/shop/product-details/166220",
+    "key": "Yerevan City|id:166220|990|820"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Օդի թարմացուցիչ «Էյր Վիք» ջրվեժի թարմ. 300մլ",
+    "old": 990,
+    "new": 820,
+    "pct": 17,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1161913.png",
+    "url": "https://yerevan-city.am/shop/product-details/166221",
+    "key": "Yerevan City|id:166221|990|820"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Օդի թարմացուցիչ «Էյր Վիք» նարդոս 300մլ",
+    "old": 990,
+    "new": 820,
+    "pct": 17,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1161915.png",
+    "url": "https://yerevan-city.am/shop/product-details/166223",
+    "key": "Yerevan City|id:166223|990|820"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սոուս տոմատի «Կամպանյա» արաբիատա 350գր",
+    "old": 990,
+    "new": 495,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1166444.png",
+    "url": "https://yerevan-city.am/shop/product-details/172863",
+    "key": "Yerevan City|id:172863|990|495"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Ձի-ճոճաթոռ» 2հտ ԼՀ140-25194",
+    "old": 990,
+    "new": 495,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167609.png",
+    "url": "https://yerevan-city.am/shop/product-details/174016",
+    "key": "Yerevan City|id:174016|990|495"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ. «Արջուկ» վերնազգեստով, կար.սպիտակ",
+    "old": 990,
+    "new": 495,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167826.png",
+    "url": "https://yerevan-city.am/shop/product-details/174226",
+    "key": "Yerevan City|id:174226|990|495"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ. «Հոլ» լայն կար.սպիտակ ՍՄՍ",
+    "old": 990,
+    "new": 495,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167828.png",
+    "url": "https://yerevan-city.am/shop/product-details/174228",
+    "key": "Yerevan City|id:174228|990|495"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ. «Օդապարիկ» կարմիր-սպիտակ",
+    "old": 990,
+    "new": 495,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167830.png",
+    "url": "https://yerevan-city.am/shop/product-details/174230",
+    "key": "Yerevan City|id:174230|990|495"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-25T00:32:25.678353+04:00",
+ "last_publish": "2026-12-25T00:47:33.704529+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -14333,9 +14309,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 116,
+ "city_page": 117,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-25 00:2"
+ "last_slot": "2026-12-25 00:3"
 }
