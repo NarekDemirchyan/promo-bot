@@ -10489,131 +10489,15 @@
    "Yerevan City|id:108659|1030|920": "2027-02-22",
    "Yerevan City|id:116354|1030|790": "2027-02-22",
    "Yerevan City|id:171081|1030|950": "2027-02-22",
-   "Yerevan City|id:197247|1030|820": "2027-02-22"
+   "Yerevan City|id:197247|1030|820": "2027-02-22",
+   "Yerevan City|id:194611|1020|510": "2027-02-22",
+   "Yerevan City|id:194610|1020|510": "2027-02-22",
+   "Yerevan City|id:194608|1020|510": "2027-02-22",
+   "Yerevan City|id:179690|1020|820": "2027-02-22"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Հեղուկ օճառ «Accentra Festive Door» 320մլ",
-    "old": 2050,
-    "new": 1190,
-    "pct": 42,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/liqsoup/984144/",
-    "unit": "",
-    "key": "SAS|id:984144|2050|1190"
-   },
-   {
-    "store": "SAS",
-    "title": "Հեղուկ օճառ «Accentra X-Mas Tree» 320մլ",
-    "old": 2050,
-    "new": 1190,
-    "pct": 42,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/liqsoup/984143/",
-    "unit": "",
-    "key": "SAS|id:984143|2050|1190"
-   },
-   {
-    "store": "SAS",
-    "title": "Հեղուկ օճառ «Accentra Cable Car» 320մլ",
-    "old": 2050,
-    "new": 1190,
-    "pct": 42,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/liqsoup/984142/",
-    "unit": "",
-    "key": "SAS|id:984142|2050|1190"
-   },
-   {
-    "store": "SAS",
-    "title": "Հեղուկ օճառ «Accentra Snowman» 320մլ",
-    "old": 2050,
-    "new": 1190,
-    "pct": 42,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/liqsoup/984141/",
-    "unit": "",
-    "key": "SAS|id:984141|2050|1190"
-   },
-   {
-    "store": "SAS",
-    "title": "Հեղուկ օճառ «Accentra Hot Cocoa» 320մլ",
-    "old": 2050,
-    "new": 1190,
-    "pct": 42,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/liqsoup/984140/",
-    "unit": "",
-    "key": "SAS|id:984140|2050|1190"
-   },
-   {
-    "store": "SAS",
-    "title": "Մարմնի լոսյոն «Accentra Candy Shop» 200մլ",
-    "old": 2750,
-    "new": 1890,
-    "pct": 31,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/vse_dlya_ukhoda_za_telom_ustarelo/984109/",
-    "unit": "",
-    "key": "SAS|id:984109|2750|1890"
-   },
-   {
-    "store": "SAS",
-    "title": "Լոգանքի գել «Accentra Men’s Collection Winter Edition» 360մլ",
-    "old": 2850,
-    "new": 1890,
-    "pct": 34,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/showergell/984108/",
-    "unit": "",
-    "key": "SAS|id:984108|2850|1890"
-   },
-   {
-    "store": "SAS",
-    "title": "Լոգանքի գել «Accentra Winter Glamour» 180մլ",
-    "old": 2250,
-    "new": 1350,
-    "pct": 40,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/showergell/984103/",
-    "unit": "",
-    "key": "SAS|id:984103|2250|1350"
-   },
-   {
-    "store": "SAS",
-    "title": "Լոգանքի գել «Accentra Hello Winter» 50մլ",
-    "old": 1650,
-    "new": 990,
-    "pct": 40,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/showergell/984100/",
-    "unit": "",
-    "key": "SAS|id:984100|1650|990"
-   },
-   {
-    "store": "SAS",
-    "title": "Շուրթերի բալզամ «Accentra Winter Glamour» 4գ",
-    "old": 990,
-    "new": 690,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/vse_dlya_gub/984099/",
-    "unit": "",
-    "key": "SAS|id:984099|990|690"
-   },
    {
     "store": "SAS",
     "title": "Շուրթերի բալզամ «Accentra Romantic Dreams» 4գ",
@@ -13557,12 +13441,56 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182501.png",
     "url": "https://yerevan-city.am/shop/product-details/197247",
     "key": "Yerevan City|id:197247|1030|820"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ըմպելիք «Ցեդեվիտա» նարինջ 340մլ",
+    "old": 1020,
+    "new": 510,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178414.png",
+    "url": "https://yerevan-city.am/shop/product-details/194611",
+    "key": "Yerevan City|id:194611|1020|510"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ըմպելիք «Ցեդեվիտա» լայմ 340մլ",
+    "old": 1020,
+    "new": 510,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178413.png",
+    "url": "https://yerevan-city.am/shop/product-details/194610",
+    "key": "Yerevan City|id:194610|1020|510"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ըմպելիք «Ցեդեվիտա» բազիլիկ-կիտրոն 340մլ",
+    "old": 1020,
+    "new": 510,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178411.png",
+    "url": "https://yerevan-city.am/shop/product-details/194608",
+    "key": "Yerevan City|id:194608|1020|510"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Աղբի պարկեր «Ալյուֆիքս» ձգաններով 35լ 15հտ",
+    "old": 1020,
+    "new": 820,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1173409.png",
+    "url": "https://yerevan-city.am/shop/product-details/179690",
+    "key": "Yerevan City|id:179690|1020|820"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-24T21:02:57.034172+04:00",
+ "last_publish": "2026-12-24T21:17:19.479183+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13571,9 +13499,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 113,
+ "city_page": 114,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-24 21:0"
+ "last_slot": "2026-12-24 21:1"
 }
