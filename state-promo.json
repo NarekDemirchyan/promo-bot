@@ -10013,7 +10013,7 @@
    "Yerevan City|id:128558|1350|675": "2027-02-22",
    "Yerevan City|id:192153|1350|890": "2027-02-22",
    "Yerevan City|id:194035|1350|850": "2027-02-22",
-   "Yerevan City|id:194067|1350|950": "2027-02-22",
+   "Yerevan City|id:194067|1350|950": "2027-03-04",
    "Yerevan City|id:23440|1350|1120": "2027-02-22",
    "Yerevan City|id:23441|1350|1120": "2027-02-22",
    "Yerevan City|id:33725|1350|1200": "2027-02-22",
@@ -10203,116 +10203,6 @@
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Թխվածքաբլիթ «Շպարգալկա» կգ",
-    "old": 1350,
-    "new": 1260,
-    "pct": 7,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1040588.png",
-    "url": "https://yerevan-city.am/shop/product-details/23539",
-    "key": "Yerevan City|id:23539|1350|1260"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ամանորյա լույսեր տարբեր 100լեդ 10մ",
-    "old": 1350,
-    "new": 675,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1074951.png",
-    "url": "https://yerevan-city.am/shop/product-details/24574",
-    "key": "Yerevan City|id:24574|1350|675"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ամանորյա լույսեր «Գնդեր» գունավոր, երկար.40լեդ 5մ",
-    "old": 1350,
-    "new": 675,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1148364.png",
-    "url": "https://yerevan-city.am/shop/product-details/128558",
-    "key": "Yerevan City|id:128558|1350|675"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Լուսանկարի շրջանակ մանկական 714",
-    "old": 1350,
-    "new": 890,
-    "pct": 34,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175884.png",
-    "url": "https://yerevan-city.am/shop/product-details/192153",
-    "key": "Yerevan City|id:192153|1350|890"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Զամբյուղ մանրուք.համար «Մեջիք Վիզ» 35․5x29х13 009",
-    "old": 1350,
-    "new": 850,
-    "pct": 37,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177805.png",
-    "url": "https://yerevan-city.am/shop/product-details/194035",
-    "key": "Yerevan City|id:194035|1350|850"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Զարգացնող խաղ փայտե 700",
-    "old": 1350,
-    "new": 950,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177832.png",
-    "url": "https://yerevan-city.am/shop/product-details/194067",
-    "key": "Yerevan City|id:194067|1350|950"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սերվելատ կիսաապխտած երևանյան «Միթ Ֆուդ» 400գր",
-    "old": 1350,
-    "new": 1120,
-    "pct": 17,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1103146.png",
-    "url": "https://yerevan-city.am/shop/product-details/23440",
-    "key": "Yerevan City|id:23440|1350|1120"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սերվելատ կիսաապխտած օդեսական «Միթ Ֆուդ» 400գր",
-    "old": 1350,
-    "new": 1120,
-    "pct": 17,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1103147.png",
-    "url": "https://yerevan-city.am/shop/product-details/23441",
-    "key": "Yerevan City|id:23441|1350|1120"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Լվացքի հեղուկ «Սանիտա» սև 1լ",
-    "old": 1350,
-    "new": 1200,
-    "pct": 11,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1104817.png",
-    "url": "https://yerevan-city.am/shop/product-details/33725",
-    "key": "Yerevan City|id:33725|1350|1200"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Լվացքի հեղուկ «Սանիտա» գունավոր 1լ",
-    "old": 1350,
-    "new": 1190,
-    "pct": 12,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1104818.png",
-    "url": "https://yerevan-city.am/shop/product-details/33726",
-    "key": "Yerevan City|id:33726|1350|1190"
-   },
    {
     "store": "Yerevan City",
     "title": "Լվացքի հեղուկ «Սանիտա» սպիտակ 1լ",
@@ -12297,7 +12187,7 @@
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-24T15:17:21.655377+04:00",
+ "last_publish": "2026-12-24T15:32:33.305435+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -12306,9 +12196,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 104,
+ "city_page": 105,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-24 15:1"
+ "last_slot": "2026-12-24 15:2"
 }
