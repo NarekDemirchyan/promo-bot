@@ -9855,122 +9855,14 @@
    "Yerevan City|id:177136|1490|990": "2027-02-22",
    "Yerevan City|id:181118|1490|690": "2027-02-22",
    "Yerevan City|id:181421|1490|1150": "2027-02-22",
-   "Yerevan City|id:192598|1490|790": "2027-02-22"
+   "Yerevan City|id:192598|1490|790": "2027-02-22",
+   "Yerevan City|id:192751|1490|790": "2027-02-22",
+   "Yerevan City|id:193233|1490|890": "2027-02-22"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Երշիկ հում-ապխտած կոնյակով «Միթ Ֆուդ» 200գր",
-    "old": 1630,
-    "new": 1380,
-    "pct": 15,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1103156.png",
-    "url": "https://yerevan-city.am/shop/product-details/23728",
-    "key": "Yerevan City|id:23728|1630|1380"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հյութ «Հեփփի դեյ» նարինջ 1լ",
-    "old": 1630,
-    "new": 1390,
-    "pct": 15,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1051032.png",
-    "url": "https://yerevan-city.am/shop/product-details/13280",
-    "key": "Yerevan City|id:13280|1630|1390"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Դրաժե «Մարկ Սևունի» նուշ շոկոլադում 160գր",
-    "old": 1620,
-    "new": 1430,
-    "pct": 12,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1132043.png",
-    "url": "https://yerevan-city.am/shop/product-details/96028",
-    "key": "Yerevan City|id:96028|1620|1430"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Դրաժե «Մարկ Սևունի» անտ.ընկույզ շոկոլադում 160գր",
-    "old": 1620,
-    "new": 1430,
-    "pct": 12,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1132044.png",
-    "url": "https://yerevan-city.am/shop/product-details/96029",
-    "key": "Yerevan City|id:96029|1620|1430"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Դրաժե «Մարկ Սևունի» աղով բոված նուշ կար.շոկ.150գ",
-    "old": 1620,
-    "new": 1430,
-    "pct": 12,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1142182.png",
-    "url": "https://yerevan-city.am/shop/product-details/111242",
-    "key": "Yerevan City|id:111242|1620|1430"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ձեռքերի և եղունգների քսուք «Կամիլլ» զգայուն250մլ",
-    "old": 1620,
-    "new": 1300,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1156219.png",
-    "url": "https://yerevan-city.am/shop/product-details/158583",
-    "key": "Yerevan City|id:158583|1620|1300"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ատամի մածուկ «Քոլգեյթ» Տոտալ 12 պրոֆ.մաքրում 75մլ",
-    "old": 1610,
-    "new": 1490,
-    "pct": 7,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1064494.png",
-    "url": "https://yerevan-city.am/shop/product-details/1999",
-    "key": "Yerevan City|id:1999|1610|1490"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ատամի մածուկ «Քոլգեյթ» Տոտալ, մաքուր անանուխ 75մլ",
-    "old": 1610,
-    "new": 1490,
-    "pct": 7,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1061052.png",
-    "url": "https://yerevan-city.am/shop/product-details/4701",
-    "key": "Yerevan City|id:4701|1610|1490"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սպունգ սպասքի համար «Վիլեդա» Գլիտզի 2հտ",
-    "old": 1610,
-    "new": 1050,
-    "pct": 35,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1023420.png",
-    "url": "https://yerevan-city.am/shop/product-details/17448",
-    "key": "Yerevan City|id:17448|1610|1050"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ատամի մածուկ «Քոլգեյթ» Տոտալ, սպիտակեցնող 75մլ",
-    "old": 1610,
-    "new": 1490,
-    "pct": 7,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1030518.png",
-    "url": "https://yerevan-city.am/shop/product-details/17667",
-    "key": "Yerevan City|id:17667|1610|1490"
-   },
    {
     "store": "Yerevan City",
     "title": "Ատամի մածուկ «Քոլգեյթ» կալցիում-ռեմին 100մլ",
@@ -11950,12 +11842,34 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176330.png",
     "url": "https://yerevan-city.am/shop/product-details/192598",
     "key": "Yerevan City|id:192598|1490|790"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գրչատուփ կտորից «Ֆուտբոլիստ»",
+    "old": 1490,
+    "new": 790,
+    "pct": 47,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176478.png",
+    "url": "https://yerevan-city.am/shop/product-details/192751",
+    "key": "Yerevan City|id:192751|1490|790"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Օղու գավաթ 46մլ 6հտ Ֆ228-1",
+    "old": 1490,
+    "new": 890,
+    "pct": 40,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176987.png",
+    "url": "https://yerevan-city.am/shop/product-details/193233",
+    "key": "Yerevan City|id:193233|1490|890"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-24T05:32:33.942278+04:00",
+ "last_publish": "2026-12-24T05:47:29.028787+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -11964,9 +11878,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 90,
+ "city_page": 91,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-24 05:2"
+ "last_slot": "2026-12-24 05:3"
 }
