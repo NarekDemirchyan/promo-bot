@@ -10656,7 +10656,17 @@
    "Yerevan City|id:175119|990|290": "2027-02-23",
    "Yerevan City|id:175132|990|495": "2027-02-23",
    "Yerevan City|id:175162|990|495": "2027-02-23",
-   "Yerevan City|id:176497|990|690": "2027-02-23"
+   "Yerevan City|id:176497|990|690": "2027-02-23",
+   "Yerevan City|id:177278|990|690": "2027-02-23",
+   "Yerevan City|id:177283|990|690": "2027-02-23",
+   "Yerevan City|id:177558|990|690": "2027-02-23",
+   "Yerevan City|id:179679|990|740": "2027-02-23",
+   "Yerevan City|id:180150|990|850": "2027-02-23",
+   "Yerevan City|id:180590|990|680": "2027-02-23",
+   "Yerevan City|id:180594|990|690": "2027-02-23",
+   "Yerevan City|id:181066|990|530": "2027-02-23",
+   "Yerevan City|id:181069|990|530": "2027-02-23",
+   "Yerevan City|id:181269|990|690": "2027-02-23"
   }
  },
  "queues": {
@@ -14372,6 +14382,116 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170130.png",
     "url": "https://yerevan-city.am/shop/product-details/176497",
     "key": "Yerevan City|id:176497|990|690"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ճաշի գդալներ «Հաոչուջի» 6կտոր ՀՑՏ-1",
+    "old": 990,
+    "new": 690,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170927.png",
+    "url": "https://yerevan-city.am/shop/product-details/177278",
+    "key": "Yerevan City|id:177278|990|690"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պատառաքաղ «Սանլի» 6կտոր Ա14-8-15",
+    "old": 990,
+    "new": 690,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170941.png",
+    "url": "https://yerevan-city.am/shop/product-details/177283",
+    "key": "Yerevan City|id:177283|990|690"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սուրճի բաժակներ սպիտակ 6հտ 3701/6901",
+    "old": 990,
+    "new": 690,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1171210.png",
+    "url": "https://yerevan-city.am/shop/product-details/177558",
+    "key": "Yerevan City|id:177558|990|690"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Անձեռոցիկներ ունիվերսալ «Վորտեքս» 5հտ",
+    "old": 990,
+    "new": 740,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1173398.png",
+    "url": "https://yerevan-city.am/shop/product-details/179679",
+    "key": "Yerevan City|id:179679|990|740"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Քացախ-բալզամիկ «Ֆատորիա Եստենսե» 250մլ Լ5333",
+    "old": 990,
+    "new": 850,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1173869.png",
+    "url": "https://yerevan-city.am/shop/product-details/180150",
+    "key": "Yerevan City|id:180150|990|850"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կախիչ պլաստմասե «Քենթ» 6հտ",
+    "old": 990,
+    "new": 680,
+    "pct": 31,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174322.png",
+    "url": "https://yerevan-city.am/shop/product-details/180590",
+    "key": "Yerevan City|id:180590|990|680"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գրաֆին «Քենթ» 1.5լ",
+    "old": 990,
+    "new": 690,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174327.png",
+    "url": "https://yerevan-city.am/shop/product-details/180594",
+    "key": "Yerevan City|id:180594|990|690"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ափսե «ՍԴՑ» ներկ, կլոր 19սմ 1հտ ՍԴՏ043-2",
+    "old": 990,
+    "new": 530,
+    "pct": 46,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174800.png",
+    "url": "https://yerevan-city.am/shop/product-details/181066",
+    "key": "Yerevan City|id:181066|990|530"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ափսե «ՍԴՑ» կապույտ, կլոր 19սմ 1հտ ՍԴՏ041-2",
+    "old": 990,
+    "new": 530,
+    "pct": 46,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174803.png",
+    "url": "https://yerevan-city.am/shop/product-details/181069",
+    "key": "Yerevan City|id:181069|990|530"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գրաֆին փայտե կափ. «Ջահան Բոլոր» Սաշա",
+    "old": 990,
+    "new": 690,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174982.png",
+    "url": "https://yerevan-city.am/shop/product-details/181269",
+    "key": "Yerevan City|id:181269|990|690"
    }
   ]
  },
