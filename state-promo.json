@@ -10493,7 +10493,13 @@
    "Yerevan City|id:194611|1020|510": "2027-02-22",
    "Yerevan City|id:194610|1020|510": "2027-02-22",
    "Yerevan City|id:194608|1020|510": "2027-02-22",
-   "Yerevan City|id:179690|1020|820": "2027-02-22"
+   "Yerevan City|id:179690|1020|820": "2027-02-22",
+   "Yerevan City|id:110948|1020|860": "2027-02-22",
+   "Yerevan City|id:110947|1020|860": "2027-02-22",
+   "Yerevan City|id:110944|1020|860": "2027-02-22",
+   "Yerevan City|id:72241|1020|810": "2027-02-22",
+   "Yerevan City|id:72240|1020|810": "2027-02-22",
+   "Yerevan City|id:72235|1020|810": "2027-02-22"
   }
  },
  "queues": {
@@ -11352,116 +11358,6 @@
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղալիք «Հոլ» կարմիր 2հտ",
-    "old": 1190,
-    "new": 595,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168973.png",
-    "url": "https://yerevan-city.am/shop/product-details/175350",
-    "key": "Yerevan City|id:175350|1190|595"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Շոկոլադե կոնֆետ «Կինդեր» Պատկերներ, անակնկալ 36գր",
-    "old": 1190,
-    "new": 990,
-    "pct": 17,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169083.png",
-    "url": "https://yerevan-city.am/shop/product-details/175459",
-    "key": "Yerevan City|id:175459|1190|990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Երշիկ եփած Օզյոր. «Մյասնայա Գուբերնիյա» 500գր",
-    "old": 1190,
-    "new": 595,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170416.png",
-    "url": "https://yerevan-city.am/shop/product-details/176778",
-    "key": "Yerevan City|id:176778|1190|595"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կոնստրուկտոր 160կտ Ե004",
-    "old": 1190,
-    "new": 830,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170432.png",
-    "url": "https://yerevan-city.am/shop/product-details/176794",
-    "key": "Yerevan City|id:176794|1190|830"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Չորահաց «Լեյս» լոլիկ և ռեհան 80գր",
-    "old": 1190,
-    "new": 990,
-    "pct": 17,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1171818.png",
-    "url": "https://yerevan-city.am/shop/product-details/178135",
-    "key": "Yerevan City|id:178135|1190|990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Չորահաց «Լեյս» կարմիր պղպեղ և կանաչի 80գր",
-    "old": 1190,
-    "new": 990,
-    "pct": 17,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1171819.png",
-    "url": "https://yerevan-city.am/shop/product-details/178136",
-    "key": "Yerevan City|id:178136|1190|990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ափսե «Դ․Հոմ» կապույտ, կլոր 19սմ 1հտ 2204-28",
-    "old": 1190,
-    "new": 790,
-    "pct": 34,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1172587.png",
-    "url": "https://yerevan-city.am/shop/product-details/178881",
-    "key": "Yerevan City|id:178881|1190|790"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Զուգարանակոնքի խոզանակ «Սան Պլաստ» ՍԲ-776",
-    "old": 1190,
-    "new": 590,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174515.png",
-    "url": "https://yerevan-city.am/shop/product-details/180781",
-    "key": "Yerevan City|id:180781|1190|590"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տարա ապակյա «Բորարտ» քառակուսի 520մլ",
-    "old": 1190,
-    "new": 690,
-    "pct": 42,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174573.png",
-    "url": "https://yerevan-city.am/shop/product-details/180843",
-    "key": "Yerevan City|id:180843|1190|690"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Լուսանկարի շրջանակ մանկական",
-    "old": 1190,
-    "new": 790,
-    "pct": 34,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175880.png",
-    "url": "https://yerevan-city.am/shop/product-details/192149",
-    "key": "Yerevan City|id:192149|1190|790"
-   },
    {
     "store": "Yerevan City",
     "title": "Վաֆլե ձողիկներ «Կապրիս» մուգ շոկոլադ 115գր",
@@ -13485,12 +13381,78 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1173409.png",
     "url": "https://yerevan-city.am/shop/product-details/179690",
     "key": "Yerevan City|id:179690|1020|820"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թխվածքաբլիթ «Ֆրուտո Նյանյա» վարսակի 12ամս. 120գր",
+    "old": 1020,
+    "new": 860,
+    "pct": 16,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1141936.png",
+    "url": "https://yerevan-city.am/shop/product-details/110948",
+    "key": "Yerevan City|id:110948|1020|860"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թխվածքաբլիթ «Ֆրուտո Նյանյա» ցորենի 6ամս. 120գր",
+    "old": 1020,
+    "new": 860,
+    "pct": 16,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1141935.png",
+    "url": "https://yerevan-city.am/shop/product-details/110947",
+    "key": "Yerevan City|id:110947|1020|860"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թխվածքաբլիթ «ՖՆ» բազմահացահատիկային 6ամս. 120գր",
+    "old": 1020,
+    "new": 860,
+    "pct": 16,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1141931.png",
+    "url": "https://yerevan-city.am/shop/product-details/110944",
+    "key": "Yerevan City|id:110944|1020|860"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գնդիկավոր հոտազերծիչ «Դեոնիկա» Փինկ Ռաշ 24ժ 50մլ",
+    "old": 1020,
+    "new": 810,
+    "pct": 21,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1115663.png",
+    "url": "https://yerevan-city.am/shop/product-details/72241",
+    "key": "Yerevan City|id:72241|1020|810"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գնդիկավոր հոտազերծիչ «Դեոնիկա» Պրո-պաշտպանություն 72ժ 50մլ",
+    "old": 1020,
+    "new": 810,
+    "pct": 21,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1115655.png",
+    "url": "https://yerevan-city.am/shop/product-details/72240",
+    "key": "Yerevan City|id:72240|1020|810"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գնդիկավոր հոտազերծիչ «Դեոնիկա» Անտեսանելի 48ժ 50մլ",
+    "old": 1020,
+    "new": 810,
+    "pct": 21,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1115660.png",
+    "url": "https://yerevan-city.am/shop/product-details/72235",
+    "key": "Yerevan City|id:72235|1020|810"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-24T21:17:19.479183+04:00",
+ "last_publish": "2026-12-24T21:32:33.602805+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13503,5 +13465,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-24 21:1"
+ "last_slot": "2026-12-24 21:2"
 }
