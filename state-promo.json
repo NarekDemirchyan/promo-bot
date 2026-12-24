@@ -10011,122 +10011,18 @@
    "Yerevan City|id:195998|1350|1090": "2027-02-22",
    "Yerevan City|id:171105|1350|1190": "2027-02-22",
    "Yerevan City|id:22861|1340|990": "2027-02-22",
-   "Yerevan City|id:22862|1340|990": "2027-02-22"
+   "Yerevan City|id:22862|1340|990": "2027-02-22",
+   "Yerevan City|id:24665|1340|1140": "2027-02-22",
+   "Yerevan City|id:24763|1340|1140": "2027-02-22",
+   "Yerevan City|id:24870|1340|1140": "2027-02-22",
+   "Yerevan City|id:24887|1340|1140": "2027-02-22",
+   "Yerevan City|id:25043|1340|1140": "2027-02-22",
+   "Yerevan City|id:161119|1340|1140": "2027-02-22"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Կարագ սերուցքային «Բրեստ Լիտովսկ» 82.5% 180գր",
-    "old": 1490,
-    "new": 1250,
-    "pct": 16,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1087490.png",
-    "url": "https://yerevan-city.am/shop/product-details/13845",
-    "key": "Yerevan City|id:13845|1490|1250"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կաթ «Պարմալատ» Կոմֆորտ, ուլտրապաստեր.ա/լ 3.5% 1լ",
-    "old": 1490,
-    "new": 1190,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1099621.png",
-    "url": "https://yerevan-city.am/shop/product-details/18437",
-    "key": "Yerevan City|id:18437|1490|1190"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կոնֆետների հավաքածու «Ռոշեն» Կոմպլիմենտ 145գր",
-    "old": 1490,
-    "new": 1330,
-    "pct": 11,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1096750.png",
-    "url": "https://yerevan-city.am/shop/product-details/20624",
-    "key": "Yerevan City|id:20624|1490|1330"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սփռոց ամանորյա 110х150սմ",
-    "old": 1490,
-    "new": 990,
-    "pct": 34,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1083672.png",
-    "url": "https://yerevan-city.am/shop/product-details/28013",
-    "key": "Yerevan City|id:28013|1490|990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Լոգանքի քսուք-գել «Փալմոլիվ» մոշ 250մլ",
-    "old": 1490,
-    "new": 1390,
-    "pct": 7,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1082735.png",
-    "url": "https://yerevan-city.am/shop/product-details/34954",
-    "key": "Yerevan City|id:34954|1490|1390"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սերուցք «Պարմալատ» 35% 200գր",
-    "old": 1490,
-    "new": 1090,
-    "pct": 27,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1109246.png",
-    "url": "https://yerevan-city.am/shop/product-details/55078",
-    "key": "Yerevan City|id:55078|1490|1090"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Լոգանքի գել «Փալմոլիվ» մերսում 250մլ",
-    "old": 1490,
-    "new": 1390,
-    "pct": 7,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1061664.png",
-    "url": "https://yerevan-city.am/shop/product-details/56204",
-    "key": "Yerevan City|id:56204|1490|1390"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Լոգանքի գել «Փալմոլիվ» Գուրմե Սպա շոկոլադ 250մլ",
-    "old": 1490,
-    "new": 1390,
-    "pct": 7,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1002725.png",
-    "url": "https://yerevan-city.am/shop/product-details/87607",
-    "key": "Yerevan City|id:87607|1490|1390"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Լոգանքի գել «Փալմոլիվ» Թերմալ Սպա, մաշկի վերականգնում 250մլ",
-    "old": 1490,
-    "new": 1390,
-    "pct": 7,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1016690.png",
-    "url": "https://yerevan-city.am/shop/product-details/87608",
-    "key": "Yerevan City|id:87608|1490|1390"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Լոգանքի քսուք-գել «Փալմոլիվ» ելակի սմուզի 250մլ",
-    "old": 1490,
-    "new": 1390,
-    "pct": 7,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1020491.png",
-    "url": "https://yerevan-city.am/shop/product-details/87609",
-    "key": "Yerevan City|id:87609|1490|1390"
-   },
    {
     "store": "Yerevan City",
     "title": "Մատուցման ափսե «Լեմոջիս» Սվիթ ուղղ․ 30x16 129-Ս",
@@ -12150,12 +12046,78 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1020325.png",
     "url": "https://yerevan-city.am/shop/product-details/22862",
     "key": "Yerevan City|id:22862|1340|990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ատամի մածուկ «Սպլատ» Բուժիչ խոտաբույսեր 100մլ",
+    "old": 1340,
+    "new": 1140,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1037672.png",
+    "url": "https://yerevan-city.am/shop/product-details/24665",
+    "key": "Yerevan City|id:24665|1340|1140"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ատամի մածուկ «Սպլատ» Ուլտրակոմպլեքս 100մլ",
+    "old": 1340,
+    "new": 1140,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1036235.png",
+    "url": "https://yerevan-city.am/shop/product-details/24763",
+    "key": "Yerevan City|id:24763|1340|1140"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ատամի մածուկ «Սպլատ» Սպիտակեցում պլյուս 100մլ",
+    "old": 1340,
+    "new": 1140,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1023820.png",
+    "url": "https://yerevan-city.am/shop/product-details/24870",
+    "key": "Yerevan City|id:24870|1340|1140"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ատամի մածուկ «Սպլատ» Բիոկալցիում 100մլ",
+    "old": 1340,
+    "new": 1140,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1029632.png",
+    "url": "https://yerevan-city.am/shop/product-details/24887",
+    "key": "Yerevan City|id:24887|1340|1140"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ատամի մածուկ «Սպլատ» Ակտիվ 100մլ",
+    "old": 1340,
+    "new": 1140,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1016915.png",
+    "url": "https://yerevan-city.am/shop/product-details/25043",
+    "key": "Yerevan City|id:25043|1340|1140"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ատամի մածուկ «Սպլատ» երկար թարմություն 100մլ",
+    "old": 1340,
+    "new": 1140,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1158759.png",
+    "url": "https://yerevan-city.am/shop/product-details/161119",
+    "key": "Yerevan City|id:161119|1340|1140"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-24T09:50:13.574377+04:00",
+ "last_publish": "2026-12-24T10:02:45.950416+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -12168,5 +12130,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-24 09:3"
+ "last_slot": "2026-12-24 10:0"
 }
