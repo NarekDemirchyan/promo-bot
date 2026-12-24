@@ -10673,126 +10673,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Արհեստական ձյուն 150մլ",
-    "old": 1350,
-    "new": 670,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/148/495/4950053671563207.webp",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/549790/",
-    "unit": "",
-    "key": "SAS|id:549790|1350|670"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա հուշանվեր 1 հատ",
-    "old": 1990,
-    "new": 990,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/213/930/9308121048962974.webp",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/540352/",
-    "unit": "",
-    "key": "SAS|id:540352|1990|990"
-   },
-   {
-    "store": "SAS",
-    "title": "Պանիր այծի «President» 200գ",
-    "old": 2990,
-    "new": 2350,
-    "pct": 21,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/196/121/1214171935068089.webp",
-    "url": "https://www.sas.am/catalog/importnyy_syr/180047/",
-    "unit": "",
-    "key": "SAS|id:180047|2990|2350"
-   },
-   {
-    "store": "SAS",
-    "title": "Թխվածքաբլիթ շոկոլադե միջուկով «Bahlsen Hit» 134գ",
-    "old": 710,
-    "new": 560,
-    "pct": 21,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/pechene_pryaniki/132988/",
-    "unit": "",
-    "key": "SAS|id:132988|710|560"
-   },
-   {
-    "store": "SAS",
-    "title": "Մարմնի խնամքի հավաքածու «Baylis & Harding» 6 հատ",
-    "old": 8950,
-    "new": 6250,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/vse_dlya_ukhoda_za_telom_ustarelo/970559/",
-    "unit": "",
-    "key": "SAS|id:970559|8950|6250"
-   },
-   {
-    "store": "SAS",
-    "title": "Մարմնի խնամքի հավաքածու «Baylis & Harding» 6 հատ",
-    "old": 8950,
-    "new": 6250,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/vse_dlya_ukhoda_za_telom_ustarelo/970531/",
-    "unit": "",
-    "key": "SAS|id:970531|8950|6250"
-   },
-   {
-    "store": "SAS",
-    "title": "Խաղալիք-կոնստրուկտոր «Lego City»",
-    "old": 8880,
-    "new": 5890,
-    "pct": 34,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/poznavatelnye_intellektualnye_igry/923124/",
-    "unit": "",
-    "key": "SAS|id:923124|8880|5890"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 3990,
-    "new": 1990,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/874410/",
-    "unit": "",
-    "key": "SAS|id:874410|3990|1990"
-   },
-   {
-    "store": "SAS",
-    "title": "Ձեռքերի խնամքի հավաքածու «Mocca Royal» 2 հատ",
-    "old": 3950,
-    "new": 2990,
-    "pct": 24,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/295/169/1695162137262738.webp",
-    "url": "https://www.sas.am/catalog/vse_dlya_ukhoda_za_rukami_ustarelo/974949/",
-    "unit": "",
-    "key": "SAS|id:974949|3950|2990"
-   },
-   {
-    "store": "SAS",
-    "title": "Տոնածառի գագաթ 1 հատ",
-    "old": 1590,
-    "new": 790,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/40992/",
-    "unit": "",
-    "key": "SAS|id:40992|1590|790"
-   },
-   {
-    "store": "SAS",
     "title": "Մարմնի խնամքի հավաքածու «Baylis & Harding» 4 հատ",
     "old": 7950,
     "new": 5550,
@@ -14497,7 +14377,7 @@
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-25T01:36:22.484664+04:00",
+ "last_publish": "2026-12-25T01:47:18.830490+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -14510,5 +14390,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-25 01:2"
+ "last_slot": "2026-12-25 01:3"
 }
