@@ -4059,7 +4059,9 @@
    "SAS|id:81492|8390|7590": "2027-01-11",
    "SAS|id:32464|7080|6200": "2027-01-11",
    "SAS|id:984326|26500|23500": "2027-01-03",
-   "SAS|id:983235|17900|16500": "2027-01-03"
+   "SAS|id:983235|17900|16500": "2027-01-03",
+   "SAS|id:851402|2750|1370": "2027-01-18",
+   "SAS|id:549386|1190|590": "2027-01-18"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -10094,7 +10096,12 @@
    "Yerevan City|id:105466|1290|1070": "2027-02-22",
    "Yerevan City|id:128267|1290|880": "2027-02-22",
    "Yerevan City|id:158828|1290|990": "2027-02-22",
-   "Yerevan City|id:159824|1290|890": "2027-02-22"
+   "Yerevan City|id:159824|1290|890": "2027-02-22",
+   "Yerevan City|id:165933|1290|990": "2027-02-22",
+   "Yerevan City|id:165934|1290|1190": "2027-02-22",
+   "Yerevan City|id:165935|1290|1190": "2027-02-22",
+   "Yerevan City|id:170436|1290|820": "2027-02-22",
+   "Yerevan City|id:173943|1290|990": "2027-02-22"
   }
  },
  "queues": {
@@ -12189,12 +12196,67 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1157495.png",
     "url": "https://yerevan-city.am/shop/product-details/159824",
     "key": "Yerevan City|id:159824|1290|890"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Օշարակ «Ռոբինսոնս» 20 խնձոր-սև հաղարջ ա/շ 1լ",
+    "old": 1290,
+    "new": 990,
+    "pct": 23,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1161623.png",
+    "url": "https://yerevan-city.am/shop/product-details/165933",
+    "key": "Yerevan City|id:165933|1290|990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Օշարակ «Ռոբինսոնս» 20 ամառային մրգեր-գարի ա/շ 1լ",
+    "old": 1290,
+    "new": 1190,
+    "pct": 8,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1161624.png",
+    "url": "https://yerevan-city.am/shop/product-details/165934",
+    "key": "Yerevan City|id:165934|1290|1190"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Օշարակ «Ռոբինսոնս» 20 նարինջ-գարի ա/շ 1լ",
+    "old": 1290,
+    "new": 1190,
+    "pct": 8,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1161625.png",
+    "url": "https://yerevan-city.am/shop/product-details/165935",
+    "key": "Yerevan City|id:165935|1290|1190"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ատամի մածուկ «Ամրիջ» ածուխ կծու անանուխ 100մլ",
+    "old": 1290,
+    "new": 820,
+    "pct": 36,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1164172.png",
+    "url": "https://yerevan-city.am/shop/product-details/170436",
+    "key": "Yerevan City|id:170436|1290|820"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Նեկտար «Սանտալ» մուլտիֆրուտ 1լ",
+    "old": 1290,
+    "new": 990,
+    "pct": 23,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167526.png",
+    "url": "https://yerevan-city.am/shop/product-details/173943",
+    "key": "Yerevan City|id:173943|1290|990"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-24T12:02:42.001576+04:00",
+ "last_publish": "2026-12-24T12:19:19.531539+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -12203,9 +12265,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 100,
+ "city_page": 101,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-24 12:0"
+ "last_slot": "2026-12-24 12:1"
 }
