@@ -10159,7 +10159,17 @@
    "Yerevan City|id:87612|1190|1110": "2027-02-22",
    "Yerevan City|id:91901|1190|1040": "2027-02-22",
    "Yerevan City|id:92875|1190|1040": "2027-02-22",
-   "Yerevan City|id:95830|1190|1110": "2027-02-22"
+   "Yerevan City|id:95830|1190|1110": "2027-02-22",
+   "Yerevan City|id:99445|1190|690": "2027-02-22",
+   "Yerevan City|id:100698|1190|970": "2027-02-22",
+   "Yerevan City|id:101200|1190|350": "2027-02-22",
+   "Yerevan City|id:102147|1190|970": "2027-02-22",
+   "Yerevan City|id:130313|1190|350": "2027-02-22",
+   "Yerevan City|id:130571|1190|350": "2027-02-22",
+   "Yerevan City|id:132097|1190|790": "2027-02-22",
+   "Yerevan City|id:158822|1190|990": "2027-02-22",
+   "Yerevan City|id:158823|1190|990": "2027-02-22",
+   "Yerevan City|id:158824|1190|990": "2027-02-22"
   }
  },
  "queues": {
@@ -10215,7 +10225,7 @@
     "old": 1390,
     "new": 990,
     "pct": 29,
-    "until": "",
+    "until": "15.01.2027",
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177212.png",
     "url": "https://yerevan-city.am/shop/product-details/193461",
     "key": "Yerevan City|id:193461|1390|990"
@@ -10248,7 +10258,7 @@
     "old": 1380,
     "new": 1190,
     "pct": 14,
-    "until": "",
+    "until": "15.01.2027",
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1022626.png",
     "url": "https://yerevan-city.am/shop/product-details/4837",
     "key": "Yerevan City|id:4837|1380|1190"
@@ -10259,7 +10269,7 @@
     "old": 1380,
     "new": 1190,
     "pct": 14,
-    "until": "",
+    "until": "15.01.2027",
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1023035.png",
     "url": "https://yerevan-city.am/shop/product-details/5122",
     "key": "Yerevan City|id:5122|1380|1190"
@@ -12254,6 +12264,116 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1131844.png",
     "url": "https://yerevan-city.am/shop/product-details/95830",
     "key": "Yerevan City|id:95830|1190|1110"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ծաղկաման ժապավենով 11x22սմ",
+    "old": 1190,
+    "new": 690,
+    "pct": 42,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1134885.png",
+    "url": "https://yerevan-city.am/shop/product-details/99445",
+    "key": "Yerevan City|id:99445|1190|690"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շոկոլադե գնդիկներ «Նեսթլե» Նեսքուիկ 225գր",
+    "old": 1190,
+    "new": 970,
+    "pct": 18,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1135586.png",
+    "url": "https://yerevan-city.am/shop/product-details/100698",
+    "key": "Yerevan City|id:100698|1190|970"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Գունդ» մանուշակագույն, պուտավոր 8սմ 4հտ",
+    "old": 1190,
+    "new": 350,
+    "pct": 71,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1136089.png",
+    "url": "https://yerevan-city.am/shop/product-details/101200",
+    "key": "Yerevan City|id:101200|1190|350"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շոկ.գնդիկներ «Նեսթլե» Նեսքուիկ, խառն. պ/տ 225գր",
+    "old": 1190,
+    "new": 970,
+    "pct": 18,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1137038.png",
+    "url": "https://yerevan-city.am/shop/product-details/102147",
+    "key": "Yerevan City|id:102147|1190|970"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Գունդ» բեժ, թավշյա, գոտիով 8սմ 3հտ",
+    "old": 1190,
+    "new": 350,
+    "pct": 71,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1150078.png",
+    "url": "https://yerevan-city.am/shop/product-details/130313",
+    "key": "Yerevan City|id:130313|1190|350"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Գունդ» բեժ, թավշյա, գոտիով 10սմ 2հտ",
+    "old": 1190,
+    "new": 350,
+    "pct": 71,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1150216.png",
+    "url": "https://yerevan-city.am/shop/product-details/130571",
+    "key": "Yerevan City|id:130571|1190|350"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կաթնային ըմպելիք «Մարս» թ/տ 250մլ",
+    "old": 1190,
+    "new": 790,
+    "pct": 34,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1151606.png",
+    "url": "https://yerevan-city.am/shop/product-details/132097",
+    "key": "Yerevan City|id:132097|1190|790"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Եգիպտացորենի ձողիկներ «Չիտոս» պանիր 130գր",
+    "old": 1190,
+    "new": 990,
+    "pct": 17,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1156465.png",
+    "url": "https://yerevan-city.am/shop/product-details/158822",
+    "key": "Yerevan City|id:158822|1190|990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Եգիպտացորենի գալարներ «Չիտոս» պապրիկա 130գր",
+    "old": 1190,
+    "new": 990,
+    "pct": 17,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1156466.png",
+    "url": "https://yerevan-city.am/shop/product-details/158823",
+    "key": "Yerevan City|id:158823|1190|990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Եգիպտացորենի ձողիկներ «Չիտոս» կետչուպ 150գր",
+    "old": 1190,
+    "new": 990,
+    "pct": 17,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1156467.png",
+    "url": "https://yerevan-city.am/shop/product-details/158824",
+    "key": "Yerevan City|id:158824|1190|990"
    }
   ]
  },
