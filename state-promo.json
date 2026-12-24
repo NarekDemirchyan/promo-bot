@@ -9835,122 +9835,22 @@
    "Yerevan City|id:160871|1490|1090": "2027-02-22",
    "Yerevan City|id:11032|1490|1070": "2027-02-22",
    "Yerevan City|id:192860|1490|1150": "2027-02-22",
-   "Yerevan City|id:192861|1490|1150": "2027-02-22"
+   "Yerevan City|id:192861|1490|1150": "2027-02-22",
+   "Yerevan City|id:192862|1490|1150": "2027-02-22",
+   "Yerevan City|id:192863|1490|1150": "2027-02-22",
+   "Yerevan City|id:192869|1490|1150": "2027-02-22",
+   "Yerevan City|id:116222|1490|1180": "2027-02-22",
+   "Yerevan City|id:112816|1490|1140": "2027-02-22",
+   "Yerevan City|id:90878|1490|1120": "2027-02-22",
+   "Yerevan City|id:90883|1490|1120": "2027-02-22",
+   "Yerevan City|id:96375|1490|1180": "2027-02-22",
+   "Yerevan City|id:180535|1490|1210": "2027-02-22",
+   "Yerevan City|id:180536|1490|1210": "2027-02-22"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Բալզամ «Գլիս Կուր» Էքստրեմալ վերականգնում 200մլ",
-    "old": 1640,
-    "new": 1440,
-    "pct": 12,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1007296.png",
-    "url": "https://yerevan-city.am/shop/product-details/12539",
-    "key": "Yerevan City|id:12539|1640|1440"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Շամպուն «Գլիսս Կուր» Էքստրիմ վերականգնում 250մլ",
-    "old": 1640,
-    "new": 1440,
-    "pct": 12,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1033165.png",
-    "url": "https://yerevan-city.am/shop/product-details/16131",
-    "key": "Yerevan City|id:16131|1640|1440"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Բալզամ «Գլիս Կուր» Հեղուկ մետաքս 200մլ",
-    "old": 1640,
-    "new": 1440,
-    "pct": 12,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1000066.png",
-    "url": "https://yerevan-city.am/shop/product-details/18180",
-    "key": "Yerevan City|id:18180|1640|1440"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Շամպուն «Գլիսս Կուր» նուտրիտիվ 250մլ",
-    "old": 1640,
-    "new": 1440,
-    "pct": 12,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1014785.png",
-    "url": "https://yerevan-city.am/shop/product-details/66826",
-    "key": "Yerevan City|id:66826|1640|1440"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Բալզամ «Գլիսս Կուր» էքստրեմալ օյլ էլիկսիր 200մլ",
-    "old": 1640,
-    "new": 1440,
-    "pct": 12,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1026094.png",
-    "url": "https://yerevan-city.am/shop/product-details/66983",
-    "key": "Yerevan City|id:66983|1640|1440"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Բալզամ «Գլիսս Կուր» Ակվա Խնամք 200մլ",
-    "old": 1640,
-    "new": 1440,
-    "pct": 12,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1057670.png",
-    "url": "https://yerevan-city.am/shop/product-details/67013",
-    "key": "Yerevan City|id:67013|1640|1440"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Շամպուն «Գլիսս Կուր» կատարյալ երկար 250մլ",
-    "old": 1640,
-    "new": 1440,
-    "pct": 12,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1147521.png",
-    "url": "https://yerevan-city.am/shop/product-details/117593",
-    "key": "Yerevan City|id:117593|1640|1440"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Բալզամ «Գլիսս Կուր» կատարյալ երկար 200մլ",
-    "old": 1640,
-    "new": 1440,
-    "pct": 12,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1147525.png",
-    "url": "https://yerevan-city.am/shop/product-details/117597",
-    "key": "Yerevan City|id:117597|1640|1440"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Բալզամ «Գլիսս Կուր» փարթամ և ամուր 200մլ",
-    "old": 1640,
-    "new": 1440,
-    "pct": 12,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1162925.png",
-    "url": "https://yerevan-city.am/shop/product-details/167551",
-    "key": "Yerevan City|id:167551|1640|1440"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մարտկոց «Էվրեդի» Սուպեր Դ2 1.5Վ 2հտ",
-    "old": 1640,
-    "new": 1250,
-    "pct": 24,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1025960.png",
-    "url": "https://yerevan-city.am/shop/product-details/6380",
-    "key": "Yerevan City|id:6380|1640|1250"
-   },
    {
     "store": "Yerevan City",
     "title": "Լոգանքի գել տղամարդու «Փալմոլիվ» արկտիկական քամի 250մլ",
@@ -11930,12 +11830,122 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176612.png",
     "url": "https://yerevan-city.am/shop/product-details/192861",
     "key": "Yerevan City|id:192861|1490|1150"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ձիթապտուղ կանաչ «Տրոֆիկո» նուշով ա/տ 320գր",
+    "old": 1490,
+    "new": 1150,
+    "pct": 23,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176613.png",
+    "url": "https://yerevan-city.am/shop/product-details/192862",
+    "key": "Yerevan City|id:192862|1490|1150"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ձիթապտուղ կանաչ «Տրոֆիկո» հալապենյոյով ա/տ 320գր",
+    "old": 1490,
+    "new": 1150,
+    "pct": 23,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176614.png",
+    "url": "https://yerevan-city.am/shop/product-details/192863",
+    "key": "Yerevan City|id:192863|1490|1150"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ձիթապտուղ սև «Տրոֆիկո» օրեգանոյով 250գր",
+    "old": 1490,
+    "new": 1150,
+    "pct": 23,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176620.png",
+    "url": "https://yerevan-city.am/shop/product-details/192869",
+    "key": "Yerevan City|id:192869|1490|1150"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կապար մարինացված «Ֆեդերիչի» 230գր",
+    "old": 1490,
+    "new": 1180,
+    "pct": 21,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1146348.png",
+    "url": "https://yerevan-city.am/shop/product-details/116222",
+    "key": "Yerevan City|id:116222|1490|1180"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Փաթիլներ 4 հացահատիկ «Նորդիկ» 500գր",
+    "old": 1490,
+    "new": 1140,
+    "pct": 23,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1143275.png",
+    "url": "https://yerevan-city.am/shop/product-details/112816",
+    "key": "Yerevan City|id:112816|1490|1140"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սոուս «Հայնց» բուրգեր 230գր",
+    "old": 1490,
+    "new": 1120,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1127858.png",
+    "url": "https://yerevan-city.am/shop/product-details/90878",
+    "key": "Yerevan City|id:90878|1490|1120"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սոուս «Հայնց» բարբեքյու 250գր",
+    "old": 1490,
+    "new": 1120,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1127863.png",
+    "url": "https://yerevan-city.am/shop/product-details/90883",
+    "key": "Yerevan City|id:90883|1490|1120"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սոուս «Հայնց» սխտորի 230գր",
+    "old": 1490,
+    "new": 1180,
+    "pct": 21,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1132384.png",
+    "url": "https://yerevan-city.am/shop/product-details/96375",
+    "key": "Yerevan City|id:96375|1490|1180"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սոուս «Հայնց» ձկան համար, կոկտեյլ 225գր",
+    "old": 1490,
+    "new": 1210,
+    "pct": 19,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174258.png",
+    "url": "https://yerevan-city.am/shop/product-details/180535",
+    "key": "Yerevan City|id:180535|1490|1210"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սոուս «Հայնց» քաղցր չիլի 260գր",
+    "old": 1490,
+    "new": 1210,
+    "pct": 19,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174259.png",
+    "url": "https://yerevan-city.am/shop/product-details/180536",
+    "key": "Yerevan City|id:180536|1490|1210"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-24T05:02:47.908864+04:00",
+ "last_publish": "2026-12-24T05:17:30.015778+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -11948,5 +11958,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-24 05:0"
+ "last_slot": "2026-12-24 05:1"
 }
