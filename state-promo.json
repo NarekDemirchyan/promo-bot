@@ -10265,72 +10265,20 @@
    "Yerevan City|id:174152|1130|990": "2027-02-22",
    "Yerevan City|id:172111|1120|980": "2027-02-22",
    "Yerevan City|id:172112|1120|980": "2027-02-22",
-   "Yerevan City|id:172123|1120|980": "2027-02-22"
+   "Yerevan City|id:172123|1120|980": "2027-02-22",
+   "Yerevan City|id:174246|1140|890": "2027-02-22",
+   "Yerevan City|id:179693|1140|910": "2027-02-22",
+   "Yerevan City|id:30495|1120|950": "2027-02-22",
+   "Yerevan City|id:33241|1120|950": "2027-02-22",
+   "Yerevan City|id:66317|1120|1000": "2027-02-22",
+   "Yerevan City|id:75739|1120|920": "2027-02-22",
+   "Yerevan City|id:77228|1120|1020": "2027-02-22",
+   "Yerevan City|id:77252|1120|1020": "2027-02-22",
+   "Yerevan City|id:91511|1120|920": "2027-02-22"
   }
  },
  "queues": {
-  "SAS": [
-   {
-    "store": "SAS",
-    "title": "Ամանորյա լուսամփոփ 1 հատ",
-    "old": 25900,
-    "new": 18130,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/948042/",
-    "unit": "",
-    "key": "SAS|id:948042|25900|18130"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք «Goodwill» 1 հատ",
-    "old": 2350,
-    "new": 1170,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/676007/",
-    "unit": "",
-    "key": "SAS|id:676007|2350|1170"
-   },
-   {
-    "store": "SAS",
-    "title": "Ջեմ նարնջի և կոճապղպեղի «St. Dalfour» 284գ",
-    "old": 2470,
-    "new": 2190,
-    "pct": 11,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/792/793/7938623048002043.webp",
-    "url": "https://www.sas.am/catalog/dzhem/532762/",
-    "unit": "",
-    "key": "SAS|id:532762|2470|2190"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 15900,
-    "new": 7950,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/199/127/1275653970157598.webp",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/435410/",
-    "unit": "",
-    "key": "SAS|id:435410|15900|7950"
-   },
-   {
-    "store": "SAS",
-    "title": "Թխվածքաբլիթների տեսականի «Lambertz» 1000գ",
-    "old": 14400,
-    "new": 13300,
-    "pct": 8,
-    "until": "07.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/pechene_pryaniki/133774/",
-    "unit": "",
-    "key": "SAS|id:133774|14400|13300"
-   }
-  ],
+  "SAS": [],
   "Yerevan City": [
    {
     "store": "Yerevan City",
@@ -12421,12 +12369,111 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1165681.png",
     "url": "https://yerevan-city.am/shop/product-details/172123",
     "key": "Yerevan City|id:172123|1120|980"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կաթնային կոկտեյլ պրոտ. «Պարմալատ» Ս.Ս.վանիլ 500մլ",
+    "old": 1140,
+    "new": 890,
+    "pct": 22,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167817.png",
+    "url": "https://yerevan-city.am/shop/product-details/174246",
+    "key": "Yerevan City|id:174246|1140|890"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Աղբի պարկեր «Ալյուֆիքս» ձգաններով 35լ 25հտ",
+    "old": 1140,
+    "new": 910,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1173412.png",
+    "url": "https://yerevan-city.am/shop/product-details/179693",
+    "key": "Yerevan City|id:179693|1140|910"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Աղբի պարկեր «Ստելլա» 35լ 30հտ",
+    "old": 1120,
+    "new": 950,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1018837.png",
+    "url": "https://yerevan-city.am/shop/product-details/30495",
+    "key": "Yerevan City|id:30495|1120|950"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գետնանուշ մաքրած կգ",
+    "old": 1120,
+    "new": 950,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1045018.png",
+    "url": "https://yerevan-city.am/shop/product-details/33241",
+    "key": "Yerevan City|id:33241|1120|950"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ուրոլոգ.միջադիրներ «Տենա Լեդի» Սլիմ, նորմալ 12հտ",
+    "old": 1120,
+    "new": 1000,
+    "pct": 11,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1112415.png",
+    "url": "https://yerevan-city.am/shop/product-details/66317",
+    "key": "Yerevan City|id:66317|1120|1000"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մարինացված վարունգ «Տոպ Սան» 1-4սմ 720մլ",
+    "old": 1120,
+    "new": 920,
+    "pct": 18,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1118709.png",
+    "url": "https://yerevan-city.am/shop/product-details/75739",
+    "key": "Yerevan City|id:75739|1120|920"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մարինացված սունկ «Օտ Գուրմանա» տեսականի 580մլ",
+    "old": 1120,
+    "new": 1020,
+    "pct": 9,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1119659.png",
+    "url": "https://yerevan-city.am/shop/product-details/77228",
+    "key": "Yerevan City|id:77228|1120|1020"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մարինացված շիիտակե «Օտ Գուրմանա» 580մլ",
+    "old": 1120,
+    "new": 1020,
+    "pct": 9,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1119661.png",
+    "url": "https://yerevan-city.am/shop/product-details/77252",
+    "key": "Yerevan City|id:77252|1120|1020"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մարինացված վարունգ «Տոպ Սան» չիլի 1-4սմ 720մլ",
+    "old": 1120,
+    "new": 920,
+    "pct": 18,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1128461.png",
+    "url": "https://yerevan-city.am/shop/product-details/91511",
+    "key": "Yerevan City|id:91511|1120|920"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-24T17:05:03.194304+04:00",
+ "last_publish": "2026-12-24T17:17:26.642302+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -12435,9 +12482,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 107,
+ "city_page": 108,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-24 17:0"
+ "last_slot": "2026-12-24 17:1"
 }
