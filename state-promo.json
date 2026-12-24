@@ -4302,7 +4302,8 @@
    "SAS|id:969993|7950|5550": "2027-01-18",
    "SAS|id:969992|5950|3950": "2027-01-18",
    "SAS|id:969991|6350|4440": "2027-01-18",
-   "SAS|id:969985|9950|6950": "2027-01-18"
+   "SAS|id:969985|9950|6950": "2027-01-18",
+   "SAS|id:4022|890|760": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -10737,131 +10738,21 @@
    "Yerevan City|id:196117|990|495": "2027-02-23",
    "Yerevan City|id:196216|990|495": "2027-02-23",
    "Yerevan City|id:196458|990|495": "2027-02-23",
-   "Yerevan City|id:196459|990|495": "2027-02-23"
+   "Yerevan City|id:196459|990|495": "2027-02-23",
+   "Yerevan City|id:196657|990|495": "2027-02-23",
+   "Yerevan City|id:196662|990|495": "2027-02-23",
+   "Yerevan City|id:196663|990|495": "2027-02-23",
+   "Yerevan City|id:196665|990|495": "2027-02-23",
+   "Yerevan City|id:196666|990|495": "2027-02-23",
+   "Yerevan City|id:196670|990|495": "2027-02-23",
+   "Yerevan City|id:196672|990|495": "2027-02-23",
+   "Yerevan City|id:196674|990|495": "2027-02-23",
+   "Yerevan City|id:196692|990|495": "2027-02-23",
+   "Yerevan City|id:196697|990|495": "2027-02-23"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Մարմնի խնամքի հավաքածու «Baylis & Harding» 3 հատ",
-    "old": 7950,
-    "new": 5550,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/showergell/970597/",
-    "unit": "",
-    "key": "SAS|id:970597|7950|5550"
-   },
-   {
-    "store": "SAS",
-    "title": "Մարմնի խնամքի հավաքածու «Baylis & Harding» 3 հատ",
-    "old": 12900,
-    "new": 8950,
-    "pct": 31,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/showergell/970595/",
-    "unit": "",
-    "key": "SAS|id:970595|12900|8950"
-   },
-   {
-    "store": "SAS",
-    "title": "Մարմնի խնամքի հավաքածու «Baylis & Harding» 3 հատ",
-    "old": 7950,
-    "new": 5550,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/showergell/970594/",
-    "unit": "",
-    "key": "SAS|id:970594|7950|5550"
-   },
-   {
-    "store": "SAS",
-    "title": "Մարմնի խնամքի հավաքածու «Baylis & Harding» 7 հատ",
-    "old": 17900,
-    "new": 12500,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/showergell/970588/",
-    "unit": "",
-    "key": "SAS|id:970588|17900|12500"
-   },
-   {
-    "store": "SAS",
-    "title": "Մարմնի խնամքի հավաքածու «Baylis & Harding» 5 հատ",
-    "old": 13900,
-    "new": 9730,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/showergell/970587/",
-    "unit": "",
-    "key": "SAS|id:970587|13900|9730"
-   },
-   {
-    "store": "SAS",
-    "title": "Մարմնի խնամքի հավաքածու «Baylis & Harding» 4 հատ",
-    "old": 15900,
-    "new": 11100,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/showergell/970586/",
-    "unit": "",
-    "key": "SAS|id:970586|15900|11100"
-   },
-   {
-    "store": "SAS",
-    "title": "Մարմնի խնամքի հավաքածու «Baylis & Harding» 3 հատ",
-    "old": 13900,
-    "new": 9730,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/showergell/970585/",
-    "unit": "",
-    "key": "SAS|id:970585|13900|9730"
-   },
-   {
-    "store": "SAS",
-    "title": "Մարմնի խնամքի հավաքածու «Baylis & Harding» 2 հատ",
-    "old": 5750,
-    "new": 3950,
-    "pct": 31,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/showergell/970584/",
-    "unit": "",
-    "key": "SAS|id:970584|5750|3950"
-   },
-   {
-    "store": "SAS",
-    "title": "Մարմնի խնամքի հավաքածու «Baylis & Harding» 3 հատ",
-    "old": 11500,
-    "new": 7950,
-    "pct": 31,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/showergell/970578/",
-    "unit": "",
-    "key": "SAS|id:970578|11500|7950"
-   },
-   {
-    "store": "SAS",
-    "title": "Մարմնի խնամքի հավաքածու «Baylis & Harding» 3 հատ",
-    "old": 11500,
-    "new": 7950,
-    "pct": 31,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/vse_dlya_ukhoda_za_telom_ustarelo/970577/",
-    "unit": "",
-    "key": "SAS|id:970577|11500|7950"
-   },
    {
     "store": "SAS",
     "title": "Լոգանքի փրփուր «Baylis & Harding» 250մլ",
@@ -12373,6 +12264,18 @@
     "url": "https://www.sas.am/catalog/showergell/969985/",
     "unit": "",
     "key": "SAS|id:969985|9950|6950"
+   },
+   {
+    "store": "SAS",
+    "title": "Անձեռոցիկ «Պապիրուս Դելյուքս» 100 հատ",
+    "old": 890,
+    "new": 760,
+    "pct": 15,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/salfetki/4022/",
+    "unit": "",
+    "key": "SAS|id:4022|890|760"
    }
   ],
   "Yerevan City": [
@@ -14465,12 +14368,122 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181566.png",
     "url": "https://yerevan-city.am/shop/product-details/196459",
     "key": "Yerevan City|id:196459|990|495"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Գունդ» պուտերով 8սմ",
+    "old": 990,
+    "new": 495,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181890.png",
+    "url": "https://yerevan-city.am/shop/product-details/196657",
+    "key": "Yerevan City|id:196657|990|495"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք ապ. «Գունդ» գծեր. 8սմ",
+    "old": 990,
+    "new": 495,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181897.png",
+    "url": "https://yerevan-city.am/shop/product-details/196662",
+    "key": "Yerevan City|id:196662|990|495"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ.ապ. «Կաթիլ» բուր.նախշ. 12սմ",
+    "old": 990,
+    "new": 495,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181900.png",
+    "url": "https://yerevan-city.am/shop/product-details/196663",
+    "key": "Yerevan City|id:196663|990|495"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք ապ. «Հոլ» բուր.նախ. 8սմ",
+    "old": 990,
+    "new": 495,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181903.png",
+    "url": "https://yerevan-city.am/shop/product-details/196665",
+    "key": "Yerevan City|id:196665|990|495"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Գունդ» կար.փայլ. 8սմ",
+    "old": 990,
+    "new": 495,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181905.png",
+    "url": "https://yerevan-city.am/shop/product-details/196666",
+    "key": "Yerevan City|id:196666|990|495"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Գունդ» կար. նախշ.8սմ",
+    "old": 990,
+    "new": 495,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181911.png",
+    "url": "https://yerevan-city.am/shop/product-details/196670",
+    "key": "Yerevan City|id:196670|990|495"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ.ապ. «Գունդ» տոնածառ. 8սմ",
+    "old": 990,
+    "new": 495,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181913.png",
+    "url": "https://yerevan-city.am/shop/product-details/196672",
+    "key": "Yerevan City|id:196672|990|495"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ.փափուկ «Ժապավեն» 4հտ",
+    "old": 990,
+    "new": 495,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181916.png",
+    "url": "https://yerevan-city.am/shop/product-details/196674",
+    "key": "Yerevan City|id:196674|990|495"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ.փայտե «Սահնակ» 16սմ",
+    "old": 990,
+    "new": 495,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181938.png",
+    "url": "https://yerevan-city.am/shop/product-details/196692",
+    "key": "Yerevan City|id:196692|990|495"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Նվերի տուփ» 6սմ",
+    "old": 990,
+    "new": 495,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181941.png",
+    "url": "https://yerevan-city.am/shop/product-details/196697",
+    "key": "Yerevan City|id:196697|990|495"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-25T03:32:33.169251+04:00",
+ "last_publish": "2026-12-25T03:49:41.092981+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -14483,5 +14496,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-25 03:2"
+ "last_slot": "2026-12-25 03:3"
 }
