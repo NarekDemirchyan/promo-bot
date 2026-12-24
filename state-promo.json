@@ -10378,122 +10378,17 @@
    "Yerevan City|id:198193|1050|790": "2027-02-22",
    "Yerevan City|id:16804|1040|940": "2027-02-22",
    "Yerevan City|id:170955|1040|770": "2027-02-22",
-   "Yerevan City|id:13524|1040|910": "2027-02-22"
+   "Yerevan City|id:13524|1040|910": "2027-02-22",
+   "Yerevan City|id:2813|1040|860": "2027-02-22",
+   "Yerevan City|id:14833|1040|950": "2027-02-22",
+   "Yerevan City|id:117164|1040|940": "2027-02-22",
+   "Yerevan City|id:164996|1040|940": "2027-02-22",
+   "Yerevan City|id:170969|1040|750": "2027-02-22"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Ծաղկաման ժապավենով 11x22սմ",
-    "old": 1190,
-    "new": 690,
-    "pct": 42,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1134885.png",
-    "url": "https://yerevan-city.am/shop/product-details/99445",
-    "key": "Yerevan City|id:99445|1190|690"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Շոկոլադե գնդիկներ «Նեսթլե» Նեսքուիկ 225գր",
-    "old": 1190,
-    "new": 970,
-    "pct": 18,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1135586.png",
-    "url": "https://yerevan-city.am/shop/product-details/100698",
-    "key": "Yerevan City|id:100698|1190|970"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղալիք «Գունդ» մանուշակագույն, պուտավոր 8սմ 4հտ",
-    "old": 1190,
-    "new": 350,
-    "pct": 71,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1136089.png",
-    "url": "https://yerevan-city.am/shop/product-details/101200",
-    "key": "Yerevan City|id:101200|1190|350"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Շոկ.գնդիկներ «Նեսթլե» Նեսքուիկ, խառն. պ/տ 225գր",
-    "old": 1190,
-    "new": 970,
-    "pct": 18,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1137038.png",
-    "url": "https://yerevan-city.am/shop/product-details/102147",
-    "key": "Yerevan City|id:102147|1190|970"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղալիք «Գունդ» բեժ, թավշյա, գոտիով 8սմ 3հտ",
-    "old": 1190,
-    "new": 350,
-    "pct": 71,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1150078.png",
-    "url": "https://yerevan-city.am/shop/product-details/130313",
-    "key": "Yerevan City|id:130313|1190|350"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղալիք «Գունդ» բեժ, թավշյա, գոտիով 10սմ 2հտ",
-    "old": 1190,
-    "new": 350,
-    "pct": 71,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1150216.png",
-    "url": "https://yerevan-city.am/shop/product-details/130571",
-    "key": "Yerevan City|id:130571|1190|350"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կաթնային ըմպելիք «Մարս» թ/տ 250մլ",
-    "old": 1190,
-    "new": 790,
-    "pct": 34,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1151606.png",
-    "url": "https://yerevan-city.am/shop/product-details/132097",
-    "key": "Yerevan City|id:132097|1190|790"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Եգիպտացորենի ձողիկներ «Չիտոս» պանիր 130գր",
-    "old": 1190,
-    "new": 990,
-    "pct": 17,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1156465.png",
-    "url": "https://yerevan-city.am/shop/product-details/158822",
-    "key": "Yerevan City|id:158822|1190|990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Եգիպտացորենի գալարներ «Չիտոս» պապրիկա 130գր",
-    "old": 1190,
-    "new": 990,
-    "pct": 17,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1156466.png",
-    "url": "https://yerevan-city.am/shop/product-details/158823",
-    "key": "Yerevan City|id:158823|1190|990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Եգիպտացորենի ձողիկներ «Չիտոս» կետչուպ 150գր",
-    "old": 1190,
-    "new": 990,
-    "pct": 17,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1156467.png",
-    "url": "https://yerevan-city.am/shop/product-details/158824",
-    "key": "Yerevan City|id:158824|1190|990"
-   },
    {
     "store": "Yerevan City",
     "title": "Եգիպտացորենի օղակներ «Չիտոս» կանաչ սոխ 130գր",
@@ -12473,12 +12368,67 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1061230.png",
     "url": "https://yerevan-city.am/shop/product-details/13524",
     "key": "Yerevan City|id:13524|1040|910"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մակարոն-ժապավեն «Ռեջիա» №83 500գր",
+    "old": 1040,
+    "new": 860,
+    "pct": 17,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1049117.png",
+    "url": "https://yerevan-city.am/shop/product-details/2813",
+    "key": "Yerevan City|id:2813|1040|860"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մանկական հեղուկ կրեմ-օճառ «Ուշաստիյ Նյան» ձիթապտղի յուղ և հալվե 300մլ",
+    "old": 1040,
+    "new": 950,
+    "pct": 9,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1016617.png",
+    "url": "https://yerevan-city.am/shop/product-details/14833",
+    "key": "Yerevan City|id:14833|1040|950"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սմբուկի խավիար «Գուրմե Լաբ» 350գր",
+    "old": 1040,
+    "new": 940,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1147159.png",
+    "url": "https://yerevan-city.am/shop/product-details/117164",
+    "key": "Yerevan City|id:117164|1040|940"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սմբուկի խավիար «Գուրմե Լաբ» կծու 350գր",
+    "old": 1040,
+    "new": 940,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1160726.png",
+    "url": "https://yerevan-city.am/shop/product-details/164996",
+    "key": "Yerevan City|id:164996|1040|940"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մարինացված լոլիկ «Լորադո» չերի 720մլ",
+    "old": 1040,
+    "new": 750,
+    "pct": 28,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1164636.png",
+    "url": "https://yerevan-city.am/shop/product-details/170969",
+    "key": "Yerevan City|id:170969|1040|750"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-24T20:17:26.057207+04:00",
+ "last_publish": "2026-12-24T20:32:36.020811+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -12487,9 +12437,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 112,
+ "city_page": 113,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-24 20:1"
+ "last_slot": "2026-12-24 20:2"
 }
