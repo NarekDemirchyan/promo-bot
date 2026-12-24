@@ -9805,122 +9805,22 @@
    "Yerevan City|id:196841|1490|745": "2027-02-22",
    "Yerevan City|id:196834|1490|745": "2027-02-22",
    "Yerevan City|id:196833|1490|745": "2027-02-22",
-   "Yerevan City|id:196828|1490|745": "2027-02-22"
+   "Yerevan City|id:196828|1490|745": "2027-02-22",
+   "Yerevan City|id:196826|1490|745": "2027-02-22",
+   "Yerevan City|id:196824|1490|745": "2027-02-22",
+   "Yerevan City|id:196823|1490|745": "2027-02-22",
+   "Yerevan City|id:196680|1490|745": "2027-02-22",
+   "Yerevan City|id:195980|1490|745": "2027-02-22",
+   "Yerevan City|id:195978|1490|745": "2027-02-22",
+   "Yerevan City|id:195537|1490|745": "2027-02-22",
+   "Yerevan City|id:194982|1490|1210": "2027-02-22",
+   "Yerevan City|id:194823|1490|990": "2027-02-22",
+   "Yerevan City|id:194197|1490|990": "2027-02-22"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Հոտազերծիչ տղ. «Նիվեա» Էպիկ նայթ, սև-սպիտակ 150մլ",
-    "old": 1650,
-    "new": 1390,
-    "pct": 16,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181399.png",
-    "url": "https://yerevan-city.am/shop/product-details/196284",
-    "key": "Yerevan City|id:196284|1650|1390"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գրչատուփ պլաստմասե բազմաֆունկցիոնալ 7035/36",
-    "old": 1650,
-    "new": 790,
-    "pct": 52,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176905.png",
-    "url": "https://yerevan-city.am/shop/product-details/193155",
-    "key": "Yerevan City|id:193155|1650|790"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ափսե «ՍԴՑ» ճյուղեր, կլոր 26.5սմ 1հտ ՍԴՏ041-1",
-    "old": 1650,
-    "new": 1090,
-    "pct": 34,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174808.png",
-    "url": "https://yerevan-city.am/shop/product-details/181074",
-    "key": "Yerevan City|id:181074|1650|1090"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ափսե «ՍԴՑ» ներկ, կլոր 26.5սմ 1հտ ՍԴՏ043-1",
-    "old": 1650,
-    "new": 1090,
-    "pct": 34,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174807.png",
-    "url": "https://yerevan-city.am/shop/product-details/181073",
-    "key": "Yerevan City|id:181073|1650|1090"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառ ձյունածածկ, փայտե տակդիրով 30սմ",
-    "old": 1650,
-    "new": 825,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167273.png",
-    "url": "https://yerevan-city.am/shop/product-details/173706",
-    "key": "Yerevan City|id:173706|1650|825"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հոտազերծիչ տղ. «Նիվեա» թարմ.զգացում 150մլ",
-    "old": 1650,
-    "new": 1390,
-    "pct": 16,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1163760.png",
-    "url": "https://yerevan-city.am/shop/product-details/170031",
-    "key": "Yerevan City|id:170031|1650|1390"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հոտազերծիչ տղամարդու «Նիվեա» ուլտրա էքստրիմ 150մլ",
-    "old": 1650,
-    "new": 1390,
-    "pct": 16,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1163761.png",
-    "url": "https://yerevan-city.am/shop/product-details/170028",
-    "key": "Yerevan City|id:170028|1650|1390"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Լոգանքի գել տղ. «Ադիդաս» Փ.բուսթեր 3ը 1ում 250մլ",
-    "old": 1650,
-    "new": 950,
-    "pct": 42,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1159185.png",
-    "url": "https://yerevan-city.am/shop/product-details/162623",
-    "key": "Yerevan City|id:162623|1650|950"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Լոգանքի գել տղ. «Ադիդաս» Ակտ.ստարտ 3ը 1ում 250մլ",
-    "old": 1650,
-    "new": 950,
-    "pct": 42,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1159184.png",
-    "url": "https://yerevan-city.am/shop/product-details/162622",
-    "key": "Yerevan City|id:162622|1650|950"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառ ձյունածածկ, փայտե տակդիրով 27սմ",
-    "old": 1650,
-    "new": 825,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1159011.png",
-    "url": "https://yerevan-city.am/shop/product-details/161377",
-    "key": "Yerevan City|id:161377|1650|825"
-   },
    {
     "store": "Yerevan City",
     "title": "Լոգանքի գել տղ․ «Ադիդաս» Վիքթ․լիգ 3ը 1ում 250մլ",
@@ -11900,12 +11800,122 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182067.png",
     "url": "https://yerevan-city.am/shop/product-details/196828",
     "key": "Yerevan City|id:196828|1490|745"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք ապակե «Կոնֆետ» ոսկե. 9.5սմ",
+    "old": 1490,
+    "new": 745,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182065.png",
+    "url": "https://yerevan-city.am/shop/product-details/196826",
+    "key": "Yerevan City|id:196826|1490|745"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք ապ. «Կոն» կարմիր 11սմ",
+    "old": 1490,
+    "new": 745,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182063.png",
+    "url": "https://yerevan-city.am/shop/product-details/196824",
+    "key": "Yerevan City|id:196824|1490|745"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք ապ. «Կոն» կարմիր 14սմ",
+    "old": 1490,
+    "new": 745,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182062.png",
+    "url": "https://yerevan-city.am/shop/product-details/196823",
+    "key": "Yerevan City|id:196823|1490|745"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա զարդ.կեր. «Ջրագունդ» Պատկերներ",
+    "old": 1490,
+    "new": 745,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181923.png",
+    "url": "https://yerevan-city.am/shop/product-details/196680",
+    "key": "Yerevan City|id:196680|1490|745"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Լապշա «Նամդոնգ» տերիյակի 83գր",
+    "old": 1490,
+    "new": 745,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1180954.png",
+    "url": "https://yerevan-city.am/shop/product-details/195980",
+    "key": "Yerevan City|id:195980|1490|745"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Լապշա «Նամդոնգ» տավարի մսի համով 83գր",
+    "old": 1490,
+    "new": 745,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1180952.png",
+    "url": "https://yerevan-city.am/shop/product-details/195978",
+    "key": "Yerevan City|id:195978|1490|745"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառ պլաստմասե, լույսով, փայլերով 25սմ",
+    "old": 1490,
+    "new": 745,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179347.png",
+    "url": "https://yerevan-city.am/shop/product-details/195537",
+    "key": "Yerevan City|id:195537|1490|745"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սոուս «Հայնց» Սոս, բարբեքյու 250գր",
+    "old": 1490,
+    "new": 1210,
+    "pct": 19,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178790.png",
+    "url": "https://yerevan-city.am/shop/product-details/194982",
+    "key": "Yerevan City|id:194982|1490|1210"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Վիսկիի բաժակներ «Լաուրել» 6հտ 509ՀՎ",
+    "old": 1490,
+    "new": 990,
+    "pct": 34,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178631.png",
+    "url": "https://yerevan-city.am/shop/product-details/194823",
+    "key": "Yerevan City|id:194823|1490|990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պրոտ.կաթնային ըմպելիք «Սնիկերս» 250մլ",
+    "old": 1490,
+    "new": 990,
+    "pct": 34,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177935.png",
+    "url": "https://yerevan-city.am/shop/product-details/194197",
+    "key": "Yerevan City|id:194197|1490|990"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-24T04:17:23.059975+04:00",
+ "last_publish": "2026-12-24T04:32:39.832358+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -11918,5 +11928,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-24 04:1"
+ "last_slot": "2026-12-24 04:2"
 }
