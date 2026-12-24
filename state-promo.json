@@ -10339,108 +10339,28 @@
    "Yerevan City|id:159380|1090|560": "2027-02-22",
    "Yerevan City|id:169506|1090|790": "2027-02-22",
    "Yerevan City|id:169508|1090|790": "2027-02-22",
-   "Yerevan City|id:73152|1090|810": "2027-02-22"
+   "Yerevan City|id:73152|1090|810": "2027-02-22",
+   "Yerevan City|id:194573|1080|960": "2027-02-22",
+   "Yerevan City|id:192907|1080|540": "2027-02-22",
+   "Yerevan City|id:192204|1080|890": "2027-02-22",
+   "Yerevan City|id:175850|1080|985": "2027-02-22",
+   "Yerevan City|id:108625|1080|950": "2027-02-22",
+   "Yerevan City|id:107052|1080|910": "2027-02-22",
+   "Yerevan City|id:102430|1080|820": "2027-02-22",
+   "Yerevan City|id:70501|1080|930": "2027-02-22",
+   "Yerevan City|id:18206|1080|990": "2027-02-22",
+   "Yerevan City|id:196786|1070|990": "2027-02-22",
+   "Yerevan City|id:174891|1070|910": "2027-02-22",
+   "Yerevan City|id:174890|1070|910": "2027-02-22",
+   "Yerevan City|id:165699|1070|920": "2027-02-22",
+   "Yerevan City|id:77251|1070|1010": "2027-02-22",
+   "Yerevan City|id:10740|1070|790": "2027-02-22",
+   "Yerevan City|id:9868|1070|790": "2027-02-22",
+   "Yerevan City|id:195106|1060|960": "2027-02-22"
   }
  },
  "queues": {
-  "SAS": [
-   {
-    "store": "SAS",
-    "title": "Լոգանքի սպունգ «Фрекен Бок Double Bubble Clean»",
-    "old": 450,
-    "new": 390,
-    "pct": 13,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/showergell/858438/",
-    "unit": "",
-    "key": "SAS|id:858438|450|390"
-   },
-   {
-    "store": "SAS",
-    "title": "Տոնածառի գագաթ 1 հատ",
-    "old": 7950,
-    "new": 5560,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/661541/",
-    "unit": "",
-    "key": "SAS|id:661541|7950|5560"
-   },
-   {
-    "store": "SAS",
-    "title": "Լոգանքի կրեմ-գել «Nivea» 500մլ",
-    "old": 2300,
-    "new": 1890,
-    "pct": 18,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/showergell/601879/",
-    "unit": "",
-    "key": "SAS|id:601879|2300|1890"
-   },
-   {
-    "store": "SAS",
-    "title": "Տոնածառի գագաթ 1 հատ",
-    "old": 1950,
-    "new": 1360,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/432569/",
-    "unit": "",
-    "key": "SAS|id:432569|1950|1360"
-   },
-   {
-    "store": "SAS",
-    "title": "Մազերի դիմակ «L'Oreal Elseve Гиалурон» 300մլ",
-    "old": 3560,
-    "new": 3380,
-    "pct": 5,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/117/056/0565102801513040.webp",
-    "url": "https://www.sas.am/catalog/maska_konditsioner_dlya_volos/379769/",
-    "unit": "",
-    "key": "SAS|id:379769|3560|3380"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 3950,
-    "new": 1970,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/394/408/4080092055538290.webp",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/318309/",
-    "unit": "",
-    "key": "SAS|id:318309|3950|1970"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 2490,
-    "new": 1240,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/228669/",
-    "unit": "",
-    "key": "SAS|id:228669|2490|1240"
-   },
-   {
-    "store": "SAS",
-    "title": "Արհեստական ձյուն 150մլ",
-    "old": 1130,
-    "new": 560,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/42585/",
-    "unit": "",
-    "key": "SAS|id:42585|1130|560"
-   }
-  ],
+  "SAS": [],
   "Yerevan City": [
    {
     "store": "Yerevan City",
@@ -12322,12 +12242,199 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1116366.png",
     "url": "https://yerevan-city.am/shop/product-details/73152",
     "key": "Yerevan City|id:73152|1090|810"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Վաֆլե ձողիկներ «Կապրիս» վանիլ 115գր",
+    "old": 1080,
+    "new": 960,
+    "pct": 11,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178366.png",
+    "url": "https://yerevan-city.am/shop/product-details/194573",
+    "key": "Yerevan City|id:194573|1080|960"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Խտացրած կաթ «Տրես Մոնջիտաս» 4% թ/տ 370գր",
+    "old": 1080,
+    "new": 540,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176597.png",
+    "url": "https://yerevan-city.am/shop/product-details/192907",
+    "key": "Yerevan City|id:192907|1080|540"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թխվածքաբլիթ «Չոկո Փայ» մատչա 12հտ 360գր",
+    "old": 1080,
+    "new": 890,
+    "pct": 18,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175911.png",
+    "url": "https://yerevan-city.am/shop/product-details/192204",
+    "key": "Yerevan City|id:192204|1080|890"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մարինաց.մանր վարունգ-չերի լոլիկ «Արտֆուդ» 700գր",
+    "old": 1080,
+    "new": 985,
+    "pct": 9,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169480.png",
+    "url": "https://yerevan-city.am/shop/product-details/175850",
+    "key": "Yerevan City|id:175850|1080|985"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Վաֆլե տորթ «Ստեպ» չամիչ, գետնանուշ-կարամել 200գր",
+    "old": 1080,
+    "new": 950,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1141361.png",
+    "url": "https://yerevan-city.am/shop/product-details/108625",
+    "key": "Yerevan City|id:108625|1080|950"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ատամմաքրիչ թելով «Ֆորամեն» 30հտ",
+    "old": 1080,
+    "new": 910,
+    "pct": 16,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1140009.png",
+    "url": "https://yerevan-city.am/shop/product-details/107052",
+    "key": "Yerevan City|id:107052|1080|910"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սփրեյ լոգասենյակի համար «Սավա» հակաբորբոս 450մլ",
+    "old": 1080,
+    "new": 820,
+    "pct": 24,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1137319.png",
+    "url": "https://yerevan-city.am/shop/product-details/102430",
+    "key": "Yerevan City|id:102430|1080|820"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Վաֆլե ձողիկներ «Կապրիս» անտ.ընկ-շոկոլադ 115գր",
+    "old": 1080,
+    "new": 930,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1114500.png",
+    "url": "https://yerevan-city.am/shop/product-details/70501",
+    "key": "Yerevan City|id:70501|1080|930"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մարինացված վարունգ «Կոոպոլիվա» 3-6սմ 720մլ",
+    "old": 1080,
+    "new": 990,
+    "pct": 8,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1042893.png",
+    "url": "https://yerevan-city.am/shop/product-details/18206",
+    "key": "Yerevan City|id:18206|1080|990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կաթնաշոռ «Պարմալատ» 9% ա/լ 220գր",
+    "old": 1070,
+    "new": 990,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182040.png",
+    "url": "https://yerevan-city.am/shop/product-details/196786",
+    "key": "Yerevan City|id:196786|1070|990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ատամի մածուկ մանկ. «Սպլատ» Ջ.Լաբ, խաղող 3+ 45գր",
+    "old": 1070,
+    "new": 910,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168503.png",
+    "url": "https://yerevan-city.am/shop/product-details/174891",
+    "key": "Yerevan City|id:174891|1070|910"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ատամի մածուկ մանկ. «Սպլատ» Ջ.Լաբ, ձմերուկ 3+ 45գր",
+    "old": 1070,
+    "new": 910,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168502.png",
+    "url": "https://yerevan-city.am/shop/product-details/174890",
+    "key": "Yerevan City|id:174890|1070|910"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սպասք լվանալու հեղուկ «Ֆերի» կիտրոնի 750մլ",
+    "old": 1070,
+    "new": 920,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1161436.png",
+    "url": "https://yerevan-city.am/shop/product-details/165699",
+    "key": "Yerevan City|id:165699|1070|920"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մարինացված կոճղասունկ «Օտ Գուրմանա» 580մլ",
+    "old": 1070,
+    "new": 1010,
+    "pct": 6,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1119655.png",
+    "url": "https://yerevan-city.am/shop/product-details/77251",
+    "key": "Yerevan City|id:77251|1070|1010"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մարտկոց «Դյուրասելլ» ԱԱԱ 1.5Վ 2հտ",
+    "old": 1070,
+    "new": 790,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1008157.png",
+    "url": "https://yerevan-city.am/shop/product-details/10740",
+    "key": "Yerevan City|id:10740|1070|790"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մարտկոց «Դյուրասելլ» ԱԱ 1.5Վ 2հտ",
+    "old": 1070,
+    "new": 790,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1018181.png",
+    "url": "https://yerevan-city.am/shop/product-details/9868",
+    "key": "Yerevan City|id:9868|1070|790"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հեղուկ օճառ «Սեյֆգրդ» սակուրայի բույր 225մլ",
+    "old": 1060,
+    "new": 960,
+    "pct": 9,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178897.png",
+    "url": "https://yerevan-city.am/shop/product-details/195106",
+    "key": "Yerevan City|id:195106|1060|960"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-24T19:34:38.283050+04:00",
+ "last_publish": "2026-12-24T19:47:21.457162+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -12336,9 +12443,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 111,
+ "city_page": 112,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-24 19:2"
+ "last_slot": "2026-12-24 19:3"
 }
