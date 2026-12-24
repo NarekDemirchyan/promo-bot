@@ -10240,122 +10240,14 @@
    "Yerevan City|id:193810|1150|920": "2027-02-22",
    "Yerevan City|id:194066|1150|790": "2027-02-22",
    "Yerevan City|id:194994|1150|845": "2027-02-22",
-   "Yerevan City|id:197343|1150|575": "2027-02-22"
+   "Yerevan City|id:197343|1150|575": "2027-02-22",
+   "Yerevan City|id:394|1140|1011": "2027-02-22",
+   "Yerevan City|id:4220|1140|890": "2027-02-22"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Լոգանքի գել «Նիվեա» թարմություն-խնամք հալվե 250մլ",
-    "old": 1330,
-    "new": 1080,
-    "pct": 19,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1144819.png",
-    "url": "https://yerevan-city.am/shop/product-details/114664",
-    "key": "Yerevan City|id:114664|1330|1080"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մարինացված եգիպտացորեն «Դել Մոնտե» պատիճով 340գր",
-    "old": 1330,
-    "new": 770,
-    "pct": 42,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1162310.png",
-    "url": "https://yerevan-city.am/shop/product-details/166696",
-    "key": "Yerevan City|id:166696|1330|770"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Բրինձ կարմիր «Գուրմետ» 350գր",
-    "old": 1330,
-    "new": 1060,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182500.png",
-    "url": "https://yerevan-city.am/shop/product-details/197246",
-    "key": "Yerevan City|id:197246|1330|1060"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Զուգարանի թուղթ «Միլդ» Էսսենս օֆ Ռելաքս, եռաշերտ 4հտ",
-    "old": 1320,
-    "new": 920,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1024862.png",
-    "url": "https://yerevan-city.am/shop/product-details/1656",
-    "key": "Yerevan City|id:1656|1320|920"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ծովախեցգետնի ձողիկ բնական «Վիչի» 200գր",
-    "old": 1320,
-    "new": 1120,
-    "pct": 15,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1060551.png",
-    "url": "https://yerevan-city.am/shop/product-details/5332",
-    "key": "Yerevan City|id:5332|1320|1120"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Արքայախնձոր օշարակի մեջ «Լորադո» օղակներ 580մլ",
-    "old": 1320,
-    "new": 920,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1046731.png",
-    "url": "https://yerevan-city.am/shop/product-details/13849",
-    "key": "Yerevan City|id:13849|1320|920"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Զուգարանի թուղթ «Միլդ» Սպա Մարին, եռաշերտ 4հտ",
-    "old": 1320,
-    "new": 920,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1001513.png",
-    "url": "https://yerevan-city.am/shop/product-details/14812",
-    "key": "Yerevan City|id:14812|1320|920"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ատամի մածուկ «Դաս Էքսպերտեն» կոճապղպեղի խտան.70մլ",
-    "old": 1320,
-    "new": 1140,
-    "pct": 14,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1087369.png",
-    "url": "https://yerevan-city.am/shop/product-details/16199",
-    "key": "Yerevan City|id:16199|1320|1140"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տոմատի մածուկ «Արտֆուդ» 1020գր",
-    "old": 1320,
-    "new": 1190,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1044338.png",
-    "url": "https://yerevan-city.am/shop/product-details/18292",
-    "key": "Yerevan City|id:18292|1320|1190"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ատամի թել «Լակալուտ» 35մ",
-    "old": 1320,
-    "new": 1010,
-    "pct": 23,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1165105.png",
-    "url": "https://yerevan-city.am/shop/product-details/171553",
-    "key": "Yerevan City|id:171553|1320|1010"
-   },
    {
     "store": "Yerevan City",
     "title": "Թյունոս «Տոպ Սան» ամբողջ.արևածաղկի ձեթի մեջ 185գր",
@@ -12335,12 +12227,34 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182586.png",
     "url": "https://yerevan-city.am/shop/product-details/197343",
     "key": "Yerevan City|id:197343|1150|575"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Նեկտար «Բրավո» կարմիր նարինջ 1լ",
+    "old": 1140,
+    "new": 1011,
+    "pct": 11,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1046185.png",
+    "url": "https://yerevan-city.am/shop/product-details/394",
+    "key": "Yerevan City|id:394|1140|1011"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Նեկտար «Բրավո» նարինջ 1լ",
+    "old": 1140,
+    "new": 890,
+    "pct": 22,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1037159.png",
+    "url": "https://yerevan-city.am/shop/product-details/4220",
+    "key": "Yerevan City|id:4220|1140|890"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-24T16:32:40.885126+04:00",
+ "last_publish": "2026-12-24T16:47:21.054712+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -12349,9 +12263,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 106,
+ "city_page": 107,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-24 16:2"
+ "last_slot": "2026-12-24 16:3"
 }
