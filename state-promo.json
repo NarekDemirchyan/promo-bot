@@ -4061,7 +4061,10 @@
    "SAS|id:984326|26500|23500": "2027-01-03",
    "SAS|id:983235|17900|16500": "2027-01-03",
    "SAS|id:851402|2750|1370": "2027-01-18",
-   "SAS|id:549386|1190|590": "2027-01-18"
+   "SAS|id:549386|1190|590": "2027-01-18",
+   "SAS|id:27466|1050|930": "2027-01-10",
+   "SAS|id:3522|6790|5450": "2027-01-03",
+   "SAS|id:984151|2090|1050": "2027-01-02"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -10126,7 +10129,9 @@
    "Yerevan City|id:13303|1230|810": "2027-02-22",
    "Yerevan City|id:6859|1230|690": "2027-02-22",
    "Yerevan City|id:6672|1230|810": "2027-02-22",
-   "Yerevan City|id:2622|1230|810": "2027-02-22"
+   "Yerevan City|id:2622|1230|810": "2027-02-22",
+   "Yerevan City|id:6158|1240|940": "2027-02-22",
+   "Yerevan City|id:117240|1220|910": "2027-02-22"
   }
  },
  "queues": {
@@ -12221,12 +12226,34 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1049937.png",
     "url": "https://yerevan-city.am/shop/product-details/2622",
     "key": "Yerevan City|id:2622|1230|810"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հոտազերծիչ տղ. «Ռեքսոնա» անտես.սև-սպիտ.72ժ 150մլ",
+    "old": 1240,
+    "new": 940,
+    "pct": 24,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1037687.png",
+    "url": "https://yerevan-city.am/shop/product-details/6158",
+    "key": "Yerevan City|id:6158|1240|940"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Արքայախնձոր մրգահյութում «Դել Մոնտե» օղակներ 435գր",
+    "old": 1220,
+    "new": 910,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1147196.png",
+    "url": "https://yerevan-city.am/shop/product-details/117240",
+    "key": "Yerevan City|id:117240|1220|910"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-24T13:02:46.006399+04:00",
+ "last_publish": "2026-12-24T13:20:01.604695+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -12235,9 +12262,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 102,
+ "city_page": 103,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-24 13:0"
+ "last_slot": "2026-12-24 13:1"
 }
