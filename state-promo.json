@@ -10321,122 +10321,22 @@
    "Yerevan City|id:193718|1090|990": "2027-02-22",
    "Yerevan City|id:193717|1090|990": "2027-02-22",
    "Yerevan City|id:193713|1090|990": "2027-02-22",
-   "Yerevan City|id:50947|1090|880": "2027-02-22"
+   "Yerevan City|id:50947|1090|880": "2027-02-22",
+   "Yerevan City|id:92084|1090|880": "2027-02-22",
+   "Yerevan City|id:128248|1090|590": "2027-02-22",
+   "Yerevan City|id:128252|1090|650": "2027-02-22",
+   "Yerevan City|id:130669|1090|990": "2027-02-22",
+   "Yerevan City|id:191598|1090|870": "2027-02-22",
+   "Yerevan City|id:192321|1090|1040": "2027-02-22",
+   "Yerevan City|id:159380|1090|560": "2027-02-22",
+   "Yerevan City|id:169506|1090|790": "2027-02-22",
+   "Yerevan City|id:169508|1090|790": "2027-02-22",
+   "Yerevan City|id:73152|1090|810": "2027-02-22"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Հոտազերծիչ «Ռեքսոնա» անտես. սև-սպիտակ 72ժ 150մլ",
-    "old": 1240,
-    "new": 940,
-    "pct": 24,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1036898.png",
-    "url": "https://yerevan-city.am/shop/product-details/2432",
-    "key": "Yerevan City|id:2432|1240|940"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մակարոն-բնիկ «Ռեջիա» №609 500գր",
-    "old": 1240,
-    "new": 1050,
-    "pct": 15,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1040198.png",
-    "url": "https://yerevan-city.am/shop/product-details/33",
-    "key": "Yerevan City|t:մակարոն-բնիկ «ռեջիա» №609 500գր|1240|1050"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կոմպոտ «Իջևան» ելակի 1լ",
-    "old": 1230,
-    "new": 1070,
-    "pct": 13,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1173254.png",
-    "url": "https://yerevan-city.am/shop/product-details/179541",
-    "key": "Yerevan City|id:179541|1230|1070"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մանկ.սպիտակ.կոնդ. «Ուշաստիյ Նյան» հալվե 750մլ",
-    "old": 1230,
-    "new": 1090,
-    "pct": 11,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1128504.png",
-    "url": "https://yerevan-city.am/shop/product-details/91559",
-    "key": "Yerevan City|id:91559|1230|1090"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Թեյ սև «Ահմադ» Անգլիական նախաճաշ 100գր",
-    "old": 1230,
-    "new": 810,
-    "pct": 34,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1048906.png",
-    "url": "https://yerevan-city.am/shop/product-details/18047",
-    "key": "Yerevan City|id:18047|1230|810"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մարտկոց «Ջի Պի» Սուպեր ԱԱ 1.5Վ 4հտ",
-    "old": 1230,
-    "new": 690,
-    "pct": 44,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1001719.png",
-    "url": "https://yerevan-city.am/shop/product-details/13928",
-    "key": "Yerevan City|id:13928|1230|690"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Թեյ սև «Ահմադ» Էրլ Գրեյ 100գր",
-    "old": 1230,
-    "new": 810,
-    "pct": 34,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1051012.png",
-    "url": "https://yerevan-city.am/shop/product-details/13303",
-    "key": "Yerevan City|id:13303|1230|810"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մարտկոց «Ջի Պի» Սուպեր ԱԱԱ 1.5Վ 4հտ",
-    "old": 1230,
-    "new": 690,
-    "pct": 44,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1009680.png",
-    "url": "https://yerevan-city.am/shop/product-details/6859",
-    "key": "Yerevan City|id:6859|1230|690"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Թեյ սև «Ահմադ» №1 100գր",
-    "old": 1230,
-    "new": 810,
-    "pct": 34,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1044940.png",
-    "url": "https://yerevan-city.am/shop/product-details/6672",
-    "key": "Yerevan City|id:6672|1230|810"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Թեյ կանաչ «Ահմադ» 100գր",
-    "old": 1230,
-    "new": 810,
-    "pct": 34,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1049937.png",
-    "url": "https://yerevan-city.am/shop/product-details/2622",
-    "key": "Yerevan City|id:2622|1230|810"
-   },
    {
     "store": "Yerevan City",
     "title": "Հոտազերծիչ տղ. «Ռեքսոնա» անտես.սև-սպիտ.72ժ 150մլ",
@@ -12317,12 +12217,122 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1101566.png",
     "url": "https://yerevan-city.am/shop/product-details/50947",
     "key": "Yerevan City|id:50947|1090|880"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ջեմ «Մախեև» հապալասի, ապակե բաժակով 400գր",
+    "old": 1090,
+    "new": 880,
+    "pct": 19,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1129003.png",
+    "url": "https://yerevan-city.am/shop/product-details/92084",
+    "key": "Yerevan City|id:92084|1090|880"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ապուխտ հնդկահավի «Ինդի Լայտ» մարմարե, կտրատած 120գր",
+    "old": 1090,
+    "new": 590,
+    "pct": 46,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1148095.png",
+    "url": "https://yerevan-city.am/shop/product-details/128248",
+    "key": "Yerevan City|id:128248|1090|590"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ապուխտ հնդկահավի կրծքամսից «Ինդի Լայտ» կտրատած 120գր",
+    "old": 1090,
+    "new": 650,
+    "pct": 40,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1148099.png",
+    "url": "https://yerevan-city.am/shop/product-details/128252",
+    "key": "Yerevan City|id:128252|1090|650"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թթվասեր «Պարմալատ» Կոմֆորտ ա/լ 20% 300գր",
+    "old": 1090,
+    "new": 990,
+    "pct": 9,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1150300.png",
+    "url": "https://yerevan-city.am/shop/product-details/130669",
+    "key": "Yerevan City|id:130669|1090|990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Եգիպտացորեն քաղցր «Պուդլիսզկի» 400գր",
+    "old": 1090,
+    "new": 870,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175315.png",
+    "url": "https://yerevan-city.am/shop/product-details/191598",
+    "key": "Yerevan City|id:191598|1090|870"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պանիր փափուկ «Ֆավիտա» 18% 270գր",
+    "old": 1090,
+    "new": 1040,
+    "pct": 5,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176049.png",
+    "url": "https://yerevan-city.am/shop/product-details/192321",
+    "key": "Yerevan City|id:192321|1090|1040"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սննդային փաթեթ շղթայով «Ֆինո» 3լ 10հտ",
+    "old": 1090,
+    "new": 560,
+    "pct": 49,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1157043.png",
+    "url": "https://yerevan-city.am/shop/product-details/159380",
+    "key": "Yerevan City|id:159380|1090|560"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սպիտակեղենի կոնդից. «Սափֆիր» վիոլա 900մլ",
+    "old": 1090,
+    "new": 790,
+    "pct": 28,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1163345.png",
+    "url": "https://yerevan-city.am/shop/product-details/169506",
+    "key": "Yerevan City|id:169506|1090|790"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սպիտակեղենի կոնդից. «Սափֆիր» ֆլորի 900մլ",
+    "old": 1090,
+    "new": 790,
+    "pct": 28,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1163348.png",
+    "url": "https://yerevan-city.am/shop/product-details/169508",
+    "key": "Yerevan City|id:169508|1090|790"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մարինացված եգիպտացորեն «Թթու» 790գր",
+    "old": 1090,
+    "new": 810,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1116366.png",
+    "url": "https://yerevan-city.am/shop/product-details/73152",
+    "key": "Yerevan City|id:73152|1090|810"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-24T19:02:49.796545+04:00",
+ "last_publish": "2026-12-24T19:17:23.180791+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -12331,9 +12341,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 109,
+ "city_page": 110,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-24 19:0"
+ "last_slot": "2026-12-24 19:1"
 }
