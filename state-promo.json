@@ -4051,7 +4051,8 @@
    "SAS|id:874029|8390|5690": "2027-01-03",
    "SAS|id:935307|3790|3370": "2027-01-03",
    "SAS|id:423270|370|340": "2027-01-08",
-   "SAS|id:6039|990|930": "2027-01-03"
+   "SAS|id:6039|990|930": "2027-01-03",
+   "SAS|id:983234|12900|11900": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -10006,7 +10007,11 @@
    "Yerevan City|id:195994|1350|1090": "2027-02-22",
    "Yerevan City|id:195995|1350|1090": "2027-02-22",
    "Yerevan City|id:195996|1350|1090": "2027-02-22",
-   "Yerevan City|id:195997|1350|1090": "2027-02-22"
+   "Yerevan City|id:195997|1350|1090": "2027-02-22",
+   "Yerevan City|id:195998|1350|1090": "2027-02-22",
+   "Yerevan City|id:171105|1350|1190": "2027-02-22",
+   "Yerevan City|id:22861|1340|990": "2027-02-22",
+   "Yerevan City|id:22862|1340|990": "2027-02-22"
   }
  },
  "queues": {
@@ -12101,12 +12106,56 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181090.png",
     "url": "https://yerevan-city.am/shop/product-details/195997",
     "key": "Yerevan City|id:195997|1350|1090"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հյութ պար.ըմպելիք «Զուեգգ» կարմիր մրգեր 1լ",
+    "old": 1350,
+    "new": 1090,
+    "pct": 19,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181091.png",
+    "url": "https://yerevan-city.am/shop/product-details/195998",
+    "key": "Yerevan City|id:195998|1350|1090"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կրեմ-պանիր «Կալլեհ» Վիլլի 350գր",
+    "old": 1350,
+    "new": 1190,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1164772.png",
+    "url": "https://yerevan-city.am/shop/product-details/171105",
+    "key": "Yerevan City|id:171105|1350|1190"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սպասք լվանալու հեղուկ «Ֆերի» խնձոր 1լ",
+    "old": 1340,
+    "new": 990,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1019202.png",
+    "url": "https://yerevan-city.am/shop/product-details/22861",
+    "key": "Yerevan City|id:22861|1340|990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սպասք լվանալու հեղուկ «Ֆերի» կիտրոնի 1լ",
+    "old": 1340,
+    "new": 990,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1020325.png",
+    "url": "https://yerevan-city.am/shop/product-details/22862",
+    "key": "Yerevan City|id:22862|1340|990"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-24T09:32:35.481186+04:00",
+ "last_publish": "2026-12-24T09:50:13.574377+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -12115,9 +12164,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 97,
+ "city_page": 98,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-24 09:2"
+ "last_slot": "2026-12-24 09:3"
 }
