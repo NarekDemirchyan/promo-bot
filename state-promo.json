@@ -10768,131 +10768,16 @@
    "Yerevan City|id:195563|990|890": "2027-02-23",
    "Yerevan City|id:10849|980|820": "2027-02-23",
    "Yerevan City|id:55162|980|820": "2027-02-23",
-   "Yerevan City|id:73148|980|820": "2027-02-23"
+   "Yerevan City|id:73148|980|820": "2027-02-23",
+   "Yerevan City|id:180468|980|760": "2027-02-23",
+   "Yerevan City|id:180471|980|760": "2027-02-23",
+   "Yerevan City|id:2025|980|890": "2027-02-23",
+   "Yerevan City|id:175051|980|860": "2027-02-23",
+   "Yerevan City|id:175052|980|860": "2027-02-23"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Մարմնի խնամքի հավաքածու «Baylis & Harding» 4 հատ",
-    "old": 14900,
-    "new": 9950,
-    "pct": 33,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/vse_dlya_ukhoda_za_telom_ustarelo/970528/",
-    "unit": "",
-    "key": "SAS|id:970528|14900|9950"
-   },
-   {
-    "store": "SAS",
-    "title": "Մարմնի խնամքի հավաքածու «Baylis & Harding» 5 հատ",
-    "old": 13900,
-    "new": 9730,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/showergell/970527/",
-    "unit": "",
-    "key": "SAS|id:970527|13900|9730"
-   },
-   {
-    "store": "SAS",
-    "title": "Մարմնի խնամքի հավաքածու «Baylis & Harding» 3 հատ",
-    "old": 7950,
-    "new": 5550,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/vse_dlya_ukhoda_za_telom_ustarelo/970526/",
-    "unit": "",
-    "key": "SAS|id:970526|7950|5550"
-   },
-   {
-    "store": "SAS",
-    "title": "Մարմնի խնամքի հավաքածու «Baylis & Harding» 3 հատ",
-    "old": 13900,
-    "new": 9730,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/showergell/970525/",
-    "unit": "",
-    "key": "SAS|id:970525|13900|9730"
-   },
-   {
-    "store": "SAS",
-    "title": "Մարմնի խնամքի հավաքածու «Baylis & Harding» 2 հատ",
-    "old": 5750,
-    "new": 3950,
-    "pct": 31,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/484/115/1154322298795015.webp",
-    "url": "https://www.sas.am/catalog/showergell/970524/",
-    "unit": "",
-    "key": "SAS|id:970524|5750|3950"
-   },
-   {
-    "store": "SAS",
-    "title": "Մարմնի խնամքի հավաքածու «Baylis & Harding» 4 հատ",
-    "old": 18900,
-    "new": 13200,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/vse_dlya_ukhoda_za_telom_ustarelo/970410/",
-    "unit": "",
-    "key": "SAS|id:970410|18900|13200"
-   },
-   {
-    "store": "SAS",
-    "title": "Խնամքի հավաքածու «Baylis & Harding» 24 հատ",
-    "old": 25900,
-    "new": 17900,
-    "pct": 31,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/vse_dlya_ukhoda_za_telom_ustarelo/970404/",
-    "unit": "",
-    "key": "SAS|id:970404|25900|17900"
-   },
-   {
-    "store": "SAS",
-    "title": "Մարմնի խնամքի հավաքածու «Baylis & Harding» 3 հատ",
-    "old": 11500,
-    "new": 7950,
-    "pct": 31,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/vse_dlya_ukhoda_za_telom_ustarelo/970403/",
-    "unit": "",
-    "key": "SAS|id:970403|11500|7950"
-   },
-   {
-    "store": "SAS",
-    "title": "Ձեռքերի խնամքի հավաքածու «Baylis & Harding» 2 հատ",
-    "old": 5950,
-    "new": 3950,
-    "pct": 34,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/vse_dlya_ukhoda_za_telom_ustarelo/970402/",
-    "unit": "",
-    "key": "SAS|id:970402|5950|3950"
-   },
-   {
-    "store": "SAS",
-    "title": "Մարմնի խնամքի հավաքածու «Baylis & Harding» 2 հատ",
-    "old": 8950,
-    "new": 6250,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/showergell/970401/",
-    "unit": "",
-    "key": "SAS|id:970401|8950|6250"
-   },
    {
     "store": "SAS",
     "title": "Ոտքերի խնամքի հավաքածու «Baylis & Harding» 3 հատ",
@@ -14148,12 +14033,67 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1116332.png",
     "url": "https://yerevan-city.am/shop/product-details/73148",
     "key": "Yerevan City|id:73148|980|820"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սառը սուրճ «ՕԿՖ» լատտե մատչա, սև շաքար թ/տ 390մլ",
+    "old": 980,
+    "new": 760,
+    "pct": 22,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174195.png",
+    "url": "https://yerevan-city.am/shop/product-details/180468",
+    "key": "Yerevan City|id:180468|980|760"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սառը սև թեյ «ՕԿՖ» կաթ, սև շաքար թ/տ 390մլ",
+    "old": 980,
+    "new": 760,
+    "pct": 22,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174196.png",
+    "url": "https://yerevan-city.am/shop/product-details/180471",
+    "key": "Yerevan City|id:180471|980|760"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շամպինիոն «Կոոպոլիվա» կտրատած 850մլ",
+    "old": 980,
+    "new": 890,
+    "pct": 9,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1051394.png",
+    "url": "https://yerevan-city.am/shop/product-details/2025",
+    "key": "Yerevan City|id:2025|980|890"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թխվածքաբլիթ «Բանինի» Տարտ, կակաո-անտ.ընկ.միջ.210գր",
+    "old": 980,
+    "new": 860,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168680.png",
+    "url": "https://yerevan-city.am/shop/product-details/175051",
+    "key": "Yerevan City|id:175051|980|860"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թխվածքաբլիթ «Բանինի» Տարտ, ծիրանի միջ. 210գր",
+    "old": 980,
+    "new": 860,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168681.png",
+    "url": "https://yerevan-city.am/shop/product-details/175052",
+    "key": "Yerevan City|id:175052|980|860"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-25T05:05:04.246372+04:00",
+ "last_publish": "2026-12-25T05:17:20.762825+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -14162,9 +14102,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 120,
+ "city_page": 121,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-25 05:0"
+ "last_slot": "2026-12-25 05:1"
 }
