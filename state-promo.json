@@ -10849,131 +10849,21 @@
    "Yerevan City|id:71824|920|840": "2027-02-23",
    "Yerevan City|id:55346|920|750": "2027-02-23",
    "Yerevan City|id:29899|920|790": "2027-02-23",
-   "Yerevan City|id:16670|920|840": "2027-02-23"
+   "Yerevan City|id:16670|920|840": "2027-02-23",
+   "Yerevan City|id:3696|920|840": "2027-02-23",
+   "Yerevan City|id:4668|920|810": "2027-02-23",
+   "Yerevan City|id:6841|920|840": "2027-02-23",
+   "Yerevan City|id:7787|920|840": "2027-02-23",
+   "Yerevan City|id:8176|920|840": "2027-02-23",
+   "Yerevan City|id:8264|920|840": "2027-02-23",
+   "Yerevan City|id:10521|920|840": "2027-02-23",
+   "Yerevan City|id:13859|920|840": "2027-02-23",
+   "Yerevan City|id:14425|920|850": "2027-02-23",
+   "Yerevan City|id:14459|920|840": "2027-02-23"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Մարմնի խնամքի հավաքածու մանկական «Koolkidz Kids» 2 հատ",
-    "old": 3950,
-    "new": 2750,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/shampoogel/970044/",
-    "unit": "",
-    "key": "SAS|id:970044|3950|2750"
-   },
-   {
-    "store": "SAS",
-    "title": "Մարմնի խնամքի հավաքածու մանկական «Koolkidz Kids» 2 հատ",
-    "old": 3950,
-    "new": 2750,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/shampoogel/970043/",
-    "unit": "",
-    "key": "SAS|id:970043|3950|2750"
-   },
-   {
-    "store": "SAS",
-    "title": "Լոգանքի ռումբ անակնկալով «Kids Bath Works» 150գ",
-    "old": 1950,
-    "new": 1350,
-    "pct": 31,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/346/077/0777262530449849.webp",
-    "url": "https://www.sas.am/catalog/shampoogel/970042/",
-    "unit": "",
-    "key": "SAS|id:970042|1950|1350"
-   },
-   {
-    "store": "SAS",
-    "title": "Շամպուն-լոգանքի գել «Accentra» 400մլ",
-    "old": 2950,
-    "new": 1990,
-    "pct": 33,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/showergell/970032/",
-    "unit": "",
-    "key": "SAS|id:970032|2950|1990"
-   },
-   {
-    "store": "SAS",
-    "title": "Մարմնի խնամքի հավաքածու «Accentra Winter» 3 հատ",
-    "old": 4950,
-    "new": 3450,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/showergell/970031/",
-    "unit": "",
-    "key": "SAS|id:970031|4950|3450"
-   },
-   {
-    "store": "SAS",
-    "title": "Ձեռքերի խնամքի հավաքածու «Accentra Winter» 2 հատ",
-    "old": 1950,
-    "new": 1350,
-    "pct": 31,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/vse_dlya_ukhoda_za_rukami_ustarelo/970030/",
-    "unit": "",
-    "key": "SAS|id:970030|1950|1350"
-   },
-   {
-    "store": "SAS",
-    "title": "Շամպուն-լոգանքի գել «Accentra Barbie» 400մլ",
-    "old": 2950,
-    "new": 1990,
-    "pct": 33,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/showergell/970025/",
-    "unit": "",
-    "key": "SAS|id:970025|2950|1990"
-   },
-   {
-    "store": "SAS",
-    "title": "Շամպուն-լոգանքի գել «Accentra Barbie» 400մլ",
-    "old": 2950,
-    "new": 1990,
-    "pct": 33,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/showergell/970024/",
-    "unit": "",
-    "key": "SAS|id:970024|2950|1990"
-   },
-   {
-    "store": "SAS",
-    "title": "Շամպուն-լոգանքի գել «Accentra 2 In 1» 300մլ",
-    "old": 2950,
-    "new": 1990,
-    "pct": 33,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/showergell/970023/",
-    "unit": "",
-    "key": "SAS|id:970023|2950|1990"
-   },
-   {
-    "store": "SAS",
-    "title": "Շամպուն-լոգանքի գել «Accentra» 400մլ",
-    "old": 2950,
-    "new": 1990,
-    "pct": 33,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/showergell/970022/",
-    "unit": "",
-    "key": "SAS|id:970022|2950|1990"
-   },
    {
     "store": "SAS",
     "title": "Շամպուն-լոգանքի գել «Accentra 2 In 1» 400մլ",
@@ -13281,12 +13171,122 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1042158.png",
     "url": "https://yerevan-city.am/shop/product-details/16670",
     "key": "Yerevan City|id:16670|920|840"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Նեկտար «Յան» բանան-ելակ ա/տ 0.93լ",
+    "old": 920,
+    "new": 840,
+    "pct": 9,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1082215.png",
+    "url": "https://yerevan-city.am/shop/product-details/3696",
+    "key": "Yerevan City|id:3696|920|840"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Փրփուր սափրվելու համար «Արկո» զգայուն մաշկ 200մլ",
+    "old": 920,
+    "new": 810,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1074326.png",
+    "url": "https://yerevan-city.am/shop/product-details/4668",
+    "key": "Yerevan City|id:4668|920|810"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Նեկտար «Յան» բալ ա/տ 0.93լ",
+    "old": 920,
+    "new": 840,
+    "pct": 9,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1044897.png",
+    "url": "https://yerevan-city.am/shop/product-details/6841",
+    "key": "Yerevan City|id:6841|920|840"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Նեկտար «Յան» կանաչ նարինջ և լայմ ա/տ 0.93լ",
+    "old": 920,
+    "new": 840,
+    "pct": 9,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1048603.png",
+    "url": "https://yerevan-city.am/shop/product-details/7787",
+    "key": "Yerevan City|id:7787|920|840"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հյութ «Յան» տրոպիկական ա/տ 0.93լ",
+    "old": 920,
+    "new": 840,
+    "pct": 9,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1047891.png",
+    "url": "https://yerevan-city.am/shop/product-details/8176",
+    "key": "Yerevan City|id:8176|920|840"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Նեկտար «Յան» կանաչ խնձոր ա/տ 0.93լ",
+    "old": 920,
+    "new": 840,
+    "pct": 9,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1042499.png",
+    "url": "https://yerevan-city.am/shop/product-details/8264",
+    "key": "Yerevan City|id:8264|920|840"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Նեկտար «Յան» սև հաղարջ ա/տ 0.93լ",
+    "old": 920,
+    "new": 840,
+    "pct": 9,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1054440.png",
+    "url": "https://yerevan-city.am/shop/product-details/10521",
+    "key": "Yerevan City|id:10521|920|840"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հյութ «Յան» լոլիկ ա/տ 0.93լ",
+    "old": 920,
+    "new": 840,
+    "pct": 9,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1043704.png",
+    "url": "https://yerevan-city.am/shop/product-details/13859",
+    "key": "Yerevan City|id:13859|920|840"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոմատի մածուկ «ՄԱՊ» 500գր",
+    "old": 920,
+    "new": 850,
+    "pct": 8,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1069600.png",
+    "url": "https://yerevan-city.am/shop/product-details/14425",
+    "key": "Yerevan City|id:14425|920|850"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Նեկտար «Յան» կարմիր նարինջ ա/տ 0․93լ",
+    "old": 920,
+    "new": 840,
+    "pct": 9,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1047546.png",
+    "url": "https://yerevan-city.am/shop/product-details/14459",
+    "key": "Yerevan City|id:14459|920|840"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-25T09:01:55.186122+04:00",
+ "last_publish": "2026-12-25T09:16:29.443063+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13295,9 +13295,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 124,
+ "city_page": 125,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-25 09:0"
+ "last_slot": "2026-12-25 09:1"
 }
