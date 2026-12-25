@@ -4507,7 +4507,9 @@
    "SAS|id:974605|1415|550": "2027-01-18",
    "SAS|id:974602|4590|3190": "2027-01-18",
    "SAS|id:974601|1750|1220": "2027-01-18",
-   "SAS|id:974597|2390|1670": "2027-01-18"
+   "SAS|id:974597|2390|1670": "2027-01-18",
+   "SAS|id:31233|22900|19450": "2027-01-03",
+   "SAS|id:724818|11300|5650": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -11462,131 +11464,16 @@
    "Yerevan City|id:23235|740|685": "2027-02-24",
    "Yerevan City|id:68770|740|590": "2027-02-24",
    "Yerevan City|id:130809|740|310": "2027-02-24",
-   "Yerevan City|id:132281|740|590": "2027-02-24"
+   "Yerevan City|id:132281|740|590": "2027-02-24",
+   "Yerevan City|id:24326|750|375": "2027-02-24",
+   "Yerevan City|id:17412|750|670": "2027-02-24",
+   "Yerevan City|id:16034|750|560": "2027-02-24",
+   "Yerevan City|id:193525|740|370": "2027-02-24",
+   "Yerevan City|id:179681|740|550": "2027-02-24"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 39500,
-    "new": 27650,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/974664/",
-    "unit": "",
-    "key": "SAS|id:974664|39500|27650"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 25700,
-    "new": 12850,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/974663/",
-    "unit": "",
-    "key": "SAS|id:974663|25700|12850"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 6950,
-    "new": 4850,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/974662/",
-    "unit": "",
-    "key": "SAS|id:974662|6950|4850"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 6950,
-    "new": 4850,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/974661/",
-    "unit": "",
-    "key": "SAS|id:974661|6950|4850"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա լույսեր 120սմ",
-    "old": 3290,
-    "new": 1180,
-    "pct": 64,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/974651/",
-    "unit": "",
-    "key": "SAS|id:974651|3290|1180"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա լույսեր 120սմ",
-    "old": 2960,
-    "new": 1180,
-    "pct": 60,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/974650/",
-    "unit": "",
-    "key": "SAS|id:974650|2960|1180"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 11130,
-    "new": 7950,
-    "pct": 29,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/974640/",
-    "unit": "",
-    "key": "SAS|id:974640|11130|7950"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 2450,
-    "new": 1690,
-    "pct": 31,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/974638/",
-    "unit": "",
-    "key": "SAS|id:974638|2450|1690"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 1825,
-    "new": 990,
-    "pct": 46,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/974623/",
-    "unit": "",
-    "key": "SAS|id:974623|1825|990"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 1750,
-    "new": 1220,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/974621/",
-    "unit": "",
-    "key": "SAS|id:974621|1750|1220"
-   },
    {
     "store": "SAS",
     "title": "Ամանորյա խաղալիք 1 հատ",
@@ -11658,6 +11545,30 @@
     "url": "https://www.sas.am/catalog/elochnye_igrushki/974597/",
     "unit": "",
     "key": "SAS|id:974597|2390|1670"
+   },
+   {
+    "store": "SAS",
+    "title": "Վիսկի «Jack Daniel's Old Time N7» 0.7լ",
+    "old": 22900,
+    "new": 19450,
+    "pct": 15,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/viski/31233/",
+    "unit": "",
+    "key": "SAS|id:31233|22900|19450"
+   },
+   {
+    "store": "SAS",
+    "title": "Օղի «Ա Ասատրյան N1» 0.5լ",
+    "old": 11300,
+    "new": 5650,
+    "pct": 50,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/armyanskoe_vodka/724818/",
+    "unit": "",
+    "key": "SAS|id:724818|11300|5650"
    }
   ],
   "Yerevan City": [
@@ -13750,12 +13661,67 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1151786.png",
     "url": "https://yerevan-city.am/shop/product-details/132281",
     "key": "Yerevan City|id:132281|740|590"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ձմեռ Պապի գլխարկ փուլերով",
+    "old": 750,
+    "new": 375,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1084137.png",
+    "url": "https://yerevan-city.am/shop/product-details/24326",
+    "key": "Yerevan City|id:24326|750|375"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սպիտակեցնող միջոց «Աս» դասական 1լ",
+    "old": 750,
+    "new": 670,
+    "pct": 11,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1084250.png",
+    "url": "https://yerevan-city.am/shop/product-details/17412",
+    "key": "Yerevan City|id:17412|750|670"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մարտկոց «Էվրեդի» Ց Ռ14 1.5Վ 2հտ",
+    "old": 750,
+    "new": 560,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1008281.png",
+    "url": "https://yerevan-city.am/shop/product-details/16034",
+    "key": "Yerevan City|id:16034|750|560"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կետչուպ «Հելլմաննս» Տոմատի 320գր",
+    "old": 740,
+    "new": 370,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177283.png",
+    "url": "https://yerevan-city.am/shop/product-details/193525",
+    "key": "Yerevan City|id:193525|740|370"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Անձեռոցիկ խոնավությունը կլանող «Վորտեքս» 3հտ",
+    "old": 740,
+    "new": 550,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1173400.png",
+    "url": "https://yerevan-city.am/shop/product-details/179681",
+    "key": "Yerevan City|id:179681|740|550"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-26T02:02:45.998147+04:00",
+ "last_publish": "2026-12-26T02:19:53.412550+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13764,9 +13730,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 142,
+ "city_page": 143,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-26 02:0"
+ "last_slot": "2026-12-26 02:1"
 }
