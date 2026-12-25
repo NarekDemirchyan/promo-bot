@@ -11320,7 +11320,10 @@
    "Yerevan City|id:173739|790|590": "2027-02-23",
    "Yerevan City|id:173740|790|590": "2027-02-23",
    "Yerevan City|id:173742|790|590": "2027-02-23",
-   "Yerevan City|id:173964|790|550": "2027-02-23"
+   "Yerevan City|id:173964|790|550": "2027-02-23",
+   "Yerevan City|id:6415|780|580": "2027-02-23",
+   "Yerevan City|id:100123|780|630": "2027-02-23",
+   "Yerevan City|id:14282|780|670": "2027-02-23"
   }
  },
  "queues": {
@@ -11465,7 +11468,7 @@
     "old": 860,
     "new": 730,
     "pct": 15,
-    "until": "",
+    "until": "07.01.2027",
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1040548.png",
     "url": "https://yerevan-city.am/shop/product-details/13259",
     "key": "Yerevan City|id:13259|860|730"
@@ -11476,7 +11479,7 @@
     "old": 860,
     "new": 770,
     "pct": 10,
-    "until": "",
+    "until": "07.01.2027",
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1028185.png",
     "url": "https://yerevan-city.am/shop/product-details/4204",
     "key": "Yerevan City|id:4204|860|770"
@@ -11520,7 +11523,7 @@
     "old": 850,
     "new": 550,
     "pct": 35,
-    "until": "",
+    "until": "15.01.2027",
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181333.png",
     "url": "https://yerevan-city.am/shop/product-details/196289",
     "key": "Yerevan City|id:196289|850|550"
@@ -11542,7 +11545,7 @@
     "old": 850,
     "new": 540,
     "pct": 36,
-    "until": "",
+    "until": "06.01.2027",
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1040378.png",
     "url": "https://yerevan-city.am/shop/product-details/5467",
     "key": "Yerevan City|id:5467|850|540"
@@ -13625,6 +13628,39 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167566.png",
     "url": "https://yerevan-city.am/shop/product-details/173964",
     "key": "Yerevan City|id:173964|790|550"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կաթ պարունակող մթերք «Իչնյա» 8.5% թ/տ 370գր",
+    "old": 780,
+    "new": 580,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1045712.png",
+    "url": "https://yerevan-city.am/shop/product-details/6415",
+    "key": "Yerevan City|id:6415|780|580"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Խոնավ զուգարանի թուղթ «Սմայլ» թարմության բույր 44հտ",
+    "old": 780,
+    "new": 630,
+    "pct": 19,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1133958.png",
+    "url": "https://yerevan-city.am/shop/product-details/100123",
+    "key": "Yerevan City|id:100123|780|630"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սուրճ աղացած «Լեբո» դասական արաբիկա 100գր",
+    "old": 780,
+    "new": 670,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1046756.png",
+    "url": "https://yerevan-city.am/shop/product-details/14282",
+    "key": "Yerevan City|id:14282|780|670"
    }
   ]
  },
