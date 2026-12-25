@@ -11773,116 +11773,6 @@
   "Yerevan City": [
    {
     "store": "Yerevan City",
-    "title": "Նեկտար «Սիս» նարինջ 1.6լ",
-    "old": 820,
-    "new": 750,
-    "pct": 9,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1087321.png",
-    "url": "https://yerevan-city.am/shop/product-details/17103",
-    "key": "Yerevan City|id:17103|820|750"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Նեկտար «Սիս» սև հաղարջ 1.6լ",
-    "old": 820,
-    "new": 750,
-    "pct": 9,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1087324.png",
-    "url": "https://yerevan-city.am/shop/product-details/16357",
-    "key": "Yerevan City|id:16357|820|750"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հյութ պարունակող ըմպելիք «Սիս» մասուր 1.6լ",
-    "old": 820,
-    "new": 750,
-    "pct": 9,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1087325.png",
-    "url": "https://yerevan-city.am/shop/product-details/16349",
-    "key": "Yerevan City|id:16349|820|750"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Նեկտար «Սիս» բալ 1.6լ",
-    "old": 820,
-    "new": 750,
-    "pct": 9,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1087322.png",
-    "url": "https://yerevan-city.am/shop/product-details/16336",
-    "key": "Yerevan City|id:16336|820|750"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Նեկտար «Սիս» մուլտիֆրուտ 1.6լ",
-    "old": 820,
-    "new": 750,
-    "pct": 9,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1087323.png",
-    "url": "https://yerevan-city.am/shop/product-details/16328",
-    "key": "Yerevan City|id:16328|820|750"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Նեկտար «Սիս» խնձոր 1.6լ",
-    "old": 820,
-    "new": 750,
-    "pct": 9,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1087326.png",
-    "url": "https://yerevan-city.am/shop/product-details/16303",
-    "key": "Yerevan City|id:16303|820|750"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Նեկտար «Սիս» բանան-ելակ 1.6լ",
-    "old": 820,
-    "new": 750,
-    "pct": 9,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1087327.png",
-    "url": "https://yerevan-city.am/shop/product-details/16292",
-    "key": "Yerevan City|id:16292|820|750"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մարտկոց «Ջի Պի» Ուլտրա ԱԱ 1.5Վ 2հտ",
-    "old": 820,
-    "new": 490,
-    "pct": 40,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1001717.png",
-    "url": "https://yerevan-city.am/shop/product-details/13981",
-    "key": "Yerevan City|id:13981|820|490"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գազավորված ըմպ. «Ֆիթնես Շոկ» նուռ ա/շ թ/տ 450մլ",
-    "old": 810,
-    "new": 610,
-    "pct": 25,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1165167.png",
-    "url": "https://yerevan-city.am/shop/product-details/171612",
-    "key": "Yerevan City|id:171612|810|610"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գազավորված ըմպելիք «Ֆիթնես Շոկ» ա/շ թ/տ 450մլ",
-    "old": 810,
-    "new": 610,
-    "pct": 25,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1165166.png",
-    "url": "https://yerevan-city.am/shop/product-details/171611",
-    "key": "Yerevan City|id:171611|810|610"
-   },
-   {
-    "store": "Yerevan City",
     "title": "Մարտկոց «Ջի Պի» Ուլտրա ԱԱԱ 1.5Վ 2հտ",
     "old": 820,
     "new": 490,
@@ -13975,7 +13865,7 @@
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-26T01:17:27.560064+04:00",
+ "last_publish": "2026-12-26T01:32:37.622229+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13988,5 +13878,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-26 01:1"
+ "last_slot": "2026-12-26 01:2"
 }
