@@ -11492,116 +11492,6 @@
   "Yerevan City": [
    {
     "store": "Yerevan City",
-    "title": "Մակարոն-զսպանակ «Ռեջիա» №48 500գր",
-    "old": 790,
-    "new": 580,
-    "pct": 27,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1049914.png",
-    "url": "https://yerevan-city.am/shop/product-details/57087",
-    "key": "Yerevan City|id:57087|790|580"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սպագետտի «Ռեջիա» №19 500գր",
-    "old": 790,
-    "new": 670,
-    "pct": 15,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1051942.png",
-    "url": "https://yerevan-city.am/shop/product-details/57088",
-    "key": "Yerevan City|id:57088|790|670"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Վերմիշել «Ռեջիա» №77 500գր",
-    "old": 790,
-    "new": 580,
-    "pct": 27,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1052860.png",
-    "url": "https://yerevan-city.am/shop/product-details/57091",
-    "key": "Yerevan City|id:57091|790|580"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սպագետտի «Ռեջիա» Սպագետտինի №20 500գր",
-    "old": 790,
-    "new": 670,
-    "pct": 15,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1049706.png",
-    "url": "https://yerevan-city.am/shop/product-details/57099",
-    "key": "Yerevan City|id:57099|790|670"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Լոբի «Լորադո» սպիտակ, տոմատի սոուսում 425մլ",
-    "old": 790,
-    "new": 590,
-    "pct": 25,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1147200.png",
-    "url": "https://yerevan-city.am/shop/product-details/117244",
-    "key": "Yerevan City|id:117244|790|590"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Լապշա «Ռեջիա» №5 500գր",
-    "old": 790,
-    "new": 670,
-    "pct": 15,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1047350.png",
-    "url": "https://yerevan-city.am/shop/product-details/140102",
-    "key": "Yerevan City|id:140102|790|670"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մակարոն-փետուր «Ռեջիա» №40 500գր",
-    "old": 790,
-    "new": 670,
-    "pct": 15,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1049325.png",
-    "url": "https://yerevan-city.am/shop/product-details/145387",
-    "key": "Yerevan City|id:145387|790|670"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մակարոն տեսականի «Ռեջիա» №16 500գր",
-    "old": 790,
-    "new": 670,
-    "pct": 15,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1162376.png",
-    "url": "https://yerevan-city.am/shop/product-details/166761",
-    "key": "Yerevan City|id:166761|790|670"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մակարոն-գլանակ «Ռեջիա» №23 500գր",
-    "old": 790,
-    "new": 670,
-    "pct": 15,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1162377.png",
-    "url": "https://yerevan-city.am/shop/product-details/166762",
-    "key": "Yerevan City|id:166762|790|670"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մակարոն-փետուր «Ռեջիա» №33 500գր",
-    "old": 790,
-    "new": 670,
-    "pct": 15,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1162380.png",
-    "url": "https://yerevan-city.am/shop/product-details/166765",
-    "key": "Yerevan City|id:166765|790|670"
-   },
-   {
-    "store": "Yerevan City",
     "title": "Ամանորյա զարդարանք, ոսկեգույն 120սմ 1հտ",
     "old": 790,
     "new": 395,
@@ -13694,7 +13584,7 @@
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-26T02:47:26.670585+04:00",
+ "last_publish": "2026-12-26T03:02:39.075558+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13707,5 +13597,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-26 02:3"
+ "last_slot": "2026-12-26 03:0"
 }
