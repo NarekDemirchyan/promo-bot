@@ -10773,7 +10773,12 @@
    "Yerevan City|id:180471|980|760": "2027-02-23",
    "Yerevan City|id:2025|980|890": "2027-02-23",
    "Yerevan City|id:175051|980|860": "2027-02-23",
-   "Yerevan City|id:175052|980|860": "2027-02-23"
+   "Yerevan City|id:175052|980|860": "2027-02-23",
+   "Yerevan City|id:158165|980|490": "2027-02-23",
+   "Yerevan City|id:174335|980|880": "2027-02-23",
+   "Yerevan City|id:197248|970|770": "2027-02-23",
+   "Yerevan City|id:11320|960|790": "2027-02-23",
+   "Yerevan City|id:11949|960|875": "2027-02-23"
   }
  },
  "queues": {
@@ -11944,116 +11949,6 @@
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Կանաչ ոլոռ «Օտ Գուրմանա» 800գր",
-    "old": 1060,
-    "new": 990,
-    "pct": 7,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1119666.png",
-    "url": "https://yerevan-city.am/shop/product-details/77234",
-    "key": "Yerevan City|id:77234|1060|990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Թխվածքաբլիթ «Բերգեն» Օրիգ. գետնանուշ ա/շ 125գր",
-    "old": 1050,
-    "new": 790,
-    "pct": 25,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179049.png",
-    "url": "https://yerevan-city.am/shop/product-details/195249",
-    "key": "Yerevan City|id:195249|1050|790"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Թխվածքաբլիթ «Բերգեն» Օրիգ.շոկ-գետնանուշ ա/շ 125գր",
-    "old": 1050,
-    "new": 790,
-    "pct": 25,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179060.png",
-    "url": "https://yerevan-city.am/shop/product-details/195250",
-    "key": "Yerevan City|id:195250|1050|790"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մանղալ-աղցան «Գուրմե Լաբ» 350գր",
-    "old": 1050,
-    "new": 941,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1147161.png",
-    "url": "https://yerevan-city.am/shop/product-details/117166",
-    "key": "Yerevan City|id:117166|1050|941"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ափսե կերամիկական «Հեփփի Գո» 24.9սմ 670Հ-007-Դ",
-    "old": 1050,
-    "new": 525,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182321.png",
-    "url": "https://yerevan-city.am/shop/product-details/197062",
-    "key": "Yerevan City|id:197062|1050|525"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ափսե կերամիկական «Հեփփի Գո» 27.6սմ 199Գ-030-Դ",
-    "old": 1050,
-    "new": 790,
-    "pct": 25,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183445.png",
-    "url": "https://yerevan-city.am/shop/product-details/198192",
-    "key": "Yerevan City|id:198192|1050|790"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ափսե կերամիկական «Հեփփի Գո» 27.4սմ 199Հ-011-Դ",
-    "old": 1050,
-    "new": 790,
-    "pct": 25,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183446.png",
-    "url": "https://yerevan-city.am/shop/product-details/198193",
-    "key": "Yerevan City|id:198193|1050|790"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Շամպինիոն «Լուտիկ» կտրատած 850գր",
-    "old": 1040,
-    "new": 940,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1038653.png",
-    "url": "https://yerevan-city.am/shop/product-details/16804",
-    "key": "Yerevan City|id:16804|1040|940"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մարինացված շամպինիոն «Լորադո» ա/տ 314մլ",
-    "old": 1040,
-    "new": 770,
-    "pct": 26,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1164622.png",
-    "url": "https://yerevan-city.am/shop/product-details/170955",
-    "key": "Yerevan City|id:170955|1040|770"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մարինացված բամիա «Ռոյալ» 450գր",
-    "old": 1040,
-    "new": 910,
-    "pct": 12,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1061230.png",
-    "url": "https://yerevan-city.am/shop/product-details/13524",
-    "key": "Yerevan City|id:13524|1040|910"
-   },
    {
     "store": "Yerevan City",
     "title": "Մակարոն-ժապավեն «Ռեջիա» №83 500գր",
@@ -14088,12 +13983,67 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168681.png",
     "url": "https://yerevan-city.am/shop/product-details/175052",
     "key": "Yerevan City|id:175052|980|860"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Օդի թարմացուցիչ «Կաթիլ» մագնոլիա 400մլ",
+    "old": 980,
+    "new": 490,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1155796.png",
+    "url": "https://yerevan-city.am/shop/product-details/158165",
+    "key": "Yerevan City|id:158165|980|490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոմպոտ «Արտֆուդ» ազնվամորու 1լ",
+    "old": 980,
+    "new": 880,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167932.png",
+    "url": "https://yerevan-city.am/shop/product-details/174335",
+    "key": "Yerevan City|id:174335|980|880"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Բրինձ սուշիի համար «Գուրմետ» 350գր",
+    "old": 970,
+    "new": 770,
+    "pct": 21,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182502.png",
+    "url": "https://yerevan-city.am/shop/product-details/197248",
+    "key": "Yerevan City|id:197248|970|770"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թղթե սրբիչ «Զեվա» Պրեմիում Դեկոր, երկշերտ 2հտ",
+    "old": 960,
+    "new": 790,
+    "pct": 18,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1005253.png",
+    "url": "https://yerevan-city.am/shop/product-details/11320",
+    "key": "Yerevan City|id:11320|960|790"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Խտացրած կաթ «Ալեքսեևսկոյե» 8.5% թ/տ 360գր",
+    "old": 960,
+    "new": 875,
+    "pct": 9,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1097482.png",
+    "url": "https://yerevan-city.am/shop/product-details/11949",
+    "key": "Yerevan City|id:11949|960|875"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-25T05:17:20.762825+04:00",
+ "last_publish": "2026-12-25T05:32:46.099532+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -14106,5 +14056,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-25 05:1"
+ "last_slot": "2026-12-25 05:2"
 }
