@@ -10786,7 +10786,9 @@
    "Yerevan City|id:2110|950|860": "2027-02-23",
    "Yerevan City|id:6203|950|710": "2027-02-23",
    "Yerevan City|id:7337|950|680": "2027-02-23",
-   "Yerevan City|id:7973|950|690": "2027-02-23"
+   "Yerevan City|id:7973|950|690": "2027-02-23",
+   "Yerevan City|id:10772|950|790": "2027-02-23",
+   "Yerevan City|id:11913|950|590": "2027-02-23"
   }
  },
  "queues": {
@@ -14014,6 +14016,28 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1048539.png",
     "url": "https://yerevan-city.am/shop/product-details/7973",
     "key": "Yerevan City|id:7973|950|690"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թղթե սրբիչ «Պապիրուս» եռաշերտ 2հտ",
+    "old": 950,
+    "new": 790,
+    "pct": 17,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1013548.png",
+    "url": "https://yerevan-city.am/shop/product-details/10772",
+    "key": "Yerevan City|id:10772|950|790"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հյութ «Սանտալ» արքայախնձոր ա/տ 250մլ",
+    "old": 950,
+    "new": 590,
+    "pct": 38,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1050955.png",
+    "url": "https://yerevan-city.am/shop/product-details/11913",
+    "key": "Yerevan City|id:11913|950|590"
    }
   ]
  },
