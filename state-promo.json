@@ -10808,131 +10808,18 @@
    "Yerevan City|id:23809|950|770": "2027-02-23",
    "Yerevan City|id:50199|950|610": "2027-02-23",
    "Yerevan City|id:64534|950|390": "2027-02-23",
-   "Yerevan City|id:77423|950|860": "2027-02-23"
+   "Yerevan City|id:77423|950|860": "2027-02-23",
+   "Yerevan City|id:198524|950|850": "2027-02-23",
+   "Yerevan City|id:167236|950|760": "2027-02-23",
+   "Yerevan City|id:196288|950|680": "2027-02-23",
+   "Yerevan City|id:175041|950|475": "2027-02-23",
+   "Yerevan City|id:129587|950|280": "2027-02-23",
+   "Yerevan City|id:159760|950|460": "2027-02-23",
+   "Yerevan City|id:177194|950|660": "2027-02-23"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Մարմնի խնամքի հավաքածու «Accentra Crafted For Men» 6 հատ",
-    "old": 7950,
-    "new": 5550,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/vse_dlya_ukhoda_za_telom_ustarelo/970267/",
-    "unit": "",
-    "key": "SAS|id:970267|7950|5550"
-   },
-   {
-    "store": "SAS",
-    "title": "Մարմնի խնամքի հավաքածու «Accentra Men's Collection» 2 հատ",
-    "old": 5950,
-    "new": 3950,
-    "pct": 34,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/showergell/970266/",
-    "unit": "",
-    "key": "SAS|id:970266|5950|3950"
-   },
-   {
-    "store": "SAS",
-    "title": "Մարմնի խնամքի հավաքածու «Accentra Crafted For Men» 3 հատ",
-    "old": 9950,
-    "new": 6950,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/showergell/970265/",
-    "unit": "",
-    "key": "SAS|id:970265|9950|6950"
-   },
-   {
-    "store": "SAS",
-    "title": "Լոգանքի գել «Accentra Crafted For Men» 360մլ",
-    "old": 2950,
-    "new": 1990,
-    "pct": 33,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/showergell/970264/",
-    "unit": "",
-    "key": "SAS|id:970264|2950|1990"
-   },
-   {
-    "store": "SAS",
-    "title": "Թեյ սև «Ahmad Tea Assam» 100գ",
-    "old": 1170,
-    "new": 1030,
-    "pct": 12,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/listovoy/197912/",
-    "unit": "",
-    "key": "SAS|id:197912|1170|1030"
-   },
-   {
-    "store": "SAS",
-    "title": "Լոգանքի հավաքածու «Windsor» 4 հատ",
-    "old": 3550,
-    "new": 2790,
-    "pct": 21,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/showergell/974992/",
-    "unit": "",
-    "key": "SAS|id:974992|3550|2790"
-   },
-   {
-    "store": "SAS",
-    "title": "Մարմնի խնամքի հավաքածու «Windsor» 5 հատ",
-    "old": 4950,
-    "new": 3890,
-    "pct": 21,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/showergell/974991/",
-    "unit": "",
-    "key": "SAS|id:974991|4950|3890"
-   },
-   {
-    "store": "SAS",
-    "title": "Մարմնի խնամքի հավաքածու «Scarlet» 5 հատ",
-    "old": 4950,
-    "new": 4190,
-    "pct": 15,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/showergell/974990/",
-    "unit": "",
-    "key": "SAS|id:974990|4950|4190"
-   },
-   {
-    "store": "SAS",
-    "title": "Մարմնի խնամքի հավաքածու «Windsor Warm & Cozy» 3 հատ",
-    "old": 3250,
-    "new": 2580,
-    "pct": 21,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/vse_dlya_ukhoda_za_telom_ustarelo/974988/",
-    "unit": "",
-    "key": "SAS|id:974988|3250|2580"
-   },
-   {
-    "store": "SAS",
-    "title": "Ձեռքերի խնամքի հավաքածու «Windsor» 3 հատ",
-    "old": 2250,
-    "new": 1740,
-    "pct": 23,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/vse_dlya_ukhoda_za_rukami_ustarelo/974987/",
-    "unit": "",
-    "key": "SAS|id:974987|2250|1740"
-   },
    {
     "store": "SAS",
     "title": "Ձեռքերի խնամքի հավաքածու «Scarlet» 3 հատ",
@@ -13708,12 +13595,89 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1119875.png",
     "url": "https://yerevan-city.am/shop/product-details/77423",
     "key": "Yerevan City|id:77423|950|860"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Այլազան «Ջանարատ» 470գր",
+    "old": 950,
+    "new": 850,
+    "pct": 11,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1184726.png",
+    "url": "https://yerevan-city.am/shop/product-details/198524",
+    "key": "Yerevan City|id:198524|950|850"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ձեռքերի քսուք տղամարդու «Կամիլլ» 75մլ",
+    "old": 950,
+    "new": 760,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1162701.png",
+    "url": "https://yerevan-city.am/shop/product-details/167236",
+    "key": "Yerevan City|id:167236|950|760"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ձեռքերի քսուք «Նիվեա» հալվե 75մլ",
+    "old": 950,
+    "new": 680,
+    "pct": 28,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181404.png",
+    "url": "https://yerevan-city.am/shop/product-details/196288",
+    "key": "Yerevan City|id:196288|950|680"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թխվածքաբլիթ «Ջաֆֆա» Մարշմելոու 105գր",
+    "old": 950,
+    "new": 475,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168664.png",
+    "url": "https://yerevan-city.am/shop/product-details/175041",
+    "key": "Yerevan City|id:175041|950|475"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Երաժշտական ​​գործիքներ»",
+    "old": 950,
+    "new": 280,
+    "pct": 71,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1149367.png",
+    "url": "https://yerevan-city.am/shop/product-details/129587",
+    "key": "Yerevan City|id:129587|950|280"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տարա ապակյա 1200մլ ԿՍ1089Մ",
+    "old": 950,
+    "new": 460,
+    "pct": 52,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1157431.png",
+    "url": "https://yerevan-city.am/shop/product-details/159760",
+    "key": "Yerevan City|id:159760|950|460"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տիկնիկ 1132Դ2",
+    "old": 950,
+    "new": 660,
+    "pct": 31,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170838.png",
+    "url": "https://yerevan-city.am/shop/product-details/177194",
+    "key": "Yerevan City|id:177194|950|660"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-25T07:02:48.511848+04:00",
+ "last_publish": "2026-12-25T07:17:18.540743+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13722,9 +13686,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 122,
+ "city_page": 123,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-25 07:0"
+ "last_slot": "2026-12-25 07:1"
 }
