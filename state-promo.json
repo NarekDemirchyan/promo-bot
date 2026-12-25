@@ -11241,131 +11241,21 @@
    "Yerevan City|id:145387|790|670": "2027-02-23",
    "Yerevan City|id:166761|790|670": "2027-02-23",
    "Yerevan City|id:166762|790|670": "2027-02-23",
-   "Yerevan City|id:166765|790|670": "2027-02-23"
+   "Yerevan City|id:166765|790|670": "2027-02-23",
+   "Yerevan City|id:197004|790|395": "2027-02-23",
+   "Yerevan City|id:197000|790|395": "2027-02-23",
+   "Yerevan City|id:195599|790|390": "2027-02-23",
+   "Yerevan City|id:194926|790|690": "2027-02-23",
+   "Yerevan City|id:194241|790|730": "2027-02-23",
+   "Yerevan City|id:194239|790|730": "2027-02-23",
+   "Yerevan City|id:194238|790|730": "2027-02-23",
+   "Yerevan City|id:194237|790|730": "2027-02-23",
+   "Yerevan City|id:194236|790|730": "2027-02-23",
+   "Yerevan City|id:192406|790|395": "2027-02-23"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 990,
-    "new": 690,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/975253/",
-    "unit": "",
-    "key": "SAS|id:975253|990|690"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 990,
-    "new": 690,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/975252/",
-    "unit": "",
-    "key": "SAS|id:975252|990|690"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 1360,
-    "new": 970,
-    "pct": 29,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/975251/",
-    "unit": "",
-    "key": "SAS|id:975251|1360|970"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 1190,
-    "new": 830,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/975250/",
-    "unit": "",
-    "key": "SAS|id:975250|1190|830"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 890,
-    "new": 350,
-    "pct": 61,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/975249/",
-    "unit": "",
-    "key": "SAS|id:975249|890|350"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 890,
-    "new": 350,
-    "pct": 61,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/975248/",
-    "unit": "",
-    "key": "SAS|id:975248|890|350"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 9950,
-    "new": 6950,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/975247/",
-    "unit": "",
-    "key": "SAS|id:975247|9950|6950"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 590,
-    "new": 230,
-    "pct": 61,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/975235/",
-    "unit": "",
-    "key": "SAS|id:975235|590|230"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 990,
-    "new": 690,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/975226/",
-    "unit": "",
-    "key": "SAS|id:975226|990|690"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 990,
-    "new": 690,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/975225/",
-    "unit": "",
-    "key": "SAS|id:975225|990|690"
-   },
    {
     "store": "SAS",
     "title": "Ամանորյա խաղալիք 1 հատ",
@@ -14285,12 +14175,122 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1162380.png",
     "url": "https://yerevan-city.am/shop/product-details/166765",
     "key": "Yerevan City|id:166765|790|670"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա զարդարանք, ոսկեգույն 120սմ 1հտ",
+    "old": 790,
+    "new": 395,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182260.png",
+    "url": "https://yerevan-city.am/shop/product-details/197004",
+    "key": "Yerevan City|id:197004|790|395"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա զարդարանք, կարմիր 120սմ 1հտ",
+    "old": 790,
+    "new": 395,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182249.png",
+    "url": "https://yerevan-city.am/shop/product-details/197000",
+    "key": "Yerevan City|id:197000|790|395"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Բողկ մարինացված «Մամաս Ֆուդ» 300գր",
+    "old": 790,
+    "new": 390,
+    "pct": 51,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179413.png",
+    "url": "https://yerevan-city.am/shop/product-details/195599",
+    "key": "Yerevan City|id:195599|790|390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գազ.ըմպելիք «Մաունթին Դյու» Սպարկ թ/տ 330մլ",
+    "old": 790,
+    "new": 690,
+    "pct": 13,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178719.png",
+    "url": "https://yerevan-city.am/shop/product-details/194926",
+    "key": "Yerevan City|id:194926|790|690"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոմպոտ «Ամրիտա» սերկևիլի 1050գր",
+    "old": 790,
+    "new": 730,
+    "pct": 8,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178012.png",
+    "url": "https://yerevan-city.am/shop/product-details/194241",
+    "key": "Yerevan City|id:194241|790|730"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոմպոտ «Ամրիտա» դեղձի 1050գր",
+    "old": 790,
+    "new": 730,
+    "pct": 8,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178010.png",
+    "url": "https://yerevan-city.am/shop/product-details/194239",
+    "key": "Yerevan City|id:194239|790|730"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոմպոտ «Ամրիտա» հոնի 1050գր",
+    "old": 790,
+    "new": 730,
+    "pct": 8,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177939.png",
+    "url": "https://yerevan-city.am/shop/product-details/194238",
+    "key": "Yerevan City|id:194238|790|730"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոմպոտ «Ամրիտա» բալի 1050գր",
+    "old": 790,
+    "new": 730,
+    "pct": 8,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177938.png",
+    "url": "https://yerevan-city.am/shop/product-details/194237",
+    "key": "Yerevan City|id:194237|790|730"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոմպոտ «Ամրիտա» ծիրանի 1050գր",
+    "old": 790,
+    "new": 730,
+    "pct": 8,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177937.png",
+    "url": "https://yerevan-city.am/shop/product-details/194236",
+    "key": "Yerevan City|id:194236|790|730"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պիալա «ԼաՕպալա» Կոսմո 17.8սմ 1հտ",
+    "old": 790,
+    "new": 395,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176137.png",
+    "url": "https://yerevan-city.am/shop/product-details/192406",
+    "key": "Yerevan City|id:192406|790|395"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-25T18:02:38.778232+04:00",
+ "last_publish": "2026-12-25T18:16:15.345030+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -14303,5 +14303,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-25 18:0"
+ "last_slot": "2026-12-25 18:1"
 }
