@@ -4307,7 +4307,10 @@
    "SAS|id:31375|65900|62500": "2027-01-03",
    "SAS|id:415127|3290|2550": "2027-01-18",
    "SAS|id:165295|1100|920": "2027-01-03",
-   "SAS|id:32462|12010|10150": "2027-01-11"
+   "SAS|id:32462|12010|10150": "2027-01-11",
+   "SAS|id:439288|18900|14900": "2027-01-11",
+   "SAS|id:439119|8250|7550": "2027-01-10",
+   "SAS|id:103372|1950|1350": "2027-01-18"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -10956,118 +10959,45 @@
   }
  },
  "queues": {
-  "SAS": [],
+  "SAS": [
+   {
+    "store": "SAS",
+    "title": "Օղի «Բայ Նալբանդյան 88» 0.7լ",
+    "old": 18900,
+    "new": 14900,
+    "pct": 21,
+    "until": "08.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/armyanskoe_vodka/439288/",
+    "unit": "",
+    "key": "SAS|id:439288|18900|14900"
+   },
+   {
+    "store": "SAS",
+    "title": "Շոկոլադե կոնֆետների հավաքածու «Henry Lambertz Mozart» 300գ",
+    "old": 8250,
+    "new": 7550,
+    "pct": 8,
+    "until": "07.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/nabory_konfet/439119/",
+    "unit": "",
+    "key": "SAS|id:439119|8250|7550"
+   },
+   {
+    "store": "SAS",
+    "title": "Հեղուկ օճառ «Baylis & Harding Midnight Cherry Limited Edition» 500մլ",
+    "old": 1950,
+    "new": 1350,
+    "pct": 31,
+    "until": "15.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/liqsoup/103372/",
+    "unit": "",
+    "key": "SAS|id:103372|1950|1350"
+   }
+  ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղալիք «Ճպուռ» 12սմ 2հտ",
-    "old": 990,
-    "new": 495,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181942.png",
-    "url": "https://yerevan-city.am/shop/product-details/196698",
-    "key": "Yerevan City|id:196698|990|495"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղալիք «Մակարուն» 10սմ",
-    "old": 990,
-    "new": 495,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181943.png",
-    "url": "https://yerevan-city.am/shop/product-details/196699",
-    "key": "Yerevan City|id:196699|990|495"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղալիք «Թռչուն» 12սմ 2հտ",
-    "old": 990,
-    "new": 495,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181944.png",
-    "url": "https://yerevan-city.am/shop/product-details/196700",
-    "key": "Yerevan City|id:196700|990|495"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղալիք «Պաղպաղակ» 13սմ",
-    "old": 990,
-    "new": 495,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181948.png",
-    "url": "https://yerevan-city.am/shop/product-details/196703",
-    "key": "Yerevan City|id:196703|990|495"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ամանորյա զարդ.կեր. «Տոնածառ»",
-    "old": 990,
-    "new": 495,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181951.png",
-    "url": "https://yerevan-city.am/shop/product-details/196706",
-    "key": "Yerevan City|id:196706|990|495"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղ. «Սառնաշաքար փայտիկով» 20սմ",
-    "old": 990,
-    "new": 495,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181960.png",
-    "url": "https://yerevan-city.am/shop/product-details/196708",
-    "key": "Yerevan City|id:196708|990|495"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղալիք «Սոճու ճյուղ» 21սմ",
-    "old": 990,
-    "new": 495,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181967.png",
-    "url": "https://yerevan-city.am/shop/product-details/196720",
-    "key": "Yerevan City|id:196720|990|495"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղալիք «Հրեշտակ» փայլերով 11սմ",
-    "old": 990,
-    "new": 495,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181968.png",
-    "url": "https://yerevan-city.am/shop/product-details/196721",
-    "key": "Yerevan City|id:196721|990|495"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղալիք մետաղական «Զանգակ»",
-    "old": 990,
-    "new": 495,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181971.png",
-    "url": "https://yerevan-city.am/shop/product-details/196724",
-    "key": "Yerevan City|id:196724|990|495"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղալիք «Սառցաբեկոր» 19սմ",
-    "old": 990,
-    "new": 495,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181972.png",
-    "url": "https://yerevan-city.am/shop/product-details/196725",
-    "key": "Yerevan City|id:196725|990|495"
-   },
    {
     "store": "Yerevan City",
     "title": "Խյուս «Սեմպեր» դեղձ-թխվածքաբլիթ ա/շ 6ամս. 100գր",
@@ -13162,7 +13092,7 @@
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-25T12:16:19.944317+04:00",
+ "last_publish": "2026-12-25T12:34:57.085563+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13175,5 +13105,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-25 12:1"
+ "last_slot": "2026-12-25 12:2"
 }
