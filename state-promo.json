@@ -11376,122 +11376,17 @@
    "Yerevan City|id:197345|750|375": "2027-02-24",
    "Yerevan City|id:197344|750|375": "2027-02-24",
    "Yerevan City|id:196638|750|375": "2027-02-24",
-   "Yerevan City|id:196503|750|375": "2027-02-24"
+   "Yerevan City|id:196503|750|375": "2027-02-24",
+   "Yerevan City|id:196502|750|375": "2027-02-24",
+   "Yerevan City|id:196501|750|375": "2027-02-24",
+   "Yerevan City|id:196309|750|640": "2027-02-24",
+   "Yerevan City|id:196150|750|375": "2027-02-24",
+   "Yerevan City|id:195577|750|650": "2027-02-24"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Զուգարանի թուղթ «Պապիրոնե» եռաշերտ 4հտ",
-    "old": 830,
-    "new": 590,
-    "pct": 29,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1100029.png",
-    "url": "https://yerevan-city.am/shop/product-details/23740",
-    "key": "Yerevan City|id:23740|830|590"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Աղբի պարկեր «Ալյուֆիքս» ձգաններով 40լ 15հտ",
-    "old": 830,
-    "new": 660,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1173410.png",
-    "url": "https://yerevan-city.am/shop/product-details/179691",
-    "key": "Yerevan City|id:179691|830|660"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Աղբի պարկեր «Վորտեքս» ձգաններով, նարդոս 35լ 15հտ",
-    "old": 830,
-    "new": 620,
-    "pct": 25,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1173428.png",
-    "url": "https://yerevan-city.am/shop/product-details/179709",
-    "key": "Yerevan City|id:179709|830|620"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հատակ մաքրող միջոց «ԷյԲիՍի» Մանուշակագույն ծաղիկներ 900մլ",
-    "old": 830,
-    "new": 740,
-    "pct": 11,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1154312.png",
-    "url": "https://yerevan-city.am/shop/product-details/154186",
-    "key": "Yerevan City|id:154186|830|740"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հատակ մաքրող միջոց «ԷյԲիՍի» Սպիտակ մարգարիտ 900մլ",
-    "old": 830,
-    "new": 740,
-    "pct": 11,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1154313.png",
-    "url": "https://yerevan-city.am/shop/product-details/154187",
-    "key": "Yerevan City|id:154187|830|740"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մայոնեզ «Պրիմո» պրովանսալ 67% 750գր",
-    "old": 830,
-    "new": 745,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1163950.png",
-    "url": "https://yerevan-city.am/shop/product-details/170213",
-    "key": "Yerevan City|id:170213|830|745"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մայոնեզ «Պրիմո» ձիթապտղի 67% 750գր",
-    "old": 830,
-    "new": 745,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1163952.png",
-    "url": "https://yerevan-city.am/shop/product-details/170215",
-    "key": "Yerevan City|id:170215|830|745"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մարինացված եգիպտացորեն «Ջանարատ» պատիճով 350մլ",
-    "old": 830,
-    "new": 730,
-    "pct": 12,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1184728.png",
-    "url": "https://yerevan-city.am/shop/product-details/198526",
-    "key": "Yerevan City|id:198526|830|730"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մարինացված եգիպտացորեն «Լուտիկ» պատիճով 370մլ",
-    "old": 830,
-    "new": 735,
-    "pct": 11,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1040662.png",
-    "url": "https://yerevan-city.am/shop/product-details/9830",
-    "key": "Yerevan City|id:9830|830|735"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ձիթապտուղ կանաչ «Արտ Օլիվա» ԻքսԷլ, ա/կ 410գր",
-    "old": 830,
-    "new": 730,
-    "pct": 12,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1106604.png",
-    "url": "https://yerevan-city.am/shop/product-details/49762",
-    "key": "Yerevan City|id:49762|830|730"
-   },
    {
     "store": "Yerevan City",
     "title": "Ձիթապտուղ սև «Արտ Օլիվա» ԻքսԷլ, առանց կորիզ 400գր",
@@ -13471,12 +13366,67 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181620.png",
     "url": "https://yerevan-city.am/shop/product-details/196503",
     "key": "Yerevan City|id:196503|750|375"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ.փափուկ «Հրեշտակ» վարդագույն 16սմ",
+    "old": 750,
+    "new": 375,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181619.png",
+    "url": "https://yerevan-city.am/shop/product-details/196502",
+    "key": "Yerevan City|id:196502|750|375"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ.փափուկ «Հրեշտակ» բորդո 16սմ",
+    "old": 750,
+    "new": 375,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181618.png",
+    "url": "https://yerevan-city.am/shop/product-details/196501",
+    "key": "Yerevan City|id:196501|750|375"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թթվասեր «Մինսկայա մարկա» 25% 380գր",
+    "old": 750,
+    "new": 640,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181420.png",
+    "url": "https://yerevan-city.am/shop/product-details/196309",
+    "key": "Yerevan City|id:196309|750|640"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ. «Ժապավեն» 10զանգակով",
+    "old": 750,
+    "new": 375,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181260.png",
+    "url": "https://yerevan-city.am/shop/product-details/196150",
+    "key": "Yerevan City|id:196150|750|375"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գազավորված ըմպելիք «ՄոլեԿոլա» ա/շ ա/տ 330մլ",
+    "old": 750,
+    "new": 650,
+    "pct": 13,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179393.png",
+    "url": "https://yerevan-city.am/shop/product-details/195577",
+    "key": "Yerevan City|id:195577|750|650"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-26T00:17:28.942049+04:00",
+ "last_publish": "2026-12-26T00:32:27.309634+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13485,9 +13435,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 140,
+ "city_page": 141,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-26 00:1"
+ "last_slot": "2026-12-26 00:2"
 }
