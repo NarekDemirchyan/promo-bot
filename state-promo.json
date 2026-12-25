@@ -4464,7 +4464,11 @@
    "SAS|id:864287|2950|1470": "2027-01-18",
    "SAS|id:676458|21800|17960": "2027-01-03",
    "SAS|id:669962|6640|4740": "2027-01-18",
-   "SAS|id:186890|42990|38990": "2027-01-03"
+   "SAS|id:186890|42990|38990": "2027-01-03",
+   "SAS|id:228183|970|580": "2027-01-18",
+   "SAS|id:179115|1590|1050": "2027-01-03",
+   "SAS|id:29877|3350|3090": "2027-01-11",
+   "SAS|id:4319|2470|1790": "2026-12-31"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -11627,119 +11631,57 @@
     "url": "https://www.sas.am/catalog/rom_i_tekilla/186890/",
     "unit": "",
     "key": "SAS|id:186890|42990|38990"
+   },
+   {
+    "store": "SAS",
+    "title": "Ամանորյա լույսեր 1.59մ",
+    "old": 970,
+    "new": 580,
+    "pct": 40,
+    "until": "15.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/228183/",
+    "unit": "",
+    "key": "SAS|id:228183|970|580"
+   },
+   {
+    "store": "SAS",
+    "title": "Պանիր հալած խոզապուխտով «President» 200գ",
+    "old": 1590,
+    "new": 1050,
+    "pct": 34,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/importnyy_syr/179115/",
+    "unit": "",
+    "key": "SAS|id:179115|1590|1050"
+   },
+   {
+    "store": "SAS",
+    "title": "Գինի նռան «Կամար Օրգանիկ» 0.75լ",
+    "old": 3350,
+    "new": 3090,
+    "pct": 8,
+    "until": "08.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/armyanskoe_vino/29877/",
+    "unit": "",
+    "key": "SAS|id:29877|3350|3090"
+   },
+   {
+    "store": "SAS",
+    "title": "Աղ հիմալայան «Kotanyi» 72գ",
+    "old": 2470,
+    "new": 1790,
+    "pct": 28,
+    "until": "28.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/sakhar_sol_soda/4319/",
+    "unit": "",
+    "key": "SAS|id:4319|2470|1790"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Հեղուկ օճառ «Տեո» Ռիչ Միլկ, նուրբ խնամք 400մլ",
-    "old": 880,
-    "new": 760,
-    "pct": 14,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1086541.png",
-    "url": "https://yerevan-city.am/shop/product-details/1537",
-    "key": "Yerevan City|id:1537|880|760"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տոմատի մածուկ «ԱՊԳ» 1կգ",
-    "old": 880,
-    "new": 790,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1057475.png",
-    "url": "https://yerevan-city.am/shop/product-details/527",
-    "key": "Yerevan City|id:527|880|790"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մեխակ «Կոտանի» 18գր",
-    "old": 875,
-    "new": 640,
-    "pct": 27,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1143107.png",
-    "url": "https://yerevan-city.am/shop/product-details/112652",
-    "key": "Yerevan City|id:112652|875|640"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մարինացված կոճղասունկ «Լորադո» ա/տ 314մլ",
-    "old": 870,
-    "new": 650,
-    "pct": 25,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1164624.png",
-    "url": "https://yerevan-city.am/shop/product-details/170957",
-    "key": "Yerevan City|id:170957|870|650"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մաքրող միջոց «Սանֆոր» Ունիվ, կիտրոն 10/1-ում 750գր",
-    "old": 870,
-    "new": 690,
-    "pct": 21,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1079314.png",
-    "url": "https://yerevan-city.am/shop/product-details/44517",
-    "key": "Yerevan City|id:44517|870|690"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մաքրող միջոց «Սանֆոր» Ունիվ, կան.խնձ.10/1-ում 750գր",
-    "old": 870,
-    "new": 690,
-    "pct": 21,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1079315.png",
-    "url": "https://yerevan-city.am/shop/product-details/44443",
-    "key": "Yerevan City|id:44443|870|690"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մանկական խոնավ անձեռոցիկներ «Պապիրուս» 120հտ",
-    "old": 870,
-    "new": 740,
-    "pct": 15,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1103046.png",
-    "url": "https://yerevan-city.am/shop/product-details/23222",
-    "key": "Yerevan City|id:23222|870|740"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հեղուկ օճառ «Պրոտեքս» ուլտրա 300մլ",
-    "old": 870,
-    "new": 790,
-    "pct": 9,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1019228.png",
-    "url": "https://yerevan-city.am/shop/product-details/20542",
-    "key": "Yerevan City|id:20542|870|790"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հեղուկ օճառ «Պրոտեքս» կրեմ 300մլ",
-    "old": 870,
-    "new": 790,
-    "pct": 9,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1007873.png",
-    "url": "https://yerevan-city.am/shop/product-details/19889",
-    "key": "Yerevan City|id:19889|870|790"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հեղուկ օճառ «Պրոտեքս» ֆրեշ 300մլ",
-    "old": 870,
-    "new": 790,
-    "pct": 9,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1012487.png",
-    "url": "https://yerevan-city.am/shop/product-details/8703",
-    "key": "Yerevan City|id:8703|870|790"
-   },
    {
     "store": "Yerevan City",
     "title": "Զուգարանի թուղթ «Պապիրուս» եռաշերտ 4հտ",
@@ -13834,7 +13776,7 @@
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-25T20:47:21.530532+04:00",
+ "last_publish": "2026-12-25T21:05:14.571134+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13847,5 +13789,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-25 20:3"
+ "last_slot": "2026-12-25 21:0"
 }
