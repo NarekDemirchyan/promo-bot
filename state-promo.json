@@ -11484,122 +11484,20 @@
    "Yerevan City|id:11198|720|590": "2027-02-24",
    "Yerevan City|id:11203|720|590": "2027-02-24",
    "Yerevan City|id:11224|720|590": "2027-02-24",
-   "Yerevan City|id:11239|720|590": "2027-02-24"
+   "Yerevan City|id:11239|720|590": "2027-02-24",
+   "Yerevan City|id:79116|720|580": "2027-02-24",
+   "Yerevan City|id:79117|720|580": "2027-02-24",
+   "Yerevan City|id:13482|720|630": "2027-02-24",
+   "Yerevan City|id:14740|720|590": "2027-02-24",
+   "Yerevan City|id:14769|720|590": "2027-02-24",
+   "Yerevan City|id:41899|720|590": "2027-02-24",
+   "Yerevan City|id:169789|720|590": "2027-02-24",
+   "Yerevan City|id:174966|720|680": "2027-02-24"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Ամանորյա զարդարանք, ոսկեգույն 120սմ 1հտ",
-    "old": 790,
-    "new": 395,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182260.png",
-    "url": "https://yerevan-city.am/shop/product-details/197004",
-    "key": "Yerevan City|id:197004|790|395"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ամանորյա զարդարանք, կարմիր 120սմ 1հտ",
-    "old": 790,
-    "new": 395,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182249.png",
-    "url": "https://yerevan-city.am/shop/product-details/197000",
-    "key": "Yerevan City|id:197000|790|395"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Բողկ մարինացված «Մամաս Ֆուդ» 300գր",
-    "old": 790,
-    "new": 390,
-    "pct": 51,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179413.png",
-    "url": "https://yerevan-city.am/shop/product-details/195599",
-    "key": "Yerevan City|id:195599|790|390"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գազ.ըմպելիք «Մաունթին Դյու» Սպարկ թ/տ 330մլ",
-    "old": 790,
-    "new": 690,
-    "pct": 13,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178719.png",
-    "url": "https://yerevan-city.am/shop/product-details/194926",
-    "key": "Yerevan City|id:194926|790|690"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կոմպոտ «Ամրիտա» սերկևիլի 1050գր",
-    "old": 790,
-    "new": 730,
-    "pct": 8,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178012.png",
-    "url": "https://yerevan-city.am/shop/product-details/194241",
-    "key": "Yerevan City|id:194241|790|730"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կոմպոտ «Ամրիտա» դեղձի 1050գր",
-    "old": 790,
-    "new": 730,
-    "pct": 8,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178010.png",
-    "url": "https://yerevan-city.am/shop/product-details/194239",
-    "key": "Yerevan City|id:194239|790|730"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կոմպոտ «Ամրիտա» հոնի 1050գր",
-    "old": 790,
-    "new": 730,
-    "pct": 8,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177939.png",
-    "url": "https://yerevan-city.am/shop/product-details/194238",
-    "key": "Yerevan City|id:194238|790|730"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կոմպոտ «Ամրիտա» բալի 1050գր",
-    "old": 790,
-    "new": 730,
-    "pct": 8,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177938.png",
-    "url": "https://yerevan-city.am/shop/product-details/194237",
-    "key": "Yerevan City|id:194237|790|730"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կոմպոտ «Ամրիտա» ծիրանի 1050գր",
-    "old": 790,
-    "new": 730,
-    "pct": 8,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177937.png",
-    "url": "https://yerevan-city.am/shop/product-details/194236",
-    "key": "Yerevan City|id:194236|790|730"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Պիալա «ԼաՕպալա» Կոսմո 17.8սմ 1հտ",
-    "old": 790,
-    "new": 395,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176137.png",
-    "url": "https://yerevan-city.am/shop/product-details/192406",
-    "key": "Yerevan City|id:192406|790|395"
-   },
    {
     "store": "Yerevan City",
     "title": "Լամպ «Ին Հոմ» ԼԵԴ 15Վտ Ա60 Ե27 3000Կ տաք լույս",
@@ -13579,12 +13477,100 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1085430.png",
     "url": "https://yerevan-city.am/shop/product-details/11239",
     "key": "Yerevan City|id:11239|720|590"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կետչուպ «Տոպ Սան» տոմատի 550գր",
+    "old": 720,
+    "new": 580,
+    "pct": 19,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1121412.png",
+    "url": "https://yerevan-city.am/shop/product-details/79116",
+    "key": "Yerevan City|id:79116|720|580"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կետչուպ «Տոպ Սան» կծու 550գր",
+    "old": 720,
+    "new": 580,
+    "pct": 19,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1121411.png",
+    "url": "https://yerevan-city.am/shop/product-details/79117",
+    "key": "Yerevan City|id:79117|720|580"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Վաֆլի «Սլադոնեժ» եփած խտացրած կաթով 240գր",
+    "old": 720,
+    "new": 630,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1086967.png",
+    "url": "https://yerevan-city.am/shop/product-details/13482",
+    "key": "Yerevan City|id:13482|720|630"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Նեկտար «Սոչնիյ» մուլտիֆրուտ 1լ",
+    "old": 720,
+    "new": 590,
+    "pct": 18,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1085735.png",
+    "url": "https://yerevan-city.am/shop/product-details/14740",
+    "key": "Yerevan City|id:14740|720|590"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Նեկտար «Սոչնիյ» մուլտիվիտամին 1լ",
+    "old": 720,
+    "new": 590,
+    "pct": 18,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1085734.png",
+    "url": "https://yerevan-city.am/shop/product-details/14769",
+    "key": "Yerevan City|id:14769|720|590"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Նեկտար «Սոչնիյ» խնձոր-սպիտակ խաղող 1լ",
+    "old": 720,
+    "new": 590,
+    "pct": 18,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1085736.png",
+    "url": "https://yerevan-city.am/shop/product-details/41899",
+    "key": "Yerevan City|id:41899|720|590"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Նեկտար «Սոչնիյ» մանգո 1լ",
+    "old": 720,
+    "new": 590,
+    "pct": 18,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1163549.png",
+    "url": "https://yerevan-city.am/shop/product-details/169789",
+    "key": "Yerevan City|id:169789|720|590"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թխվածքաբլիթ «Մուն» 200գր",
+    "old": 720,
+    "new": 680,
+    "pct": 6,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168591.png",
+    "url": "https://yerevan-city.am/shop/product-details/174966",
+    "key": "Yerevan City|id:174966|720|680"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-26T03:02:39.075558+04:00",
+ "last_publish": "2026-12-26T03:17:20.815004+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13593,9 +13579,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 143,
+ "city_page": 144,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-26 03:0"
+ "last_slot": "2026-12-26 03:1"
 }
