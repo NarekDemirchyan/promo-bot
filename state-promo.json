@@ -11330,126 +11330,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Կաթնաշոռ «Parmalat Comfort» 220գ, յուղայնությունը՝ 9",
-    "old": 1270,
-    "new": 1140,
-    "pct": 10,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/tvorozhnye_izdeliya/952029/",
-    "unit": "",
-    "key": "SAS|id:952029|1270|1140"
-   },
-   {
-    "store": "SAS",
-    "title": "Միջադիրներ «Libresse Classic Ultra Super» 8հատ",
-    "old": 660,
-    "new": 490,
-    "pct": 26,
-    "until": "31.12.2026",
-    "img": "https://www.sas.am/upload/Sh/imageCache/748/600/600379848831082.webp",
-    "url": "https://www.sas.am/catalog/dlya_intimnoy_gigieny2/145212/",
-    "unit": "",
-    "key": "SAS|id:145212|660|490"
-   },
-   {
-    "store": "SAS",
-    "title": "Ծովախեցգետին թագավորական «Vici» 500գ",
-    "old": 7340,
-    "new": 6570,
-    "pct": 10,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/moreprodukt/88750/",
-    "unit": "",
-    "key": "SAS|id:88750|7340|6570"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա լույսեր 1մ",
-    "old": 2950,
-    "new": 1470,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/864287/",
-    "unit": "",
-    "key": "SAS|id:864287|2950|1470"
-   },
-   {
-    "store": "SAS",
-    "title": "Ռոմ «Bumbu» 0.7լ",
-    "old": 21800,
-    "new": 17960,
-    "pct": 18,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/rom_i_tekilla/676458/",
-    "unit": "",
-    "key": "SAS|id:676458|21800|17960"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 6640,
-    "new": 4740,
-    "pct": 29,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/669962/",
-    "unit": "",
-    "key": "SAS|id:669962|6640|4740"
-   },
-   {
-    "store": "SAS",
-    "title": "Տեկիլա «Don Julio Anejo» 0.7լ",
-    "old": 42990,
-    "new": 38990,
-    "pct": 9,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/rom_i_tekilla/186890/",
-    "unit": "",
-    "key": "SAS|id:186890|42990|38990"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա լույսեր 1.59մ",
-    "old": 970,
-    "new": 580,
-    "pct": 40,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/228183/",
-    "unit": "",
-    "key": "SAS|id:228183|970|580"
-   },
-   {
-    "store": "SAS",
-    "title": "Պանիր հալած խոզապուխտով «President» 200գ",
-    "old": 1590,
-    "new": 1050,
-    "pct": 34,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/importnyy_syr/179115/",
-    "unit": "",
-    "key": "SAS|id:179115|1590|1050"
-   },
-   {
-    "store": "SAS",
-    "title": "Գինի նռան «Կամար Օրգանիկ» 0.75լ",
-    "old": 3350,
-    "new": 3090,
-    "pct": 8,
-    "until": "08.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/armyanskoe_vino/29877/",
-    "unit": "",
-    "key": "SAS|id:29877|3350|3090"
-   },
-   {
-    "store": "SAS",
     "title": "Աղ հիմալայան «Kotanyi» 72գ",
     "old": 2470,
     "new": 1790,
@@ -13666,7 +13546,7 @@
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-25T21:47:22.730349+04:00",
+ "last_publish": "2026-12-25T22:16:20.413279+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13679,5 +13559,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-25 21:3"
+ "last_slot": "2026-12-25 22:1"
 }
