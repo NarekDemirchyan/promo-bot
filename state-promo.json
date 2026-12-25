@@ -4460,7 +4460,11 @@
    "SAS|id:974936|290|170": "2027-01-18",
    "SAS|id:952029|1270|1140": "2027-01-03",
    "SAS|id:145212|660|490": "2027-01-03",
-   "SAS|id:88750|7340|6570": "2027-01-03"
+   "SAS|id:88750|7340|6570": "2027-01-03",
+   "SAS|id:864287|2950|1470": "2027-01-18",
+   "SAS|id:676458|21800|17960": "2027-01-03",
+   "SAS|id:669962|6640|4740": "2027-01-18",
+   "SAS|id:186890|42990|38990": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -11795,6 +11799,54 @@
     "url": "https://www.sas.am/catalog/moreprodukt/88750/",
     "unit": "",
     "key": "SAS|id:88750|7340|6570"
+   },
+   {
+    "store": "SAS",
+    "title": "Ամանորյա լույսեր 1մ",
+    "old": 2950,
+    "new": 1470,
+    "pct": 50,
+    "until": "15.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/864287/",
+    "unit": "",
+    "key": "SAS|id:864287|2950|1470"
+   },
+   {
+    "store": "SAS",
+    "title": "Ռոմ «Bumbu» 0.7լ",
+    "old": 21800,
+    "new": 17960,
+    "pct": 18,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/rom_i_tekilla/676458/",
+    "unit": "",
+    "key": "SAS|id:676458|21800|17960"
+   },
+   {
+    "store": "SAS",
+    "title": "Ամանորյա դեկորացիա 1 հատ",
+    "old": 6640,
+    "new": 4740,
+    "pct": 29,
+    "until": "15.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/669962/",
+    "unit": "",
+    "key": "SAS|id:669962|6640|4740"
+   },
+   {
+    "store": "SAS",
+    "title": "Տեկիլա «Don Julio Anejo» 0.7լ",
+    "old": 42990,
+    "new": 38990,
+    "pct": 9,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/rom_i_tekilla/186890/",
+    "unit": "",
+    "key": "SAS|id:186890|42990|38990"
    }
   ],
   "Yerevan City": [
