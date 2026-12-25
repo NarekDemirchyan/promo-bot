@@ -10815,7 +10815,10 @@
    "Yerevan City|id:175041|950|475": "2027-02-23",
    "Yerevan City|id:129587|950|280": "2027-02-23",
    "Yerevan City|id:159760|950|460": "2027-02-23",
-   "Yerevan City|id:177194|950|660": "2027-02-23"
+   "Yerevan City|id:177194|950|660": "2027-02-23",
+   "Yerevan City|id:193166|950|490": "2027-02-23",
+   "Yerevan City|id:193478|950|660": "2027-02-23",
+   "Yerevan City|id:193268|950|750": "2027-02-23"
   }
  },
  "queues": {
@@ -11506,116 +11509,6 @@
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Գնդիկավոր հոտազերծիչ տղամարդու «Դեոնիկա» Ակտիվ պաշտպանություն 48ժ 50մլ",
-    "old": 1020,
-    "new": 810,
-    "pct": 21,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1115644.png",
-    "url": "https://yerevan-city.am/shop/product-details/72232",
-    "key": "Yerevan City|id:72232|1020|810"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գնդիկավոր հոտազերծիչ տղամարդու «Դեոնիկա» անտեսանելի 48ժ 50մլ",
-    "old": 1020,
-    "new": 810,
-    "pct": 21,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1115642.png",
-    "url": "https://yerevan-city.am/shop/product-details/72228",
-    "key": "Yerevan City|id:72228|1020|810"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Թխվածքաբլիթ «Բահլսեն» Հիթ, ընկույզի կրեմով 220գր",
-    "old": 1020,
-    "new": 790,
-    "pct": 23,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1065287.png",
-    "url": "https://yerevan-city.am/shop/product-details/67408",
-    "key": "Yerevan City|id:67408|1020|790"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Դեմքի փրփուր-գել «Բ.Ժարդին» Յանգ ընդ Հեփ.200մլ",
-    "old": 1020,
-    "new": 820,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1000358.png",
-    "url": "https://yerevan-city.am/shop/product-details/66089",
-    "key": "Yerevan City|id:66089|1020|820"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Լվացվելու գել «Բ.Ժարդին» Էսենց Նատ.հալվե 200մլ",
-    "old": 1020,
-    "new": 820,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1013887.png",
-    "url": "https://yerevan-city.am/shop/product-details/65704",
-    "key": "Yerevan City|id:65704|1020|820"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Թղթե սրբիչ «Էկկա» Դելյուքս, եռաշերտ 1հտ",
-    "old": 1020,
-    "new": 850,
-    "pct": 17,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1111352.png",
-    "url": "https://yerevan-city.am/shop/product-details/63985",
-    "key": "Yerevan City|id:63985|1020|850"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տոնիկ-կաթիկ «Բ.Ժարդին» Յանգ ընդ Հեփփի 200մլ",
-    "old": 1020,
-    "new": 820,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1029527.png",
-    "url": "https://yerevan-city.am/shop/product-details/30045",
-    "key": "Yerevan City|id:30045|1020|820"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Դեմքի և մարմնի սկրաբ-պիլինգ «Բ.Ժարդին» Էսենց Նատուրել, նուռ 200մլ",
-    "old": 1020,
-    "new": 820,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1011781.png",
-    "url": "https://yerevan-city.am/shop/product-details/23760",
-    "key": "Yerevan City|id:23760|1020|820"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Միջադիրներ «Օլվեյզ» Ուլտրա, նայթ 7հտ",
-    "old": 1020,
-    "new": 910,
-    "pct": 11,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1021552.png",
-    "url": "https://yerevan-city.am/shop/product-details/15988",
-    "key": "Yerevan City|id:15988|1020|910"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Միջադիրներ «Օլվեյզ» Ուլտրա, սուպեր 8հտ",
-    "old": 1020,
-    "new": 910,
-    "pct": 11,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1029457.png",
-    "url": "https://yerevan-city.am/shop/product-details/6863",
-    "key": "Yerevan City|id:6863|1020|910"
-   },
    {
     "store": "Yerevan City",
     "title": "Թխվածքաբլիթ «Լոտտե» Չոկո Փայ, կակաո 12հտ 336գր",
@@ -13672,12 +13565,45 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170838.png",
     "url": "https://yerevan-city.am/shop/product-details/177194",
     "key": "Yerevan City|id:177194|950|660"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ֆլոմաստերներ «Բում» 24գույն",
+    "old": 950,
+    "new": 490,
+    "pct": 48,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176916.png",
+    "url": "https://yerevan-city.am/shop/product-details/193166",
+    "key": "Yerevan City|id:193166|950|490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մատուցման ափսե քարե քառակուսի 25սմ ՀԱԴ-2",
+    "old": 950,
+    "new": 660,
+    "pct": 31,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177240.png",
+    "url": "https://yerevan-city.am/shop/product-details/193478",
+    "key": "Yerevan City|id:193478|950|660"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պրոտ.կոկտեյլ «Վալիո» Պրոֆիլ, աղի կար.ա/շ/լ 250մլ",
+    "old": 950,
+    "new": 750,
+    "pct": 21,
+    "until": "",
+    "img": "",
+    "url": "https://yerevan-city.am/shop/product-details/193268",
+    "key": "Yerevan City|id:193268|950|750"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-25T07:17:18.540743+04:00",
+ "last_publish": "2026-12-25T07:34:53.036173+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13690,5 +13616,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-25 07:1"
+ "last_slot": "2026-12-25 07:2"
 }
