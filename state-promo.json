@@ -10955,48 +10955,12 @@
    "Yerevan City|id:23222|870|740": "2027-02-23",
    "Yerevan City|id:20542|870|790": "2027-02-23",
    "Yerevan City|id:19889|870|790": "2027-02-23",
-   "Yerevan City|id:8703|870|790": "2027-02-23"
+   "Yerevan City|id:8703|870|790": "2027-02-23",
+   "Yerevan City|id:7675|870|740": "2027-02-23"
   }
  },
  "queues": {
-  "SAS": [
-   {
-    "store": "SAS",
-    "title": "Օղի «Բայ Նալբանդյան 88» 0.7լ",
-    "old": 18900,
-    "new": 14900,
-    "pct": 21,
-    "until": "08.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/armyanskoe_vodka/439288/",
-    "unit": "",
-    "key": "SAS|id:439288|18900|14900"
-   },
-   {
-    "store": "SAS",
-    "title": "Շոկոլադե կոնֆետների հավաքածու «Henry Lambertz Mozart» 300գ",
-    "old": 8250,
-    "new": 7550,
-    "pct": 8,
-    "until": "07.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/nabory_konfet/439119/",
-    "unit": "",
-    "key": "SAS|id:439119|8250|7550"
-   },
-   {
-    "store": "SAS",
-    "title": "Հեղուկ օճառ «Baylis & Harding Midnight Cherry Limited Edition» 500մլ",
-    "old": 1950,
-    "new": 1350,
-    "pct": 31,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/liqsoup/103372/",
-    "unit": "",
-    "key": "SAS|id:103372|1950|1350"
-   }
-  ],
+  "SAS": [],
   "Yerevan City": [
    {
     "store": "Yerevan City",
@@ -13087,12 +13051,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1012487.png",
     "url": "https://yerevan-city.am/shop/product-details/8703",
     "key": "Yerevan City|id:8703|870|790"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Զուգարանի թուղթ «Պապիրուս» եռաշերտ 4հտ",
+    "old": 870,
+    "new": 740,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1019638.png",
+    "url": "https://yerevan-city.am/shop/product-details/7675",
+    "key": "Yerevan City|id:7675|870|740"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-25T12:34:57.085563+04:00",
+ "last_publish": "2026-12-25T12:47:17.666512+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13101,9 +13076,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 128,
+ "city_page": 129,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-25 12:2"
+ "last_slot": "2026-12-25 12:3"
 }
