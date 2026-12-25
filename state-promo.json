@@ -4468,7 +4468,9 @@
    "SAS|id:228183|970|580": "2027-01-18",
    "SAS|id:179115|1590|1050": "2027-01-03",
    "SAS|id:29877|3350|3090": "2027-01-11",
-   "SAS|id:4319|2470|1790": "2026-12-31"
+   "SAS|id:4319|2470|1790": "2026-12-31",
+   "SAS|id:950329|5450|2720": "2027-01-18",
+   "SAS|id:858537|470|370": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -11339,119 +11341,33 @@
     "url": "https://www.sas.am/catalog/sakhar_sol_soda/4319/",
     "unit": "",
     "key": "SAS|id:4319|2470|1790"
+   },
+   {
+    "store": "SAS",
+    "title": "Ամանորյա խաղալիք 1 հատ",
+    "old": 5450,
+    "new": 2720,
+    "pct": 50,
+    "until": "15.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/950329/",
+    "unit": "",
+    "key": "SAS|id:950329|5450|2720"
+   },
+   {
+    "store": "SAS",
+    "title": "Աղբի տոպրակներ «Фрекен Бок» 20լ",
+    "old": 470,
+    "new": 370,
+    "pct": 21,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/pakety_dlya_musora/858537/",
+    "unit": "",
+    "key": "SAS|id:858537|470|370"
    }
   ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Ժելատին «Ռուսսկիյ Պրոդուկտ» 50գր",
-    "old": 860,
-    "new": 730,
-    "pct": 15,
-    "until": "07.01.2027",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1040548.png",
-    "url": "https://yerevan-city.am/shop/product-details/13259",
-    "key": "Yerevan City|id:13259|860|730"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մանկական խոնավ անձեռոցիկներ «Սմայլ» հիպոալերգենիկ 72հտ",
-    "old": 860,
-    "new": 770,
-    "pct": 10,
-    "until": "07.01.2027",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1028185.png",
-    "url": "https://yerevan-city.am/shop/product-details/4204",
-    "key": "Yerevan City|id:4204|860|770"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Զուգարանի թուղթ «Կլեոպատրա» եռաշերտ 4հտ",
-    "old": 860,
-    "new": 690,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1084738.png",
-    "url": "https://yerevan-city.am/shop/product-details/3860",
-    "key": "Yerevan City|id:3860|860|690"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կանաչ ոլոռ «Տոպ Սան» ա/տ 700գր",
-    "old": 860,
-    "new": 710,
-    "pct": 17,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1062427.png",
-    "url": "https://yerevan-city.am/shop/product-details/2239",
-    "key": "Yerevan City|id:2239|860|710"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մարինացված եգիպտացորեն «Արտֆուդ» պատիճով 350մլ",
-    "old": 850,
-    "new": 750,
-    "pct": 12,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183403.png",
-    "url": "https://yerevan-city.am/shop/product-details/198072",
-    "key": "Yerevan City|id:198072|850|750"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ամանորյա գորգ կտորից 38x58սմ",
-    "old": 850,
-    "new": 550,
-    "pct": 35,
-    "until": "15.01.2027",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181333.png",
-    "url": "https://yerevan-city.am/shop/product-details/196289",
-    "key": "Yerevan City|id:196289|850|550"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մարինացված չիլի պղպեղ «Օտ Գուրմանա» ա/տ 370մլ",
-    "old": 850,
-    "new": 800,
-    "pct": 6,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178811.png",
-    "url": "https://yerevan-city.am/shop/product-details/195004",
-    "key": "Yerevan City|id:195004|850|800"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Թեյ սև «Գրինֆիլդ» Քենյան Սանրայզ 25x2գր",
-    "old": 850,
-    "new": 540,
-    "pct": 36,
-    "until": "06.01.2027",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1040378.png",
-    "url": "https://yerevan-city.am/shop/product-details/5467",
-    "key": "Yerevan City|id:5467|850|540"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Թեյ սև «Կուրտիս» հատապտուղներով 20x1.8գր",
-    "old": 850,
-    "new": 690,
-    "pct": 19,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1088777.png",
-    "url": "https://yerevan-city.am/shop/product-details/6501",
-    "key": "Yerevan City|id:6501|850|690"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Թեյ կանաչ «Կուրտիս» ելակով մոխիտո 20x1.7գր",
-    "old": 850,
-    "new": 690,
-    "pct": 19,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1088774.png",
-    "url": "https://yerevan-city.am/shop/product-details/6551",
-    "key": "Yerevan City|id:6551|850|690"
-   },
    {
     "store": "Yerevan City",
     "title": "Միջադիրներ «Լիբրես» մաքսի, գուդնայթ 10հտ",
@@ -13546,7 +13462,7 @@
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-25T22:16:20.413279+04:00",
+ "last_publish": "2026-12-25T22:34:39.311737+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13559,5 +13475,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-25 22:1"
+ "last_slot": "2026-12-25 22:2"
 }
