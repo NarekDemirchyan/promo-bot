@@ -4310,7 +4310,14 @@
    "SAS|id:32462|12010|10150": "2027-01-11",
    "SAS|id:439288|18900|14900": "2027-01-11",
    "SAS|id:439119|8250|7550": "2027-01-10",
-   "SAS|id:103372|1950|1350": "2027-01-18"
+   "SAS|id:103372|1950|1350": "2027-01-18",
+   "SAS|id:964088|3650|1820": "2027-01-18",
+   "SAS|id:964087|3250|1620": "2027-01-18",
+   "SAS|id:948029|12500|8750": "2027-01-18",
+   "SAS|id:673438|1350|1190": "2027-01-03",
+   "SAS|id:653667|870|680": "2027-01-03",
+   "SAS|id:549211|1250|1140": "2027-01-03",
+   "SAS|id:3759|960|830": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -10985,7 +10992,17 @@
    "Yerevan City|id:15036|850|690": "2027-02-23",
    "Yerevan City|id:15055|850|690": "2027-02-23",
    "Yerevan City|id:22979|850|690": "2027-02-23",
-   "Yerevan City|id:23236|850|720": "2027-02-23"
+   "Yerevan City|id:23236|850|720": "2027-02-23",
+   "Yerevan City|id:193888|850|490": "2027-02-23",
+   "Yerevan City|id:192906|850|390": "2027-02-23",
+   "Yerevan City|id:176684|850|690": "2027-02-23",
+   "Yerevan City|id:176655|850|590": "2027-02-23",
+   "Yerevan City|id:173519|850|590": "2027-02-23",
+   "Yerevan City|id:171696|850|810": "2027-02-23",
+   "Yerevan City|id:161366|850|425": "2027-02-23",
+   "Yerevan City|id:158210|850|690": "2027-02-23",
+   "Yerevan City|id:158208|850|690": "2027-02-23",
+   "Yerevan City|id:158207|850|690": "2027-02-23"
   }
  },
  "queues": {
@@ -13080,12 +13097,122 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1103047.png",
     "url": "https://yerevan-city.am/shop/product-details/23236",
     "key": "Yerevan City|id:23236|850|720"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ափսե «ԻքսՅՑ» բեժ մոխ. կլոր 26.5սմ 1հտ ՀՖ7-18",
+    "old": 850,
+    "new": 490,
+    "pct": 42,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177651.png",
+    "url": "https://yerevan-city.am/shop/product-details/193888",
+    "key": "Yerevan City|id:193888|850|490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գրչատուփ «Կինհշիոն»",
+    "old": 850,
+    "new": 390,
+    "pct": 54,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176654.png",
+    "url": "https://yerevan-city.am/shop/product-details/192906",
+    "key": "Yerevan City|id:192906|850|390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պանիր կաթնաշոռային «Պրեզիդենտ» սերուցք. 140գր",
+    "old": 850,
+    "new": 690,
+    "pct": 19,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170320.png",
+    "url": "https://yerevan-city.am/shop/product-details/176684",
+    "key": "Yerevan City|id:176684|850|690"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կուբիկ-Ռուբիկ",
+    "old": 850,
+    "new": 590,
+    "pct": 31,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170289.png",
+    "url": "https://yerevan-city.am/shop/product-details/176655",
+    "key": "Yerevan City|id:176655|850|590"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սքվիշ պատրաստելու հավաքածու ՋԻքս325",
+    "old": 850,
+    "new": 590,
+    "pct": 31,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167116.png",
+    "url": "https://yerevan-city.am/shop/product-details/173519",
+    "key": "Yerevan City|id:173519|850|590"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ձիթապտուղ կանաչ «Ակորսա» առանց կորիզ ա/տ 350գր",
+    "old": 850,
+    "new": 810,
+    "pct": 5,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1165249.png",
+    "url": "https://yerevan-city.am/shop/product-details/171696",
+    "key": "Yerevan City|id:171696|850|810"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառ լույսով, փայտե տակդիրով 30սմ",
+    "old": 850,
+    "new": 425,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1158984.png",
+    "url": "https://yerevan-city.am/shop/product-details/161366",
+    "key": "Yerevan City|id:161366|850|425"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պանիր կաթնաշոռային «Բոնֆեստո» սերուցքային 140գր",
+    "old": 850,
+    "new": 690,
+    "pct": 19,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1155841.png",
+    "url": "https://yerevan-city.am/shop/product-details/158210",
+    "key": "Yerevan City|id:158210|850|690"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պանիր կաթնաշոռային «Բոնֆեստո» կանաչի 140գր",
+    "old": 850,
+    "new": 690,
+    "pct": 19,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1155839.png",
+    "url": "https://yerevan-city.am/shop/product-details/158208",
+    "key": "Yerevan City|id:158208|850|690"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պանիր կաթնաշոռային «Բոնֆեստո» ծովախ-կանաչի 140գր",
+    "old": 850,
+    "new": 690,
+    "pct": 19,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1155838.png",
+    "url": "https://yerevan-city.am/shop/product-details/158207",
+    "key": "Yerevan City|id:158207|850|690"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-25T13:32:38.842811+04:00",
+ "last_publish": "2026-12-25T13:49:50.455905+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13098,5 +13225,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-25 13:2"
+ "last_slot": "2026-12-25 13:3"
 }
