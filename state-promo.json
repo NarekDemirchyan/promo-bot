@@ -10765,126 +10765,6 @@
   "SAS": [
    {
     "store": "SAS",
-    "title": "Մարմնի խնամքի հավաքածու «Baylis & Harding» 5 հատ",
-    "old": 13900,
-    "new": 9730,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/vse_dlya_ukhoda_za_telom_ustarelo/970543/",
-    "unit": "",
-    "key": "SAS|id:970543|13900|9730"
-   },
-   {
-    "store": "SAS",
-    "title": "Մարմնի խնամքի հավաքածու «Baylis & Harding» 5 հատ",
-    "old": 11500,
-    "new": 7950,
-    "pct": 31,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/showergell/970542/",
-    "unit": "",
-    "key": "SAS|id:970542|11500|7950"
-   },
-   {
-    "store": "SAS",
-    "title": "Մարմնի խնամքի հավաքածու «Baylis & Harding» 5 հատ",
-    "old": 18900,
-    "new": 13200,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/showergell/970541/",
-    "unit": "",
-    "key": "SAS|id:970541|18900|13200"
-   },
-   {
-    "store": "SAS",
-    "title": "Մարմնի խնամքի հավաքածու «Baylis & Harding» 3 հատ",
-    "old": 12900,
-    "new": 8950,
-    "pct": 31,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/vse_dlya_ukhoda_za_telom_ustarelo/970540/",
-    "unit": "",
-    "key": "SAS|id:970540|12900|8950"
-   },
-   {
-    "store": "SAS",
-    "title": "Ձեռքերի խնամքի հավաքածու «Baylis & Harding» 2 հատ",
-    "old": 5950,
-    "new": 3950,
-    "pct": 34,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/vse_dlya_ukhoda_za_telom_ustarelo/970539/",
-    "unit": "",
-    "key": "SAS|id:970539|5950|3950"
-   },
-   {
-    "store": "SAS",
-    "title": "Հեղուկ օճառ «Baylis & Harding» 500մլ",
-    "old": 2950,
-    "new": 1990,
-    "pct": 33,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/liqsoup/970538/",
-    "unit": "",
-    "key": "SAS|id:970538|2950|1990"
-   },
-   {
-    "store": "SAS",
-    "title": "Մարմնի խնամքի հավաքածու «Baylis & Harding» 6 հատ",
-    "old": 17900,
-    "new": 12500,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/vse_dlya_ukhoda_za_telom_ustarelo/970534/",
-    "unit": "",
-    "key": "SAS|id:970534|17900|12500"
-   },
-   {
-    "store": "SAS",
-    "title": "Մարմնի խնամքի հավաքածու «Baylis & Harding» 3 հատ",
-    "old": 12900,
-    "new": 8950,
-    "pct": 31,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/vse_dlya_ukhoda_za_telom_ustarelo/970533/",
-    "unit": "",
-    "key": "SAS|id:970533|12900|8950"
-   },
-   {
-    "store": "SAS",
-    "title": "Ձեռքի կրեմների հավաքածու «Baylis & Harding» 3 հատ",
-    "old": 5550,
-    "new": 3880,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/vse_dlya_ukhoda_za_rukami_ustarelo/970532/",
-    "unit": "",
-    "key": "SAS|id:970532|5550|3880"
-   },
-   {
-    "store": "SAS",
-    "title": "Մարմնի խնամքի հավաքածու «Baylis & Harding» 4 հատ",
-    "old": 9950,
-    "new": 6950,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/vse_dlya_ukhoda_za_telom_ustarelo/970530/",
-    "unit": "",
-    "key": "SAS|id:970530|9950|6950"
-   },
-   {
-    "store": "SAS",
     "title": "Մարմնի խնամքի հավաքածու «Baylis & Harding» 4 հատ",
     "old": 14900,
     "new": 9950,
@@ -14263,7 +14143,7 @@
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-25T04:32:33.597711+04:00",
+ "last_publish": "2026-12-25T04:47:21.744759+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -14272,9 +14152,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 119,
+ "city_page": 120,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-25 04:2"
+ "last_slot": "2026-12-25 04:3"
 }
