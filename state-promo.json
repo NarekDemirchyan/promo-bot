@@ -12198,116 +12198,6 @@
   "Yerevan City": [
    {
     "store": "Yerevan City",
-    "title": "Մարինացված վարունգ «Երևան Սիթի» 3-6սմ 720մլ",
-    "old": 890,
-    "new": 710,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1049458.png",
-    "url": "https://yerevan-city.am/shop/product-details/12561",
-    "key": "Yerevan City|id:12561|890|710"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սմբուկի խավիար «Արարատ» տնական 460գր",
-    "old": 890,
-    "new": 445,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1085410.png",
-    "url": "https://yerevan-city.am/shop/product-details/13762",
-    "key": "Yerevan City|id:13762|890|445"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կոմպոտ «Արտֆուդ» սերկևիլի 1լ",
-    "old": 890,
-    "new": 790,
-    "pct": 11,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1051071.png",
-    "url": "https://yerevan-city.am/shop/product-details/13764",
-    "key": "Yerevan City|id:13764|890|790"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կոմպոտ «Արարատ» դեղձի 1լ",
-    "old": 890,
-    "new": 770,
-    "pct": 13,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1039311.png",
-    "url": "https://yerevan-city.am/shop/product-details/14971",
-    "key": "Yerevan City|id:14971|890|770"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կոմպոտ «Արտֆուդ» մոշի 1լ",
-    "old": 890,
-    "new": 790,
-    "pct": 11,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1054027.png",
-    "url": "https://yerevan-city.am/shop/product-details/15302",
-    "key": "Yerevan City|id:15302|890|790"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սփրեյ ջեռոցի և գազօջախի համար «Սանիտա» հակայուղ 500մլ",
-    "old": 890,
-    "new": 740,
-    "pct": 17,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1028026.png",
-    "url": "https://yerevan-city.am/shop/product-details/17670",
-    "key": "Yerevan City|id:17670|890|740"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կոմպոտ «Արտֆուդ» հոնի 1լ",
-    "old": 890,
-    "new": 790,
-    "pct": 11,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1042131.png",
-    "url": "https://yerevan-city.am/shop/product-details/20380",
-    "key": "Yerevan City|id:20380|890|790"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կոմպոտ «Արարատ» սերկևիլի 1լ",
-    "old": 890,
-    "new": 770,
-    "pct": 13,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1048797.png",
-    "url": "https://yerevan-city.am/shop/product-details/23499",
-    "key": "Yerevan City|id:23499|890|770"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Թղթե սրբիչ «Պապիրոնե» եռաշերտ 2հտ",
-    "old": 890,
-    "new": 640,
-    "pct": 28,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1100739.png",
-    "url": "https://yerevan-city.am/shop/product-details/25422",
-    "key": "Yerevan City|id:25422|890|640"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ատամի խոզանակ «Դաս Էքսպերտեն» բիո",
-    "old": 890,
-    "new": 760,
-    "pct": 15,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1106120.png",
-    "url": "https://yerevan-city.am/shop/product-details/48691",
-    "key": "Yerevan City|id:48691|890|760"
-   },
-   {
-    "store": "Yerevan City",
     "title": "Կարագ սերուցքային «Բ.Կրինկա» ա/աղ 82.5% 180գր",
     "old": 890,
     "new": 620,
@@ -14400,7 +14290,7 @@
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-25T17:47:23.414868+04:00",
+ "last_publish": "2026-12-25T18:02:38.778232+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -14413,5 +14303,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-25 17:3"
+ "last_slot": "2026-12-25 18:0"
 }
