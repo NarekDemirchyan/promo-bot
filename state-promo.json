@@ -12001,122 +12001,14 @@
    "Yerevan City|id:195952|13990|9990": "2027-02-24",
    "Yerevan City|id:197995|11990|8389": "2027-02-24",
    "Yerevan City|id:3331|10990|8990": "2027-02-24",
-   "Yerevan City|id:194286|9590|990": "2027-02-24"
+   "Yerevan City|id:194286|9590|990": "2027-02-24",
+   "Yerevan City|id:101046|8990|5990": "2027-02-24",
+   "Yerevan City|id:159030|8690|2990": "2027-02-24"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Ամանորյա զարդարանք «Տոնածառ» միջին",
-    "old": 250,
-    "new": 125,
-    "pct": 50,
-    "until": "27.12.2026",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1001974.png",
-    "url": "https://yerevan-city.am/shop/product-details/24024",
-    "key": "Yerevan City|id:24024|250|125"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ամանորյա զարդարանք «Տարվա խորհրդանիշ» 32x38սմ",
-    "old": 250,
-    "new": 125,
-    "pct": 50,
-    "until": "27.12.2026",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1058814.png",
-    "url": "https://yerevan-city.am/shop/product-details/24059",
-    "key": "Yerevan City|id:24059|250|125"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Եզրակ ամանորյա «Պատկերներ» զսպանակով",
-    "old": 250,
-    "new": 125,
-    "pct": 50,
-    "until": "27.12.2026",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1008017.png",
-    "url": "https://yerevan-city.am/shop/product-details/32412",
-    "key": "Yerevan City|id:32412|250|125"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ամանորյա գրիչ «Պատկերներ» 10գույյն",
-    "old": 250,
-    "new": 125,
-    "pct": 50,
-    "until": "27.12.2026",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179424.png",
-    "url": "https://yerevan-city.am/shop/product-details/195619",
-    "key": "Yerevan City|id:195619|250|125"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Շերտավոր խմոր հնդկահավի նրբերշիկով 90գր",
-    "old": 240,
-    "new": 110,
-    "pct": 54,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/9001420.png",
-    "url": "https://yerevan-city.am/shop/product-details/159748",
-    "key": "Yerevan City|id:159748|240|110"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Թղթապանակ սևեռակով Ա4 «Ստամմ»",
-    "old": 220,
-    "new": 90,
-    "pct": 59,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1143387.png",
-    "url": "https://yerevan-city.am/shop/product-details/112939",
-    "key": "Yerevan City|id:112939|220|90"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ամանորյա փայլ, կանաչ 11սմ 2մ",
-    "old": 220,
-    "new": 110,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1010549.png",
-    "url": "https://yerevan-city.am/shop/product-details/24776",
-    "key": "Yerevan City|id:24776|220|110"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ամանորյա փայլ, փաթիլներով 8սմ 2մ",
-    "old": 220,
-    "new": 110,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1013582.png",
-    "url": "https://yerevan-city.am/shop/product-details/24779",
-    "key": "Yerevan City|id:24779|220|110"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ամանորյա փայլ, սպիտակ եզրերով 11սմ 2մ",
-    "old": 220,
-    "new": 110,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1074888.png",
-    "url": "https://yerevan-city.am/shop/product-details/25058",
-    "key": "Yerevan City|id:25058|220|110"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ամանորյա փայլ 9սմ",
-    "old": 220,
-    "new": 110,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1029754.png",
-    "url": "https://yerevan-city.am/shop/product-details/65007",
-    "key": "Yerevan City|id:65007|220|110"
-   },
    {
     "store": "Yerevan City",
     "title": "Ամանորյա փայլ, ճտքակոշիկներով 8սմ",
@@ -12611,12 +12503,34 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178058.png",
     "url": "https://yerevan-city.am/shop/product-details/194286",
     "key": "Yerevan City|id:194286|9590|990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սաղմոնի ֆիլե թույլ աղի «Այս Բերգ» 300գր",
+    "old": 8990,
+    "new": 5990,
+    "pct": 33,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1135934.png",
+    "url": "https://yerevan-city.am/shop/product-details/101046",
+    "key": "Yerevan City|id:101046|8990|5990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հավաքածու «Լավ» 4x100մլ",
+    "old": 8690,
+    "new": 2990,
+    "pct": 66,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1156690.png",
+    "url": "https://yerevan-city.am/shop/product-details/159030",
+    "key": "Yerevan City|id:159030|8690|2990"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-26T21:19:33.477981+04:00",
+ "last_publish": "2026-12-26T21:32:54.968174+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -12625,9 +12539,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 10,
+ "city_page": 11,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-26 21:1"
+ "last_slot": "2026-12-26 21:2"
 }
