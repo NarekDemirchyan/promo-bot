@@ -4511,7 +4511,8 @@
    "SAS|id:31233|22900|19450": "2027-01-03",
    "SAS|id:724818|11300|5650": "2027-01-03",
    "SAS|id:79408|7600|6050": "2027-01-03",
-   "SAS|id:31328|17700|15300": "2027-01-03"
+   "SAS|id:31328|17700|15300": "2027-01-03",
+   "SAS|id:925703|860|690": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -11739,11 +11740,27 @@
    "Yerevan City|id:101090|550|275": "2027-02-24",
    "Yerevan City|id:101092|550|275": "2027-02-24",
    "Yerevan City|id:166397|550|190": "2027-02-24",
-   "Yerevan City|id:14618|530|445": "2027-02-24"
+   "Yerevan City|id:14618|530|445": "2027-02-24",
+   "Yerevan City|id:1762|490|390": "2027-02-24",
+   "Yerevan City|id:9208|490|270": "2027-02-24",
+   "Yerevan City|id:10050|490|340": "2027-02-24"
   }
  },
  "queues": {
-  "SAS": [],
+  "SAS": [
+   {
+    "store": "SAS",
+    "title": "Ըմպելիք արքայախնձորի և կոկոսի «Sunich Pinacolada» 1լ",
+    "old": 860,
+    "new": 690,
+    "pct": 20,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/sok/925703/",
+    "unit": "",
+    "key": "SAS|id:925703|860|690"
+   }
+  ],
   "Yerevan City": [
    {
     "store": "Yerevan City",
@@ -13097,6 +13114,39 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1047505.png",
     "url": "https://yerevan-city.am/shop/product-details/14618",
     "key": "Yerevan City|id:14618|530|445"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Խոհանոցային սրբիչ վաֆլենման 38x66սմ",
+    "old": 490,
+    "new": 390,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1064799.png",
+    "url": "https://yerevan-city.am/shop/product-details/1762",
+    "key": "Yerevan City|id:1762|490|390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Լվացարանի փական, ռետինե 4հտ",
+    "old": 490,
+    "new": 270,
+    "pct": 45,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1086596.png",
+    "url": "https://yerevan-city.am/shop/product-details/9208",
+    "key": "Yerevan City|id:9208|490|270"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թեյի բաժակ կարճ 1հտ",
+    "old": 490,
+    "new": 340,
+    "pct": 31,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1082765.png",
+    "url": "https://yerevan-city.am/shop/product-details/10050",
+    "key": "Yerevan City|id:10050|490|340"
    }
   ]
  },
@@ -13111,7 +13161,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 166,
+ "city_page": 167,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
