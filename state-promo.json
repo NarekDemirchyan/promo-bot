@@ -11900,122 +11900,14 @@
    "Yerevan City|id:172569|350|250": "2027-02-24",
    "Yerevan City|id:174223|350|175": "2027-02-24",
    "Yerevan City|id:180121|350|175": "2027-02-24",
-   "Yerevan City|id:180327|350|175": "2027-02-24"
+   "Yerevan City|id:180327|350|175": "2027-02-24",
+   "Yerevan City|id:23208|350|310": "2027-02-24",
+   "Yerevan City|id:23210|350|310": "2027-02-24"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղալիք «Պեգաս կառքով» մարգարտե 1հտ",
-    "old": 490,
-    "new": 245,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1148688.png",
-    "url": "https://yerevan-city.am/shop/product-details/128873",
-    "key": "Yerevan City|id:128873|490|245"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գազ.ըմպելիք «Մաունթին Դյու» ցիտ.պայթ. թ/տ 330մլ",
-    "old": 490,
-    "new": 390,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1147651.png",
-    "url": "https://yerevan-city.am/shop/product-details/127758",
-    "key": "Yerevan City|id:127758|490|390"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գազավորված ըմպելիք «7 Ափ» մոխիտո թ/տ 330մլ",
-    "old": 490,
-    "new": 390,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175334.png",
-    "url": "https://yerevan-city.am/shop/product-details/191607",
-    "key": "Yerevan City|id:191607|490|390"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գազ.ըմպելիք «Չերնոգոլովկա» Մոխ.մանգո-ելակ 1լ",
-    "old": 490,
-    "new": 295,
-    "pct": 40,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178123.png",
-    "url": "https://yerevan-city.am/shop/product-details/194354",
-    "key": "Yerevan City|id:194354|490|295"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գազ.ըմպելիք «Չերնոգոլովկա» Մոխ.լայմ-անանուխ 1լ",
-    "old": 490,
-    "new": 295,
-    "pct": 40,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178127.png",
-    "url": "https://yerevan-city.am/shop/product-details/194358",
-    "key": "Yerevan City|id:194358|490|295"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կրեմ-օճառ «Ֆաքս» ելակ և կրեմ 4x70գր",
-    "old": 490,
-    "new": 440,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178131.png",
-    "url": "https://yerevan-city.am/shop/product-details/194361",
-    "key": "Yerevan City|id:194361|490|440"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կրեմ-օճառ «Ֆաքս» մանգո և կրեմ 4x70գր",
-    "old": 490,
-    "new": 440,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178132.png",
-    "url": "https://yerevan-city.am/shop/product-details/194362",
-    "key": "Yerevan City|id:194362|490|440"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կրեմ-օճառ «Ֆաքս» ամռան գրկում 4x70գր",
-    "old": 490,
-    "new": 440,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178133.png",
-    "url": "https://yerevan-city.am/shop/product-details/194363",
-    "key": "Yerevan City|id:194363|490|440"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղ. «Պայուսակ» բորդո, թավշյա 8սմ",
-    "old": 490,
-    "new": 245,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179298.png",
-    "url": "https://yerevan-city.am/shop/product-details/195490",
-    "key": "Yerevan City|id:195490|490|245"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղ. «Պայուսակ» կարմիր, թավշյա 8սմ",
-    "old": 490,
-    "new": 245,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179299.png",
-    "url": "https://yerevan-city.am/shop/product-details/195491",
-    "key": "Yerevan City|id:195491|490|245"
-   },
    {
     "store": "Yerevan City",
     "title": "Տոնածառի խաղ. «Պայուսակ» ոսկ. թավշյա 8սմ",
@@ -13346,12 +13238,34 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174041.png",
     "url": "https://yerevan-city.am/shop/product-details/180327",
     "key": "Yerevan City|id:180327|350|175"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գազավորված ըմպելիք «Սպրայտ» ա/տ 0.25լ",
+    "old": 350,
+    "new": 310,
+    "pct": 11,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1041407.png",
+    "url": "https://yerevan-city.am/shop/product-details/23208",
+    "key": "Yerevan City|id:23208|350|310"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գազավորված ըմպելիք «Ֆանտա» նարինջ ա/տ 0.25լ",
+    "old": 350,
+    "new": 310,
+    "pct": 11,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1047076.png",
+    "url": "https://yerevan-city.am/shop/product-details/23210",
+    "key": "Yerevan City|id:23210|350|310"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-26T15:47:23.133656+04:00",
+ "last_publish": "2026-12-26T16:02:45.919391+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13360,9 +13274,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 185,
+ "city_page": 186,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-26 15:3"
+ "last_slot": "2026-12-26 16:0"
 }
