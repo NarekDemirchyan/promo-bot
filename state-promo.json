@@ -11751,24 +11751,19 @@
    "Yerevan City|id:79083|490|245": "2027-02-24",
    "Yerevan City|id:94363|490|95": "2027-02-24",
    "Yerevan City|id:100913|490|245": "2027-02-24",
-   "Yerevan City|id:100914|490|245": "2027-02-24"
+   "Yerevan City|id:100914|490|245": "2027-02-24",
+   "Yerevan City|id:175681|490|245": "2027-02-24",
+   "Yerevan City|id:174698|490|245": "2027-02-24",
+   "Yerevan City|id:173313|490|440": "2027-02-24",
+   "Yerevan City|id:173312|490|440": "2027-02-24",
+   "Yerevan City|id:166095|490|245": "2027-02-24",
+   "Yerevan City|id:161367|490|245": "2027-02-24",
+   "Yerevan City|id:128873|490|245": "2027-02-24",
+   "Yerevan City|id:127758|490|390": "2027-02-24"
   }
  },
  "queues": {
-  "SAS": [
-   {
-    "store": "SAS",
-    "title": "Ըմպելիք արքայախնձորի և կոկոսի «Sunich Pinacolada» 1լ",
-    "old": 860,
-    "new": 690,
-    "pct": 20,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/sok/925703/",
-    "unit": "",
-    "key": "SAS|id:925703|860|690"
-   }
-  ],
+  "SAS": [],
   "Yerevan City": [
    {
     "store": "Yerevan City",
@@ -13133,12 +13128,100 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1135807.png",
     "url": "https://yerevan-city.am/shop/product-details/100914",
     "key": "Yerevan City|id:100914|490|245"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Կոն» բորդո, թավշյա 14սմ",
+    "old": 490,
+    "new": 245,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169302.png",
+    "url": "https://yerevan-city.am/shop/product-details/175681",
+    "key": "Yerevan City|id:175681|490|245"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Ձի ճոճաթոռով» արծաթափայլ",
+    "old": 490,
+    "new": 245,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168302.png",
+    "url": "https://yerevan-city.am/shop/product-details/174698",
+    "key": "Yerevan City|id:174698|490|245"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կրեմ-օճառ «Ֆաքս» ավոկադո և կրեմ 4x70գր",
+    "old": 490,
+    "new": 440,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1166914.png",
+    "url": "https://yerevan-city.am/shop/product-details/173313",
+    "key": "Yerevan City|id:173313|490|440"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կրեմ-օճառ «Ֆաքս» նուշի կաթ 4x70գր",
+    "old": 490,
+    "new": 440,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1166913.png",
+    "url": "https://yerevan-city.am/shop/product-details/173312",
+    "key": "Yerevan City|id:173312|490|440"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Յոգուրտ հունական «Գրեկո» ա/շ 2% 310գր",
+    "old": 490,
+    "new": 245,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1161786.png",
+    "url": "https://yerevan-city.am/shop/product-details/166095",
+    "key": "Yerevan City|id:166095|490|245"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառ լույսով, փայտե տակդիրով 22սմ",
+    "old": 490,
+    "new": 245,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1158985.png",
+    "url": "https://yerevan-city.am/shop/product-details/161367",
+    "key": "Yerevan City|id:161367|490|245"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Պեգաս կառքով» մարգարտե 1հտ",
+    "old": 490,
+    "new": 245,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1148688.png",
+    "url": "https://yerevan-city.am/shop/product-details/128873",
+    "key": "Yerevan City|id:128873|490|245"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գազ.ըմպելիք «Մաունթին Դյու» ցիտ.պայթ. թ/տ 330մլ",
+    "old": 490,
+    "new": 390,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1147651.png",
+    "url": "https://yerevan-city.am/shop/product-details/127758",
+    "key": "Yerevan City|id:127758|490|390"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-26T11:32:34.202704+04:00",
+ "last_publish": "2026-12-26T11:47:33.721055+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13147,9 +13230,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 168,
+ "city_page": 169,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-26 11:2"
+ "last_slot": "2026-12-26 11:3"
 }
