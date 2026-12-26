@@ -12055,56 +12055,11 @@
  },
  "queues": {
   "SAS": [],
-  "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Սփռոց հայկ․ավանդ․նախշով 40x140սմ+անձեռոցիկ 6հտ",
-    "old": 3750,
-    "new": 2790,
-    "pct": 26,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1098921.png",
-    "url": "https://yerevan-city.am/shop/product-details/97415",
-    "key": "Yerevan City|id:97415|3750|2790"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Եղեսպակ կգ",
-    "old": 3690,
-    "new": 2790,
-    "pct": 24,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1156256.png",
-    "url": "https://yerevan-city.am/shop/product-details/158618",
-    "key": "Yerevan City|id:158618|3690|2790"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Խոզի թարմ չալաղաջ կգ (տեղական)",
-    "old": 3690,
-    "new": 3290,
-    "pct": 11,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/9000916.png",
-    "url": "https://yerevan-city.am/shop/product-details/62869",
-    "key": "Yerevan City|id:62869|3690|3290"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Խոզի թարմ մատ կգ (տեղական)",
-    "old": 3690,
-    "new": 3290,
-    "pct": 11,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/9000917.png",
-    "url": "https://yerevan-city.am/shop/product-details/62870",
-    "key": "Yerevan City|id:62870|3690|3290"
-   }
-  ]
+  "Yerevan City": []
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-27T02:32:34.256964+04:00",
+ "last_publish": "2026-12-27T02:47:24.596351+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -12113,9 +12068,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 33,
+ "city_page": 34,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-27 02:2"
+ "last_slot": "2026-12-27 02:3"
 }
