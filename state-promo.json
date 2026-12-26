@@ -12003,122 +12003,15 @@
    "Yerevan City|id:3331|10990|8990": "2027-02-24",
    "Yerevan City|id:194286|9590|990": "2027-02-24",
    "Yerevan City|id:101046|8990|5990": "2027-02-24",
-   "Yerevan City|id:159030|8690|2990": "2027-02-24"
+   "Yerevan City|id:159030|8690|2990": "2027-02-24",
+   "Yerevan City|id:111324|8690|7990": "2027-02-24",
+   "Yerevan City|id:28800|8490|6090": "2027-02-24",
+   "Yerevan City|id:180563|8490|7450": "2027-02-24"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Ամանորյա փայլ, ճտքակոշիկներով 8սմ",
-    "old": 220,
-    "new": 110,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1148355.png",
-    "url": "https://yerevan-city.am/shop/product-details/128549",
-    "key": "Yerevan City|id:128549|220|110"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սպունգ սպասքի համար «Ֆրեկեն Բոկ» Սոլո 1հտ",
-    "old": 210,
-    "new": 175,
-    "pct": 17,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1025604.png",
-    "url": "https://yerevan-city.am/shop/product-details/6605",
-    "key": "Yerevan City|id:6605|210|175"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Խմորիչ «Ֆարիման» 85գր",
-    "old": 210,
-    "new": 190,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1082503.png",
-    "url": "https://yerevan-city.am/shop/product-details/8472",
-    "key": "Yerevan City|id:8472|210|190"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Օճառ «Տեո» Բուկետ, էկզոտիկ 70գր",
-    "old": 210,
-    "new": 170,
-    "pct": 19,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1070816.png",
-    "url": "https://yerevan-city.am/shop/product-details/8075",
-    "key": "Yerevan City|id:8075|210|170"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Օճառ «Տեո» Բուկետ, միստիկ 70գր",
-    "old": 210,
-    "new": 170,
-    "pct": 19,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1037775.png",
-    "url": "https://yerevan-city.am/shop/product-details/12365",
-    "key": "Yerevan City|id:12365|210|170"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գրատախտակի մագնիսներ «Հաոշու» Սմայլ 8հտ",
-    "old": 190,
-    "new": 90,
-    "pct": 53,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1172180.png",
-    "url": "https://yerevan-city.am/shop/product-details/178483",
-    "key": "Yerevan City|id:178483|190|90"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ամանորյա գրիչ գելային «Պատկերներ»",
-    "old": 190,
-    "new": 95,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167381.png",
-    "url": "https://yerevan-city.am/shop/product-details/173783",
-    "key": "Yerevan City|id:173783|190|95"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ամանորյա զարդարանք կտորից 2.5x270սմ 1հտ",
-    "old": 190,
-    "new": 95,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1135801.png",
-    "url": "https://yerevan-city.am/shop/product-details/100908",
-    "key": "Yerevan City|id:100908|190|95"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Պանրիկ ջնար. «Մինսկայա մարկա» կակաո 23% 45գր",
-    "old": 190,
-    "new": 80,
-    "pct": 58,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1131136.png",
-    "url": "https://yerevan-city.am/shop/product-details/94419",
-    "key": "Yerevan City|id:94419|190|80"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Պանրիկ ջնար. «Մինսկայա մարկա» վանիլ 23% 45գր",
-    "old": 190,
-    "new": 80,
-    "pct": 58,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1131135.png",
-    "url": "https://yerevan-city.am/shop/product-details/94418",
-    "key": "Yerevan City|id:94418|190|80"
-   },
    {
     "store": "Yerevan City",
     "title": "Ամանորյա զարդարանք «Ճտքակոշիկ» թավշյա, փոքր",
@@ -12525,12 +12418,45 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1156690.png",
     "url": "https://yerevan-city.am/shop/product-details/159030",
     "key": "Yerevan City|id:159030|8690|2990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շոկոլադե կոնֆետներ «Սորինի» մանուշակագույն կգ",
+    "old": 8690,
+    "new": 7990,
+    "pct": 8,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1142205.png",
+    "url": "https://yerevan-city.am/shop/product-details/111324",
+    "key": "Yerevan City|id:111324|8690|7990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մեխակ կգ",
+    "old": 8490,
+    "new": 6090,
+    "pct": 28,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1038719.png",
+    "url": "https://yerevan-city.am/shop/product-details/28800",
+    "key": "Yerevan City|id:28800|8490|6090"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Քացախ-բալզամիկ «Ջ.Ջուստի» ոսկի 2 օրգանիկ 250մլ",
+    "old": 8490,
+    "new": 7450,
+    "pct": 12,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174295.png",
+    "url": "https://yerevan-city.am/shop/product-details/180563",
+    "key": "Yerevan City|id:180563|8490|7450"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-26T21:32:54.968174+04:00",
+ "last_publish": "2026-12-26T21:47:17.883429+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -12539,9 +12465,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 11,
+ "city_page": 12,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-26 21:2"
+ "last_slot": "2026-12-26 21:3"
 }
