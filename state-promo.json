@@ -11563,122 +11563,15 @@
    "Yerevan City|id:180464|690|540": "2027-02-24",
    "Yerevan City|id:180465|690|540": "2027-02-24",
    "Yerevan City|id:180466|690|540": "2027-02-24",
-   "Yerevan City|id:180467|690|540": "2027-02-24"
+   "Yerevan City|id:180467|690|540": "2027-02-24",
+   "Yerevan City|id:192704|690|345": "2027-02-24",
+   "Yerevan City|id:192951|690|590": "2027-02-24",
+   "Yerevan City|id:196222|690|450": "2027-02-24"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Բիսքվիթ «7 դեյս» կակաո 5x30գր",
-    "old": 790,
-    "new": 630,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1045388.png",
-    "url": "https://yerevan-city.am/shop/product-details/1299",
-    "key": "Yerevan City|id:1299|790|630"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սպագետտի «Ռեջիա» Վերմիչելի №17 500գր",
-    "old": 790,
-    "new": 670,
-    "pct": 15,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1040184.png",
-    "url": "https://yerevan-city.am/shop/product-details/67",
-    "key": "Yerevan City|t:սպագետտի «ռեջիա» վերմիչելի №17 500գր|790|670"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մայոնեզ «Պրիմո» դասական 50.5% 850գր",
-    "old": 780,
-    "new": 685,
-    "pct": 12,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1163920.png",
-    "url": "https://yerevan-city.am/shop/product-details/170185",
-    "key": "Yerevan City|id:170185|780|685"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Քամած մածուն «Թամարա» 7% 350գր",
-    "old": 780,
-    "new": 690,
-    "pct": 12,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1152304.png",
-    "url": "https://yerevan-city.am/shop/product-details/132887",
-    "key": "Yerevan City|id:132887|780|690"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Աջիկա «Գուրմե Լաբ» կծու 200գր",
-    "old": 780,
-    "new": 710,
-    "pct": 9,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1147153.png",
-    "url": "https://yerevan-city.am/shop/product-details/117158",
-    "key": "Yerevan City|id:117158|780|710"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մարինացված եգիպտացորեն «Օտ Գուրմանա» պատիճով370մ",
-    "old": 780,
-    "new": 675,
-    "pct": 13,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1137625.png",
-    "url": "https://yerevan-city.am/shop/product-details/102767",
-    "key": "Yerevan City|id:102767|780|675"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Փաթիլներ-շոկոլադե օղակներ «Նեսթլե» Խրուտկա 210գր",
-    "old": 780,
-    "new": 610,
-    "pct": 22,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1044401.png",
-    "url": "https://yerevan-city.am/shop/product-details/17583",
-    "key": "Yerevan City|id:17583|780|610"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սմբուկի խավիար «Արտֆուդ» կծու 370գր",
-    "old": 780,
-    "new": 695,
-    "pct": 11,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1044101.png",
-    "url": "https://yerevan-city.am/shop/product-details/5106",
-    "key": "Yerevan City|id:5106|780|695"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կանաչ ոլոռ «ԱՊԳ» ա/տ 720գր",
-    "old": 780,
-    "new": 675,
-    "pct": 13,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1074945.png",
-    "url": "https://yerevan-city.am/shop/product-details/5049",
-    "key": "Yerevan City|id:5049|780|675"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սմբուկի խավիար «Արտֆուդ» 360գր",
-    "old": 780,
-    "new": 695,
-    "pct": 11,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1053273.png",
-    "url": "https://yerevan-city.am/shop/product-details/2466",
-    "key": "Yerevan City|id:2466|780|695"
-   },
    {
     "store": "Yerevan City",
     "title": "Աղբի պարկեր «Վորտեքս» ձգաններով, նարդոս 60լ 10հտ",
@@ -13735,12 +13628,45 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174193.png",
     "url": "https://yerevan-city.am/shop/product-details/180467",
     "key": "Yerevan City|id:180467|690|540"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գազավորված ըմպելիք «Ֆանտա» մանգո թ/տ 330մլ",
+    "old": 690,
+    "new": 345,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176388.png",
+    "url": "https://yerevan-city.am/shop/product-details/192704",
+    "key": "Yerevan City|id:192704|690|345"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գարեջուր «Վելտինս» Պլիսեներ, բաց ա/տ 0.33լ",
+    "old": 690,
+    "new": 590,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176696.png",
+    "url": "https://yerevan-city.am/shop/product-details/192951",
+    "key": "Yerevan City|id:192951|690|590"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մոմ տոնական «Ձմեռ Պապ» 5.5սմ",
+    "old": 690,
+    "new": 450,
+    "pct": 35,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181332.png",
+    "url": "https://yerevan-city.am/shop/product-details/196222",
+    "key": "Yerevan City|id:196222|690|450"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-26T05:01:44.625376+04:00",
+ "last_publish": "2026-12-26T05:16:40.541468+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13753,5 +13679,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-26 05:0"
+ "last_slot": "2026-12-26 05:1"
 }
