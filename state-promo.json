@@ -12015,7 +12015,8 @@
    "Yerevan City|id:180497|7490|5240": "2027-02-24",
    "Yerevan City|id:172729|7000|5980": "2027-02-24",
    "Yerevan City|id:4683|6890|6470": "2027-02-24",
-   "Yerevan City|id:3631|6830|6050": "2027-02-24"
+   "Yerevan City|id:3631|6830|6050": "2027-02-24",
+   "Yerevan City|id:194346|6490|5390": "2027-02-24"
   }
  },
  "queues": {
@@ -12218,6 +12219,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1043048.png",
     "url": "https://yerevan-city.am/shop/product-details/3631",
     "key": "Yerevan City|id:3631|6830|6050"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոճակներ սպասք լվացող մեքենայի «Մեգա Քլին» 100հտ",
+    "old": 6490,
+    "new": 5390,
+    "pct": 17,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178114.png",
+    "url": "https://yerevan-city.am/shop/product-details/194346",
+    "key": "Yerevan City|id:194346|6490|5390"
    }
   ]
  },
@@ -12232,7 +12244,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 16,
+ "city_page": 17,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
