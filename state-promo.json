@@ -11834,122 +11834,15 @@
    "Yerevan City|id:131456|450|225": "2027-02-24",
    "Yerevan City|id:130526|450|130": "2027-02-24",
    "Yerevan City|id:130144|450|130": "2027-02-24",
-   "Yerevan City|id:128591|450|225": "2027-02-24"
+   "Yerevan City|id:128591|450|225": "2027-02-24",
+   "Yerevan City|id:101013|450|225": "2027-02-24",
+   "Yerevan City|id:100569|450|225": "2027-02-24",
+   "Yerevan City|id:74689|450|225": "2027-02-24"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Բատոնչիկ պրոտ. «Բերգեն» սպ.շոկ-գետն.պրալ.ա/շ 50գր",
-    "old": 620,
-    "new": 590,
-    "pct": 5,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179064.png",
-    "url": "https://yerevan-city.am/shop/product-details/195254",
-    "key": "Yerevan City|id:195254|620|590"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Եգիպտացորեն քաղցր «Օտ Գուրմանա» 425մլ",
-    "old": 620,
-    "new": 495,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1113937.png",
-    "url": "https://yerevan-city.am/shop/product-details/69482",
-    "key": "Yerevan City|id:69482|620|495"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Թխվածքաբլիթ «Բահլսեն» Հիթ, շոկոլադե միջուկով 134գր",
-    "old": 610,
-    "new": 490,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1075162.png",
-    "url": "https://yerevan-city.am/shop/product-details/18708",
-    "key": "Yerevan City|id:18708|610|490"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Անձեռոցիկներ «Սիլկ Սոֆթ» եռաշերտ 150հտ",
-    "old": 610,
-    "new": 450,
-    "pct": 26,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1068428.png",
-    "url": "https://yerevan-city.am/shop/product-details/4655",
-    "key": "Yerevan City|id:4655|610|450"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կաթ «Բաբուշկինա Կրինկա» ուլտրապաստերիզացված 1.5% 1լ",
-    "old": 590,
-    "new": 470,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1113199.png",
-    "url": "https://yerevan-city.am/shop/product-details/68217",
-    "key": "Yerevan City|id:68217|590|470"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Թթվասեր «Մինսկայա մարկա» 18% 380գր",
-    "old": 590,
-    "new": 520,
-    "pct": 12,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181538.png",
-    "url": "https://yerevan-city.am/shop/product-details/196429",
-    "key": "Yerevan City|id:196429|590|520"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սերուցք «Մինսկայա մարկա» 20% 200գր",
-    "old": 590,
-    "new": 490,
-    "pct": 17,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182801.png",
-    "url": "https://yerevan-city.am/shop/product-details/197547",
-    "key": "Yerevan City|id:197547|590|490"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ալիքաձև կտրիչ, փայտե բռնակով 334",
-    "old": 590,
-    "new": 390,
-    "pct": 34,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1055633.png",
-    "url": "https://yerevan-city.am/shop/product-details/19064",
-    "key": "Yerevan City|id:19064|590|390"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառ փայտե տակդիրով 33սմ",
-    "old": 590,
-    "new": 295,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1084041.png",
-    "url": "https://yerevan-city.am/shop/product-details/23690",
-    "key": "Yerevan City|id:23690|590|295"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Շամպինիոն «Կրասնայա Լինիյա» կտրատած 400գր",
-    "old": 590,
-    "new": 295,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1152227.png",
-    "url": "https://yerevan-city.am/shop/product-details/132810",
-    "key": "Yerevan City|id:132810|590|295"
-   },
    {
     "store": "Yerevan City",
     "title": "Սրբիչ ամանորյա «Երևան Սիթի» 40х60սմ",
@@ -13522,12 +13415,45 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1148396.png",
     "url": "https://yerevan-city.am/shop/product-details/128591",
     "key": "Yerevan City|id:128591|450|225"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք փափուկ «Թզուկ» կարմիր 14սմ",
+    "old": 450,
+    "new": 225,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1135907.png",
+    "url": "https://yerevan-city.am/shop/product-details/101013",
+    "key": "Yerevan City|id:101013|450|225"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա զարդարանք կտորից, տարբեր 6.3սմ 2.7մ",
+    "old": 450,
+    "new": 225,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1033536.png",
+    "url": "https://yerevan-city.am/shop/product-details/100569",
+    "key": "Yerevan City|id:100569|450|225"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա կպչու՝ պատուհանի համար 183-Ց86",
+    "old": 450,
+    "new": 225,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1117630.png",
+    "url": "https://yerevan-city.am/shop/product-details/74689",
+    "key": "Yerevan City|id:74689|450|225"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-26T13:17:57.482238+04:00",
+ "last_publish": "2026-12-26T13:31:23.012675+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13536,9 +13462,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 175,
+ "city_page": 176,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-26 13:1"
+ "last_slot": "2026-12-26 13:2"
 }
