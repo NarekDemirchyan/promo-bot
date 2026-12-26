@@ -4519,7 +4519,12 @@
    "SAS|id:84553|6002690|2550": "2027-01-03",
    "SAS|id:611378|4990|3990": "2027-01-11",
    "SAS|id:129669|890|630": "2027-01-03",
-   "SAS|id:6661|5870|4590": "2027-01-11"
+   "SAS|id:6661|5870|4590": "2027-01-11",
+   "SAS|id:969762|4550|3180": "2027-01-18",
+   "SAS|id:964048|1290|640": "2027-01-18",
+   "SAS|id:540240|9950|6960": "2027-01-18",
+   "SAS|id:228108|1290|640": "2027-01-18",
+   "SAS|id:41244|1950|970": "2027-01-18"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -11876,122 +11881,77 @@
    "Yerevan City|id:196426|390|95": "2027-02-24",
    "Yerevan City|id:196428|390|95": "2027-02-24",
    "Yerevan City|id:72877|390|195": "2027-02-24",
-   "Yerevan City|id:72911|390|195": "2027-02-24"
+   "Yerevan City|id:72911|390|195": "2027-02-24",
+   "Yerevan City|id:96297|365|295": "2027-02-24",
+   "Yerevan City|id:17114|360|290": "2027-02-24",
+   "Yerevan City|id:196984|350|175": "2027-02-24",
+   "Yerevan City|id:196592|350|175": "2027-02-24"
   }
  },
  "queues": {
-  "SAS": [],
+  "SAS": [
+   {
+    "store": "SAS",
+    "title": "Շուրթերի փայլերի հավաքածու «Baylis & Harding» 3 հատ",
+    "old": 4550,
+    "new": 3180,
+    "pct": 30,
+    "until": "15.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/vse_dlya_gub/969762/",
+    "unit": "",
+    "key": "SAS|id:969762|4550|3180"
+   },
+   {
+    "store": "SAS",
+    "title": "Ամանորյա խաղալիք 1 հատ",
+    "old": 1290,
+    "new": 640,
+    "pct": 50,
+    "until": "15.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/elochnye_igrushki/964048/",
+    "unit": "",
+    "key": "SAS|id:964048|1290|640"
+   },
+   {
+    "store": "SAS",
+    "title": "Ամանորյա մատուցաման 6 հատ",
+    "old": 9950,
+    "new": 6960,
+    "pct": 30,
+    "until": "15.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/blyudnitsa_tarelka_podnos/540240/",
+    "unit": "",
+    "key": "SAS|id:540240|9950|6960"
+   },
+   {
+    "store": "SAS",
+    "title": "Ամանորյա խաղալիք 1հատ",
+    "old": 1290,
+    "new": 640,
+    "pct": 50,
+    "until": "15.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/elochnye_igrushki/228108/",
+    "unit": "",
+    "key": "SAS|id:228108|1290|640"
+   },
+   {
+    "store": "SAS",
+    "title": "Տոնածառի գագաթ 1 հատ",
+    "old": 1950,
+    "new": 970,
+    "pct": 50,
+    "until": "15.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/41244/",
+    "unit": "",
+    "key": "SAS|id:41244|1950|970"
+   }
+  ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Յոգուրտ «Բ.Կրինկա» Զվոնկա դեղձ-մարակույա 2%310գր",
-    "old": 490,
-    "new": 245,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1121376.png",
-    "url": "https://yerevan-city.am/shop/product-details/79083",
-    "key": "Yerevan City|id:79083|490|245"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կեֆիր «Մինսկայա մարկա» 3.2% 900գր",
-    "old": 490,
-    "new": 95,
-    "pct": 81,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1131080.png",
-    "url": "https://yerevan-city.am/shop/product-details/94363",
-    "key": "Yerevan City|id:94363|490|95"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղալիք «Նվերի տուփ» կարմ.փայլերով 6սմ",
-    "old": 490,
-    "new": 245,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1135806.png",
-    "url": "https://yerevan-city.am/shop/product-details/100913",
-    "key": "Yerevan City|id:100913|490|245"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղալիք «Նվերի տուփ» ոսկ.փայլերով 6սմ",
-    "old": 490,
-    "new": 245,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1135807.png",
-    "url": "https://yerevan-city.am/shop/product-details/100914",
-    "key": "Yerevan City|id:100914|490|245"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղալիք «Կոն» բորդո, թավշյա 14սմ",
-    "old": 490,
-    "new": 245,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169302.png",
-    "url": "https://yerevan-city.am/shop/product-details/175681",
-    "key": "Yerevan City|id:175681|490|245"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղալիք «Ձի ճոճաթոռով» արծաթափայլ",
-    "old": 490,
-    "new": 245,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168302.png",
-    "url": "https://yerevan-city.am/shop/product-details/174698",
-    "key": "Yerevan City|id:174698|490|245"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կրեմ-օճառ «Ֆաքս» ավոկադո և կրեմ 4x70գր",
-    "old": 490,
-    "new": 440,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1166914.png",
-    "url": "https://yerevan-city.am/shop/product-details/173313",
-    "key": "Yerevan City|id:173313|490|440"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կրեմ-օճառ «Ֆաքս» նուշի կաթ 4x70գր",
-    "old": 490,
-    "new": 440,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1166913.png",
-    "url": "https://yerevan-city.am/shop/product-details/173312",
-    "key": "Yerevan City|id:173312|490|440"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Յոգուրտ հունական «Գրեկո» ա/շ 2% 310գր",
-    "old": 490,
-    "new": 245,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1161786.png",
-    "url": "https://yerevan-city.am/shop/product-details/166095",
-    "key": "Yerevan City|id:166095|490|245"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառ լույսով, փայտե տակդիրով 22սմ",
-    "old": 490,
-    "new": 245,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1158985.png",
-    "url": "https://yerevan-city.am/shop/product-details/161367",
-    "key": "Yerevan City|id:161367|490|245"
-   },
    {
     "store": "Yerevan City",
     "title": "Տոնածառի խաղալիք «Պեգաս կառքով» մարգարտե 1հտ",
@@ -13223,12 +13183,56 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1097476.png",
     "url": "https://yerevan-city.am/shop/product-details/72911",
     "key": "Yerevan City|id:72911|390|195"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գարեջուր «Կոտայք» Մոսկովյան ա/տ 0.25լ",
+    "old": 365,
+    "new": 295,
+    "pct": 19,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1132307.png",
+    "url": "https://yerevan-city.am/shop/product-details/96297",
+    "key": "Yerevan City|id:96297|365|295"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Փաթեթավորման թուղթ «Մոդերն Դիլայթս» 70x100սմ",
+    "old": 360,
+    "new": 290,
+    "pct": 19,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1061674.png",
+    "url": "https://yerevan-city.am/shop/product-details/17114",
+    "key": "Yerevan City|id:17114|360|290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա զարդարանք կտորից, տարբեր 3.8x270սմ",
+    "old": 350,
+    "new": 175,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182229.png",
+    "url": "https://yerevan-city.am/shop/product-details/196984",
+    "key": "Yerevan City|id:196984|350|175"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Պատկերներ» փայլերով 15սմ",
+    "old": 350,
+    "new": 175,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181703.png",
+    "url": "https://yerevan-city.am/shop/product-details/196592",
+    "key": "Yerevan City|id:196592|350|175"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-26T15:17:42.553459+04:00",
+ "last_publish": "2026-12-26T15:35:01.768673+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13237,9 +13241,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 183,
+ "city_page": 184,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-26 15:1"
+ "last_slot": "2026-12-26 15:2"
 }
