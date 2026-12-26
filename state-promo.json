@@ -11960,122 +11960,15 @@
    "Yerevan City|id:23716|190|95": "2027-02-24",
    "Yerevan City|id:22528|190|95": "2027-02-24",
    "Yerevan City|id:10300|190|130": "2027-02-24",
-   "Yerevan City|id:10149|190|130": "2027-02-24"
+   "Yerevan City|id:10149|190|130": "2027-02-24",
+   "Yerevan City|id:40076|180|120": "2027-02-24",
+   "Yerevan City|id:94407|170|85": "2027-02-24",
+   "Yerevan City|id:11611|170|130": "2027-02-24"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղ. «Սունկ» սպիտակ 12սմ",
-    "old": 450,
-    "new": 130,
-    "pct": 71,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1150170.png",
-    "url": "https://yerevan-city.am/shop/product-details/130526",
-    "key": "Yerevan City|id:130526|450|130"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ամանորյա զարդարանք «Արմավենու ճյուղ» 2հտ",
-    "old": 450,
-    "new": 130,
-    "pct": 71,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1149914.png",
-    "url": "https://yerevan-city.am/shop/product-details/130144",
-    "key": "Yerevan City|id:130144|450|130"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղ. «Պատկեր» ֆլոմաստերներով ԼՀ138-23-129",
-    "old": 450,
-    "new": 225,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1148396.png",
-    "url": "https://yerevan-city.am/shop/product-details/128591",
-    "key": "Yerevan City|id:128591|450|225"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղալիք փափուկ «Թզուկ» կարմիր 14սմ",
-    "old": 450,
-    "new": 225,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1135907.png",
-    "url": "https://yerevan-city.am/shop/product-details/101013",
-    "key": "Yerevan City|id:101013|450|225"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ամանորյա զարդարանք կտորից, տարբեր 6.3սմ 2.7մ",
-    "old": 450,
-    "new": 225,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1033536.png",
-    "url": "https://yerevan-city.am/shop/product-details/100569",
-    "key": "Yerevan City|id:100569|450|225"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ամանորյա կպչու՝ պատուհանի համար 183-Ց86",
-    "old": 450,
-    "new": 225,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1117630.png",
-    "url": "https://yerevan-city.am/shop/product-details/74689",
-    "key": "Yerevan City|id:74689|450|225"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Թխվածքաբլիթ «Ռոշեն» Լովիտա, բրաունի կիտրոն 152գր",
-    "old": 420,
-    "new": 375,
-    "pct": 11,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174100.png",
-    "url": "https://yerevan-city.am/shop/product-details/180371",
-    "key": "Yerevan City|id:180371|420|375"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Թխվածքաբլիթ «Ռոշեն» Լովիտա, բրաունի կոկոս 152գր",
-    "old": 420,
-    "new": 375,
-    "pct": 11,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174099.png",
-    "url": "https://yerevan-city.am/shop/product-details/180370",
-    "key": "Yerevan City|id:180370|420|375"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Թխվածքաբլիթ «Ռոշեն» Լովիտա, բրաունի կակաո 152գր",
-    "old": 420,
-    "new": 375,
-    "pct": 11,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174098.png",
-    "url": "https://yerevan-city.am/shop/product-details/180369",
-    "key": "Yerevan City|id:180369|420|375"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մանանեխ «Կուխմաստեր» ռուսական ա/տ 210գր",
-    "old": 420,
-    "new": 370,
-    "pct": 12,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1111593.png",
-    "url": "https://yerevan-city.am/shop/product-details/64844",
-    "key": "Yerevan City|id:64844|420|370"
-   },
    {
     "store": "Yerevan City",
     "title": "Մանանեխ «Կուխմաստեր» դիժոնյան ա/տ 210գր",
@@ -13230,12 +13123,45 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1047402.png",
     "url": "https://yerevan-city.am/shop/product-details/10149",
     "key": "Yerevan City|id:10149|190|130"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հյութ «Սադի Պրիդոնյա» մուլտիֆրուտ ա/շ 0.2լ",
+    "old": 180,
+    "new": 120,
+    "pct": 33,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1070712.png",
+    "url": "https://yerevan-city.am/shop/product-details/40076",
+    "key": "Yerevan City|id:40076|180|120"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Յոգուրտ «Յոգուրու» ելակ 2.5% 125գր",
+    "old": 170,
+    "new": 85,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1131124.png",
+    "url": "https://yerevan-city.am/shop/product-details/94407",
+    "key": "Yerevan City|id:94407|170|85"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կիսել «Պրեստոն» լոռամիրգի 30գր",
+    "old": 170,
+    "new": 130,
+    "pct": 24,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1091885.png",
+    "url": "https://yerevan-city.am/shop/product-details/11611",
+    "key": "Yerevan City|id:11611|170|130"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-26T18:02:45.175905+04:00",
+ "last_publish": "2026-12-26T18:17:20.398545+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13244,9 +13170,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 195,
+ "city_page": 196,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-26 18:0"
+ "last_slot": "2026-12-26 18:1"
 }
