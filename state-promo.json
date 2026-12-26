@@ -12013,24 +12013,13 @@
    "Yerevan City|id:158900|7630|6490": "2027-02-24",
    "Yerevan City|id:18377|7620|6750": "2027-02-24",
    "Yerevan City|id:180497|7490|5240": "2027-02-24",
-   "Yerevan City|id:172729|7000|5980": "2027-02-24"
+   "Yerevan City|id:172729|7000|5980": "2027-02-24",
+   "Yerevan City|id:4683|6890|6470": "2027-02-24",
+   "Yerevan City|id:3631|6830|6050": "2027-02-24"
   }
  },
  "queues": {
-  "SAS": [
-   {
-    "store": "SAS",
-    "title": "Գինի կարմիր «Marani Khvanchkara» 0.75լ",
-    "old": 5440,
-    "new": 4950,
-    "pct": 9,
-    "until": "08.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/import_vino/2334/",
-    "unit": "",
-    "key": "SAS|id:2334|5440|4950"
-   }
-  ],
+  "SAS": [],
   "Yerevan City": [
    {
     "store": "Yerevan City",
@@ -12207,12 +12196,34 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1166309.png",
     "url": "https://yerevan-city.am/shop/product-details/172729",
     "key": "Yerevan City|id:172729|7000|5980"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շոկ.կոնֆետներ «Ռոտ Ֆրոնտ» Շոկոլադապատ գրիլյաժ կգ",
+    "old": 6890,
+    "new": 6470,
+    "pct": 6,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1044035.png",
+    "url": "https://yerevan-city.am/shop/product-details/4683",
+    "key": "Yerevan City|id:4683|6890|6470"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոնֆետների հավաքածու «Սորինի» Սոֆիա 270գր",
+    "old": 6830,
+    "new": 6050,
+    "pct": 11,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1043048.png",
+    "url": "https://yerevan-city.am/shop/product-details/3631",
+    "key": "Yerevan City|id:3631|6830|6050"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-26T22:34:51.583061+04:00",
+ "last_publish": "2026-12-26T22:47:19.760905+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -12221,9 +12232,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 15,
+ "city_page": 16,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-26 22:2"
+ "last_slot": "2026-12-26 22:3"
 }
