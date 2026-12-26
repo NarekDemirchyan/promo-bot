@@ -11996,7 +11996,8 @@
    "Yerevan City|id:176964|14990|11991": "2027-02-24",
    "Yerevan City|id:176963|14990|11991": "2027-02-24",
    "Yerevan City|id:195952|13990|9990": "2027-02-24",
-   "Yerevan City|id:197995|11990|8389": "2027-02-24"
+   "Yerevan City|id:197995|11990|8389": "2027-02-24",
+   "Yerevan City|id:3331|10990|8990": "2027-02-24"
   }
  },
  "queues": {
@@ -12008,7 +12009,7 @@
     "old": 250,
     "new": 125,
     "pct": 50,
-    "until": "",
+    "until": "27.12.2026",
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1001974.png",
     "url": "https://yerevan-city.am/shop/product-details/24024",
     "key": "Yerevan City|id:24024|250|125"
@@ -12019,7 +12020,7 @@
     "old": 250,
     "new": 125,
     "pct": 50,
-    "until": "",
+    "until": "27.12.2026",
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1058814.png",
     "url": "https://yerevan-city.am/shop/product-details/24059",
     "key": "Yerevan City|id:24059|250|125"
@@ -12030,7 +12031,7 @@
     "old": 250,
     "new": 125,
     "pct": 50,
-    "until": "",
+    "until": "27.12.2026",
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1008017.png",
     "url": "https://yerevan-city.am/shop/product-details/32412",
     "key": "Yerevan City|id:32412|250|125"
@@ -12041,7 +12042,7 @@
     "old": 250,
     "new": 125,
     "pct": 50,
-    "until": "",
+    "until": "27.12.2026",
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179424.png",
     "url": "https://yerevan-city.am/shop/product-details/195619",
     "key": "Yerevan City|id:195619|250|125"
@@ -12584,6 +12585,17 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183254.png",
     "url": "https://yerevan-city.am/shop/product-details/197995",
     "key": "Yerevan City|id:197995|11990|8389"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ընկույզ Չիլի Ջամբո կգ",
+    "old": 10990,
+    "new": 8990,
+    "pct": 18,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1062221.png",
+    "url": "https://yerevan-city.am/shop/product-details/3331",
+    "key": "Yerevan City|id:3331|10990|8990"
    }
   ]
  },
@@ -12598,7 +12610,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 8,
+ "city_page": 9,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
