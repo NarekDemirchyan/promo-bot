@@ -11950,7 +11950,17 @@
    "Yerevan City|id:6605|210|175": "2027-02-24",
    "Yerevan City|id:8472|210|190": "2027-02-24",
    "Yerevan City|id:8075|210|170": "2027-02-24",
-   "Yerevan City|id:12365|210|170": "2027-02-24"
+   "Yerevan City|id:12365|210|170": "2027-02-24",
+   "Yerevan City|id:178483|190|90": "2027-02-24",
+   "Yerevan City|id:173783|190|95": "2027-02-24",
+   "Yerevan City|id:100908|190|95": "2027-02-24",
+   "Yerevan City|id:94419|190|80": "2027-02-24",
+   "Yerevan City|id:94418|190|80": "2027-02-24",
+   "Yerevan City|id:24040|190|95": "2027-02-24",
+   "Yerevan City|id:23716|190|95": "2027-02-24",
+   "Yerevan City|id:22528|190|95": "2027-02-24",
+   "Yerevan City|id:10300|190|130": "2027-02-24",
+   "Yerevan City|id:10149|190|130": "2027-02-24"
   }
  },
  "queues": {
@@ -13110,6 +13120,116 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1037775.png",
     "url": "https://yerevan-city.am/shop/product-details/12365",
     "key": "Yerevan City|id:12365|210|170"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գրատախտակի մագնիսներ «Հաոշու» Սմայլ 8հտ",
+    "old": 190,
+    "new": 90,
+    "pct": 53,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1172180.png",
+    "url": "https://yerevan-city.am/shop/product-details/178483",
+    "key": "Yerevan City|id:178483|190|90"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա գրիչ գելային «Պատկերներ»",
+    "old": 190,
+    "new": 95,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167381.png",
+    "url": "https://yerevan-city.am/shop/product-details/173783",
+    "key": "Yerevan City|id:173783|190|95"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա զարդարանք կտորից 2.5x270սմ 1հտ",
+    "old": 190,
+    "new": 95,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1135801.png",
+    "url": "https://yerevan-city.am/shop/product-details/100908",
+    "key": "Yerevan City|id:100908|190|95"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պանրիկ ջնար. «Մինսկայա մարկա» կակաո 23% 45գր",
+    "old": 190,
+    "new": 80,
+    "pct": 58,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1131136.png",
+    "url": "https://yerevan-city.am/shop/product-details/94419",
+    "key": "Yerevan City|id:94419|190|80"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պանրիկ ջնար. «Մինսկայա մարկա» վանիլ 23% 45գր",
+    "old": 190,
+    "new": 80,
+    "pct": 58,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1131135.png",
+    "url": "https://yerevan-city.am/shop/product-details/94418",
+    "key": "Yerevan City|id:94418|190|80"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա զարդարանք «Ճտքակոշիկ» թավշյա, փոքր",
+    "old": 190,
+    "new": 95,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1011199.png",
+    "url": "https://yerevan-city.am/shop/product-details/24040",
+    "key": "Yerevan City|id:24040|190|95"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք ստվարաթղթե, միջին 1հտ",
+    "old": 190,
+    "new": 95,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1058810.png",
+    "url": "https://yerevan-city.am/shop/product-details/23716",
+    "key": "Yerevan City|id:23716|190|95"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա զարդարանք «Ժապավեն» փայլերով 10սմ 3հտ",
+    "old": 190,
+    "new": 95,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1074409.png",
+    "url": "https://yerevan-city.am/shop/product-details/22528",
+    "key": "Yerevan City|id:22528|190|95"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Քիմիոն «Զոլոտոյե Տեստո» աղացած 15գր",
+    "old": 190,
+    "new": 130,
+    "pct": 32,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1039211.png",
+    "url": "https://yerevan-city.am/shop/product-details/10300",
+    "key": "Yerevan City|id:10300|190|130"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սխտորի փոշի «Զոլոտոյե Տեստո» 15գր",
+    "old": 190,
+    "new": 130,
+    "pct": 32,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1047402.png",
+    "url": "https://yerevan-city.am/shop/product-details/10149",
+    "key": "Yerevan City|id:10149|190|130"
    }
   ]
  },
@@ -13124,7 +13244,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 194,
+ "city_page": 195,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
