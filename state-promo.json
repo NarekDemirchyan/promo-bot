@@ -11552,7 +11552,18 @@
    "Yerevan City|id:179672|690|560": "2027-02-24",
    "Yerevan City|id:192481|690|590": "2027-02-24",
    "Yerevan City|id:192493|690|345": "2027-02-24",
-   "Yerevan City|id:192494|690|345": "2027-02-24"
+   "Yerevan City|id:192494|690|345": "2027-02-24",
+   "Yerevan City|id:162806|690|200": "2027-02-24",
+   "Yerevan City|id:172867|690|295": "2027-02-24",
+   "Yerevan City|id:174700|690|345": "2027-02-24",
+   "Yerevan City|id:175222|690|345": "2027-02-24",
+   "Yerevan City|id:175351|690|345": "2027-02-24",
+   "Yerevan City|id:175392|690|345": "2027-02-24",
+   "Yerevan City|id:180463|690|540": "2027-02-24",
+   "Yerevan City|id:180464|690|540": "2027-02-24",
+   "Yerevan City|id:180465|690|540": "2027-02-24",
+   "Yerevan City|id:180466|690|540": "2027-02-24",
+   "Yerevan City|id:180467|690|540": "2027-02-24"
   }
  },
  "queues": {
@@ -13603,6 +13614,127 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176222.png",
     "url": "https://yerevan-city.am/shop/product-details/192494",
     "key": "Yerevan City|id:192494|690|345"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Պատկերներ»",
+    "old": 690,
+    "new": 200,
+    "pct": 71,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1160443.png",
+    "url": "https://yerevan-city.am/shop/product-details/162806",
+    "key": "Yerevan City|id:162806|690|200"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Լոլիկ կեղևահանված «Կամպանյա» թ/տ 400գր",
+    "old": 690,
+    "new": 295,
+    "pct": 57,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1166448.png",
+    "url": "https://yerevan-city.am/shop/product-details/172867",
+    "key": "Yerevan City|id:172867|690|295"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Կաղին» ոսկեգույն, փայլերով 6սմ",
+    "old": 690,
+    "new": 345,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168304.png",
+    "url": "https://yerevan-city.am/shop/product-details/174700",
+    "key": "Yerevan City|id:174700|690|345"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա զարդ.փափուկ «Ծրար» 26սմ",
+    "old": 690,
+    "new": 345,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168844.png",
+    "url": "https://yerevan-city.am/shop/product-details/175222",
+    "key": "Yerevan City|id:175222|690|345"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք ոսկեգույն 2հտ",
+    "old": 690,
+    "new": 345,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168974.png",
+    "url": "https://yerevan-city.am/shop/product-details/175351",
+    "key": "Yerevan City|id:175351|690|345"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք մորեգույն 2հտ",
+    "old": 690,
+    "new": 345,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169021.png",
+    "url": "https://yerevan-city.am/shop/product-details/175392",
+    "key": "Yerevan City|id:175392|690|345"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սառը սուրճ «ՕԿՖ» Սաֆարի, լատտե թ/տ 340մլ",
+    "old": 690,
+    "new": 540,
+    "pct": 22,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174189.png",
+    "url": "https://yerevan-city.am/shop/product-details/180463",
+    "key": "Yerevan City|id:180463|690|540"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սառը սուրճ «ՕԿՖ» Սաֆարի, կապուչինո թ/տ 340մլ",
+    "old": 690,
+    "new": 540,
+    "pct": 22,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174190.png",
+    "url": "https://yerevan-city.am/shop/product-details/180464",
+    "key": "Yerevan City|id:180464|690|540"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սառը սուրճ «ՕԿՖ» Սաֆարի, կարամել-մակիատո թ/տ 340մլ",
+    "old": 690,
+    "new": 540,
+    "pct": 22,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174191.png",
+    "url": "https://yerevan-city.am/shop/product-details/180465",
+    "key": "Yerevan City|id:180465|690|540"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սառը սուրճ «ՕԿՖ» Սաֆարի, սև թ/տ 340մլ",
+    "old": 690,
+    "new": 540,
+    "pct": 22,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174192.png",
+    "url": "https://yerevan-city.am/shop/product-details/180466",
+    "key": "Yerevan City|id:180466|690|540"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սառը սուրճ «ՕԿՖ» Սաֆարի, լատտե մոկկա թ/տ 340մլ",
+    "old": 690,
+    "new": 540,
+    "pct": 22,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174193.png",
+    "url": "https://yerevan-city.am/shop/product-details/180467",
+    "key": "Yerevan City|id:180467|690|540"
    }
   ]
  },
@@ -13617,7 +13749,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 146,
+ "city_page": 147,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
