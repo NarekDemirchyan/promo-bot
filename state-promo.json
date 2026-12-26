@@ -11863,122 +11863,19 @@
    "Yerevan City|id:94400|390|195": "2027-02-24",
    "Yerevan City|id:100080|390|195": "2027-02-24",
    "Yerevan City|id:128600|390|195": "2027-02-24",
-   "Yerevan City|id:128822|390|195": "2027-02-24"
+   "Yerevan City|id:128822|390|195": "2027-02-24",
+   "Yerevan City|id:170528|390|330": "2027-02-24",
+   "Yerevan City|id:170527|390|330": "2027-02-24",
+   "Yerevan City|id:170526|390|330": "2027-02-24",
+   "Yerevan City|id:170523|390|330": "2027-02-24",
+   "Yerevan City|id:170522|390|330": "2027-02-24",
+   "Yerevan City|id:170282|390|310": "2027-02-24",
+   "Yerevan City|id:170274|390|310": "2027-02-24"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Եգիպտացորեն քաղցր «Կրասնայա Լինիյա» 400գր",
-    "old": 590,
-    "new": 390,
-    "pct": 34,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1144447.png",
-    "url": "https://yerevan-city.am/shop/product-details/114137",
-    "key": "Yerevan City|id:114137|590|390"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Շաքար «Կուբանսկիյ Պրոդուկտ» կտորներ 850գր",
-    "old": 590,
-    "new": 490,
-    "pct": 17,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169210.png",
-    "url": "https://yerevan-city.am/shop/product-details/175583",
-    "key": "Yerevan City|id:175583|590|490"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Թխվածքաբլիթ «Չոկո Փայ» ազնվամորի 6հտ 180գր",
-    "old": 590,
-    "new": 450,
-    "pct": 24,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174129.png",
-    "url": "https://yerevan-city.am/shop/product-details/180419",
-    "key": "Yerevan City|id:180419|590|450"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ալյուր «Արուսկավկազ» բարձր կարգ 1կգ",
-    "old": 590,
-    "new": 490,
-    "pct": 17,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175299.png",
-    "url": "https://yerevan-city.am/shop/product-details/191593",
-    "key": "Yerevan City|id:191593|590|490"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Բիսքվիթ «Բունգո» մոչի-կարամել 4x30գր",
-    "old": 590,
-    "new": 295,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183539.png",
-    "url": "https://yerevan-city.am/shop/product-details/198295",
-    "key": "Yerevan City|id:198295|590|295"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մաքրող փոշի «Գրանվալդ» սոճի 500գր",
-    "old": 590,
-    "new": 390,
-    "pct": 34,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1163344.png",
-    "url": "https://yerevan-city.am/shop/product-details/169505",
-    "key": "Yerevan City|id:169505|590|390"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սկահակ «Կավեհ» Ծաղիկ 4տեղ 22սմ",
-    "old": 590,
-    "new": 390,
-    "pct": 34,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1184557.png",
-    "url": "https://yerevan-city.am/shop/product-details/198383",
-    "key": "Yerevan City|id:198383|590|390"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մատուցման ափսե «Կավեհ» Անիա, ուղղ. 29x13",
-    "old": 590,
-    "new": 410,
-    "pct": 31,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1184575.png",
-    "url": "https://yerevan-city.am/shop/product-details/198390",
-    "key": "Yerevan City|id:198390|590|410"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սառնաշաքար «Հոլլս» Սութերս, սև հաղարջ 45գր",
-    "old": 590,
-    "new": 450,
-    "pct": 24,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1129533.png",
-    "url": "https://yerevan-city.am/shop/product-details/92628",
-    "key": "Yerevan City|id:92628|590|450"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սառնաշաքար «Հոլլս» Սութերս, բալ 45գր",
-    "old": 590,
-    "new": 450,
-    "pct": 24,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1129534.png",
-    "url": "https://yerevan-city.am/shop/product-details/92629",
-    "key": "Yerevan City|id:92629|590|450"
-   },
    {
     "store": "Yerevan City",
     "title": "Սառնաշաքար «Հոլլս» Սութերս, դեղձ և ազնվամորի 45գր",
@@ -13397,12 +13294,89 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1148638.png",
     "url": "https://yerevan-city.am/shop/product-details/128822",
     "key": "Yerevan City|id:128822|390|195"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Նեկտար «Մոյ» լոլիկ 0.95լ",
+    "old": 390,
+    "new": 330,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1164244.png",
+    "url": "https://yerevan-city.am/shop/product-details/170528",
+    "key": "Yerevan City|id:170528|390|330"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Նեկտար «Մոյ» բանան-ելակ 0.95լ",
+    "old": 390,
+    "new": 330,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1164243.png",
+    "url": "https://yerevan-city.am/shop/product-details/170527",
+    "key": "Yerevan City|id:170527|390|330"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Նեկտար «Մոյ» նուռ-խաղող 0.95լ",
+    "old": 390,
+    "new": 330,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1164242.png",
+    "url": "https://yerevan-city.am/shop/product-details/170526",
+    "key": "Yerevan City|id:170526|390|330"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Նեկտար «Մոյ» արքայախնձոր 0.95լ",
+    "old": 390,
+    "new": 330,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1164238.png",
+    "url": "https://yerevan-city.am/shop/product-details/170523",
+    "key": "Yerevan City|id:170523|390|330"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Նեկտար «Մոյ» նարինջ 0.95լ",
+    "old": 390,
+    "new": 330,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1164237.png",
+    "url": "https://yerevan-city.am/shop/product-details/170522",
+    "key": "Yerevan City|id:170522|390|330"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Չորահաց բրնձե «Մր.Կատտո» բասմատի ա/գ 75գր",
+    "old": 390,
+    "new": 310,
+    "pct": 21,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1164019.png",
+    "url": "https://yerevan-city.am/shop/product-details/170282",
+    "key": "Yerevan City|id:170282|390|310"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Չորահաց հնդկաձավարի «Մր.Կատտո» ա/գ 90գր",
+    "old": 390,
+    "new": 310,
+    "pct": 21,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1164011.png",
+    "url": "https://yerevan-city.am/shop/product-details/170274",
+    "key": "Yerevan City|id:170274|390|310"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-26T14:32:33.939137+04:00",
+ "last_publish": "2026-12-26T14:47:26.422652+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13411,9 +13385,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 180,
+ "city_page": 181,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-26 14:2"
+ "last_slot": "2026-12-26 14:3"
 }
