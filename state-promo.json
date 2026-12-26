@@ -11624,122 +11624,24 @@
    "Yerevan City|id:195917|650|325": "2027-02-24",
    "Yerevan City|id:195918|650|325": "2027-02-24",
    "Yerevan City|id:195919|650|195": "2027-02-24",
-   "Yerevan City|id:195920|650|325": "2027-02-24"
+   "Yerevan City|id:195920|650|325": "2027-02-24",
+   "Yerevan City|id:196505|650|450": "2027-02-24",
+   "Yerevan City|id:196509|650|450": "2027-02-24",
+   "Yerevan City|id:196510|650|450": "2027-02-24",
+   "Yerevan City|id:196529|650|325": "2027-02-24",
+   "Yerevan City|id:196562|650|325": "2027-02-24",
+   "Yerevan City|id:196565|650|325": "2027-02-24",
+   "Yerevan City|id:196566|650|325": "2027-02-24",
+   "Yerevan City|id:196567|650|325": "2027-02-24",
+   "Yerevan City|id:196568|650|325": "2027-02-24",
+   "Yerevan City|id:196631|650|325": "2027-02-24",
+   "Yerevan City|id:196632|650|325": "2027-02-24",
+   "Yerevan City|id:196633|650|325": "2027-02-24"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Սուրճ աղ․ «Կաֆֆա» Կեսօր 50%արաբ-50%ռոբուստա 100գ",
-    "old": 750,
-    "new": 670,
-    "pct": 11,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1101849.png",
-    "url": "https://yerevan-city.am/shop/product-details/10671",
-    "key": "Yerevan City|id:10671|750|670"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մաքրող գել տան համար «Բիանկո» ունիվերսալ, ծովային թարմություն 1լ",
-    "old": 750,
-    "new": 660,
-    "pct": 12,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1146785.png",
-    "url": "https://yerevan-city.am/shop/product-details/116647",
-    "key": "Yerevan City|id:116647|750|660"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հյութ պար.ըմպելիք «Սիյա» կանաչ նարինջ-լայմ 0.95լ",
-    "old": 750,
-    "new": 590,
-    "pct": 21,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1158322.png",
-    "url": "https://yerevan-city.am/shop/product-details/160702",
-    "key": "Yerevan City|id:160702|750|590"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Նեկտար «Սիյա» բալ 0.95լ",
-    "old": 750,
-    "new": 590,
-    "pct": 21,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1158325.png",
-    "url": "https://yerevan-city.am/shop/product-details/160705",
-    "key": "Yerevan City|id:160705|750|590"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Նեկտար «Սիյա» մանգո 0.95լ",
-    "old": 750,
-    "new": 590,
-    "pct": 21,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1158326.png",
-    "url": "https://yerevan-city.am/shop/product-details/160706",
-    "key": "Yerevan City|id:160706|750|590"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Նեկտար «Սիյա» նարինջ 0.95լ",
-    "old": 750,
-    "new": 590,
-    "pct": 21,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1158327.png",
-    "url": "https://yerevan-city.am/shop/product-details/160707",
-    "key": "Yerevan City|id:160707|750|590"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Նեկտար «Սիյա» բանան 0.95լ",
-    "old": 750,
-    "new": 590,
-    "pct": 21,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1158328.png",
-    "url": "https://yerevan-city.am/shop/product-details/160708",
-    "key": "Yerevan City|id:160708|750|590"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Նեկտար «Սիյա» արևադարձային մրգեր 0.95լ",
-    "old": 750,
-    "new": 590,
-    "pct": 21,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1158331.png",
-    "url": "https://yerevan-city.am/shop/product-details/160711",
-    "key": "Yerevan City|id:160711|750|590"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Նեկտար «Սիյա» նուռ 0.95լ",
-    "old": 750,
-    "new": 590,
-    "pct": 21,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1158332.png",
-    "url": "https://yerevan-city.am/shop/product-details/160712",
-    "key": "Yerevan City|id:160712|750|590"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հյութ «Սիյա» խնձոր 0.95լ",
-    "old": 750,
-    "new": 590,
-    "pct": 21,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1158333.png",
-    "url": "https://yerevan-city.am/shop/product-details/160713",
-    "key": "Yerevan City|id:160713|750|590"
-   },
    {
     "store": "Yerevan City",
     "title": "Շոկոլադե սալիկ «Միլկա» Օրեո 100գր",
@@ -13697,12 +13599,144 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1180717.png",
     "url": "https://yerevan-city.am/shop/product-details/195920",
     "key": "Yerevan City|id:195920|650|325"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մոմ ամանորյա «Ծաղկեպսակ» 8.5x4սմ",
+    "old": 650,
+    "new": 450,
+    "pct": 31,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181622.png",
+    "url": "https://yerevan-city.am/shop/product-details/196505",
+    "key": "Yerevan City|id:196505|650|450"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մոմ ամանորյա «Տոնածառ» 8.5x4սմ",
+    "old": 650,
+    "new": 450,
+    "pct": 31,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181623.png",
+    "url": "https://yerevan-city.am/shop/product-details/196509",
+    "key": "Yerevan City|id:196509|650|450"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մոմ ամանորյա «Աստղ» 8.5x4սմ",
+    "old": 650,
+    "new": 450,
+    "pct": 31,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181624.png",
+    "url": "https://yerevan-city.am/shop/product-details/196510",
+    "key": "Yerevan City|id:196510|650|450"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Նեկտար «Սադի Պրիդոնյա» Էքս. ցիտրուս. միքս 0.95լ",
+    "old": 650,
+    "new": 325,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181636.png",
+    "url": "https://yerevan-city.am/shop/product-details/196529",
+    "key": "Yerevan City|id:196529|650|325"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Նվերի տուփ» 6.5սմ",
+    "old": 650,
+    "new": 325,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181671.png",
+    "url": "https://yerevan-city.am/shop/product-details/196562",
+    "key": "Yerevan City|id:196562|650|325"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Ժապավեն» շամպայն",
+    "old": 650,
+    "new": 325,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181673.png",
+    "url": "https://yerevan-city.am/shop/product-details/196565",
+    "key": "Yerevan City|id:196565|650|325"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Ժապավեն» կարմիր",
+    "old": 650,
+    "new": 325,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181674.png",
+    "url": "https://yerevan-city.am/shop/product-details/196566",
+    "key": "Yerevan City|id:196566|650|325"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Ժապավեն» կարմիր 13սմ",
+    "old": 650,
+    "new": 325,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181675.png",
+    "url": "https://yerevan-city.am/shop/product-details/196567",
+    "key": "Yerevan City|id:196567|650|325"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Գավաթներ» ոսկեգույն",
+    "old": 650,
+    "new": 325,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181676.png",
+    "url": "https://yerevan-city.am/shop/product-details/196568",
+    "key": "Yerevan City|id:196568|650|325"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ.ապ. «Գունդ» ոսկ. 2.5սմx12հտ",
+    "old": 650,
+    "new": 325,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181852.png",
+    "url": "https://yerevan-city.am/shop/product-details/196631",
+    "key": "Yerevan City|id:196631|650|325"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք ապակե «Ծաղիկ» 8սմ",
+    "old": 650,
+    "new": 325,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181853.png",
+    "url": "https://yerevan-city.am/shop/product-details/196632",
+    "key": "Yerevan City|id:196632|650|325"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ.ապ. «Գունդ» սաթ 2.5սմx12հտ",
+    "old": 650,
+    "new": 325,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181855.png",
+    "url": "https://yerevan-city.am/shop/product-details/196633",
+    "key": "Yerevan City|id:196633|650|325"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-26T06:46:16.450031+04:00",
+ "last_publish": "2026-12-26T07:02:42.976868+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13715,5 +13749,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-26 06:3"
+ "last_slot": "2026-12-26 07:0"
 }
