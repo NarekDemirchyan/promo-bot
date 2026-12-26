@@ -11870,122 +11870,18 @@
    "Yerevan City|id:170523|390|330": "2027-02-24",
    "Yerevan City|id:170522|390|330": "2027-02-24",
    "Yerevan City|id:170282|390|310": "2027-02-24",
-   "Yerevan City|id:170274|390|310": "2027-02-24"
+   "Yerevan City|id:170274|390|310": "2027-02-24",
+   "Yerevan City|id:196307|390|195": "2027-02-24",
+   "Yerevan City|id:196414|390|95": "2027-02-24",
+   "Yerevan City|id:196426|390|95": "2027-02-24",
+   "Yerevan City|id:196428|390|95": "2027-02-24",
+   "Yerevan City|id:72877|390|195": "2027-02-24",
+   "Yerevan City|id:72911|390|195": "2027-02-24"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Սառնաշաքար «Հոլլս» Սութերս, դեղձ և ազնվամորի 45գր",
-    "old": 590,
-    "new": 450,
-    "pct": 24,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1129536.png",
-    "url": "https://yerevan-city.am/shop/product-details/92631",
-    "key": "Yerevan City|id:92631|590|450"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սառնաշաքար «Հոլլս» Սութերս, ելակ 45գր",
-    "old": 590,
-    "new": 450,
-    "pct": 24,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1129537.png",
-    "url": "https://yerevan-city.am/shop/product-details/92632",
-    "key": "Yerevan City|id:92632|590|450"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գարեջուր «Կոտայք» Էրեբունի ա/տ 0.5լ",
-    "old": 585,
-    "new": 440,
-    "pct": 25,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1051629.png",
-    "url": "https://yerevan-city.am/shop/product-details/12074",
-    "key": "Yerevan City|id:12074|585|440"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղալիք կերամիկական «Ձմեռ Պապ» մեծ",
-    "old": 550,
-    "new": 275,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1028618.png",
-    "url": "https://yerevan-city.am/shop/product-details/24162",
-    "key": "Yerevan City|id:24162|550|275"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղալիք կերամիկական «Հրեշտակ» մեծ",
-    "old": 550,
-    "new": 275,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1030572.png",
-    "url": "https://yerevan-city.am/shop/product-details/24163",
-    "key": "Yerevan City|id:24163|550|275"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղալիք «Նկարի շրջանակ» ոսկե.փայլ. օվալ",
-    "old": 550,
-    "new": 275,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1104230.png",
-    "url": "https://yerevan-city.am/shop/product-details/31996",
-    "key": "Yerevan City|id:31996|550|275"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղ. «Նկարի շրջանակ» մարգ.կարմիր կլոր",
-    "old": 550,
-    "new": 275,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1135819.png",
-    "url": "https://yerevan-city.am/shop/product-details/100929",
-    "key": "Yerevan City|id:100929|550|275"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղ. «Նկարի շրջանակ» մարգ.ոսկ. կլոր",
-    "old": 550,
-    "new": 275,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1135820.png",
-    "url": "https://yerevan-city.am/shop/product-details/100930",
-    "key": "Yerevan City|id:100930|550|275"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ամանորյա զարդարանք փայտիկով «Ծաղիկ» կարմիր",
-    "old": 550,
-    "new": 275,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1135974.png",
-    "url": "https://yerevan-city.am/shop/product-details/101086",
-    "key": "Yerevan City|id:101086|550|275"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ամանորյա զարդարանք փայտիկով «Ծաղիկ» ոսկեգույն",
-    "old": 550,
-    "new": 275,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1135979.png",
-    "url": "https://yerevan-city.am/shop/product-details/101090",
-    "key": "Yerevan City|id:101090|550|275"
-   },
    {
     "store": "Yerevan City",
     "title": "Ամանորյա զարդարանք փայտիկով «Ծաղիկ» շամպայն",
@@ -13371,12 +13267,78 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1164011.png",
     "url": "https://yerevan-city.am/shop/product-details/170274",
     "key": "Yerevan City|id:170274|390|310"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թթվասեր «Մինսկայա մարկա» 25% 180գր",
+    "old": 390,
+    "new": 195,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181418.png",
+    "url": "https://yerevan-city.am/shop/product-details/196307",
+    "key": "Yerevan City|id:196307|390|195"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կաթնաշ.դեսերտ «Վենսկիյ զավտրակ» դեղձ, մար7% 125գր",
+    "old": 390,
+    "new": 95,
+    "pct": 76,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181532.png",
+    "url": "https://yerevan-city.am/shop/product-details/196414",
+    "key": "Yerevan City|id:196414|390|95"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կաթնաշ. դեսերտ «Վենսկիյ զավտրակ» ելակ 7% 125գր",
+    "old": 390,
+    "new": 95,
+    "pct": 76,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181535.png",
+    "url": "https://yerevan-city.am/shop/product-details/196426",
+    "key": "Yerevan City|id:196426|390|95"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կաթնաշ. դեսերտ «Վենսկիյ զավտրակ» բալ 7% 125գր",
+    "old": 390,
+    "new": 95,
+    "pct": 76,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181537.png",
+    "url": "https://yerevan-city.am/shop/product-details/196428",
+    "key": "Yerevan City|id:196428|390|95"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք կերամիկական «Ձմեռ Պապ» փոքր",
+    "old": 390,
+    "new": 195,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1005974.png",
+    "url": "https://yerevan-city.am/shop/product-details/72877",
+    "key": "Yerevan City|id:72877|390|195"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա զարդարանք փայտիկով «Ծաղիկ» կարմիր, փոքր",
+    "old": 390,
+    "new": 195,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1097476.png",
+    "url": "https://yerevan-city.am/shop/product-details/72911",
+    "key": "Yerevan City|id:72911|390|195"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-26T14:47:26.422652+04:00",
+ "last_publish": "2026-12-26T15:02:53.427772+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13385,9 +13347,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 181,
+ "city_page": 182,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-26 14:3"
+ "last_slot": "2026-12-26 15:0"
 }
