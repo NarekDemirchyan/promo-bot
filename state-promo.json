@@ -11942,122 +11942,20 @@
    "Yerevan City|id:195619|250|125": "2027-02-24",
    "Yerevan City|id:159748|240|110": "2027-02-24",
    "Yerevan City|id:112939|220|90": "2027-02-24",
-   "Yerevan City|id:24776|220|110": "2027-02-24"
+   "Yerevan City|id:24776|220|110": "2027-02-24",
+   "Yerevan City|id:24779|220|110": "2027-02-24",
+   "Yerevan City|id:25058|220|110": "2027-02-24",
+   "Yerevan City|id:65007|220|110": "2027-02-24",
+   "Yerevan City|id:128549|220|110": "2027-02-24",
+   "Yerevan City|id:6605|210|175": "2027-02-24",
+   "Yerevan City|id:8472|210|190": "2027-02-24",
+   "Yerevan City|id:8075|210|170": "2027-02-24",
+   "Yerevan City|id:12365|210|170": "2027-02-24"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղ. «Բալետի պարուհի» բորդո, թավշյա",
-    "old": 450,
-    "new": 225,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167664.png",
-    "url": "https://yerevan-city.am/shop/product-details/174064",
-    "key": "Yerevan City|id:174064|450|225"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղ. «Աղջիկ չմուշկով» բորդո, թավշ.25-02",
-    "old": 450,
-    "new": 130,
-    "pct": 71,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167663.png",
-    "url": "https://yerevan-city.am/shop/product-details/174063",
-    "key": "Yerevan City|id:174063|450|130"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղ. «Զանգակ» բորդո, թավշյա",
-    "old": 450,
-    "new": 225,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167661.png",
-    "url": "https://yerevan-city.am/shop/product-details/174061",
-    "key": "Yerevan City|id:174061|450|225"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղ. «Եղնիկ» բորդո, թավշյա",
-    "old": 450,
-    "new": 225,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167660.png",
-    "url": "https://yerevan-city.am/shop/product-details/174060",
-    "key": "Yerevan City|id:174060|450|225"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Եզրակ ամանորյա «Տոնածառ» զսպանակով",
-    "old": 450,
-    "new": 225,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167330.png",
-    "url": "https://yerevan-city.am/shop/product-details/173733",
-    "key": "Yerevan City|id:173733|450|225"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ձմեռ Պապի գլխարկ պատկերներով",
-    "old": 450,
-    "new": 225,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167137.png",
-    "url": "https://yerevan-city.am/shop/product-details/173617",
-    "key": "Yerevan City|id:173617|450|225"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղ. «Գավաթ» շամպայն 10սմ",
-    "old": 450,
-    "new": 130,
-    "pct": 71,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1159905.png",
-    "url": "https://yerevan-city.am/shop/product-details/162315",
-    "key": "Yerevan City|id:162315|450|130"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Եզրակ ամանորյա «Գլխարկ»",
-    "old": 450,
-    "new": 225,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1158921.png",
-    "url": "https://yerevan-city.am/shop/product-details/161304",
-    "key": "Yerevan City|id:161304|450|225"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Յոգուրտ հուն. «Գրեկո» ընդեղ-հաց-մեղր ա/շ 2% 230գր",
-    "old": 450,
-    "new": 225,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1150986.png",
-    "url": "https://yerevan-city.am/shop/product-details/131457",
-    "key": "Yerevan City|id:131457|450|225"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Յոգուրտ հունական «Գրեկո» վանիլ ա/շ 2% 230գր",
-    "old": 450,
-    "new": 225,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1150985.png",
-    "url": "https://yerevan-city.am/shop/product-details/131456",
-    "key": "Yerevan City|id:131456|450|225"
-   },
    {
     "store": "Yerevan City",
     "title": "Տոնածառի խաղ. «Սունկ» սպիտակ 12սմ",
@@ -13124,12 +13022,100 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1010549.png",
     "url": "https://yerevan-city.am/shop/product-details/24776",
     "key": "Yerevan City|id:24776|220|110"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա փայլ, փաթիլներով 8սմ 2մ",
+    "old": 220,
+    "new": 110,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1013582.png",
+    "url": "https://yerevan-city.am/shop/product-details/24779",
+    "key": "Yerevan City|id:24779|220|110"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա փայլ, սպիտակ եզրերով 11սմ 2մ",
+    "old": 220,
+    "new": 110,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1074888.png",
+    "url": "https://yerevan-city.am/shop/product-details/25058",
+    "key": "Yerevan City|id:25058|220|110"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա փայլ 9սմ",
+    "old": 220,
+    "new": 110,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1029754.png",
+    "url": "https://yerevan-city.am/shop/product-details/65007",
+    "key": "Yerevan City|id:65007|220|110"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա փայլ, ճտքակոշիկներով 8սմ",
+    "old": 220,
+    "new": 110,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1148355.png",
+    "url": "https://yerevan-city.am/shop/product-details/128549",
+    "key": "Yerevan City|id:128549|220|110"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սպունգ սպասքի համար «Ֆրեկեն Բոկ» Սոլո 1հտ",
+    "old": 210,
+    "new": 175,
+    "pct": 17,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1025604.png",
+    "url": "https://yerevan-city.am/shop/product-details/6605",
+    "key": "Yerevan City|id:6605|210|175"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Խմորիչ «Ֆարիման» 85գր",
+    "old": 210,
+    "new": 190,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1082503.png",
+    "url": "https://yerevan-city.am/shop/product-details/8472",
+    "key": "Yerevan City|id:8472|210|190"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Օճառ «Տեո» Բուկետ, էկզոտիկ 70գր",
+    "old": 210,
+    "new": 170,
+    "pct": 19,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1070816.png",
+    "url": "https://yerevan-city.am/shop/product-details/8075",
+    "key": "Yerevan City|id:8075|210|170"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Օճառ «Տեո» Բուկետ, միստիկ 70գր",
+    "old": 210,
+    "new": 170,
+    "pct": 19,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1037775.png",
+    "url": "https://yerevan-city.am/shop/product-details/12365",
+    "key": "Yerevan City|id:12365|210|170"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-26T17:49:24.534473+04:00",
+ "last_publish": "2026-12-26T18:02:45.175905+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13138,9 +13124,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 193,
+ "city_page": 194,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-26 17:3"
+ "last_slot": "2026-12-26 18:0"
 }
