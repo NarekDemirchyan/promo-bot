@@ -11985,122 +11985,13 @@
    "Yerevan City|id:198646|24990|21991": "2027-02-24",
    "Yerevan City|id:194280|24950|9990": "2027-02-24",
    "Yerevan City|id:86969|21900|19990": "2027-02-24",
-   "Yerevan City|id:6352|19990|16990": "2027-02-24"
+   "Yerevan City|id:6352|19990|16990": "2027-02-24",
+   "Yerevan City|id:142089|18000|14400": "2027-02-24"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Յոգուրտ.արտ. «Լ.Մոլոկո» դեղձ-ծիրան 0.3% 350գր",
-    "old": 350,
-    "new": 175,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174041.png",
-    "url": "https://yerevan-city.am/shop/product-details/180327",
-    "key": "Yerevan City|id:180327|350|175"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գազավորված ըմպելիք «Սպրայտ» ա/տ 0.25լ",
-    "old": 350,
-    "new": 310,
-    "pct": 11,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1041407.png",
-    "url": "https://yerevan-city.am/shop/product-details/23208",
-    "key": "Yerevan City|id:23208|350|310"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գազավորված ըմպելիք «Ֆանտա» նարինջ ա/տ 0.25լ",
-    "old": 350,
-    "new": 310,
-    "pct": 11,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1047076.png",
-    "url": "https://yerevan-city.am/shop/product-details/23210",
-    "key": "Yerevan City|id:23210|350|310"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ադի-բուդի «Թեսթի» պանիր 100գր",
-    "old": 330,
-    "new": 165,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1173843.png",
-    "url": "https://yerevan-city.am/shop/product-details/180124",
-    "key": "Yerevan City|id:180124|330|165"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ադի-բուդի «Թեսթի» աղով 100գր",
-    "old": 330,
-    "new": 165,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1173842.png",
-    "url": "https://yerevan-city.am/shop/product-details/180123",
-    "key": "Yerevan City|id:180123|330|165"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ադի-բուդի «Կոմանդանտե Պանչո» կարամել 65գր",
-    "old": 330,
-    "new": 165,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1128091.png",
-    "url": "https://yerevan-city.am/shop/product-details/91115",
-    "key": "Yerevan City|id:91115|330|165"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ադի-բուդի «Կոմանդանտե Պանչո» աղով 65գր",
-    "old": 330,
-    "new": 165,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1128088.png",
-    "url": "https://yerevan-city.am/shop/product-details/91112",
-    "key": "Yerevan City|id:91112|330|165"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ամանորյա զարդ. «Ժապավեն» բորդո, թավշյա 10սմ 2հտ",
-    "old": 290,
-    "new": 145,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181158.png",
-    "url": "https://yerevan-city.am/shop/product-details/196051",
-    "key": "Yerevan City|id:196051|290|145"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղալիք «Պոնի» սպիտակ, փայլերով",
-    "old": 290,
-    "new": 145,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181123.png",
-    "url": "https://yerevan-city.am/shop/product-details/196034",
-    "key": "Yerevan City|id:196034|290|145"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղալիք «Չմուշկ» սպիտակ, փայլերով 2հտ",
-    "old": 290,
-    "new": 145,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181122.png",
-    "url": "https://yerevan-city.am/shop/product-details/196033",
-    "key": "Yerevan City|id:196033|290|145"
-   },
    {
     "store": "Yerevan City",
     "title": "Տոնածառ փայտե տակդիրով, վարդագույն 15սմ",
@@ -12815,12 +12706,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1045685.png",
     "url": "https://yerevan-city.am/shop/product-details/6352",
     "key": "Yerevan City|id:6352|19990|16990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Փափուկ խաղ. «Բարուր» արջ Արամ, 20րոպե Ա.Խաչատրյան",
+    "old": 18000,
+    "new": 14400,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1153901.png",
+    "url": "https://yerevan-city.am/shop/product-details/142089",
+    "key": "Yerevan City|id:142089|18000|14400"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-26T19:47:22.467213+04:00",
+ "last_publish": "2026-12-26T20:02:56.995186+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -12829,9 +12731,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 4,
+ "city_page": 5,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-26 19:3"
+ "last_slot": "2026-12-26 20:0"
 }
