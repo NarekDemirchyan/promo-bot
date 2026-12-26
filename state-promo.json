@@ -4541,7 +4541,8 @@
    "SAS|id:122081|3950|1970": "2027-01-18",
    "SAS|id:925694|860|690": "2027-01-03",
    "SAS|id:601880|1560|1280": "2027-01-03",
-   "SAS|id:479587|890|820": "2027-01-03"
+   "SAS|id:479587|890|820": "2027-01-03",
+   "SAS|id:2334|5440|4950": "2027-01-11"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -12011,122 +12012,26 @@
    "Yerevan City|id:197997|7990|5490": "2027-02-24",
    "Yerevan City|id:158900|7630|6490": "2027-02-24",
    "Yerevan City|id:18377|7620|6750": "2027-02-24",
-   "Yerevan City|id:180497|7490|5240": "2027-02-24"
+   "Yerevan City|id:180497|7490|5240": "2027-02-24",
+   "Yerevan City|id:172729|7000|5980": "2027-02-24"
   }
  },
  "queues": {
-  "SAS": [],
+  "SAS": [
+   {
+    "store": "SAS",
+    "title": "Գինի կարմիր «Marani Khvanchkara» 0.75լ",
+    "old": 5440,
+    "new": 4950,
+    "pct": 9,
+    "until": "08.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/import_vino/2334/",
+    "unit": "",
+    "key": "SAS|id:2334|5440|4950"
+   }
+  ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Ձմեռ Պապ-կոմպոզիցիա երաժշտ.թիթեղյա ոտքերով 45սմ",
-    "old": 26990,
-    "new": 13495,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181564.png",
-    "url": "https://yerevan-city.am/shop/product-details/196447",
-    "key": "Yerevan City|id:196447|26990|13495"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կոնյակ «Հեննեսսի» Վ.Ս (տուփով) 0.7լ 2բաժակ",
-    "old": 24990,
-    "new": 21991,
-    "pct": 12,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1184877.png",
-    "url": "https://yerevan-city.am/shop/product-details/198646",
-    "key": "Yerevan City|id:198646|24990|21991"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Բրեզաոլա «Ֆեռարինի» Պ.Դ'անկա ա/գ կգ",
-    "old": 24950,
-    "new": 9990,
-    "pct": 60,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178052.png",
-    "url": "https://yerevan-city.am/shop/product-details/194280",
-    "key": "Yerevan City|id:194280|24950|9990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Օղի «Քեյթլ Ուան» 1լ",
-    "old": 21900,
-    "new": 19990,
-    "pct": 9,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1124775.png",
-    "url": "https://yerevan-city.am/shop/product-details/86969",
-    "key": "Yerevan City|id:86969|21900|19990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Բրազիլական ընկույզ կգ",
-    "old": 19990,
-    "new": 16990,
-    "pct": 15,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1045685.png",
-    "url": "https://yerevan-city.am/shop/product-details/6352",
-    "key": "Yerevan City|id:6352|19990|16990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Փափուկ խաղ. «Բարուր» արջ Արամ, 20րոպե Ա.Խաչատրյան",
-    "old": 18000,
-    "new": 14400,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1153901.png",
-    "url": "https://yerevan-city.am/shop/product-details/142089",
-    "key": "Yerevan City|id:142089|18000|14400"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Օղի «Քեյթլ Ուան» 0.7լ",
-    "old": 15400,
-    "new": 13989,
-    "pct": 9,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1124776.png",
-    "url": "https://yerevan-city.am/shop/product-details/86970",
-    "key": "Yerevan City|id:86970|15400|13989"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Փափուկ խաղ. «Բարուր» նապաստակ",
-    "old": 14990,
-    "new": 11991,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170515.png",
-    "url": "https://yerevan-city.am/shop/product-details/176966",
-    "key": "Yerevan City|id:176966|14990|11991"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Փափուկ խաղ. «Բարուր» գառնուկ",
-    "old": 14990,
-    "new": 11991,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170514.png",
-    "url": "https://yerevan-city.am/shop/product-details/176965",
-    "key": "Yerevan City|id:176965|14990|11991"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Փափուկ խաղ. «Բարուր» շուն",
-    "old": 14990,
-    "new": 11991,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170513.png",
-    "url": "https://yerevan-city.am/shop/product-details/176964",
-    "key": "Yerevan City|id:176964|14990|11991"
-   },
    {
     "store": "Yerevan City",
     "title": "Փափուկ խաղ. «Բարուր» արջ",
@@ -12291,12 +12196,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174225.png",
     "url": "https://yerevan-city.am/shop/product-details/180497",
     "key": "Yerevan City|id:180497|7490|5240"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սուջուխ «Վան» կգ",
+    "old": 7000,
+    "new": 5980,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1166309.png",
+    "url": "https://yerevan-city.am/shop/product-details/172729",
+    "key": "Yerevan City|id:172729|7000|5980"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-26T22:17:23.263362+04:00",
+ "last_publish": "2026-12-26T22:34:51.583061+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -12305,9 +12221,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 14,
+ "city_page": 15,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-26 22:1"
+ "last_slot": "2026-12-26 22:2"
 }
