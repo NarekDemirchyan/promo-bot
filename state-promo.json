@@ -11566,122 +11566,22 @@
    "Yerevan City|id:180467|690|540": "2027-02-24",
    "Yerevan City|id:192704|690|345": "2027-02-24",
    "Yerevan City|id:192951|690|590": "2027-02-24",
-   "Yerevan City|id:196222|690|450": "2027-02-24"
+   "Yerevan City|id:196222|690|450": "2027-02-24",
+   "Yerevan City|id:196485|690|345": "2027-02-24",
+   "Yerevan City|id:196488|690|345": "2027-02-24",
+   "Yerevan City|id:196489|690|345": "2027-02-24",
+   "Yerevan City|id:196490|690|345": "2027-02-24",
+   "Yerevan City|id:196491|690|345": "2027-02-24",
+   "Yerevan City|id:196495|690|345": "2027-02-24",
+   "Yerevan City|id:196497|690|345": "2027-02-24",
+   "Yerevan City|id:196498|690|345": "2027-02-24",
+   "Yerevan City|id:196500|690|345": "2027-02-24",
+   "Yerevan City|id:196970|690|345": "2027-02-24"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Աղբի պարկեր «Վորտեքս» ձգաններով, նարդոս 60լ 10հտ",
-    "old": 770,
-    "new": 570,
-    "pct": 26,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1173426.png",
-    "url": "https://yerevan-city.am/shop/product-details/179707",
-    "key": "Yerevan City|id:179707|770|570"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հյութ պար.ըմպելիք «Նոյան» Պրեմիում, մասուր 1լ",
-    "old": 770,
-    "new": 690,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1049012.png",
-    "url": "https://yerevan-city.am/shop/product-details/17957",
-    "key": "Yerevan City|id:17957|770|690"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հյութ «Նոյան» Պրեմիում, արքայախնձոր 1լ",
-    "old": 770,
-    "new": 690,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1044383.png",
-    "url": "https://yerevan-city.am/shop/product-details/17478",
-    "key": "Yerevan City|id:17478|770|690"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Զուգարանի թուղթ «Պապիա» եռաշերտ 4հտ",
-    "old": 770,
-    "new": 690,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1023632.png",
-    "url": "https://yerevan-city.am/shop/product-details/17417",
-    "key": "Yerevan City|id:17417|770|690"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հյութ «Նոյան» Պրեմիում, նարինջ 1լ",
-    "old": 770,
-    "new": 690,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1037890.png",
-    "url": "https://yerevan-city.am/shop/product-details/17057",
-    "key": "Yerevan City|id:17057|770|690"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Նեկտար «Նոյան» Պրեմիում, մուլտիֆրուտ 1լ",
-    "old": 770,
-    "new": 690,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1033272.png",
-    "url": "https://yerevan-city.am/shop/product-details/15934",
-    "key": "Yerevan City|id:15934|770|690"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Նեկտար «Նոյան» Պրեմիում, բանան-ելակ 1լ",
-    "old": 770,
-    "new": 690,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1040591.png",
-    "url": "https://yerevan-city.am/shop/product-details/12989",
-    "key": "Yerevan City|id:12989|770|690"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հյութ «Նոյան» Պրեմիում, խնձոր (թափանցիկ) 1լ",
-    "old": 770,
-    "new": 690,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1061202.png",
-    "url": "https://yerevan-city.am/shop/product-details/12683",
-    "key": "Yerevan City|id:12683|770|690"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հյութ «Նոյան» Պրեմիում, խնձոր 1լ",
-    "old": 770,
-    "new": 690,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1041293.png",
-    "url": "https://yerevan-city.am/shop/product-details/11853",
-    "key": "Yerevan City|id:11853|770|690"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Զուգարանի թուղթ «Պապիա» Բալի Ֆլաուեր, եռաշերտ 4հտ",
-    "old": 770,
-    "new": 690,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1005124.png",
-    "url": "https://yerevan-city.am/shop/product-details/11253",
-    "key": "Yerevan City|id:11253|770|690"
-   },
    {
     "store": "Yerevan City",
     "title": "Թեյ կանաչ «Ահմադ» չինական 25x1.8գր",
@@ -13661,12 +13561,122 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181332.png",
     "url": "https://yerevan-city.am/shop/product-details/196222",
     "key": "Yerevan City|id:196222|690|450"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ. «Սիրամարգ» շամպայն, փայլերով 23սմ",
+    "old": 690,
+    "new": 345,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181602.png",
+    "url": "https://yerevan-city.am/shop/product-details/196485",
+    "key": "Yerevan City|id:196485|690|345"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Միաեղջյուր» արծաթափայլ",
+    "old": 690,
+    "new": 345,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181605.png",
+    "url": "https://yerevan-city.am/shop/product-details/196488",
+    "key": "Yerevan City|id:196488|690|345"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Թիթեռ» արծաթափայլ",
+    "old": 690,
+    "new": 345,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181606.png",
+    "url": "https://yerevan-city.am/shop/product-details/196489",
+    "key": "Yerevan City|id:196489|690|345"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Եղնիկ» արծաթափայլ",
+    "old": 690,
+    "new": 345,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181607.png",
+    "url": "https://yerevan-city.am/shop/product-details/196490",
+    "key": "Yerevan City|id:196490|690|345"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ. «Ձի ճոճաթոռով» սպիտակ, ոսկ.փայլերով",
+    "old": 690,
+    "new": 345,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181608.png",
+    "url": "https://yerevan-city.am/shop/product-details/196491",
+    "key": "Yerevan City|id:196491|690|345"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա զարդարանք «Ճյուղ հատապտուղներով» 50սմ",
+    "old": 690,
+    "new": 345,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181612.png",
+    "url": "https://yerevan-city.am/shop/product-details/196495",
+    "key": "Yerevan City|id:196495|690|345"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա զարդ. «Ճյուղ հատապտուղներով» փայլ. 80սմ",
+    "old": 690,
+    "new": 345,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181614.png",
+    "url": "https://yerevan-city.am/shop/product-details/196497",
+    "key": "Yerevan City|id:196497|690|345"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա զարդ. «Ճյուղ թիթեռով» փայլերով 40սմ",
+    "old": 690,
+    "new": 345,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181615.png",
+    "url": "https://yerevan-city.am/shop/product-details/196498",
+    "key": "Yerevan City|id:196498|690|345"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա զարդ. «Եղևնու ճյուղ» փայլերով 70սմ",
+    "old": 690,
+    "new": 345,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181617.png",
+    "url": "https://yerevan-city.am/shop/product-details/196500",
+    "key": "Yerevan City|id:196500|690|345"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Պատկեր» զանգակով",
+    "old": 690,
+    "new": 345,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182220.png",
+    "url": "https://yerevan-city.am/shop/product-details/196970",
+    "key": "Yerevan City|id:196970|690|345"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-26T05:16:40.541468+04:00",
+ "last_publish": "2026-12-26T05:31:52.488796+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13679,5 +13689,5 @@
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-26 05:1"
+ "last_slot": "2026-12-26 05:2"
 }
