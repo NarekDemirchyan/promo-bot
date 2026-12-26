@@ -4526,7 +4526,11 @@
    "SAS|id:228108|1290|640": "2027-01-18",
    "SAS|id:41244|1950|970": "2027-01-18",
    "SAS|id:180581|1880|1560": "2027-01-03",
-   "SAS|id:29836|1990|1790": "2027-01-11"
+   "SAS|id:29836|1990|1790": "2027-01-11",
+   "SAS|id:667445|790|550": "2027-01-18",
+   "SAS|id:485103|91900|79900": "2027-01-03",
+   "SAS|id:431617|1750|870": "2027-01-18",
+   "SAS|id:202757|34500|30900": "2027-01-11"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -11936,7 +11940,9 @@
    "Yerevan City|id:24059|250|125": "2027-02-24",
    "Yerevan City|id:32412|250|125": "2027-02-24",
    "Yerevan City|id:195619|250|125": "2027-02-24",
-   "Yerevan City|id:159748|240|110": "2027-02-24"
+   "Yerevan City|id:159748|240|110": "2027-02-24",
+   "Yerevan City|id:112939|220|90": "2027-02-24",
+   "Yerevan City|id:24776|220|110": "2027-02-24"
   }
  },
  "queues": {
@@ -13096,12 +13102,34 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/9001420.png",
     "url": "https://yerevan-city.am/shop/product-details/159748",
     "key": "Yerevan City|id:159748|240|110"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թղթապանակ սևեռակով Ա4 «Ստամմ»",
+    "old": 220,
+    "new": 90,
+    "pct": 59,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1143387.png",
+    "url": "https://yerevan-city.am/shop/product-details/112939",
+    "key": "Yerevan City|id:112939|220|90"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա փայլ, կանաչ 11սմ 2մ",
+    "old": 220,
+    "new": 110,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1010549.png",
+    "url": "https://yerevan-city.am/shop/product-details/24776",
+    "key": "Yerevan City|id:24776|220|110"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-26T17:31:43.174550+04:00",
+ "last_publish": "2026-12-26T17:49:24.534473+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13110,9 +13138,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 192,
+ "city_page": 193,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-26 17:2"
+ "last_slot": "2026-12-26 17:3"
 }
