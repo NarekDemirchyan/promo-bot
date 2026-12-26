@@ -4530,7 +4530,12 @@
    "SAS|id:667445|790|550": "2027-01-18",
    "SAS|id:485103|91900|79900": "2027-01-03",
    "SAS|id:431617|1750|870": "2027-01-18",
-   "SAS|id:202757|34500|30900": "2027-01-11"
+   "SAS|id:202757|34500|30900": "2027-01-11",
+   "SAS|id:964527|3150|2190": "2027-01-18",
+   "SAS|id:923106|5890|3990": "2027-01-03",
+   "SAS|id:94404|4890|4130": "2027-01-03",
+   "SAS|id:40992|1190|470": "2027-01-18",
+   "SAS|id:39324|1280|1180": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -11968,122 +11973,76 @@
    "Yerevan City|id:24033|160|80": "2027-02-24",
    "Yerevan City|id:172188|130|60": "2027-02-24",
    "Yerevan City|id:24061|130|65": "2027-02-24",
-   "Yerevan City|id:23700|130|65": "2027-02-24"
+   "Yerevan City|id:23700|130|65": "2027-02-24",
+   "Yerevan City|id:24031|90|45": "2027-02-24",
+   "Yerevan City|id:24027|90|45": "2027-02-24",
+   "Yerevan City|id:24335|80|40": "2027-02-24"
   }
  },
  "queues": {
-  "SAS": [],
+  "SAS": [
+   {
+    "store": "SAS",
+    "title": "Ամանորյա խաղալիք 1 հատ",
+    "old": 3150,
+    "new": 2190,
+    "pct": 30,
+    "until": "15.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/elochnye_igrushki/964527/",
+    "unit": "",
+    "key": "SAS|id:964527|3150|2190"
+   },
+   {
+    "store": "SAS",
+    "title": "Խաղալիք-կոնստրուկտոր «Lego Minecraft»",
+    "old": 5890,
+    "new": 3990,
+    "pct": 32,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/poznavatelnye_intellektualnye_igry/923106/",
+    "unit": "",
+    "key": "SAS|id:923106|5890|3990"
+   },
+   {
+    "store": "SAS",
+    "title": "Սափրվելուց հետո գործածվող լոսյոն «Nivea Men Ultra» 100մլ",
+    "old": 4890,
+    "new": 4130,
+    "pct": 16,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/balzam_loson_posle_britya/94404/",
+    "unit": "",
+    "key": "SAS|id:94404|4890|4130"
+   },
+   {
+    "store": "SAS",
+    "title": "Տոնածառի գագաթ 1 հատ",
+    "old": 1190,
+    "new": 470,
+    "pct": 61,
+    "until": "15.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/40992/",
+    "unit": "",
+    "key": "SAS|id:40992|1190|470"
+   },
+   {
+    "store": "SAS",
+    "title": "Հակաքրտինքային միջոց գնդիկով «Nivea Clear» 50մլ",
+    "old": 1280,
+    "new": 1180,
+    "pct": 8,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/antiperspirantt/39324/",
+    "unit": "",
+    "key": "SAS|id:39324|1280|1180"
+   }
+  ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Նեկտար «Մոյ» բանան-ելակ 0.95լ",
-    "old": 390,
-    "new": 330,
-    "pct": 15,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1164243.png",
-    "url": "https://yerevan-city.am/shop/product-details/170527",
-    "key": "Yerevan City|id:170527|390|330"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Նեկտար «Մոյ» նուռ-խաղող 0.95լ",
-    "old": 390,
-    "new": 330,
-    "pct": 15,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1164242.png",
-    "url": "https://yerevan-city.am/shop/product-details/170526",
-    "key": "Yerevan City|id:170526|390|330"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Նեկտար «Մոյ» արքայախնձոր 0.95լ",
-    "old": 390,
-    "new": 330,
-    "pct": 15,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1164238.png",
-    "url": "https://yerevan-city.am/shop/product-details/170523",
-    "key": "Yerevan City|id:170523|390|330"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Նեկտար «Մոյ» նարինջ 0.95լ",
-    "old": 390,
-    "new": 330,
-    "pct": 15,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1164237.png",
-    "url": "https://yerevan-city.am/shop/product-details/170522",
-    "key": "Yerevan City|id:170522|390|330"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Չորահաց բրնձե «Մր.Կատտո» բասմատի ա/գ 75գր",
-    "old": 390,
-    "new": 310,
-    "pct": 21,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1164019.png",
-    "url": "https://yerevan-city.am/shop/product-details/170282",
-    "key": "Yerevan City|id:170282|390|310"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Չորահաց հնդկաձավարի «Մր.Կատտո» ա/գ 90գր",
-    "old": 390,
-    "new": 310,
-    "pct": 21,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1164011.png",
-    "url": "https://yerevan-city.am/shop/product-details/170274",
-    "key": "Yerevan City|id:170274|390|310"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Թթվասեր «Մինսկայա մարկա» 25% 180գր",
-    "old": 390,
-    "new": 195,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181418.png",
-    "url": "https://yerevan-city.am/shop/product-details/196307",
-    "key": "Yerevan City|id:196307|390|195"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կաթնաշ.դեսերտ «Վենսկիյ զավտրակ» դեղձ, մար7% 125գր",
-    "old": 390,
-    "new": 95,
-    "pct": 76,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181532.png",
-    "url": "https://yerevan-city.am/shop/product-details/196414",
-    "key": "Yerevan City|id:196414|390|95"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կաթնաշ. դեսերտ «Վենսկիյ զավտրակ» ելակ 7% 125գր",
-    "old": 390,
-    "new": 95,
-    "pct": 76,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181535.png",
-    "url": "https://yerevan-city.am/shop/product-details/196426",
-    "key": "Yerevan City|id:196426|390|95"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կաթնաշ. դեսերտ «Վենսկիյ զավտրակ» բալ 7% 125գր",
-    "old": 390,
-    "new": 95,
-    "pct": 76,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181537.png",
-    "url": "https://yerevan-city.am/shop/product-details/196428",
-    "key": "Yerevan City|id:196428|390|95"
-   },
    {
     "store": "Yerevan City",
     "title": "Տոնածառի խաղալիք կերամիկական «Ձմեռ Պապ» փոքր",
@@ -12996,12 +12955,45 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1058811.png",
     "url": "https://yerevan-city.am/shop/product-details/23700",
     "key": "Yerevan City|id:23700|130|65"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա զարդարանք «Տարվա խորհրդանիշ» 18x25սմ",
+    "old": 90,
+    "new": 45,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1075655.png",
+    "url": "https://yerevan-city.am/shop/product-details/24031",
+    "key": "Yerevan City|id:24031|90|45"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա զարդարանք «Ձմեռ Պապ» փոքր",
+    "old": 90,
+    "new": 45,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1016457.png",
+    "url": "https://yerevan-city.am/shop/product-details/24027",
+    "key": "Yerevan City|id:24027|90|45"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ձմեռ Պապի գլխարկ, մեծ",
+    "old": 80,
+    "new": 40,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1007106.png",
+    "url": "https://yerevan-city.am/shop/product-details/24335",
+    "key": "Yerevan City|id:24335|80|40"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-26T18:47:23.017830+04:00",
+ "last_publish": "2026-12-26T19:04:50.045951+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13010,9 +13002,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 198,
+ "city_page": 1,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-26 18:3"
+ "last_slot": "2026-12-26 19:0"
 }
