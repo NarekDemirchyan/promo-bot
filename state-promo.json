@@ -4595,7 +4595,8 @@
    "SAS|id:853912|1590|790": "2027-01-18",
    "SAS|id:783292|21430|16700": "2027-01-03",
    "SAS|id:667807|450|220": "2027-01-18",
-   "SAS|id:665754|1450|720": "2027-01-18"
+   "SAS|id:665754|1450|720": "2027-01-18",
+   "SAS|id:621788|1610|1520": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -12390,12 +12391,62 @@
    "Yerevan City|id:173890|830|490": "2027-02-25",
    "Yerevan City|id:110822|830|710": "2027-02-25",
    "Yerevan City|id:133296|820|595": "2027-02-25",
-   "Yerevan City|id:133295|820|595": "2027-02-25"
+   "Yerevan City|id:133295|820|595": "2027-02-25",
+   "Yerevan City|id:117140|820|595": "2027-02-25",
+   "Yerevan City|id:180556|810|690": "2027-02-25",
+   "Yerevan City|id:180555|810|690": "2027-02-25"
   }
  },
  "queues": {
-  "SAS": [],
-  "Yerevan City": []
+  "SAS": [
+   {
+    "store": "SAS",
+    "title": "Հատակը մաքրելու միջոց «Chirton BIO» 1լ",
+    "old": 1610,
+    "new": 1520,
+    "pct": 6,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/chistyashchie_sredstva/621788/",
+    "unit": "",
+    "key": "SAS|id:621788|1610|1520"
+   }
+  ],
+  "Yerevan City": [
+   {
+    "store": "Yerevan City",
+    "title": "Սոուս «Հայնց» սխտորի 200գր",
+    "old": 820,
+    "new": 595,
+    "pct": 27,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1147140.png",
+    "url": "https://yerevan-city.am/shop/product-details/117140",
+    "key": "Yerevan City|id:117140|820|595"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թխվածքաբլիթ «Ջաֆֆա» կաթ.շոկոլադ-նարինջ 158գր",
+    "old": 810,
+    "new": 690,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174288.png",
+    "url": "https://yerevan-city.am/shop/product-details/180556",
+    "key": "Yerevan City|id:180556|810|690"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թխվածքաբլիթ «Ջաֆֆա» շոկոլադ-նարինջ 150գր",
+    "old": 810,
+    "new": 690,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174287.png",
+    "url": "https://yerevan-city.am/shop/product-details/180555",
+    "key": "Yerevan City|id:180555|810|690"
+   }
+  ]
  },
  "seeded": true,
  "rr": 0,
@@ -12408,7 +12459,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 121,
+ "city_page": 122,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
