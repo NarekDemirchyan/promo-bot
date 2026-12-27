@@ -12434,39 +12434,22 @@
    "Yerevan City|id:196914|890|620": "2027-02-26",
    "Yerevan City|id:197229|890|620": "2027-02-26",
    "Yerevan City|id:197363|890|260": "2027-02-26",
-   "Yerevan City|id:197371|890|260": "2027-02-26"
+   "Yerevan City|id:197371|890|260": "2027-02-26",
+   "Yerevan City|id:197374|890|260": "2027-02-26",
+   "Yerevan City|id:197869|890|620": "2027-02-26",
+   "Yerevan City|id:128384|890|690": "2027-02-26",
+   "Yerevan City|id:128387|890|690": "2027-02-26",
+   "Yerevan City|id:128389|890|690": "2027-02-26",
+   "Yerevan City|id:128390|890|690": "2027-02-26"
   }
  },
  "queues": {
   "SAS": [],
-  "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղ. «Գունդ» արծաթ.անփայլ-փայլ.8սմ 5հտ",
-    "old": 890,
-    "new": 260,
-    "pct": 71,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182616.png",
-    "url": "https://yerevan-city.am/shop/product-details/197363",
-    "key": "Yerevan City|id:197363|890|260"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղ. «Գունդ» ոսկ.անփայլ-փայլ.8սմ 5հտ",
-    "old": 890,
-    "new": 260,
-    "pct": 71,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182624.png",
-    "url": "https://yerevan-city.am/shop/product-details/197371",
-    "key": "Yerevan City|id:197371|890|260"
-   }
-  ]
+  "Yerevan City": []
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-28T02:02:45.805670+04:00",
+ "last_publish": "2026-12-28T02:17:25.785533+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -12475,9 +12458,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 131,
+ "city_page": 132,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-28 02:0"
+ "last_slot": "2026-12-28 02:1"
 }
