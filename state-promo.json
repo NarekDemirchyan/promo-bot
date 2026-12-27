@@ -12218,83 +12218,21 @@
    "Yerevan City|id:196711|1290|645": "2027-02-25",
    "Yerevan City|id:21249|1290|890": "2027-02-25",
    "Yerevan City|id:196723|1290|645": "2027-02-25",
-   "Yerevan City|id:196746|1290|645": "2027-02-25"
+   "Yerevan City|id:196746|1290|645": "2027-02-25",
+   "Yerevan City|id:13206|1290|1050": "2027-02-25",
+   "Yerevan City|id:196727|1290|645": "2027-02-25",
+   "Yerevan City|id:196669|1290|645": "2027-02-25",
+   "Yerevan City|id:192859|1290|940": "2027-02-25",
+   "Yerevan City|id:196726|1290|645": "2027-02-25"
   }
  },
  "queues": {
   "SAS": [],
-  "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղ.կեր. «Փղիկ և կենդանի»",
-    "old": 1290,
-    "new": 645,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181955.png",
-    "url": "https://yerevan-city.am/shop/product-details/196716",
-    "key": "Yerevan City|id:196716|1290|645"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ձիթապտուղ սև «Տրոֆիկո» ա/տ 300գր",
-    "old": 1290,
-    "new": 940,
-    "pct": 27,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176609.png",
-    "url": "https://yerevan-city.am/shop/product-details/192858",
-    "key": "Yerevan City|id:192858|1290|940"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղալիք «Պատկերներ» 7x11սմ",
-    "old": 1290,
-    "new": 645,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181963.png",
-    "url": "https://yerevan-city.am/shop/product-details/196711",
-    "key": "Yerevan City|id:196711|1290|645"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մարմելադ «Ուդարնիցա» Մարմ. 3համ կտորներ 330գր",
-    "old": 1290,
-    "new": 890,
-    "pct": 31,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1038684.png",
-    "url": "https://yerevan-city.am/shop/product-details/21249",
-    "key": "Yerevan City|id:21249|1290|890"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղ.փայտե «Մարդուկ-ջարդուկ» 10սմ",
-    "old": 1290,
-    "new": 645,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181970.png",
-    "url": "https://yerevan-city.am/shop/product-details/196723",
-    "key": "Yerevan City|id:196723|1290|645"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղալիք երկաթե «Պատկերներ»",
-    "old": 1290,
-    "new": 645,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181992.png",
-    "url": "https://yerevan-city.am/shop/product-details/196746",
-    "key": "Yerevan City|id:196746|1290|645"
-   }
-  ]
+  "Yerevan City": []
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-27T16:47:27.152852+04:00",
+ "last_publish": "2026-12-27T17:02:41.355427+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -12303,9 +12241,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 92,
+ "city_page": 93,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-27 16:3"
+ "last_slot": "2026-12-27 17:0"
 }
