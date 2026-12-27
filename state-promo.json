@@ -12125,53 +12125,41 @@
    "Yerevan City|id:33692|1850|1490": "2027-02-25",
    "Yerevan City|id:24662|1850|925": "2027-02-25",
    "Yerevan City|id:24578|1850|925": "2027-02-25",
-   "Yerevan City|id:11782|1850|1680": "2027-02-25"
+   "Yerevan City|id:11782|1850|1680": "2027-02-25",
+   "Yerevan City|id:181351|1790|1350": "2027-02-25",
+   "Yerevan City|id:174824|1790|1490": "2027-02-25"
   }
  },
  "queues": {
-  "SAS": [
+  "SAS": [],
+  "Yerevan City": [
    {
-    "store": "SAS",
-    "title": "Օղի «Kremlyovskaya Classic» 0.5լ",
-    "old": 7590,
-    "new": 5890,
-    "pct": 22,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/importnoe/909370/",
-    "unit": "",
-    "key": "SAS|id:909370|7590|5890"
+    "store": "Yerevan City",
+    "title": "Սալյամի «Ֆեռարինի» Էմիլիա, կտր. ա/գ/լ/կաթ 90գր",
+    "old": 1790,
+    "new": 1350,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175043.png",
+    "url": "https://yerevan-city.am/shop/product-details/181351",
+    "key": "Yerevan City|id:181351|1790|1350"
    },
    {
-    "store": "SAS",
-    "title": "Նեկտար կանաչ նարնջի և լայմի «Սիյա» 0․95լ",
-    "old": 870,
-    "new": 680,
-    "pct": 22,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/sok/653652/",
-    "unit": "",
-    "key": "SAS|id:653652|870|680"
-   },
-   {
-    "store": "SAS",
-    "title": "Էլեկտրական մարտկոց «Energizer D-LR20 1.5V» 2հատ",
-    "old": 3490,
-    "new": 1750,
-    "pct": 50,
-    "until": "04.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/batareyka/20355/",
-    "unit": "",
-    "key": "SAS|id:20355|3490|1750"
+    "store": "Yerevan City",
+    "title": "Պանիր սպիտակ «Ակադիա» 400գր",
+    "old": 1790,
+    "new": 1490,
+    "pct": 17,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168435.png",
+    "url": "https://yerevan-city.am/shop/product-details/174824",
+    "key": "Yerevan City|id:174824|1790|1490"
    }
-  ],
-  "Yerevan City": []
+  ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-27T11:34:52.342521+04:00",
+ "last_publish": "2026-12-27T11:46:23.015709+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -12180,9 +12168,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 70,
+ "city_page": 71,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-27 11:2"
+ "last_slot": "2026-12-27 11:3"
 }
