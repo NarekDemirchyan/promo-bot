@@ -12377,50 +12377,17 @@
    "Yerevan City|id:14514|880|790": "2027-02-25",
    "Yerevan City|id:191570|875|795": "2027-02-25",
    "Yerevan City|id:112653|875|640": "2027-02-25",
-   "Yerevan City|id:54832|860|670": "2027-02-25"
+   "Yerevan City|id:54832|860|670": "2027-02-25",
+   "Yerevan City|id:78707|850|740": "2027-02-25"
   }
  },
  "queues": {
   "SAS": [],
-  "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Յոգուրտ հունական «Վեննս» 0.1% 210գր",
-    "old": 875,
-    "new": 795,
-    "pct": 9,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175243.png",
-    "url": "https://yerevan-city.am/shop/product-details/191570",
-    "key": "Yerevan City|id:191570|875|795"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մշկընկույզ «Կոտանի» 9գր",
-    "old": 875,
-    "new": 640,
-    "pct": 27,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1143108.png",
-    "url": "https://yerevan-city.am/shop/product-details/112653",
-    "key": "Yerevan City|id:112653|875|640"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կորեկաձավար «Միստրալ» հղկված 900գր",
-    "old": 860,
-    "new": 670,
-    "pct": 22,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1041053.png",
-    "url": "https://yerevan-city.am/shop/product-details/54832",
-    "key": "Yerevan City|id:54832|860|670"
-   }
-  ]
+  "Yerevan City": []
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-27T22:51:36.723757+04:00",
+ "last_publish": "2026-12-27T23:02:35.952021+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -12429,9 +12396,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 117,
+ "city_page": 118,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-27 22:3"
+ "last_slot": "2026-12-27 23:0"
 }
