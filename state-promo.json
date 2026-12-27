@@ -12301,36 +12301,12 @@
    "Yerevan City|id:105458|1090|910": "2027-02-25",
    "Yerevan City|id:28148|1090|880": "2027-02-25",
    "Yerevan City|id:10046|1090|450": "2027-02-25",
-   "Yerevan City|id:102450|1090|850": "2027-02-25"
+   "Yerevan City|id:102450|1090|850": "2027-02-25",
+   "Yerevan City|id:159501|1090|950": "2027-02-25"
   }
  },
  "queues": {
-  "SAS": [
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 24500,
-    "new": 17150,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/539815/",
-    "unit": "",
-    "key": "SAS|id:539815|24500|17150"
-   },
-   {
-    "store": "SAS",
-    "title": "Խմելի-սունելի «Kotanyi» 30գ",
-    "old": 580,
-    "new": 430,
-    "pct": 26,
-    "until": "28.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/spicess/144338/",
-    "unit": "",
-    "key": "SAS|id:144338|580|430"
-   }
-  ],
+  "SAS": [],
   "Yerevan City": [
    {
     "store": "Yerevan City",
@@ -12342,12 +12318,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1137339.png",
     "url": "https://yerevan-city.am/shop/product-details/102450",
     "key": "Yerevan City|id:102450|1090|850"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Լոլիկ կեղևահանված «Պրիմեալ» Բիո թ/տ 400գր",
+    "old": 1090,
+    "new": 950,
+    "pct": 13,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1157177.png",
+    "url": "https://yerevan-city.am/shop/product-details/159501",
+    "key": "Yerevan City|id:159501|1090|950"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-27T19:32:37.602749+04:00",
+ "last_publish": "2026-12-27T19:46:18.523205+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -12356,9 +12343,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 104,
+ "city_page": 105,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-27 19:2"
+ "last_slot": "2026-12-27 19:3"
 }
