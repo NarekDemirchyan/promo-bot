@@ -12394,7 +12394,16 @@
    "Yerevan City|id:133295|820|595": "2027-02-25",
    "Yerevan City|id:117140|820|595": "2027-02-25",
    "Yerevan City|id:180556|810|690": "2027-02-25",
-   "Yerevan City|id:180555|810|690": "2027-02-25"
+   "Yerevan City|id:180555|810|690": "2027-02-25",
+   "Yerevan City|id:192749|990|590": "2027-02-26",
+   "Yerevan City|id:193945|990|650": "2027-02-26",
+   "Yerevan City|id:192835|990|890": "2027-02-26",
+   "Yerevan City|id:173470|990|690": "2027-02-26",
+   "Yerevan City|id:174230|990|290": "2027-02-26",
+   "Yerevan City|id:175083|990|290": "2027-02-26",
+   "Yerevan City|id:181376|990|690": "2027-02-26",
+   "Yerevan City|id:196117|990|290": "2027-02-26",
+   "Yerevan City|id:196463|990|290": "2027-02-26"
   }
  },
  "queues": {
@@ -12415,42 +12424,31 @@
   "Yerevan City": [
    {
     "store": "Yerevan City",
-    "title": "Սոուս «Հայնց» սխտորի 200գր",
-    "old": 820,
-    "new": 595,
-    "pct": 27,
+    "title": "Տոնածառի խաղ. «Կոնֆետ» ոսկեգույն-սպիտակ",
+    "old": 990,
+    "new": 290,
+    "pct": 71,
     "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1147140.png",
-    "url": "https://yerevan-city.am/shop/product-details/117140",
-    "key": "Yerevan City|id:117140|820|595"
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181221.png",
+    "url": "https://yerevan-city.am/shop/product-details/196117",
+    "key": "Yerevan City|id:196117|990|290"
    },
    {
     "store": "Yerevan City",
-    "title": "Թխվածքաբլիթ «Ջաֆֆա» կաթ.շոկոլադ-նարինջ 158գր",
-    "old": 810,
-    "new": 690,
-    "pct": 15,
+    "title": "Տոնածառի խաղ. «Ձմեռ պապ» գլուխ, ոսկեգույն-սպիտակ",
+    "old": 990,
+    "new": 290,
+    "pct": 71,
     "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174288.png",
-    "url": "https://yerevan-city.am/shop/product-details/180556",
-    "key": "Yerevan City|id:180556|810|690"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Թխվածքաբլիթ «Ջաֆֆա» շոկոլադ-նարինջ 150գր",
-    "old": 810,
-    "new": 690,
-    "pct": 15,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174287.png",
-    "url": "https://yerevan-city.am/shop/product-details/180555",
-    "key": "Yerevan City|id:180555|810|690"
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181580.png",
+    "url": "https://yerevan-city.am/shop/product-details/196463",
+    "key": "Yerevan City|id:196463|990|290"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-27T23:47:15.272187+04:00",
+ "last_publish": "2026-12-28T00:02:49.499478+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -12459,9 +12457,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 122,
+ "city_page": 123,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-27 23:3"
+ "last_slot": "2026-12-28 00:0"
 }
