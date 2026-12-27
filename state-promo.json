@@ -12300,7 +12300,8 @@
    "Yerevan City|id:83480|1090|990": "2027-02-25",
    "Yerevan City|id:105458|1090|910": "2027-02-25",
    "Yerevan City|id:28148|1090|880": "2027-02-25",
-   "Yerevan City|id:10046|1090|450": "2027-02-25"
+   "Yerevan City|id:10046|1090|450": "2027-02-25",
+   "Yerevan City|id:102450|1090|850": "2027-02-25"
   }
  },
  "queues": {
@@ -12333,119 +12334,20 @@
   "Yerevan City": [
    {
     "store": "Yerevan City",
-    "title": "Մարինացված վարունգ «Լուտիկ» չիլի 3-6սմ 720մլ",
-    "old": 1110,
-    "new": 1020,
-    "pct": 8,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1112347.png",
-    "url": "https://yerevan-city.am/shop/product-details/65754",
-    "key": "Yerevan City|id:65754|1110|1020"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Չորահաց բրնձե «Պրիմեալ» Բիո 130գր",
-    "old": 1090,
-    "new": 990,
-    "pct": 9,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1157206.png",
-    "url": "https://yerevan-city.am/shop/product-details/159534",
-    "key": "Yerevan City|id:159534|1090|990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ձիթապտուղ կանաչ «Տրոֆիկո» օրեգանոյով ա/կ 110գր",
-    "old": 1090,
-    "new": 890,
-    "pct": 18,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176621.png",
-    "url": "https://yerevan-city.am/shop/product-details/192870",
-    "key": "Yerevan City|id:192870|1090|890"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ձեռքերի քսուք «Օնլի» նիացինամիդ 80մլ",
-    "old": 1090,
-    "new": 630,
-    "pct": 42,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1164441.png",
-    "url": "https://yerevan-city.am/shop/product-details/170775",
-    "key": "Yerevan City|id:170775|1090|630"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ատամի խոզանակ «Լակալուտ» էքստրա փափուկ",
+    "title": "Ատամի խոզանակ «Լակալուտ» փափուկ",
     "old": 1090,
     "new": 850,
     "pct": 22,
     "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1137341.png",
-    "url": "https://yerevan-city.am/shop/product-details/102452",
-    "key": "Yerevan City|id:102452|1090|850"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Չորահաց բրնձե «Պրիմեալ» Բիո, քունջութով 130գր",
-    "old": 1090,
-    "new": 990,
-    "pct": 9,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1157204.png",
-    "url": "https://yerevan-city.am/shop/product-details/159532",
-    "key": "Yerevan City|id:159532|1090|990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մարինացված շամպինիոն «Լյուտիկ» ա/տ 530գր",
-    "old": 1090,
-    "new": 990,
-    "pct": 9,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1044565.png",
-    "url": "https://yerevan-city.am/shop/product-details/83480",
-    "key": "Yerevan City|id:83480|1090|990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մայոնեզ «Հայնց» օրիգինալ ա/գ 215գր",
-    "old": 1090,
-    "new": 910,
-    "pct": 17,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1138798.png",
-    "url": "https://yerevan-city.am/shop/product-details/105458",
-    "key": "Yerevan City|id:105458|1090|910"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ջեմ «Մախեև» բալի, ապակե բաժակով 400գր",
-    "old": 1090,
-    "new": 880,
-    "pct": 19,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1101564.png",
-    "url": "https://yerevan-city.am/shop/product-details/28148",
-    "key": "Yerevan City|id:28148|1090|880"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Աղբի պարկեր «Ֆինո» բռնակ. 60լ 20հտ",
-    "old": 1090,
-    "new": 450,
-    "pct": 59,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1100273.png",
-    "url": "https://yerevan-city.am/shop/product-details/10046",
-    "key": "Yerevan City|id:10046|1090|450"
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1137339.png",
+    "url": "https://yerevan-city.am/shop/product-details/102450",
+    "key": "Yerevan City|id:102450|1090|850"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-27T19:16:58.689524+04:00",
+ "last_publish": "2026-12-27T19:32:37.602749+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -12454,9 +12356,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 103,
+ "city_page": 104,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-27 19:1"
+ "last_slot": "2026-12-27 19:2"
 }
