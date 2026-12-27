@@ -12084,83 +12084,17 @@
    "Yerevan City|id:170475|2590|2190": "2027-02-25",
    "Yerevan City|id:170473|2590|2190": "2027-02-25",
    "Yerevan City|id:114359|2590|2190": "2027-02-25",
-   "Yerevan City|id:114357|2590|2190": "2027-02-25"
+   "Yerevan City|id:114357|2590|2190": "2027-02-25",
+   "Yerevan City|id:28790|2550|2190": "2027-02-25"
   }
  },
  "queues": {
   "SAS": [],
-  "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Խոզի կողամիս, համեմունքներով «Միթ Ֆուդ» կգ",
-    "old": 2650,
-    "new": 1950,
-    "pct": 26,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1109757.png",
-    "url": "https://yerevan-city.am/shop/product-details/56072",
-    "key": "Yerevan City|id:56072|2650|1950"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կոճակներ սպասք լվացող մեքենայի «Մեգա Քլին» 24հտ",
-    "old": 2590,
-    "new": 2160,
-    "pct": 17,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178117.png",
-    "url": "https://yerevan-city.am/shop/product-details/194349",
-    "key": "Yerevan City|id:194349|2590|2160"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Խորոված-խոզի չալաղաջ 500գր-հում վիճակում (2կտոր) (տեղական)",
-    "old": 2590,
-    "new": 2190,
-    "pct": 15,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/9001494.png",
-    "url": "https://yerevan-city.am/shop/product-details/170475",
-    "key": "Yerevan City|id:170475|2590|2190"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Խորոված-խոզի մատեր 500գր-հում վիճակում (2կտոր) (տեղական)",
-    "old": 2590,
-    "new": 2190,
-    "pct": 15,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/9001492.png",
-    "url": "https://yerevan-city.am/shop/product-details/170473",
-    "key": "Yerevan City|id:170473|2590|2190"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Պանիր «Դաիլի Դաիրի» Ամանտի կանաչ պեստո 50% 200գր",
-    "old": 2590,
-    "new": 2190,
-    "pct": 15,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1144544.png",
-    "url": "https://yerevan-city.am/shop/product-details/114359",
-    "key": "Yerevan City|id:114359|2590|2190"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Պանիր «Դաիլի Դաիրի» Ամանտի ընկույզ 50% վակուում 200գր",
-    "old": 2590,
-    "new": 2190,
-    "pct": 15,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1144542.png",
-    "url": "https://yerevan-city.am/shop/product-details/114357",
-    "key": "Yerevan City|id:114357|2590|2190"
-   }
-  ]
+  "Yerevan City": []
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-27T05:47:21.472024+04:00",
+ "last_publish": "2026-12-27T06:02:38.701256+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -12169,9 +12103,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 47,
+ "city_page": 48,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-27 05:3"
+ "last_slot": "2026-12-27 06:0"
 }
