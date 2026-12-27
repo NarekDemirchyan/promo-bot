@@ -4566,7 +4566,8 @@
    "SAS|id:675558|1490|740": "2027-01-18",
    "SAS|id:549725|1150|800": "2027-01-18",
    "SAS|id:45102|39900|19950": "2027-01-18",
-   "SAS|id:33039|25800|23800": "2027-01-11"
+   "SAS|id:33039|25800|23800": "2027-01-11",
+   "SAS|id:966433|1750|1220": "2027-01-18"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -12260,7 +12261,11 @@
    "Yerevan City|id:106083|1240|940": "2027-02-25",
    "Yerevan City|id:89041|1240|1050": "2027-02-25",
    "Yerevan City|id:73185|1240|1090": "2027-02-25",
-   "Yerevan City|id:16898|1240|940": "2027-02-25"
+   "Yerevan City|id:16898|1240|940": "2027-02-25",
+   "Yerevan City|id:11012|1240|940": "2027-02-25",
+   "Yerevan City|id:10791|1240|940": "2027-02-25",
+   "Yerevan City|id:9931|1240|940": "2027-02-25",
+   "Yerevan City|id:7362|1240|930": "2027-02-25"
   }
  },
  "queues": {
@@ -12452,12 +12457,56 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1013687.png",
     "url": "https://yerevan-city.am/shop/product-details/16898",
     "key": "Yerevan City|id:16898|1240|940"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հոտազերծիչ տղ. «Ռեքսոնա» Վ8 72ժ 150մլ",
+    "old": 1240,
+    "new": 940,
+    "pct": 24,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1023348.png",
+    "url": "https://yerevan-city.am/shop/product-details/11012",
+    "key": "Yerevan City|id:11012|1240|940"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հոտազերծիչ «Ռեքսոնա» հալվե և բամբուկ 72ժ 150մլ",
+    "old": 1240,
+    "new": 940,
+    "pct": 24,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1008160.png",
+    "url": "https://yerevan-city.am/shop/product-details/10791",
+    "key": "Yerevan City|id:10791|1240|940"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թարմացուցիչ փայտ․ «Բրայթ» Հանգստացնող նարդոս 40մլ",
+    "old": 1240,
+    "new": 940,
+    "pct": 24,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1065692.png",
+    "url": "https://yerevan-city.am/shop/product-details/9931",
+    "key": "Yerevan City|id:9931|1240|940"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Արքայախնձոր օշարակի մեջ «Լորադո» կտորներ 580մլ",
+    "old": 1240,
+    "new": 930,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1049348.png",
+    "url": "https://yerevan-city.am/shop/product-details/7362",
+    "key": "Yerevan City|id:7362|1240|930"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-27T17:31:28.339809+04:00",
+ "last_publish": "2026-12-27T17:49:42.282650+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -12466,9 +12515,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 95,
+ "city_page": 96,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-27 17:2"
+ "last_slot": "2026-12-27 17:3"
 }
