@@ -12164,77 +12164,77 @@
    "Yerevan City|id:159429|1550|1150": "2027-02-25",
    "Yerevan City|id:159432|1550|1150": "2027-02-25",
    "Yerevan City|id:159433|1550|1150": "2027-02-25",
-   "Yerevan City|id:110823|1500|1270": "2027-02-25"
+   "Yerevan City|id:110823|1500|1270": "2027-02-25",
+   "Yerevan City|id:195733|1490|670": "2027-02-25",
+   "Yerevan City|id:178357|1490|1190": "2027-02-25",
+   "Yerevan City|id:178134|1490|1190": "2027-02-25",
+   "Yerevan City|id:178133|1490|1190": "2027-02-25",
+   "Yerevan City|id:178131|1490|1190": "2027-02-25"
   }
  },
  "queues": {
-  "SAS": [
+  "SAS": [],
+  "Yerevan City": [
    {
-    "store": "SAS",
-    "title": "Մարմնի խնամքի հավաքածու «Baylis & Harding» 2 հատ",
-    "old": 5950,
-    "new": 3950,
-    "pct": 34,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/vse_dlya_ukhoda_za_telom_ustarelo/969984/",
-    "unit": "",
-    "key": "SAS|id:969984|5950|3950"
+    "store": "Yerevan City",
+    "title": "Մարինացված կծու պղպեղ «Բահանե» 650գր",
+    "old": 1490,
+    "new": 670,
+    "pct": 55,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179560.png",
+    "url": "https://yerevan-city.am/shop/product-details/195733",
+    "key": "Yerevan City|id:195733|1490|670"
    },
    {
-    "store": "SAS",
-    "title": "Մարմնի սփրեյների հավաքածու «Baylis & Harding» 3 հատ",
-    "old": 5350,
-    "new": 3740,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/vse_dlya_ukhoda_za_telom_ustarelo/969763/",
-    "unit": "",
-    "key": "SAS|id:969763|5350|3740"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 965,
-    "new": 380,
-    "pct": 61,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/964517/",
-    "unit": "",
-    "key": "SAS|id:964517|965|380"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 1610,
-    "new": 640,
-    "pct": 60,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/964512/",
-    "unit": "",
-    "key": "SAS|id:964512|1610|640"
-   },
-   {
-    "store": "SAS",
-    "title": "Օղի «Belvedere Organic» 0.5լ",
-    "old": 14700,
-    "new": 11800,
+    "store": "Yerevan City",
+    "title": "Չիպս «Լեյս» Մաքս Դիփ Քաթ, քաղցր պղպեղ 120գր",
+    "old": 1490,
+    "new": 1190,
     "pct": 20,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/importnoe/744886/",
-    "unit": "",
-    "key": "SAS|id:744886|14700|11800"
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1172049.png",
+    "url": "https://yerevan-city.am/shop/product-details/178357",
+    "key": "Yerevan City|id:178357|1490|1190"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Չիպս «Լեյս» Մաքս Դիփ Քաթ, էկս.պանիր և սոխ 120գր",
+    "old": 1490,
+    "new": 1190,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1171817.png",
+    "url": "https://yerevan-city.am/shop/product-details/178134",
+    "key": "Yerevan City|id:178134|1490|1190"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Չիպս «Լեյս» Մաքա Սթրոնգ, պանիր-կայենյան պղ.120գր",
+    "old": 1490,
+    "new": 1190,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1171816.png",
+    "url": "https://yerevan-city.am/shop/product-details/178133",
+    "key": "Yerevan City|id:178133|1490|1190"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Չիպս «Լեյս» Մաքս Կարբովայն, կանաչ սոխ 120գր",
+    "old": 1490,
+    "new": 1190,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1171814.png",
+    "url": "https://yerevan-city.am/shop/product-details/178131",
+    "key": "Yerevan City|id:178131|1490|1190"
    }
-  ],
-  "Yerevan City": []
+  ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-27T14:07:08.175208+04:00",
+ "last_publish": "2026-12-27T14:17:25.547830+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -12243,9 +12243,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 81,
+ "city_page": 82,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-27 14:0"
+ "last_slot": "2026-12-27 14:1"
 }
