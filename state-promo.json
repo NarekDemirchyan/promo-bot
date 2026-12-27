@@ -12140,28 +12140,19 @@
    "Yerevan City|id:55622|1690|1150": "2027-02-25",
    "Yerevan City|id:181074|1650|890": "2027-02-25",
    "Yerevan City|id:181073|1650|890": "2027-02-25",
-   "Yerevan City|id:155477|1640|1400": "2027-02-25"
+   "Yerevan City|id:155477|1640|1400": "2027-02-25",
+   "Yerevan City|id:193695|1630|1150": "2027-02-25",
+   "Yerevan City|id:193694|1630|1150": "2027-02-25",
+   "Yerevan City|id:193743|1630|1150": "2027-02-25"
   }
  },
  "queues": {
   "SAS": [],
-  "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Թյունոսի ֆիլե «Ֆեդերիչի» ձիթայուղով 160գր",
-    "old": 1640,
-    "new": 1400,
-    "pct": 15,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1154894.png",
-    "url": "https://yerevan-city.am/shop/product-details/155477",
-    "key": "Yerevan City|id:155477|1640|1400"
-   }
-  ]
+  "Yerevan City": []
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-27T12:51:22.852695+04:00",
+ "last_publish": "2026-12-27T13:02:45.568199+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -12170,9 +12161,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 76,
+ "city_page": 77,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-27 12:3"
+ "last_slot": "2026-12-27 13:0"
 }
