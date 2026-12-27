@@ -12223,16 +12223,159 @@
    "Yerevan City|id:196727|1290|645": "2027-02-25",
    "Yerevan City|id:196669|1290|645": "2027-02-25",
    "Yerevan City|id:192859|1290|940": "2027-02-25",
-   "Yerevan City|id:196726|1290|645": "2027-02-25"
+   "Yerevan City|id:196726|1290|645": "2027-02-25",
+   "Yerevan City|id:192217|1280|890": "2027-02-25",
+   "Yerevan City|id:159821|1280|890": "2027-02-25",
+   "Yerevan City|id:17588|1280|960": "2027-02-25",
+   "Yerevan City|id:196981|1270|950": "2027-02-25",
+   "Yerevan City|id:196972|1270|950": "2027-02-25",
+   "Yerevan City|id:91364|1270|1060": "2027-02-25",
+   "Yerevan City|id:72227|1270|1010": "2027-02-25",
+   "Yerevan City|id:72226|1270|1010": "2027-02-25",
+   "Yerevan City|id:3989|1270|1100": "2027-02-25",
+   "Yerevan City|id:110992|1260|990": "2027-02-25",
+   "Yerevan City|id:106197|1260|920": "2027-02-25",
+   "Yerevan City|id:55623|1260|1170": "2027-02-25",
+   "Yerevan City|id:181411|1250|980": "2027-02-25",
+   "Yerevan City|id:176112|1250|1150": "2027-02-25",
+   "Yerevan City|id:176110|1250|1150": "2027-02-25",
+   "Yerevan City|id:173597|1250|625": "2027-02-25",
+   "Yerevan City|id:162529|1250|1190": "2027-02-25",
+   "Yerevan City|id:162524|1250|1190": "2027-02-25",
+   "Yerevan City|id:116361|1250|1040": "2027-02-25",
+   "Yerevan City|id:112511|1250|1060": "2027-02-25",
+   "Yerevan City|id:101250|1250|1130": "2027-02-25"
   }
  },
  "queues": {
   "SAS": [],
-  "Yerevan City": []
+  "Yerevan City": [
+   {
+    "store": "Yerevan City",
+    "title": "Խոհանոցային սրբիչ «Նոքս» վաֆլենման 50x70սմ",
+    "old": 1260,
+    "new": 920,
+    "pct": 27,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1139346.png",
+    "url": "https://yerevan-city.am/shop/product-details/106197",
+    "key": "Yerevan City|id:106197|1260|920"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Բիսքվիթ-ռուլետ «Բալկոնի» Սվիթ Ռոլ, շոկոլադ 300գր",
+    "old": 1260,
+    "new": 1170,
+    "pct": 7,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1038308.png",
+    "url": "https://yerevan-city.am/shop/product-details/55623",
+    "key": "Yerevan City|id:55623|1260|1170"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սիգ «Արտֆուդ» Սևանի, տոմատում ա/տ 350գր",
+    "old": 1250,
+    "new": 980,
+    "pct": 22,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175124.png",
+    "url": "https://yerevan-city.am/shop/product-details/181411",
+    "key": "Yerevan City|id:181411|1250|980"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Չիր լոլիկի «Գուրմե Լաբ» ա/շ 150գր",
+    "old": 1250,
+    "new": 1150,
+    "pct": 8,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169717.png",
+    "url": "https://yerevan-city.am/shop/product-details/176112",
+    "key": "Yerevan City|id:176112|1250|1150"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Չիր արքայանարնջի «Գուրմե Լաբ» ա/շ 150գր",
+    "old": 1250,
+    "new": 1150,
+    "pct": 8,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169715.png",
+    "url": "https://yerevan-city.am/shop/product-details/176110",
+    "key": "Yerevan City|id:176110|1250|1150"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ջեմ «Անուշ» խնձորի 900գր",
+    "old": 1250,
+    "new": 625,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167195.png",
+    "url": "https://yerevan-city.am/shop/product-details/173597",
+    "key": "Yerevan City|id:173597|1250|625"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հյութ «Իջևան» լոլիկ ա/տ 1լ",
+    "old": 1250,
+    "new": 1190,
+    "pct": 5,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1160195.png",
+    "url": "https://yerevan-city.am/shop/product-details/162529",
+    "key": "Yerevan City|id:162529|1250|1190"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոմպոտ «Իջևան» սոճու կոնի 1լ",
+    "old": 1250,
+    "new": 1190,
+    "pct": 5,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1160185.png",
+    "url": "https://yerevan-city.am/shop/product-details/162524",
+    "key": "Yerevan City|id:162524|1250|1190"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ատամի խոզանակ «Ֆորամեն» սպիտակեցնող",
+    "old": 1250,
+    "new": 1040,
+    "pct": 17,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1146495.png",
+    "url": "https://yerevan-city.am/shop/product-details/116361",
+    "key": "Yerevan City|id:116361|1250|1040"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գարեջուր «Պրիմատոր» ԱՊԱ, բաց ա/տ 0.5լ",
+    "old": 1250,
+    "new": 1060,
+    "pct": 15,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1142979.png",
+    "url": "https://yerevan-city.am/shop/product-details/112511",
+    "key": "Yerevan City|id:112511|1250|1060"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոտլետներ կիևյան «ԲիԷլլա» 500գր",
+    "old": 1250,
+    "new": 1130,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1136139.png",
+    "url": "https://yerevan-city.am/shop/product-details/101250",
+    "key": "Yerevan City|id:101250|1250|1130"
+   }
+  ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-27T17:02:41.355427+04:00",
+ "last_publish": "2026-12-27T17:17:28.236363+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -12241,9 +12384,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 93,
+ "city_page": 94,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-27 17:0"
+ "last_slot": "2026-12-27 17:1"
 }
