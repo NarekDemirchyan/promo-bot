@@ -12133,72 +12133,18 @@
    "Yerevan City|id:177702|1750|1420": "2027-02-25",
    "Yerevan City|id:102073|1750|1050": "2027-02-25",
    "Yerevan City|id:181408|1750|1550": "2027-02-25",
-   "Yerevan City|id:155076|1750|1190": "2027-02-25"
+   "Yerevan City|id:155076|1750|1190": "2027-02-25",
+   "Yerevan City|id:180284|1690|950": "2027-02-25",
+   "Yerevan City|id:55622|1690|1150": "2027-02-25"
   }
  },
  "queues": {
   "SAS": [],
-  "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Ամանորյա զարդ.ծաղկ. «Ծաղիկ» Պուանսետ.19սմ",
-    "old": 1750,
-    "new": 520,
-    "pct": 70,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168860.png",
-    "url": "https://yerevan-city.am/shop/product-details/175237",
-    "key": "Yerevan City|id:175237|1750|520"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սոուս տոմատի «Ռեջիա» Ամատրիչանա ա/գ ա/տ 350գր",
-    "old": 1750,
-    "new": 1420,
-    "pct": 19,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1171382.png",
-    "url": "https://yerevan-city.am/shop/product-details/177702",
-    "key": "Yerevan City|id:177702|1750|1420"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Երշիկ հում-չորացրած, կիսաչոր մինի ֆուետ «Կասադեմոնտ» 90գր",
-    "old": 1750,
-    "new": 1050,
-    "pct": 40,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1136977.png",
-    "url": "https://yerevan-city.am/shop/product-details/102073",
-    "key": "Yerevan City|id:102073|1750|1050"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ձիթապտուղ կալամատա «Արտֆուդ» ա/տ 480գր",
-    "old": 1750,
-    "new": 1550,
-    "pct": 11,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175121.png",
-    "url": "https://yerevan-city.am/shop/product-details/181408",
-    "key": "Yerevan City|id:181408|1750|1550"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սեղանի լամպ մանկական 6617-15",
-    "old": 1750,
-    "new": 1190,
-    "pct": 32,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1154499.png",
-    "url": "https://yerevan-city.am/shop/product-details/155076",
-    "key": "Yerevan City|id:155076|1750|1190"
-   }
-  ]
+  "Yerevan City": []
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-27T12:01:30.855265+04:00",
+ "last_publish": "2026-12-27T12:17:21.558784+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -12207,9 +12153,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 73,
+ "city_page": 74,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-27 12:0"
+ "last_slot": "2026-12-27 12:1"
 }
