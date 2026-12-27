@@ -4547,7 +4547,12 @@
    "SAS|id:653652|870|680": "2027-01-03",
    "SAS|id:20355|3490|1750": "2027-01-07",
    "SAS|id:661541|5560|3970": "2027-01-18",
-   "SAS|id:33234|8900|6790": "2027-01-11"
+   "SAS|id:33234|8900|6790": "2027-01-11",
+   "SAS|id:969984|5950|3950": "2027-01-18",
+   "SAS|id:969763|5350|3740": "2027-01-18",
+   "SAS|id:964517|965|380": "2027-01-18",
+   "SAS|id:964512|1610|640": "2027-01-18",
+   "SAS|id:744886|14700|11800": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -12158,16 +12163,78 @@
    "Yerevan City|id:159427|1550|1150": "2027-02-25",
    "Yerevan City|id:159429|1550|1150": "2027-02-25",
    "Yerevan City|id:159432|1550|1150": "2027-02-25",
-   "Yerevan City|id:159433|1550|1150": "2027-02-25"
+   "Yerevan City|id:159433|1550|1150": "2027-02-25",
+   "Yerevan City|id:110823|1500|1270": "2027-02-25"
   }
  },
  "queues": {
-  "SAS": [],
+  "SAS": [
+   {
+    "store": "SAS",
+    "title": "Մարմնի խնամքի հավաքածու «Baylis & Harding» 2 հատ",
+    "old": 5950,
+    "new": 3950,
+    "pct": 34,
+    "until": "15.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/vse_dlya_ukhoda_za_telom_ustarelo/969984/",
+    "unit": "",
+    "key": "SAS|id:969984|5950|3950"
+   },
+   {
+    "store": "SAS",
+    "title": "Մարմնի սփրեյների հավաքածու «Baylis & Harding» 3 հատ",
+    "old": 5350,
+    "new": 3740,
+    "pct": 30,
+    "until": "15.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/vse_dlya_ukhoda_za_telom_ustarelo/969763/",
+    "unit": "",
+    "key": "SAS|id:969763|5350|3740"
+   },
+   {
+    "store": "SAS",
+    "title": "Ամանորյա խաղալիք 1 հատ",
+    "old": 965,
+    "new": 380,
+    "pct": 61,
+    "until": "15.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/elochnye_igrushki/964517/",
+    "unit": "",
+    "key": "SAS|id:964517|965|380"
+   },
+   {
+    "store": "SAS",
+    "title": "Ամանորյա խաղալիք 1 հատ",
+    "old": 1610,
+    "new": 640,
+    "pct": 60,
+    "until": "15.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/elochnye_igrushki/964512/",
+    "unit": "",
+    "key": "SAS|id:964512|1610|640"
+   },
+   {
+    "store": "SAS",
+    "title": "Օղի «Belvedere Organic» 0.5լ",
+    "old": 14700,
+    "new": 11800,
+    "pct": 20,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/importnoe/744886/",
+    "unit": "",
+    "key": "SAS|id:744886|14700|11800"
+   }
+  ],
   "Yerevan City": []
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-27T13:46:23.931969+04:00",
+ "last_publish": "2026-12-27T14:07:08.175208+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -12176,9 +12243,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 80,
+ "city_page": 81,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-27 13:3"
+ "last_slot": "2026-12-27 14:0"
 }
