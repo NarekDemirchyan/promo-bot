@@ -12194,67 +12194,11 @@
  },
  "queues": {
   "SAS": [],
-  "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Թյունոս «5 Մորեյ» ձեթի մեջ, կտրատած, բացիչով 185գր",
-    "old": 1490,
-    "new": 1350,
-    "pct": 9,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1128394.png",
-    "url": "https://yerevan-city.am/shop/product-details/91435",
-    "key": "Yerevan City|id:91435|1490|1350"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սրբիչ երեսի միքս 50x90սմ",
-    "old": 1490,
-    "new": 745,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1120696.png",
-    "url": "https://yerevan-city.am/shop/product-details/78381",
-    "key": "Yerevan City|id:78381|1490|745"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կոնֆետների հավաքածու «Ռոշեն» տեսականի, մուգ շոկոլադ 154գր",
-    "old": 1490,
-    "new": 1330,
-    "pct": 11,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1050926.png",
-    "url": "https://yerevan-city.am/shop/product-details/11829",
-    "key": "Yerevan City|id:11829|1490|1330"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կոնֆ.հավաքածու «Ռոշեն» տեսականի, կաթ.շոկ․ 145գր",
-    "old": 1490,
-    "new": 1330,
-    "pct": 11,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1052680.png",
-    "url": "https://yerevan-city.am/shop/product-details/7597",
-    "key": "Yerevan City|id:7597|1490|1330"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Երշիկ եփած-ապխտած երևանյան «Աթենք» 450գր",
-    "old": 1490,
-    "new": 1180,
-    "pct": 21,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1049086.png",
-    "url": "https://yerevan-city.am/shop/product-details/2795",
-    "key": "Yerevan City|id:2795|1490|1180"
-   }
-  ]
+  "Yerevan City": []
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-27T14:47:28.350275+04:00",
+ "last_publish": "2026-12-27T15:01:28.837369+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -12263,9 +12207,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 84,
+ "city_page": 85,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-27 14:3"
+ "last_slot": "2026-12-27 15:0"
 }
