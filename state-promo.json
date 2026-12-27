@@ -12413,89 +12413,11 @@
  },
  "queues": {
   "SAS": [],
-  "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղ. «Կոնֆետ» ոսկեգույն-սպիտակ",
-    "old": 990,
-    "new": 290,
-    "pct": 71,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181221.png",
-    "url": "https://yerevan-city.am/shop/product-details/196117",
-    "key": "Yerevan City|id:196117|990|290"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղ. «Ձմեռ պապ» գլուխ, ոսկեգույն-սպիտակ",
-    "old": 990,
-    "new": 290,
-    "pct": 71,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181580.png",
-    "url": "https://yerevan-city.am/shop/product-details/196463",
-    "key": "Yerevan City|id:196463|990|290"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մարինացված վարունգ «Արարատ» 980գր",
-    "old": 990,
-    "new": 710,
-    "pct": 28,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1085402.png",
-    "url": "https://yerevan-city.am/shop/product-details/13395",
-    "key": "Yerevan City|id:13395|990|710"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կոզինախ և հալվա «Ազովսկայա» շոկոլադապատ 350գր",
-    "old": 990,
-    "new": 495,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1064076.png",
-    "url": "https://yerevan-city.am/shop/product-details/13078",
-    "key": "Yerevan City|id:13078|990|495"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Շոկոլադե սալիկ «Տոբլերոն» մրգեր և ընկույզ 100գր",
-    "old": 990,
-    "new": 760,
-    "pct": 23,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1063129.png",
-    "url": "https://yerevan-city.am/shop/product-details/11563",
-    "key": "Yerevan City|id:11563|990|760"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Շոկոլադե սալիկ «Տոբլերոն» մեղր և նուշ 100գր",
-    "old": 990,
-    "new": 760,
-    "pct": 23,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1063127.png",
-    "url": "https://yerevan-city.am/shop/product-details/11546",
-    "key": "Yerevan City|id:11546|990|760"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Շոկ.սալիկ «Տոբլերոն» սպիտակ շոկ.մեղր-նուշ 100գր",
-    "old": 990,
-    "new": 760,
-    "pct": 23,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1063128.png",
-    "url": "https://yerevan-city.am/shop/product-details/11536",
-    "key": "Yerevan City|id:11536|990|760"
-   }
-  ]
+  "Yerevan City": []
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-28T00:17:27.234667+04:00",
+ "last_publish": "2026-12-28T00:32:32.717774+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -12504,9 +12426,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 124,
+ "city_page": 125,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-28 00:1"
+ "last_slot": "2026-12-28 00:2"
 }
