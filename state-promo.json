@@ -12273,7 +12273,10 @@
    "Yerevan City|id:159388|1210|1070": "2027-02-25",
    "Yerevan City|id:192711|1190|790": "2027-02-25",
    "Yerevan City|id:172851|1190|590": "2027-02-25",
-   "Yerevan City|id:91821|1190|1040": "2027-02-25"
+   "Yerevan City|id:91821|1190|1040": "2027-02-25",
+   "Yerevan City|id:173654|1190|970": "2027-02-25",
+   "Yerevan City|id:131329|1190|1040": "2027-02-25",
+   "Yerevan City|id:20609|1190|1040": "2027-02-25"
   }
  },
  "queues": {
@@ -12281,108 +12284,31 @@
   "Yerevan City": [
    {
     "store": "Yerevan City",
-    "title": "Արքայախնձոր օշարակի մեջ «Լորադո» կտորներ 580մլ",
-    "old": 1240,
-    "new": 930,
-    "pct": 25,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1049348.png",
-    "url": "https://yerevan-city.am/shop/product-details/7362",
-    "key": "Yerevan City|id:7362|1240|930"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Շամպինիոն «Լուտիկ» ամբողջական 850գր",
-    "old": 1230,
-    "new": 1110,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1054331.png",
-    "url": "https://yerevan-city.am/shop/product-details/5019",
-    "key": "Yerevan City|id:5019|1230|1110"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հեղուկ օճառ «Գրասս» Միլանա, մրգային պղպջակներ 1լ",
-    "old": 1220,
-    "new": 930,
-    "pct": 24,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1074278.png",
-    "url": "https://yerevan-city.am/shop/product-details/4868",
-    "key": "Yerevan City|id:4868|1220|930"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հեղուկ օճառ «Գրասս» Միլանա, հալվե 1լ",
-    "old": 1220,
-    "new": 930,
-    "pct": 24,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1018249.png",
-    "url": "https://yerevan-city.am/shop/product-details/9806",
-    "key": "Yerevan City|id:9806|1220|930"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հեղուկ օճառ «Գրասս» Միլանա, մարգարիտ 1լ",
-    "old": 1220,
-    "new": 930,
-    "pct": 24,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1029396.png",
-    "url": "https://yerevan-city.am/shop/product-details/6467",
-    "key": "Yerevan City|id:6467|1220|930"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Պաստեղ «Ֆրուտ Ֆուդ» խնձոր-դարչին ա/շ 250գր",
-    "old": 1210,
-    "new": 1070,
-    "pct": 12,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1157048.png",
-    "url": "https://yerevan-city.am/shop/product-details/159388",
-    "key": "Yerevan City|id:159388|1210|1070"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կաթնային ըմպելիք «Միլկի Վեյ» ա/շ թ/տ 250մլ",
-    "old": 1190,
-    "new": 790,
-    "pct": 34,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176440.png",
-    "url": "https://yerevan-city.am/shop/product-details/192711",
-    "key": "Yerevan City|id:192711|1190|790"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Քացախ-բալզամիկ «Կամպանյա» 500մլ",
-    "old": 1190,
-    "new": 590,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1166434.png",
-    "url": "https://yerevan-city.am/shop/product-details/172851",
-    "key": "Yerevan City|id:172851|1190|590"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կոնֆետների հավաքածու «Միլկա» Գուդ լուք 110գր",
+    "title": "Կոնֆետների հավաքածու «Միլկա» բարի մաղթանքներ 114գր",
     "old": 1190,
     "new": 1040,
     "pct": 13,
     "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1128758.png",
-    "url": "https://yerevan-city.am/shop/product-details/91821",
-    "key": "Yerevan City|id:91821|1190|1040"
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1150852.png",
+    "url": "https://yerevan-city.am/shop/product-details/131329",
+    "key": "Yerevan City|id:131329|1190|1040"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոնֆետների հավաքածու «Միլկա» Թենք յու 114գր",
+    "old": 1190,
+    "new": 1040,
+    "pct": 13,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1097585.png",
+    "url": "https://yerevan-city.am/shop/product-details/20609",
+    "key": "Yerevan City|id:20609|1190|1040"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-27T18:17:27.018571+04:00",
+ "last_publish": "2026-12-27T18:32:31.087988+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -12391,9 +12317,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 98,
+ "city_page": 99,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-27 18:1"
+ "last_slot": "2026-12-27 18:2"
 }
