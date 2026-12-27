@@ -4579,7 +4579,11 @@
    "SAS|id:850901|1350|670": "2027-01-18",
    "SAS|id:549385|970|580": "2027-01-18",
    "SAS|id:539815|24500|17150": "2027-01-18",
-   "SAS|id:144338|580|430": "2026-12-31"
+   "SAS|id:144338|580|430": "2026-12-31",
+   "SAS|id:966609|440|170": "2027-01-18",
+   "SAS|id:432569|1360|970": "2027-01-18",
+   "SAS|id:87124|970|920": "2027-01-03",
+   "SAS|id:4218|590|510": "2027-01-08"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -12310,16 +12314,77 @@
    "Yerevan City|id:162043|990|850": "2027-02-25",
    "Yerevan City|id:181129|990|860": "2027-02-25",
    "Yerevan City|id:171334|990|295": "2027-02-25",
-   "Yerevan City|id:192834|990|890": "2027-02-25"
+   "Yerevan City|id:192834|990|890": "2027-02-25",
+   "Yerevan City|id:171333|990|295": "2027-02-25",
+   "Yerevan City|id:159875|990|850": "2027-02-25",
+   "Yerevan City|id:155325|990|660": "2027-02-25",
+   "Yerevan City|id:106676|990|690": "2027-02-25",
+   "Yerevan City|id:102075|990|590": "2027-02-25"
   }
  },
  "queues": {
   "SAS": [],
-  "Yerevan City": []
+  "Yerevan City": [
+   {
+    "store": "Yerevan City",
+    "title": "Մորտադելլա «Կասադեմոնտ» կտրատած 90գր",
+    "old": 990,
+    "new": 295,
+    "pct": 70,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1164877.png",
+    "url": "https://yerevan-city.am/shop/product-details/171333",
+    "key": "Yerevan City|id:171333|990|295"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մարմելադ «Ուդարնիցա» Մարմ.մանգոյի-բան.կտ.300գր",
+    "old": 990,
+    "new": 850,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1157546.png",
+    "url": "https://yerevan-city.am/shop/product-details/159875",
+    "key": "Yerevan City|id:159875|990|850"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Բրինձ «Միստրալ» Ինդիկա 500գր",
+    "old": 990,
+    "new": 660,
+    "pct": 33,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1154739.png",
+    "url": "https://yerevan-city.am/shop/product-details/155325",
+    "key": "Yerevan City|id:155325|990|660"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մկրատ մանկական «Բերլինգո» Սալյուտ 13.5սմ",
+    "old": 990,
+    "new": 690,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1139665.png",
+    "url": "https://yerevan-city.am/shop/product-details/106676",
+    "key": "Yerevan City|id:106676|990|690"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Երշիկ հում-չորացրած, կիսաչոր չորիզո «Կասադեմոնտ» կտրատած 70գր",
+    "old": 990,
+    "new": 590,
+    "pct": 40,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1136979.png",
+    "url": "https://yerevan-city.am/shop/product-details/102075",
+    "key": "Yerevan City|id:102075|990|590"
+   }
+  ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-27T20:02:49.586932+04:00",
+ "last_publish": "2026-12-27T20:19:26.663526+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -12328,9 +12393,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 106,
+ "city_page": 107,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-27 20:0"
+ "last_slot": "2026-12-27 20:1"
 }
