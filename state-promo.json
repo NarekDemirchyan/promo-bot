@@ -4562,7 +4562,11 @@
    "SAS|id:665486|890|620": "2027-01-18",
    "SAS|id:395586|2090|1040": "2027-01-07",
    "SAS|id:121762|2950|1470": "2027-01-18",
-   "SAS|id:81508|5550|5150": "2027-01-11"
+   "SAS|id:81508|5550|5150": "2027-01-11",
+   "SAS|id:675558|1490|740": "2027-01-18",
+   "SAS|id:549725|1150|800": "2027-01-18",
+   "SAS|id:45102|39900|19950": "2027-01-18",
+   "SAS|id:33039|25800|23800": "2027-01-11"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -12206,16 +12210,67 @@
    "Yerevan City|id:4648|1390|1240": "2027-02-25",
    "Yerevan City|id:30742|1350|990": "2027-02-25",
    "Yerevan City|id:20502|1350|990": "2027-02-25",
-   "Yerevan City|id:14794|1330|1190": "2027-02-25"
+   "Yerevan City|id:14794|1330|1190": "2027-02-25",
+   "Yerevan City|id:9964|1290|1190": "2027-02-25",
+   "Yerevan City|id:169262|1290|645": "2027-02-25"
   }
  },
  "queues": {
-  "SAS": [],
+  "SAS": [
+   {
+    "store": "SAS",
+    "title": "Ամանորյա խաղալիք «Boltze» 1 հատ",
+    "old": 1490,
+    "new": 740,
+    "pct": 50,
+    "until": "15.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/elochnye_igrushki/675558/",
+    "unit": "",
+    "key": "SAS|id:675558|1490|740"
+   },
+   {
+    "store": "SAS",
+    "title": "Ամանորյա ժապավեն 1 հատ",
+    "old": 1150,
+    "new": 800,
+    "pct": 30,
+    "until": "15.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/549725/",
+    "unit": "",
+    "key": "SAS|id:549725|1150|800"
+   },
+   {
+    "store": "SAS",
+    "title": "Ամանորյա եղևնի 150սմ",
+    "old": 39900,
+    "new": 19950,
+    "pct": 50,
+    "until": "15.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/novogodnyaya_elka/45102/",
+    "unit": "",
+    "key": "SAS|id:45102|39900|19950"
+   },
+   {
+    "store": "SAS",
+    "title": "Օղի «Легенда Кремля» 0.7լ",
+    "old": 25800,
+    "new": 23800,
+    "pct": 8,
+    "until": "08.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/importnoe/33039/",
+    "unit": "",
+    "key": "SAS|id:33039|25800|23800"
+   }
+  ],
   "Yerevan City": []
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-27T16:17:19.537389+04:00",
+ "last_publish": "2026-12-27T16:36:25.223437+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -12224,9 +12279,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 90,
+ "city_page": 91,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-27 16:1"
+ "last_slot": "2026-12-27 16:2"
 }
