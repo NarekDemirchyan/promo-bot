@@ -4542,7 +4542,10 @@
    "SAS|id:925694|860|690": "2027-01-03",
    "SAS|id:601880|1560|1280": "2027-01-03",
    "SAS|id:479587|890|820": "2027-01-03",
-   "SAS|id:2334|5440|4950": "2027-01-11"
+   "SAS|id:2334|5440|4950": "2027-01-11",
+   "SAS|id:909370|7590|5890": "2027-01-03",
+   "SAS|id:653652|870|680": "2027-01-03",
+   "SAS|id:20355|3490|1750": "2027-01-07"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -12116,16 +12119,59 @@
    "Yerevan City|id:195658|1980|870": "2027-02-25",
    "Yerevan City|id:154228|1980|1660": "2027-02-25",
    "Yerevan City|id:622|1910|1720": "2027-02-25",
-   "Yerevan City|id:51183|1890|1690": "2027-02-25"
+   "Yerevan City|id:51183|1890|1690": "2027-02-25",
+   "Yerevan City|id:99814|1850|925": "2027-02-25",
+   "Yerevan City|id:99801|1850|925": "2027-02-25",
+   "Yerevan City|id:33692|1850|1490": "2027-02-25",
+   "Yerevan City|id:24662|1850|925": "2027-02-25",
+   "Yerevan City|id:24578|1850|925": "2027-02-25",
+   "Yerevan City|id:11782|1850|1680": "2027-02-25"
   }
  },
  "queues": {
-  "SAS": [],
+  "SAS": [
+   {
+    "store": "SAS",
+    "title": "Օղի «Kremlyovskaya Classic» 0.5լ",
+    "old": 7590,
+    "new": 5890,
+    "pct": 22,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/importnoe/909370/",
+    "unit": "",
+    "key": "SAS|id:909370|7590|5890"
+   },
+   {
+    "store": "SAS",
+    "title": "Նեկտար կանաչ նարնջի և լայմի «Սիյա» 0․95լ",
+    "old": 870,
+    "new": 680,
+    "pct": 22,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/sok/653652/",
+    "unit": "",
+    "key": "SAS|id:653652|870|680"
+   },
+   {
+    "store": "SAS",
+    "title": "Էլեկտրական մարտկոց «Energizer D-LR20 1.5V» 2հատ",
+    "old": 3490,
+    "new": 1750,
+    "pct": 50,
+    "until": "04.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/batareyka/20355/",
+    "unit": "",
+    "key": "SAS|id:20355|3490|1750"
+   }
+  ],
   "Yerevan City": []
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-27T11:16:21.593697+04:00",
+ "last_publish": "2026-12-27T11:34:52.342521+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -12134,9 +12180,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 69,
+ "city_page": 70,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-27 11:1"
+ "last_slot": "2026-12-27 11:2"
 }
