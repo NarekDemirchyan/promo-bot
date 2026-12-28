@@ -12770,39 +12770,18 @@
    "Yerevan City|id:24335|80|20": "2027-02-26",
    "Yerevan City|id:178774|40|25": "2027-02-26",
    "Yerevan City|id:178775|40|25": "2027-02-26",
-   "Yerevan City|id:178776|40|25": "2027-02-26"
+   "Yerevan City|id:178776|40|25": "2027-02-26",
+   "Yerevan City|id:197563|39990|27989": "2027-02-26",
+   "Yerevan City|id:197711|36490|25539": "2027-02-26"
   }
  },
  "queues": {
   "SAS": [],
-  "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Հավի արգանակ «Դոշիրակ» 10գր",
-    "old": 40,
-    "new": 25,
-    "pct": 38,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1172478.png",
-    "url": "https://yerevan-city.am/shop/product-details/178775",
-    "key": "Yerevan City|id:178775|40|25"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սնկի արգանակ «Դոշիրակ» 10գր",
-    "old": 40,
-    "new": 25,
-    "pct": 38,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1172479.png",
-    "url": "https://yerevan-city.am/shop/product-details/178776",
-    "key": "Yerevan City|id:178776|40|25"
-   }
-  ]
+  "Yerevan City": []
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-28T17:02:41.012302+04:00",
+ "last_publish": "2026-12-28T17:16:17.613685+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -12811,9 +12790,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 1,
+ "city_page": 2,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-28 17:0"
+ "last_slot": "2026-12-28 17:1"
 }
