@@ -13050,7 +13050,15 @@
    "Yerevan City|id:148332|4840|3700": "2027-02-27",
    "Yerevan City|id:193543|4790|3830": "2027-02-27",
    "Yerevan City|id:193590|4790|3830": "2027-02-27",
-   "Yerevan City|id:197906|4790|3350": "2027-02-27"
+   "Yerevan City|id:197906|4790|3350": "2027-02-27",
+   "Yerevan City|id:197126|4750|3320": "2027-02-27",
+   "Yerevan City|id:197498|4690|3280": "2027-02-27",
+   "Yerevan City|id:197278|4690|3280": "2027-02-27",
+   "Yerevan City|id:197704|4650|3250": "2027-02-27",
+   "Yerevan City|id:197628|4590|3210": "2027-02-27",
+   "Yerevan City|id:197588|4590|3210": "2027-02-27",
+   "Yerevan City|id:193584|4590|3670": "2027-02-27",
+   "Yerevan City|id:161527|4590|1370": "2027-02-27"
   }
  },
  "queues": {
@@ -13263,116 +13271,6 @@
   "Yerevan City": [
    {
     "store": "Yerevan City",
-    "title": "Երաժշտական կիթառ 382Բ",
-    "old": 4990,
-    "new": 3490,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182580.png",
-    "url": "https://yerevan-city.am/shop/product-details/197330",
-    "key": "Yerevan City|id:197330|4990|3490"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մեքենատար իներց. «Դինոզավր» +8ավտոմեքենա 633Ա-18",
-    "old": 4990,
-    "new": 3490,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182652.png",
-    "url": "https://yerevan-city.am/shop/product-details/197404",
-    "key": "Yerevan City|id:197404|4990|3490"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կոնստրուկտոր «Լեգո» Քրեյտոր 3-ը 1-ում",
-    "old": 4990,
-    "new": 3490,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174234.png",
-    "url": "https://yerevan-city.am/shop/product-details/180506",
-    "key": "Yerevan City|id:180506|4990|3490"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հավաքածու աղջ.համար «Դրամարկղ» ՑՖ8247/48",
-    "old": 4950,
-    "new": 3460,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182410.png",
-    "url": "https://yerevan-city.am/shop/product-details/197156",
-    "key": "Yerevan City|id:197156|4950|3460"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Աղցան «Կայսր» հավով կգ",
-    "old": 4890,
-    "new": 4490,
-    "pct": 8,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/9000144.png",
-    "url": "https://yerevan-city.am/shop/product-details/236",
-    "key": "Yerevan City|id:236|4890|4490"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ավտոմեքենա հեռակառավարումով",
-    "old": 4890,
-    "new": 3420,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179151.png",
-    "url": "https://yerevan-city.am/shop/product-details/195340",
-    "key": "Yerevan City|id:195340|4890|3420"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Խոհանոցային հավաքածու տեխնիկայով ԼՍ8279Ց",
-    "old": 4890,
-    "new": 3420,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182395.png",
-    "url": "https://yerevan-city.am/shop/product-details/197143",
-    "key": "Yerevan City|id:197143|4890|3420"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հավաքածու կանացի «Բի ընդ Էյջ» մանդարին և թուրինջ",
-    "old": 4890,
-    "new": 3880,
-    "pct": 21,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1184181.png",
-    "url": "https://yerevan-city.am/shop/product-details/198352",
-    "key": "Yerevan City|id:198352|4890|3880"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հավաքածու կանացի «Բի ընդ Էյջ» բալ և վանիլ",
-    "old": 4890,
-    "new": 3880,
-    "pct": 21,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1184184.png",
-    "url": "https://yerevan-city.am/shop/product-details/198355",
-    "key": "Yerevan City|id:198355|4890|3880"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տիկնիկ երաժշտական Լ-85-5",
-    "old": 4850,
-    "new": 3390,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178915.png",
-    "url": "https://yerevan-city.am/shop/product-details/195110",
-    "key": "Yerevan City|id:195110|4850|3390"
-   },
-   {
-    "store": "Yerevan City",
     "title": "Խոհանոցային հավաքածու տեխնիկայով ԼՍ8277Ց",
     "old": 4850,
     "new": 3390,
@@ -13458,12 +13356,100 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183161.png",
     "url": "https://yerevan-city.am/shop/product-details/197906",
     "key": "Yerevan City|id:197906|4790|3350"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գործելու հավաքածու 128Դ/128Ե",
+    "old": 4750,
+    "new": 3320,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182378.png",
+    "url": "https://yerevan-city.am/shop/product-details/197126",
+    "key": "Yerevan City|id:197126|4750|3320"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Խոհանոցային հավաքածու տեխնիկայով Ռ888-17Ա",
+    "old": 4690,
+    "new": 3280,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182749.png",
+    "url": "https://yerevan-city.am/shop/product-details/197498",
+    "key": "Yerevan City|id:197498|4690|3280"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Խոհանոցային հավաքածու լվացարանով ԱԶ139/140",
+    "old": 4690,
+    "new": 3280,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182528.png",
+    "url": "https://yerevan-city.am/shop/product-details/197278",
+    "key": "Yerevan City|id:197278|4690|3280"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Նետ սպունգանման փամփուշտներով Հ05",
+    "old": 4650,
+    "new": 3250,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183002.png",
+    "url": "https://yerevan-city.am/shop/product-details/197704",
+    "key": "Yerevan City|id:197704|4650|3250"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ավտոմեքենա հեռակառավարումով, հնարամիտ 9900-166Բ",
+    "old": 4590,
+    "new": 3210,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182873.png",
+    "url": "https://yerevan-city.am/shop/product-details/197628",
+    "key": "Yerevan City|id:197628|4590|3210"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հավաքածու «Մրգեր» նկարչություն ջրի վրա Դ-13",
+    "old": 4590,
+    "new": 3210,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182842.png",
+    "url": "https://yerevan-city.am/shop/product-details/197588",
+    "key": "Yerevan City|id:197588|4590|3210"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Խառնիչ ձեռքի «Սոնիֆեր» 200Վտ",
+    "old": 4590,
+    "new": 3670,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177333.png",
+    "url": "https://yerevan-city.am/shop/product-details/193584",
+    "key": "Yerevan City|id:193584|4590|3670"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառ կանաչ 120սմ ԳՍ24028-1/0826003",
+    "old": 4590,
+    "new": 1370,
+    "pct": 70,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1159167.png",
+    "url": "https://yerevan-city.am/shop/product-details/161527",
+    "key": "Yerevan City|id:161527|4590|1370"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-29T01:19:34.005587+04:00",
+ "last_publish": "2026-12-29T01:32:33.031046+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13472,9 +13458,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 34,
+ "city_page": 35,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-29 01:1"
+ "last_slot": "2026-12-29 01:2"
 }
