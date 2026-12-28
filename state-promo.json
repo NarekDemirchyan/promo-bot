@@ -13077,96 +13077,20 @@
    "Yerevan City|id:193607|4190|3350": "2027-02-27",
    "Yerevan City|id:197296|4190|2930": "2027-02-27",
    "Yerevan City|id:197297|4190|2930": "2027-02-27",
-   "Yerevan City|id:1007|4190|3790": "2027-02-27"
+   "Yerevan City|id:1007|4190|3790": "2027-02-27",
+   "Yerevan City|id:197282|4150|2900": "2027-02-27",
+   "Yerevan City|id:197303|4150|2900": "2027-02-27",
+   "Yerevan City|id:197484|4150|2900": "2027-02-27",
+   "Yerevan City|id:197497|4150|2900": "2027-02-27",
+   "Yerevan City|id:197510|4150|2900": "2027-02-27",
+   "Yerevan City|id:197773|4150|2900": "2027-02-27",
+   "Yerevan City|id:197774|4150|2900": "2027-02-27",
+   "Yerevan City|id:197775|4150|2900": "2027-02-27",
+   "Yerevan City|id:197776|4150|2900": "2027-02-27"
   }
  },
  "queues": {
-  "SAS": [
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 3490,
-    "new": 1950,
-    "pct": 44,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/975096/",
-    "unit": "",
-    "key": "SAS|id:975096|3490|1950"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 1990,
-    "new": 1350,
-    "pct": 32,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/975095/",
-    "unit": "",
-    "key": "SAS|id:975095|1990|1350"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա բաժակ 1 հատ",
-    "old": 2990,
-    "new": 1350,
-    "pct": 55,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/stakany_chashki_kruzhki/974971/",
-    "unit": "",
-    "key": "SAS|id:974971|2990|1350"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 6950,
-    "new": 3950,
-    "pct": 43,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/974967/",
-    "unit": "",
-    "key": "SAS|id:974967|6950|3950"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 16915,
-    "new": 9950,
-    "pct": 41,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/974945/",
-    "unit": "",
-    "key": "SAS|id:974945|16915|9950"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 5790,
-    "new": 1950,
-    "pct": 66,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/974943/",
-    "unit": "",
-    "key": "SAS|id:974943|5790|1950"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 4480,
-    "new": 2950,
-    "pct": 34,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/974649/",
-    "unit": "",
-    "key": "SAS|id:974649|4480|2950"
-   }
-  ],
+  "SAS": [],
   "Yerevan City": [
    {
     "store": "Yerevan City",
@@ -13442,12 +13366,111 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/9000028.png",
     "url": "https://yerevan-city.am/shop/product-details/1007",
     "key": "Yerevan City|id:1007|4190|3790"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Զինվորական հավաքածու 1828-131Ա",
+    "old": 4150,
+    "new": 2900,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182532.png",
+    "url": "https://yerevan-city.am/shop/product-details/197282",
+    "key": "Yerevan City|id:197282|4150|2900"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ավտոմրցարշավ «Հրշեջ» 2-ը 1-ում 9933-43",
+    "old": 4150,
+    "new": 2900,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182553.png",
+    "url": "https://yerevan-city.am/shop/product-details/197303",
+    "key": "Yerevan City|id:197303|4150|2900"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ատրճանակ սպունգանման փամփուշտ. «Շնաձուկ» 9973-3",
+    "old": 4150,
+    "new": 2900,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182736.png",
+    "url": "https://yerevan-city.am/shop/product-details/197484",
+    "key": "Yerevan City|id:197484|4150|2900"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Խոհանոցային հավաքածու արջուկով Ռ888-11Ա",
+    "old": 4150,
+    "new": 2900,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182748.png",
+    "url": "https://yerevan-city.am/shop/product-details/197497",
+    "key": "Yerevan City|id:197497|4150|2900"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հավաքածու աղջիկների «Ննջասենյակ» Ռ888-Ց/Դ",
+    "old": 4150,
+    "new": 2900,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182761.png",
+    "url": "https://yerevan-city.am/shop/product-details/197510",
+    "key": "Yerevan City|id:197510|4150|2900"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Զինվորական հավաքածու բաճկոնով Մ21",
+    "old": 4150,
+    "new": 2900,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183024.png",
+    "url": "https://yerevan-city.am/shop/product-details/197773",
+    "key": "Yerevan City|id:197773|4150|2900"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հատուկ նշան. ուժերի հավաքածու բաճկոնով Ս11",
+    "old": 4150,
+    "new": 2900,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183025.png",
+    "url": "https://yerevan-city.am/shop/product-details/197774",
+    "key": "Yerevan City|id:197774|4150|2900"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ոստիկանական հավաքածու բաճկոնով Պ21",
+    "old": 4150,
+    "new": 2900,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183026.png",
+    "url": "https://yerevan-city.am/shop/product-details/197775",
+    "key": "Yerevan City|id:197775|4150|2900"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հատուկ նշան. ուժերի հավաքածու բաճկոնով Դ17",
+    "old": 4150,
+    "new": 2900,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183027.png",
+    "url": "https://yerevan-city.am/shop/product-details/197776",
+    "key": "Yerevan City|id:197776|4150|2900"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-29T02:02:39.019800+04:00",
+ "last_publish": "2026-12-29T02:17:25.677079+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13456,9 +13479,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 38,
+ "city_page": 39,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-29 02:0"
+ "last_slot": "2026-12-29 02:1"
 }
