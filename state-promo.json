@@ -12995,16 +12995,75 @@
    "Yerevan City|id:193570|5190|4150": "2027-02-27",
    "Yerevan City|id:193990|4990|3490": "2027-02-27",
    "Yerevan City|id:176754|4990|3490": "2027-02-27",
-   "Yerevan City|id:177150|4990|3490": "2027-02-27"
+   "Yerevan City|id:177150|4990|3490": "2027-02-27",
+   "Yerevan City|id:193586|4990|3990": "2027-02-27",
+   "Yerevan City|id:193601|4990|3990": "2027-02-27",
+   "Yerevan City|id:193658|4990|3990": "2027-02-27",
+   "Yerevan City|id:195065|4990|3490": "2027-02-27",
+   "Yerevan City|id:195083|4990|3490": "2027-02-27",
+   "Yerevan City|id:195094|4990|3490": "2027-02-27",
+   "Yerevan City|id:195333|4990|3490": "2027-02-27",
+   "Yerevan City|id:195418|4990|3490": "2027-02-27",
+   "Yerevan City|id:196830|4990|3490": "2027-02-27",
+   "Yerevan City|id:197114|4990|3490": "2027-02-27",
+   "Yerevan City|id:197330|4990|3490": "2027-02-27",
+   "Yerevan City|id:197404|4990|3490": "2027-02-27",
+   "Yerevan City|id:180506|4990|3490": "2027-02-27",
+   "Yerevan City|id:197156|4950|3460": "2027-02-27"
   }
  },
  "queues": {
   "SAS": [],
-  "Yerevan City": []
+  "Yerevan City": [
+   {
+    "store": "Yerevan City",
+    "title": "Երաժշտական կիթառ 382Բ",
+    "old": 4990,
+    "new": 3490,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182580.png",
+    "url": "https://yerevan-city.am/shop/product-details/197330",
+    "key": "Yerevan City|id:197330|4990|3490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մեքենատար իներց. «Դինոզավր» +8ավտոմեքենա 633Ա-18",
+    "old": 4990,
+    "new": 3490,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182652.png",
+    "url": "https://yerevan-city.am/shop/product-details/197404",
+    "key": "Yerevan City|id:197404|4990|3490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոնստրուկտոր «Լեգո» Քրեյտոր 3-ը 1-ում",
+    "old": 4990,
+    "new": 3490,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174234.png",
+    "url": "https://yerevan-city.am/shop/product-details/180506",
+    "key": "Yerevan City|id:180506|4990|3490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հավաքածու աղջ.համար «Դրամարկղ» ՑՖ8247/48",
+    "old": 4950,
+    "new": 3460,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182410.png",
+    "url": "https://yerevan-city.am/shop/product-details/197156",
+    "key": "Yerevan City|id:197156|4950|3460"
+   }
+  ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-29T00:47:09.623608+04:00",
+ "last_publish": "2026-12-29T01:02:26.994735+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13013,9 +13072,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 32,
+ "city_page": 33,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-29 00:3"
+ "last_slot": "2026-12-29 01:0"
 }
