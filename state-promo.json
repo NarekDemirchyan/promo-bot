@@ -12844,122 +12844,23 @@
    "Yerevan City|id:195125|10990|7690": "2027-02-26",
    "Yerevan City|id:179774|10990|7690": "2027-02-26",
    "Yerevan City|id:197627|10850|7590": "2027-02-26",
-   "Yerevan City|id:197511|10850|7590": "2027-02-26"
+   "Yerevan City|id:197511|10850|7590": "2027-02-26",
+   "Yerevan City|id:197481|10850|7590": "2027-02-26",
+   "Yerevan City|id:195121|10790|7550": "2027-02-26",
+   "Yerevan City|id:197482|10590|7410": "2027-02-26",
+   "Yerevan City|id:197280|10590|7410": "2027-02-26",
+   "Yerevan City|id:197309|10490|7340": "2027-02-26",
+   "Yerevan City|id:197915|10450|7310": "2027-02-26",
+   "Yerevan City|id:197473|10290|7200": "2027-02-26",
+   "Yerevan City|id:197261|10290|7200": "2027-02-26",
+   "Yerevan City|id:197478|9990|6990": "2027-02-26",
+   "Yerevan City|id:197276|9990|6990": "2027-02-26",
+   "Yerevan City|id:197181|9990|6990": "2027-02-26"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Հավաքածու կանացի «Բի ընդ Էյջ» Լաքշրի",
-    "old": 11990,
-    "new": 8951,
-    "pct": 25,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1184186.png",
-    "url": "https://yerevan-city.am/shop/product-details/198357",
-    "key": "Yerevan City|id:198357|11990|8951"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հավաքածու կանացի «Բի ընդ Էյջ» Վենիթի, ման-թուրինջ",
-    "old": 11990,
-    "new": 8951,
-    "pct": 25,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1184183.png",
-    "url": "https://yerevan-city.am/shop/product-details/198354",
-    "key": "Yerevan City|id:198354|11990|8951"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ավտոմեքենա հեռակառավարումով, հնարամիտ 666-788ՑԱ",
-    "old": 11990,
-    "new": 8389,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182732.png",
-    "url": "https://yerevan-city.am/shop/product-details/197480",
-    "key": "Yerevan City|id:197480|11990|8389"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տերմոարկղ պլաստմասե «Փիննեքլ» 32լ",
-    "old": 11990,
-    "new": 5995,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176889.png",
-    "url": "https://yerevan-city.am/shop/product-details/193132",
-    "key": "Yerevan City|id:193132|11990|5995"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մանկական երաժշտական մոբիլ ՀԼ2025-24",
-    "old": 11990,
-    "new": 8389,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170458.png",
-    "url": "https://yerevan-city.am/shop/product-details/176820",
-    "key": "Yerevan City|id:176820|11990|8389"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ավտոմեքենա հեռակառավարումով 3688-G192Ա",
-    "old": 11790,
-    "new": 8249,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179134.png",
-    "url": "https://yerevan-city.am/shop/product-details/195330",
-    "key": "Yerevan City|id:195330|11790|8249"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հրաձգության հավաքածու 777-716Բ/717Բ",
-    "old": 11750,
-    "new": 8220,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182488.png",
-    "url": "https://yerevan-city.am/shop/product-details/197256",
-    "key": "Yerevan City|id:197256|11750|8220"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ձկնկիթ կետայի «Լունսկոե մորե» ա/տ 90գր",
-    "old": 11750,
-    "new": 10590,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1137704.png",
-    "url": "https://yerevan-city.am/shop/product-details/102846",
-    "key": "Yerevan City|id:102846|11750|10590"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Պարային գորգ Բ-0013",
-    "old": 11550,
-    "new": 8080,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182575.png",
-    "url": "https://yerevan-city.am/shop/product-details/197323",
-    "key": "Yerevan City|id:197323|11550|8080"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ծածկոց արհեստական բմբուլից «Անիտեքս» 160x220 350ԳՍՄ",
-    "old": 11490,
-    "new": 10290,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1144898.png",
-    "url": "https://yerevan-city.am/shop/product-details/114743",
-    "key": "Yerevan City|id:114743|11490|10290"
-   },
    {
     "store": "Yerevan City",
     "title": "Քացախ-բալզամիկ «Ջ.Ջուստի» ոսկի 3 (տուփով) 250մլ",
@@ -13058,12 +12959,133 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182762.png",
     "url": "https://yerevan-city.am/shop/product-details/197511",
     "key": "Yerevan City|id:197511|10850|7590"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ավտոմեքենա հեռակառավարումով 666-788ՊԱ",
+    "old": 10850,
+    "new": 7590,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182733.png",
+    "url": "https://yerevan-city.am/shop/product-details/197481",
+    "key": "Yerevan City|id:197481|10850|7590"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոնստրուկտոր մագնիսական 113կտոր",
+    "old": 10790,
+    "new": 7550,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178925.png",
+    "url": "https://yerevan-city.am/shop/product-details/195121",
+    "key": "Yerevan City|id:195121|10790|7550"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ավտոմեքենա հեռակառավարումով 666-868ՊԱ",
+    "old": 10590,
+    "new": 7410,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182734.png",
+    "url": "https://yerevan-city.am/shop/product-details/197482",
+    "key": "Yerevan City|id:197482|10590|7410"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Խորովածի հավաքածու մանղալով 64կտոր 678-110Ա",
+    "old": 10590,
+    "new": 7410,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182530.png",
+    "url": "https://yerevan-city.am/shop/product-details/197280",
+    "key": "Yerevan City|id:197280|10590|7410"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հավաքածու կացին+նշանակետ 777-1Ա",
+    "old": 10490,
+    "new": 7340,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182557.png",
+    "url": "https://yerevan-city.am/shop/product-details/197309",
+    "key": "Yerevan City|id:197309|10490|7340"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ավտոմատ Պ90 գելային փամփուշտ.մարտկոցով ՋԴ-07Բ",
+    "old": 10450,
+    "new": 7310,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183170.png",
+    "url": "https://yerevan-city.am/shop/product-details/197915",
+    "key": "Yerevan City|id:197915|10450|7310"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ավտոմեքենա հեռակառավարումով 1:18",
+    "old": 10290,
+    "new": 7200,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182729.png",
+    "url": "https://yerevan-city.am/shop/product-details/197473",
+    "key": "Yerevan City|id:197473|10290|7200"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հրաձգության հավաքածու 777-719Բ",
+    "old": 10290,
+    "new": 7200,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182510.png",
+    "url": "https://yerevan-city.am/shop/product-details/197261",
+    "key": "Yerevan City|id:197261|10290|7200"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ավտոմեքենա հեռակառավարումով «Դինոզավր»",
+    "old": 9990,
+    "new": 6990,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182730.png",
+    "url": "https://yerevan-city.am/shop/product-details/197478",
+    "key": "Yerevan City|id:197478|9990|6990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հավաքածու աղջիկների «Հարդ.սեղան» աքս.33կտ.678-4Ա",
+    "old": 9990,
+    "new": 6990,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182527.png",
+    "url": "https://yerevan-city.am/shop/product-details/197276",
+    "key": "Yerevan City|id:197276|9990|6990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոնստրուկտոր-խորանարդներ մագնիս. 80կտոր 25Ց-69",
+    "old": 9990,
+    "new": 6990,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182432.png",
+    "url": "https://yerevan-city.am/shop/product-details/197181",
+    "key": "Yerevan City|id:197181|9990|6990"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-28T19:16:20.031391+04:00",
+ "last_publish": "2026-12-28T19:31:36.325836+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13072,9 +13094,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 10,
+ "city_page": 11,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-28 19:1"
+ "last_slot": "2026-12-28 19:2"
 }
