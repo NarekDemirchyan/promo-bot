@@ -4621,7 +4621,14 @@
    "SAS|id:864777|3193|1770": "2027-01-18",
    "SAS|id:81488|6590|5890": "2027-01-11",
    "SAS|id:33124|12900|12200": "2027-01-11",
-   "SAS|id:549035|1890|1320": "2027-01-18"
+   "SAS|id:549035|1890|1320": "2027-01-18",
+   "SAS|id:964638|490|290": "2027-01-18",
+   "SAS|id:852562|6640|4740": "2027-01-18",
+   "SAS|id:669918|1060|620": "2027-01-18",
+   "SAS|id:665389|4950|2470": "2027-01-18",
+   "SAS|id:437185|12400|10950": "2027-01-11",
+   "SAS|id:113874|580|530": "2027-01-08",
+   "SAS|id:40546|1990|1420": "2027-01-18"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -12774,16 +12781,113 @@
    "Yerevan City|id:197563|39990|27989": "2027-02-26",
    "Yerevan City|id:197711|36490|25539": "2027-02-26",
    "Yerevan City|id:197208|28950|20259": "2027-02-26",
-   "Yerevan City|id:102847|25900|23489": "2027-02-26"
+   "Yerevan City|id:102847|25900|23489": "2027-02-26",
+   "Yerevan City|id:197073|24550|17180": "2027-02-26",
+   "Yerevan City|id:179420|23990|16791": "2027-02-26",
+   "Yerevan City|id:197569|23190|16231": "2027-02-26",
+   "Yerevan City|id:179782|22990|16091": "2027-02-26",
+   "Yerevan City|id:197305|19990|13989": "2027-02-26",
+   "Yerevan City|id:179434|19990|13989": "2027-02-26",
+   "Yerevan City|id:197512|19750|13819": "2027-02-26",
+   "Yerevan City|id:29891|19690|14090": "2027-02-26"
   }
  },
  "queues": {
   "SAS": [],
-  "Yerevan City": []
+  "Yerevan City": [
+   {
+    "store": "Yerevan City",
+    "title": "Ավտոմեքենա հեռակառավարումով 1:12 ԸՑ-52/333ԴԼ2114",
+    "old": 24550,
+    "new": 17180,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182326.png",
+    "url": "https://yerevan-city.am/shop/product-details/197073",
+    "key": "Yerevan City|id:197073|24550|17180"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Փափուկ խաղալիք «Սթիթչ» ժապավենով 80սմ",
+    "old": 23990,
+    "new": 16791,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1173129.png",
+    "url": "https://yerevan-city.am/shop/product-details/179420",
+    "key": "Yerevan City|id:179420|23990|16791"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Անօդաչու թռչող սարք հեռ.ՀԴ տեսախցիկ-Վայ-Ֆայ Ը33Ս",
+    "old": 23190,
+    "new": 16231,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182828.png",
+    "url": "https://yerevan-city.am/shop/product-details/197569",
+    "key": "Yerevan City|id:197569|23190|16231"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Փափուկ խաղալիք «Սթիթչ» կոկոսով 95սմ",
+    "old": 22990,
+    "new": 16091,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1173501.png",
+    "url": "https://yerevan-city.am/shop/product-details/179782",
+    "key": "Yerevan City|id:179782|22990|16091"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Խաղալիք հեռակառավարումով «Ռոբոտ-Շուն» կրակող 304Ց",
+    "old": 19990,
+    "new": 13989,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182555.png",
+    "url": "https://yerevan-city.am/shop/product-details/197305",
+    "key": "Yerevan City|id:197305|19990|13989"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Փափուկ խաղալիք «Կատու» 90սմ",
+    "old": 19990,
+    "new": 13989,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1173145.png",
+    "url": "https://yerevan-city.am/shop/product-details/179434",
+    "key": "Yerevan City|id:179434|19990|13989"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ռոբոտ հեռակառավարումով, հիբրիդային",
+    "old": 19750,
+    "new": 13819,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182763.png",
+    "url": "https://yerevan-city.am/shop/product-details/197512",
+    "key": "Yerevan City|id:197512|19750|13819"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շոկ.կոնֆետներ «Լինդ» Լինդոր բուլկ, ընկույզով կգ",
+    "old": 19690,
+    "new": 14090,
+    "pct": 28,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1058926.png",
+    "url": "https://yerevan-city.am/shop/product-details/29891",
+    "key": "Yerevan City|id:29891|19690|14090"
+   }
+  ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-28T17:32:47.315437+04:00",
+ "last_publish": "2026-12-28T17:49:45.273746+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -12792,9 +12896,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 3,
+ "city_page": 4,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-28 17:2"
+ "last_slot": "2026-12-28 17:3"
 }
