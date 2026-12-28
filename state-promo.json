@@ -12741,16 +12741,51 @@
    "Yerevan City|id:193192|190|130": "2027-02-26",
    "Yerevan City|id:181379|190|130": "2027-02-26",
    "Yerevan City|id:160583|190|95": "2027-02-26",
-   "Yerevan City|id:100908|190|55": "2027-02-26"
+   "Yerevan City|id:100908|190|55": "2027-02-26",
+   "Yerevan City|id:47540|170|85": "2027-02-26",
+   "Yerevan City|id:62603|170|85": "2027-02-26",
+   "Yerevan City|id:191433|170|140": "2027-02-26",
+   "Yerevan City|id:191434|170|140": "2027-02-26",
+   "Yerevan City|id:191435|170|140": "2027-02-26",
+   "Yerevan City|id:191436|170|140": "2027-02-26",
+   "Yerevan City|id:191437|170|140": "2027-02-26",
+   "Yerevan City|id:191438|170|140": "2027-02-26",
+   "Yerevan City|id:191450|170|140": "2027-02-26",
+   "Yerevan City|id:194372|170|85": "2027-02-26",
+   "Yerevan City|id:13159|160|125": "2027-02-26",
+   "Yerevan City|id:158500|160|130": "2027-02-26"
   }
  },
  "queues": {
   "SAS": [],
-  "Yerevan City": []
+  "Yerevan City": [
+   {
+    "store": "Yerevan City",
+    "title": "Քիմիոն «Մագիա Վոստոկա» 10գր",
+    "old": 160,
+    "new": 125,
+    "pct": 22,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1091950.png",
+    "url": "https://yerevan-city.am/shop/product-details/13159",
+    "key": "Yerevan City|id:13159|160|125"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Անիսոնի սերմ «Մագիա Վոստոկա» 10գր",
+    "old": 160,
+    "new": 130,
+    "pct": 19,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1156137.png",
+    "url": "https://yerevan-city.am/shop/product-details/158500",
+    "key": "Yerevan City|id:158500|160|130"
+   }
+  ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-28T16:02:48.192977+04:00",
+ "last_publish": "2026-12-28T16:17:20.114997+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -12759,9 +12794,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 190,
+ "city_page": 191,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-28 16:0"
+ "last_slot": "2026-12-28 16:1"
 }
