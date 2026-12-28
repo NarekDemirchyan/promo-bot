@@ -4602,7 +4602,10 @@
    "SAS|id:2909|950|890": "2027-01-03",
    "SAS|id:793434|19900|16850": "2027-01-03",
    "SAS|id:113888|580|530": "2027-01-08",
-   "SAS|id:113737|580|530": "2027-01-08"
+   "SAS|id:113737|580|530": "2027-01-08",
+   "SAS|id:936760|2550|2270": "2027-01-03",
+   "SAS|id:653653|870|590": "2027-01-03",
+   "SAS|id:6666|5590|4890": "2027-01-11"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -12661,16 +12664,125 @@
    "Yerevan City|id:168074|480|350": "2027-02-26",
    "Yerevan City|id:158518|480|240": "2027-02-26",
    "Yerevan City|id:7650|460|330": "2027-02-26",
-   "Yerevan City|id:12082|460|330": "2027-02-26"
+   "Yerevan City|id:12082|460|330": "2027-02-26",
+   "Yerevan City|id:197403|450|310": "2027-02-26",
+   "Yerevan City|id:196036|450|135": "2027-02-26",
+   "Yerevan City|id:196026|450|225": "2027-02-26",
+   "Yerevan City|id:195513|450|135": "2027-02-26",
+   "Yerevan City|id:195510|450|135": "2027-02-26",
+   "Yerevan City|id:193181|450|310": "2027-02-26",
+   "Yerevan City|id:193177|450|310": "2027-02-26",
+   "Yerevan City|id:193174|450|310": "2027-02-26",
+   "Yerevan City|id:181215|450|345": "2027-02-26"
   }
  },
  "queues": {
   "SAS": [],
-  "Yerevan City": []
+  "Yerevan City": [
+   {
+    "store": "Yerevan City",
+    "title": "Զինվորական հավաքածու",
+    "old": 450,
+    "new": 310,
+    "pct": 31,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182665.png",
+    "url": "https://yerevan-city.am/shop/product-details/197403",
+    "key": "Yerevan City|id:197403|450|310"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Թռչուն» սպիտակ, փայլերով 3հտ",
+    "old": 450,
+    "new": 135,
+    "pct": 70,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181125.png",
+    "url": "https://yerevan-city.am/shop/product-details/196036",
+    "key": "Yerevan City|id:196036|450|135"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Խոհանոցային մկրատ ՑՊ60514241",
+    "old": 450,
+    "new": 225,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181121.png",
+    "url": "https://yerevan-city.am/shop/product-details/196026",
+    "key": "Yerevan City|id:196026|450|225"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ. «Չմուշկ» բորդո, թավշյա",
+    "old": 450,
+    "new": 135,
+    "pct": 70,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179313.png",
+    "url": "https://yerevan-city.am/shop/product-details/195513",
+    "key": "Yerevan City|id:195513|450|135"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ. «Փաթիլ» բորդո, թավշյա",
+    "old": 450,
+    "new": 135,
+    "pct": 70,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179310.png",
+    "url": "https://yerevan-city.am/shop/product-details/195510",
+    "key": "Yerevan City|id:195510|450|135"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ավտոմեքենա մանկական «Դինոզավր» 2հտ 999-42/999-51",
+    "old": 450,
+    "new": 310,
+    "pct": 31,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176931.png",
+    "url": "https://yerevan-city.am/shop/product-details/193181",
+    "key": "Yerevan City|id:193181|450|310"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ավտոմեքենա մանկական շինարարական 2հտ 999-3",
+    "old": 450,
+    "new": 310,
+    "pct": 31,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176927.png",
+    "url": "https://yerevan-city.am/shop/product-details/193177",
+    "key": "Yerevan City|id:193177|450|310"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ավտոմեքենա մանկական փրկարարական 2հտ 999-14",
+    "old": 450,
+    "new": 310,
+    "pct": 31,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176924.png",
+    "url": "https://yerevan-city.am/shop/product-details/193174",
+    "key": "Yerevan City|id:193174|450|310"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Պահածոյաց.սիսեռ «Ֆրաու Մարտա» կծու սոուսում 310գր",
+    "old": 450,
+    "new": 345,
+    "pct": 23,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174940.png",
+    "url": "https://yerevan-city.am/shop/product-details/181215",
+    "key": "Yerevan City|id:181215|450|345"
+   }
+  ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-28T12:32:37.230074+04:00",
+ "last_publish": "2026-12-28T12:49:48.327473+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -12679,9 +12791,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 175,
+ "city_page": 176,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-28 12:2"
+ "last_slot": "2026-12-28 12:3"
 }
