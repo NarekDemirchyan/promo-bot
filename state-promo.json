@@ -4664,7 +4664,8 @@
    "SAS|id:80322|3590|1630": "2027-01-14",
    "SAS|id:950878|2390|2100": "2027-01-03",
    "SAS|id:907686|1660|1490": "2027-01-03",
-   "SAS|id:970806|9990|9390": "2027-01-03"
+   "SAS|id:970806|9990|9390": "2027-01-03",
+   "SAS|id:32143|9550|8300": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -13147,7 +13148,14 @@
    "Yerevan City|id:195066|3590|2510": "2027-02-27",
    "Yerevan City|id:195327|3590|2590": "2027-02-27",
    "Yerevan City|id:195332|3590|2750": "2027-02-27",
-   "Yerevan City|id:197006|3590|2870": "2027-02-27"
+   "Yerevan City|id:197006|3590|2870": "2027-02-27",
+   "Yerevan City|id:197167|3590|2510": "2027-02-27",
+   "Yerevan City|id:197834|3590|2510": "2027-02-27",
+   "Yerevan City|id:197839|3590|2510": "2027-02-27",
+   "Yerevan City|id:193606|3550|2840": "2027-02-27",
+   "Yerevan City|id:195341|3550|2480": "2027-02-27",
+   "Yerevan City|id:197182|3550|2480": "2027-02-27",
+   "Yerevan City|id:197575|3550|2480": "2027-02-27"
   }
  },
  "queues": {
@@ -13658,12 +13666,89 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182248.png",
     "url": "https://yerevan-city.am/shop/product-details/197006",
     "key": "Yerevan City|id:197006|3590|2870"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոնստրուկտոր մագնիսական ԲԼԿ3008/9/10/11",
+    "old": 3590,
+    "new": 2510,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182418.png",
+    "url": "https://yerevan-city.am/shop/product-details/197167",
+    "key": "Yerevan City|id:197167|3590|2510"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ուղղաթիռ+տանկ իներցիոն «Ռազմական» 1:20 661-019Ֆ",
+    "old": 3590,
+    "new": 2510,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183092.png",
+    "url": "https://yerevan-city.am/shop/product-details/197834",
+    "key": "Yerevan City|id:197834|3590|2510"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ուղղաթիռ+տանկ իներցիոն «Ոստիկանական» 1:20 661-018Ֆ",
+    "old": 3590,
+    "new": 2510,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183093.png",
+    "url": "https://yerevan-city.am/shop/product-details/197839",
+    "key": "Yerevan City|id:197839|3590|2510"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թերմոսանր «Սոնիֆեր» 40Վտ",
+    "old": 3550,
+    "new": 2840,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177359.png",
+    "url": "https://yerevan-city.am/shop/product-details/193606",
+    "key": "Yerevan City|id:193606|3550|2840"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ավտոմեքենա հեռակառավարումով 6622Ա",
+    "old": 3550,
+    "new": 2480,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179152.png",
+    "url": "https://yerevan-city.am/shop/product-details/195341",
+    "key": "Yerevan City|id:195341|3550|2480"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոնստրուկտոր փափուկ 40կտոր 606-42",
+    "old": 3550,
+    "new": 2480,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182434.png",
+    "url": "https://yerevan-city.am/shop/product-details/197182",
+    "key": "Yerevan City|id:197182|3550|2480"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոնստրուկտոր դույլով 53կտ Տ09/Տ10",
+    "old": 3550,
+    "new": 2480,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182834.png",
+    "url": "https://yerevan-city.am/shop/product-details/197575",
+    "key": "Yerevan City|id:197575|3550|2480"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-29T03:32:36.534604+04:00",
+ "last_publish": "2026-12-29T03:51:49.833936+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13672,9 +13757,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 44,
+ "city_page": 45,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-29 03:2"
+ "last_slot": "2026-12-29 03:3"
 }
