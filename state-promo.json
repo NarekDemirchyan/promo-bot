@@ -12714,41 +12714,41 @@
    "Yerevan City|id:193062|390|220": "2027-02-26",
    "Yerevan City|id:178067|390|270": "2027-02-26",
    "Yerevan City|id:178068|390|270": "2027-02-26",
-   "Yerevan City|id:178071|390|270": "2027-02-26"
+   "Yerevan City|id:178071|390|270": "2027-02-26",
+   "Yerevan City|id:173832|380|280": "2027-02-26",
+   "Yerevan City|id:174660|370|175": "2027-02-26"
   }
  },
  "queues": {
-  "SAS": [
+  "SAS": [],
+  "Yerevan City": [
    {
-    "store": "SAS",
-    "title": "Կոնյակ «Նոյ Տիրակալ» 0.7լ",
-    "old": 75900,
-    "new": 71900,
-    "pct": 5,
-    "until": "08.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/armyanskiy_konyak/81482/",
-    "unit": "",
-    "key": "SAS|id:81482|75900|71900"
+    "store": "Yerevan City",
+    "title": "Քացախաթթու «ԿոմիսԿոմ» 70% 168մլ",
+    "old": 380,
+    "new": 280,
+    "pct": 26,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167415.png",
+    "url": "https://yerevan-city.am/shop/product-details/173832",
+    "key": "Yerevan City|id:173832|380|280"
    },
    {
-    "store": "SAS",
-    "title": "Ամանորյա գլխազարդ 1 հատ",
-    "old": 840,
-    "new": 490,
-    "pct": 42,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodniy_naryad/41643/",
-    "unit": "",
-    "key": "SAS|id:41643|840|490"
+    "store": "Yerevan City",
+    "title": "Կաթ պարուն.մթերք «ՄարիՄոլոկո» 8.5% փաթեթ 150գր",
+    "old": 370,
+    "new": 175,
+    "pct": 53,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1168260.png",
+    "url": "https://yerevan-city.am/shop/product-details/174660",
+    "key": "Yerevan City|id:174660|370|175"
    }
-  ],
-  "Yerevan City": []
+  ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-28T14:32:34.541042+04:00",
+ "last_publish": "2026-12-28T14:47:24.635789+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -12757,9 +12757,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 183,
+ "city_page": 184,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-28 14:2"
+ "last_slot": "2026-12-28 14:3"
 }
