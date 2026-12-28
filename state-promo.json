@@ -4641,7 +4641,13 @@
    "SAS|id:493613|2670|2390": "2027-01-03",
    "SAS|id:131643|2690|1950": "2027-01-03",
    "SAS|id:35694|1560|1280": "2027-01-03",
-   "SAS|id:19311|1990|1450": "2027-01-03"
+   "SAS|id:19311|1990|1450": "2027-01-03",
+   "SAS|id:967000|755|440": "2027-01-18",
+   "SAS|id:876054|23900|22500": "2027-01-11",
+   "SAS|id:850907|2970|2070": "2027-01-18",
+   "SAS|id:528227|480|420": "2027-01-10",
+   "SAS|id:202684|149000|134900": "2027-01-03",
+   "SAS|id:135780|750|670": "2027-01-08"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -12968,7 +12974,15 @@
    "Yerevan City|id:179199|5990|4990": "2027-02-26",
    "Yerevan City|id:177187|5990|4190": "2027-02-26",
    "Yerevan City|id:176874|5990|4190": "2027-02-26",
-   "Yerevan City|id:176474|5990|4190": "2027-02-26"
+   "Yerevan City|id:176474|5990|4190": "2027-02-26",
+   "Yerevan City|id:178768|5940|4990": "2027-02-26",
+   "Yerevan City|id:178767|5940|4990": "2027-02-26",
+   "Yerevan City|id:197613|5890|4120": "2027-02-26",
+   "Yerevan City|id:197860|5890|4120": "2027-02-26",
+   "Yerevan City|id:197861|5890|4120": "2027-02-26",
+   "Yerevan City|id:197862|5850|4090": "2027-02-26",
+   "Yerevan City|id:197274|5850|4090": "2027-02-26",
+   "Yerevan City|id:197533|5790|4050": "2027-02-26"
   }
  },
  "queues": {
@@ -13237,12 +13251,100 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170089.png",
     "url": "https://yerevan-city.am/shop/product-details/176474",
     "key": "Yerevan City|id:176474|5990|4190"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սուրճ լուծվող «Իլլի» դասական թ/տ 95գր",
+    "old": 5940,
+    "new": 4990,
+    "pct": 16,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1172469.png",
+    "url": "https://yerevan-city.am/shop/product-details/178768",
+    "key": "Yerevan City|id:178768|5940|4990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սուրճ լուծվող «Իլլի» Ինտենսո թ/տ 95գր",
+    "old": 5940,
+    "new": 4990,
+    "pct": 16,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1172468.png",
+    "url": "https://yerevan-city.am/shop/product-details/178767",
+    "key": "Yerevan City|id:178767|5940|4990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Երաժշտական սինթեզատոր բարձրախոսով ԲՕ-36/ԲՕ-37",
+    "old": 5890,
+    "new": 4120,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182859.png",
+    "url": "https://yerevan-city.am/shop/product-details/197613",
+    "key": "Yerevan City|id:197613|5890|4120"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շտապօգնության+հրշեջ մեք+ուղղ.իներց. 1:20 661-045",
+    "old": 5890,
+    "new": 4120,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183095.png",
+    "url": "https://yerevan-city.am/shop/product-details/197860",
+    "key": "Yerevan City|id:197860|5890|4120"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հրշեջ+աղբատար մեք+տրակտոր իներց. 1:20 661-046",
+    "old": 5890,
+    "new": 4120,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183096.png",
+    "url": "https://yerevan-city.am/shop/product-details/197861",
+    "key": "Yerevan City|id:197861|5890|4120"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ուղղաթիռ+մեք+մոտ.իներց. «Ոստիկանական» 1:20 661-044",
+    "old": 5850,
+    "new": 4090,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183097.png",
+    "url": "https://yerevan-city.am/shop/product-details/197862",
+    "key": "Yerevan City|id:197862|5850|4090"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թևնոց պատրաստելու հավաքածու Ց2611",
+    "old": 5850,
+    "new": 4090,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182525.png",
+    "url": "https://yerevan-city.am/shop/product-details/197274",
+    "key": "Yerevan City|id:197274|5850|4090"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մեքենատար իներց. «Դինոզավր» +6ավտոմ/դինոզ.ՏՆ-1236Ա",
+    "old": 5790,
+    "new": 4050,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182786.png",
+    "url": "https://yerevan-city.am/shop/product-details/197533",
+    "key": "Yerevan City|id:197533|5790|4050"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-28T22:32:47.421968+04:00",
+ "last_publish": "2026-12-28T22:49:26.063740+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13251,9 +13353,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 23,
+ "city_page": 24,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-28 22:2"
+ "last_slot": "2026-12-28 22:3"
 }
