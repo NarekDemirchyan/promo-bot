@@ -12834,60 +12834,21 @@
    "Yerevan City|id:195330|11790|8249": "2027-02-26",
    "Yerevan City|id:197256|11750|8220": "2027-02-26",
    "Yerevan City|id:102846|11750|10590": "2027-02-26",
-   "Yerevan City|id:197323|11550|8080": "2027-02-26"
+   "Yerevan City|id:197323|11550|8080": "2027-02-26",
+   "Yerevan City|id:114743|11490|10290": "2027-02-26",
+   "Yerevan City|id:180561|11450|9900": "2027-02-26",
+   "Yerevan City|id:197462|11190|7830": "2027-02-26",
+   "Yerevan City|id:197568|10990|7690": "2027-02-26",
+   "Yerevan City|id:197476|10990|7690": "2027-02-26",
+   "Yerevan City|id:197095|10990|7690": "2027-02-26",
+   "Yerevan City|id:195125|10990|7690": "2027-02-26",
+   "Yerevan City|id:179774|10990|7690": "2027-02-26",
+   "Yerevan City|id:197627|10850|7590": "2027-02-26",
+   "Yerevan City|id:197511|10850|7590": "2027-02-26"
   }
  },
  "queues": {
-  "SAS": [
-   {
-    "store": "SAS",
-    "title": "Ամանորյա բաժակ 1 հատ",
-    "old": 3590,
-    "new": 2490,
-    "pct": 31,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/stakany_chashki_kruzhki/966514/",
-    "unit": "",
-    "key": "SAS|id:966514|3590|2490"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 2490,
-    "new": 1240,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/964075/",
-    "unit": "",
-    "key": "SAS|id:964075|2490|1240"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 1750,
-    "new": 1220,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/853788/",
-    "unit": "",
-    "key": "SAS|id:853788|1750|1220"
-   },
-   {
-    "store": "SAS",
-    "title": "Փրփրուն գինի «Gancia Prosecco Brut» 0.2լ",
-    "old": 2990,
-    "new": 1990,
-    "pct": 33,
-    "until": "08.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/shampanskoe_igristoe_vino/555107/",
-    "unit": "",
-    "key": "SAS|id:555107|2990|1990"
-   }
-  ],
+  "SAS": [],
   "Yerevan City": [
    {
     "store": "Yerevan City",
@@ -12987,12 +12948,122 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182575.png",
     "url": "https://yerevan-city.am/shop/product-details/197323",
     "key": "Yerevan City|id:197323|11550|8080"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ծածկոց արհեստական բմբուլից «Անիտեքս» 160x220 350ԳՍՄ",
+    "old": 11490,
+    "new": 10290,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1144898.png",
+    "url": "https://yerevan-city.am/shop/product-details/114743",
+    "key": "Yerevan City|id:114743|11490|10290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Քացախ-բալզամիկ «Ջ.Ջուստի» ոսկի 3 (տուփով) 250մլ",
+    "old": 11450,
+    "new": 9900,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174293.png",
+    "url": "https://yerevan-city.am/shop/product-details/180561",
+    "key": "Yerevan City|id:180561|11450|9900"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ավտոմեքենա հեռակառավարումով, ատրճանակով",
+    "old": 11190,
+    "new": 7830,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182695.png",
+    "url": "https://yerevan-city.am/shop/product-details/197462",
+    "key": "Yerevan City|id:197462|11190|7830"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գնդակ թռչող հեռակառավարումով Ը13",
+    "old": 10990,
+    "new": 7690,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182827.png",
+    "url": "https://yerevan-city.am/shop/product-details/197568",
+    "key": "Yerevan City|id:197568|10990|7690"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ավտոմեքենա հեռակառավարումով 1:10 ԸՋՏ-153",
+    "old": 10990,
+    "new": 7690,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182722.png",
+    "url": "https://yerevan-city.am/shop/product-details/197476",
+    "key": "Yerevan City|id:197476|10990|7690"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Դաշնամուր ԸՑ-77/Ք679",
+    "old": 10990,
+    "new": 7690,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182347.png",
+    "url": "https://yerevan-city.am/shop/product-details/197095",
+    "key": "Yerevan City|id:197095|10990|7690"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոնստրուկտոր մագնիսական 116կտոր",
+    "old": 10990,
+    "new": 7690,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178929.png",
+    "url": "https://yerevan-city.am/shop/product-details/195125",
+    "key": "Yerevan City|id:195125|10990|7690"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Փափուկ խաղալիք «Կատու» սիամական, պառկած 70սմ",
+    "old": 10990,
+    "new": 7690,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1173493.png",
+    "url": "https://yerevan-city.am/shop/product-details/179774",
+    "key": "Yerevan City|id:179774|10990|7690"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ավտոմեքենա հեռակառավարումով 940-22Ա",
+    "old": 10850,
+    "new": 7590,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182872.png",
+    "url": "https://yerevan-city.am/shop/product-details/197627",
+    "key": "Yerevan City|id:197627|10850|7590"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ռոբոտ հեռակառավարումով",
+    "old": 10850,
+    "new": 7590,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182762.png",
+    "url": "https://yerevan-city.am/shop/product-details/197511",
+    "key": "Yerevan City|id:197511|10850|7590"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-28T19:04:56.232994+04:00",
+ "last_publish": "2026-12-28T19:16:20.031391+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13001,9 +13072,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 9,
+ "city_page": 10,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-28 19:0"
+ "last_slot": "2026-12-28 19:1"
 }
