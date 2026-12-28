@@ -12497,29 +12497,89 @@
    "Yerevan City|id:192256|745|650": "2027-02-26",
    "Yerevan City|id:2937|740|370": "2027-02-26",
    "Yerevan City|id:192200|740|370": "2027-02-26",
-   "Yerevan City|id:18111|705|595": "2027-02-26"
+   "Yerevan City|id:18111|705|595": "2027-02-26",
+   "Yerevan City|id:181208|690|410": "2027-02-26",
+   "Yerevan City|id:7143|690|525": "2027-02-26",
+   "Yerevan City|id:7371|690|525": "2027-02-26",
+   "Yerevan City|id:9215|690|525": "2027-02-26",
+   "Yerevan City|id:19520|690|345": "2027-02-26",
+   "Yerevan City|id:132212|690|345": "2027-02-26"
   }
  },
  "queues": {
-  "SAS": [
+  "SAS": [],
+  "Yerevan City": [
    {
-    "store": "SAS",
-    "title": "Օղի «Belvedere Organic» 0.7լ",
-    "old": 20330,
-    "new": 16290,
-    "pct": 20,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/importnoe/744893/",
-    "unit": "",
-    "key": "SAS|id:744893|20330|16290"
+    "store": "Yerevan City",
+    "title": "Սառույցի տարա «Հերեվին» պլաստ. և սիլիկոնե",
+    "old": 690,
+    "new": 410,
+    "pct": 41,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174934.png",
+    "url": "https://yerevan-city.am/shop/product-details/181208",
+    "key": "Yerevan City|id:181208|690|410"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կետչուպ «Մախեև» տոմատի 500գր",
+    "old": 690,
+    "new": 525,
+    "pct": 24,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1049281.png",
+    "url": "https://yerevan-city.am/shop/product-details/7143",
+    "key": "Yerevan City|id:7143|690|525"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կետչուպ «Մախեև» լեչո 500գր",
+    "old": 690,
+    "new": 525,
+    "pct": 24,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1049366.png",
+    "url": "https://yerevan-city.am/shop/product-details/7371",
+    "key": "Yerevan City|id:7371|690|525"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կետչուպ «Մախեև» խորովածի 500գր",
+    "old": 690,
+    "new": 525,
+    "pct": 24,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1043277.png",
+    "url": "https://yerevan-city.am/shop/product-details/9215",
+    "key": "Yerevan City|id:9215|690|525"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ոսպ մանր կգ",
+    "old": 690,
+    "new": 345,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1102554.png",
+    "url": "https://yerevan-city.am/shop/product-details/19520",
+    "key": "Yerevan City|id:19520|690|345"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մայոնեզ «Մախեև» ձիթապտղի 50.5% 400մլ",
+    "old": 690,
+    "new": 345,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1151718.png",
+    "url": "https://yerevan-city.am/shop/product-details/132212",
+    "key": "Yerevan City|id:132212|690|345"
    }
-  ],
-  "Yerevan City": []
+  ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-28T06:34:46.248816+04:00",
+ "last_publish": "2026-12-28T06:47:27.306200+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -12528,9 +12588,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 150,
+ "city_page": 151,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-28 06:2"
+ "last_slot": "2026-12-28 06:3"
 }
