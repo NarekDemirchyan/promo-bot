@@ -12865,122 +12865,20 @@
    "Yerevan City|id:197471|9890|6920": "2027-02-26",
    "Yerevan City|id:197461|9890|6920": "2027-02-26",
    "Yerevan City|id:197629|9690|6780": "2027-02-26",
-   "Yerevan City|id:197158|9650|6750": "2027-02-26"
+   "Yerevan City|id:197158|9650|6750": "2027-02-26",
+   "Yerevan City|id:195291|9590|7250": "2027-02-26",
+   "Yerevan City|id:195314|9590|7250": "2027-02-26",
+   "Yerevan City|id:197216|9350|6540": "2027-02-26",
+   "Yerevan City|id:197468|9250|6470": "2027-02-26",
+   "Yerevan City|id:197469|9250|6470": "2027-02-26",
+   "Yerevan City|id:197470|9250|6470": "2027-02-26",
+   "Yerevan City|id:197477|9250|6470": "2027-02-26",
+   "Yerevan City|id:45488|9090|8250": "2027-02-26"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Կոնստրուկտոր մագնիսական 113կտոր",
-    "old": 10790,
-    "new": 7550,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178925.png",
-    "url": "https://yerevan-city.am/shop/product-details/195121",
-    "key": "Yerevan City|id:195121|10790|7550"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ավտոմեքենա հեռակառավարումով 666-868ՊԱ",
-    "old": 10590,
-    "new": 7410,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182734.png",
-    "url": "https://yerevan-city.am/shop/product-details/197482",
-    "key": "Yerevan City|id:197482|10590|7410"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Խորովածի հավաքածու մանղալով 64կտոր 678-110Ա",
-    "old": 10590,
-    "new": 7410,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182530.png",
-    "url": "https://yerevan-city.am/shop/product-details/197280",
-    "key": "Yerevan City|id:197280|10590|7410"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հավաքածու կացին+նշանակետ 777-1Ա",
-    "old": 10490,
-    "new": 7340,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182557.png",
-    "url": "https://yerevan-city.am/shop/product-details/197309",
-    "key": "Yerevan City|id:197309|10490|7340"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ավտոմատ Պ90 գելային փամփուշտ.մարտկոցով ՋԴ-07Բ",
-    "old": 10450,
-    "new": 7310,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183170.png",
-    "url": "https://yerevan-city.am/shop/product-details/197915",
-    "key": "Yerevan City|id:197915|10450|7310"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ավտոմեքենա հեռակառավարումով 1:18",
-    "old": 10290,
-    "new": 7200,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182729.png",
-    "url": "https://yerevan-city.am/shop/product-details/197473",
-    "key": "Yerevan City|id:197473|10290|7200"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հրաձգության հավաքածու 777-719Բ",
-    "old": 10290,
-    "new": 7200,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182510.png",
-    "url": "https://yerevan-city.am/shop/product-details/197261",
-    "key": "Yerevan City|id:197261|10290|7200"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ավտոմեքենա հեռակառավարումով «Դինոզավր»",
-    "old": 9990,
-    "new": 6990,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182730.png",
-    "url": "https://yerevan-city.am/shop/product-details/197478",
-    "key": "Yerevan City|id:197478|9990|6990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հավաքածու աղջիկների «Հարդ.սեղան» աքս.33կտ.678-4Ա",
-    "old": 9990,
-    "new": 6990,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182527.png",
-    "url": "https://yerevan-city.am/shop/product-details/197276",
-    "key": "Yerevan City|id:197276|9990|6990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կոնստրուկտոր-խորանարդներ մագնիս. 80կտոր 25Ց-69",
-    "old": 9990,
-    "new": 6990,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182432.png",
-    "url": "https://yerevan-city.am/shop/product-details/197181",
-    "key": "Yerevan City|id:197181|9990|6990"
-   },
    {
     "store": "Yerevan City",
     "title": "Ավտոմեքենա հեռակառավարումով 3688-G186Ա",
@@ -13090,12 +12988,100 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182412.png",
     "url": "https://yerevan-city.am/shop/product-details/197158",
     "key": "Yerevan City|id:197158|9650|6750"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինու գավաթ «Սթանինգ» 410մլ 6հտ ՅՖԳ-24",
+    "old": 9590,
+    "new": 7250,
+    "pct": 24,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179087.png",
+    "url": "https://yerevan-city.am/shop/product-details/195291",
+    "key": "Yerevan City|id:195291|9590|7250"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մարտինիի գավաթներ «Սթանինգ» 320մլ 6հտ ՅՖԳ-33",
+    "old": 9590,
+    "new": 7250,
+    "pct": 24,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179119.png",
+    "url": "https://yerevan-city.am/shop/product-details/195314",
+    "key": "Yerevan City|id:195314|9590|7250"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Բռնցքամարտի թիրախ բլյութութով 11-88Ա",
+    "old": 9350,
+    "new": 6540,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182463.png",
+    "url": "https://yerevan-city.am/shop/product-details/197216",
+    "key": "Yerevan City|id:197216|9350|6540"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ավտոմեքենա հեռակառավարումով 1:14 ԼՔԴ06-13Ֆ",
+    "old": 9250,
+    "new": 6470,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182724.png",
+    "url": "https://yerevan-city.am/shop/product-details/197468",
+    "key": "Yerevan City|id:197468|9250|6470"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ավտոմեքենա հեռակառավարումով 1:14 ԼՔԴ06-12Ֆ",
+    "old": 9250,
+    "new": 6470,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182725.png",
+    "url": "https://yerevan-city.am/shop/product-details/197469",
+    "key": "Yerevan City|id:197469|9250|6470"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ավտոմեքենա հեռակառավարումով 1:14 ԼՔԴ06-11Ֆ",
+    "old": 9250,
+    "new": 6470,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182726.png",
+    "url": "https://yerevan-city.am/shop/product-details/197470",
+    "key": "Yerevan City|id:197470|9250|6470"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ավտոմեքենա հեռակառավարումով 1:14 ԼՔԴ06-16Ֆ",
+    "old": 9250,
+    "new": 6470,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182723.png",
+    "url": "https://yerevan-city.am/shop/product-details/197477",
+    "key": "Yerevan City|id:197477|9250|6470"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շոկոլադե կոնֆետներ «Ստոլիչնիե» կգ",
+    "old": 9090,
+    "new": 8250,
+    "pct": 9,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1075563.png",
+    "url": "https://yerevan-city.am/shop/product-details/45488",
+    "key": "Yerevan City|id:45488|9090|8250"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-28T19:47:22.414510+04:00",
+ "last_publish": "2026-12-28T20:02:51.978241+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13104,9 +13090,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 12,
+ "city_page": 13,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-28 19:3"
+ "last_slot": "2026-12-28 20:0"
 }
