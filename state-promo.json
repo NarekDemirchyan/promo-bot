@@ -12673,7 +12673,15 @@
    "Yerevan City|id:193181|450|310": "2027-02-26",
    "Yerevan City|id:193177|450|310": "2027-02-26",
    "Yerevan City|id:193174|450|310": "2027-02-26",
-   "Yerevan City|id:181215|450|345": "2027-02-26"
+   "Yerevan City|id:181215|450|345": "2027-02-26",
+   "Yerevan City|id:128591|450|135": "2027-02-26",
+   "Yerevan City|id:130144|450|45": "2027-02-26",
+   "Yerevan City|id:159762|450|225": "2027-02-26",
+   "Yerevan City|id:161304|450|135": "2027-02-26",
+   "Yerevan City|id:174297|450|45": "2027-02-26",
+   "Yerevan City|id:176101|450|310": "2027-02-26",
+   "Yerevan City|id:176102|450|310": "2027-02-26",
+   "Yerevan City|id:178070|450|310": "2027-02-26"
   }
  },
  "queues": {
@@ -12681,108 +12689,86 @@
   "Yerevan City": [
    {
     "store": "Yerevan City",
-    "title": "Զինվորական հավաքածու",
+    "title": "Ամանորյա զարդարանք «Արմավենու ճյուղ» 2հտ",
     "old": 450,
-    "new": 310,
-    "pct": 31,
+    "new": 45,
+    "pct": 90,
     "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182665.png",
-    "url": "https://yerevan-city.am/shop/product-details/197403",
-    "key": "Yerevan City|id:197403|450|310"
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1149914.png",
+    "url": "https://yerevan-city.am/shop/product-details/130144",
+    "key": "Yerevan City|id:130144|450|45"
    },
    {
     "store": "Yerevan City",
-    "title": "Տոնածառի խաղալիք «Թռչուն» սպիտակ, փայլերով 3հտ",
-    "old": 450,
-    "new": 135,
-    "pct": 70,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181125.png",
-    "url": "https://yerevan-city.am/shop/product-details/196036",
-    "key": "Yerevan City|id:196036|450|135"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Խոհանոցային մկրատ ՑՊ60514241",
+    "title": "Յոգուրտ հունական «Գրեկո» շոկոլադ ա/շ 2%230գր",
     "old": 450,
     "new": 225,
     "pct": 50,
     "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181121.png",
-    "url": "https://yerevan-city.am/shop/product-details/196026",
-    "key": "Yerevan City|id:196026|450|225"
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1157433.png",
+    "url": "https://yerevan-city.am/shop/product-details/159762",
+    "key": "Yerevan City|id:159762|450|225"
    },
    {
     "store": "Yerevan City",
-    "title": "Տոնածառի խաղ. «Չմուշկ» բորդո, թավշյա",
+    "title": "Եզրակ ամանորյա «Գլխարկ»",
     "old": 450,
     "new": 135,
     "pct": 70,
     "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179313.png",
-    "url": "https://yerevan-city.am/shop/product-details/195513",
-    "key": "Yerevan City|id:195513|450|135"
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1158921.png",
+    "url": "https://yerevan-city.am/shop/product-details/161304",
+    "key": "Yerevan City|id:161304|450|135"
    },
    {
     "store": "Yerevan City",
-    "title": "Տոնածառի խաղ. «Փաթիլ» բորդո, թավշյա",
+    "title": "Տոնածառի խաղ. «Թխվածքաբլիթ» հրեշտակ",
     "old": 450,
-    "new": 135,
-    "pct": 70,
+    "new": 45,
+    "pct": 90,
     "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179310.png",
-    "url": "https://yerevan-city.am/shop/product-details/195510",
-    "key": "Yerevan City|id:195510|450|135"
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167894.png",
+    "url": "https://yerevan-city.am/shop/product-details/174297",
+    "key": "Yerevan City|id:174297|450|45"
    },
    {
     "store": "Yerevan City",
-    "title": "Ավտոմեքենա մանկական «Դինոզավր» 2հտ 999-42/999-51",
-    "old": 450,
-    "new": 310,
-    "pct": 31,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176931.png",
-    "url": "https://yerevan-city.am/shop/product-details/193181",
-    "key": "Yerevan City|id:193181|450|310"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ավտոմեքենա մանկական շինարարական 2հտ 999-3",
+    "title": "Ավտոմեքենա կոլեկցիոն 1։64 ԲԵ6890-4",
     "old": 450,
     "new": 310,
     "pct": 31,
     "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176927.png",
-    "url": "https://yerevan-city.am/shop/product-details/193177",
-    "key": "Yerevan City|id:193177|450|310"
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169743.png",
+    "url": "https://yerevan-city.am/shop/product-details/176101",
+    "key": "Yerevan City|id:176101|450|310"
    },
    {
     "store": "Yerevan City",
-    "title": "Ավտոմեքենա մանկական փրկարարական 2հտ 999-14",
+    "title": "Ավտոմեքենա կոլեկցիոն 1։64 ԲԵ6890-5",
     "old": 450,
     "new": 310,
     "pct": 31,
     "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176924.png",
-    "url": "https://yerevan-city.am/shop/product-details/193174",
-    "key": "Yerevan City|id:193174|450|310"
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169744.png",
+    "url": "https://yerevan-city.am/shop/product-details/176102",
+    "key": "Yerevan City|id:176102|450|310"
    },
    {
     "store": "Yerevan City",
-    "title": "Պահածոյաց.սիսեռ «Ֆրաու Մարտա» կծու սոուսում 310գր",
+    "title": "Զինվորական հավաքածու զինվորներով",
     "old": 450,
-    "new": 345,
-    "pct": 23,
+    "new": 310,
+    "pct": 31,
     "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174940.png",
-    "url": "https://yerevan-city.am/shop/product-details/181215",
-    "key": "Yerevan City|id:181215|450|345"
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1171746.png",
+    "url": "https://yerevan-city.am/shop/product-details/178070",
+    "key": "Yerevan City|id:178070|450|310"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-28T12:49:48.327473+04:00",
+ "last_publish": "2026-12-28T13:01:37.457708+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -12791,9 +12777,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 176,
+ "city_page": 177,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-28 12:3"
+ "last_slot": "2026-12-28 13:0"
 }
