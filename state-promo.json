@@ -12535,122 +12535,16 @@
    "Yerevan City|id:198206|690|490": "2027-02-26",
    "Yerevan City|id:198289|690|205": "2027-02-26",
    "Yerevan City|id:198387|690|460": "2027-02-26",
-   "Yerevan City|id:9015|690|590": "2027-02-26"
+   "Yerevan City|id:9015|690|590": "2027-02-26",
+   "Yerevan City|id:89377|650|615": "2027-02-26",
+   "Yerevan City|id:177118|650|325": "2027-02-26",
+   "Yerevan City|id:193401|650|450": "2027-02-26",
+   "Yerevan City|id:195441|650|190": "2027-02-26"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Օճառափրփուր «Ավտոմեքենա բադիկով»",
-    "old": 690,
-    "new": 480,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177872.png",
-    "url": "https://yerevan-city.am/shop/product-details/194105",
-    "key": "Yerevan City|id:194105|690|480"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Օճառափրփուր «Թմբուկ» ԼՊ-Ֆ07",
-    "old": 690,
-    "new": 480,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178884.png",
-    "url": "https://yerevan-city.am/shop/product-details/195081",
-    "key": "Yerevan City|id:195081|690|480"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ամանորյա զարդարանք «Ճյուղ հատապտուղներով» 50սմ",
-    "old": 690,
-    "new": 205,
-    "pct": 70,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181612.png",
-    "url": "https://yerevan-city.am/shop/product-details/196495",
-    "key": "Yerevan City|id:196495|690|205"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ամանորյա զարդ. «Ճյուղ հատապտուղներով» փայլ. 80սմ",
-    "old": 690,
-    "new": 205,
-    "pct": 70,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181614.png",
-    "url": "https://yerevan-city.am/shop/product-details/196497",
-    "key": "Yerevan City|id:196497|690|205"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ամանորյա զարդ. «Եղևնու ճյուղ» փայլերով 70սմ",
-    "old": 690,
-    "new": 205,
-    "pct": 70,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181617.png",
-    "url": "https://yerevan-city.am/shop/product-details/196500",
-    "key": "Yerevan City|id:196500|690|205"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղալիք «Թմբուկ» կարմիր-ոսկեգույն 5սմ",
-    "old": 690,
-    "new": 205,
-    "pct": 70,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182039.png",
-    "url": "https://yerevan-city.am/shop/product-details/196806",
-    "key": "Yerevan City|id:196806|690|205"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղալիք «Թմբուկ» ոսկեգույն 5սմ",
-    "old": 690,
-    "new": 205,
-    "pct": 70,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182060.png",
-    "url": "https://yerevan-city.am/shop/product-details/196814",
-    "key": "Yerevan City|id:196814|690|205"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղալիք «Թմբուկ» արծաթագույն 5սմ",
-    "old": 690,
-    "new": 205,
-    "pct": 70,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182098.png",
-    "url": "https://yerevan-city.am/shop/product-details/196853",
-    "key": "Yerevan City|id:196853|690|205"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղալիք «Պատկեր» զանգակով",
-    "old": 690,
-    "new": 205,
-    "pct": 70,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182220.png",
-    "url": "https://yerevan-city.am/shop/product-details/196970",
-    "key": "Yerevan City|id:196970|690|205"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կոնստրուկտոր «Մինի Դումմի» 2018-1",
-    "old": 690,
-    "new": 480,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182293.png",
-    "url": "https://yerevan-city.am/shop/product-details/197040",
-    "key": "Yerevan City|id:197040|690|480"
-   },
    {
     "store": "Yerevan City",
     "title": "Զինվորական հավաքածու",
@@ -12738,12 +12632,56 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1043367.png",
     "url": "https://yerevan-city.am/shop/product-details/9015",
     "key": "Yerevan City|id:9015|690|590"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ավոկադո «Հասս» հտ",
+    "old": 650,
+    "new": 615,
+    "pct": 5,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1126803.png",
+    "url": "https://yerevan-city.am/shop/product-details/89377",
+    "key": "Yerevan City|id:89377|650|615"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թխվածքաբլիթ «Ազովսկայա» շաքարային 315գր",
+    "old": 650,
+    "new": 325,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170763.png",
+    "url": "https://yerevan-city.am/shop/product-details/177118",
+    "key": "Yerevan City|id:177118|650|325"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մատուցման ափսե քարե ուղղանկյուն 30x15սմ ՀԱԴ-1",
+    "old": 650,
+    "new": 450,
+    "pct": 31,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177119.png",
+    "url": "https://yerevan-city.am/shop/product-details/193401",
+    "key": "Yerevan City|id:193401|650|450"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառ փայտե տակդիրով, ոսկեգույն 30սմ",
+    "old": 650,
+    "new": 190,
+    "pct": 71,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179239.png",
+    "url": "https://yerevan-city.am/shop/product-details/195441",
+    "key": "Yerevan City|id:195441|650|190"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-28T07:16:09.105044+04:00",
+ "last_publish": "2026-12-28T07:31:24.452407+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -12752,9 +12690,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 154,
+ "city_page": 155,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-28 07:1"
+ "last_slot": "2026-12-28 07:2"
 }
