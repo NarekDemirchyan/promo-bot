@@ -13140,122 +13140,19 @@
    "Yerevan City|id:197485|3750|2620": "2027-02-27",
    "Yerevan City|id:197442|3720|1860": "2027-02-27",
    "Yerevan City|id:158693|3690|2580": "2027-02-27",
-   "Yerevan City|id:193616|3690|2950": "2027-02-27"
+   "Yerevan City|id:193616|3690|2950": "2027-02-27",
+   "Yerevan City|id:196878|3650|2550": "2027-02-27",
+   "Yerevan City|id:197145|3650|2550": "2027-02-27",
+   "Yerevan City|id:173726|3590|2870": "2027-02-27",
+   "Yerevan City|id:195066|3590|2510": "2027-02-27",
+   "Yerevan City|id:195327|3590|2590": "2027-02-27",
+   "Yerevan City|id:195332|3590|2750": "2027-02-27",
+   "Yerevan City|id:197006|3590|2870": "2027-02-27"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Զինվորական հավաքածու բաճկոնով Մ21",
-    "old": 4150,
-    "new": 2900,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183024.png",
-    "url": "https://yerevan-city.am/shop/product-details/197773",
-    "key": "Yerevan City|id:197773|4150|2900"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հատուկ նշան. ուժերի հավաքածու բաճկոնով Ս11",
-    "old": 4150,
-    "new": 2900,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183025.png",
-    "url": "https://yerevan-city.am/shop/product-details/197774",
-    "key": "Yerevan City|id:197774|4150|2900"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ոստիկանական հավաքածու բաճկոնով Պ21",
-    "old": 4150,
-    "new": 2900,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183026.png",
-    "url": "https://yerevan-city.am/shop/product-details/197775",
-    "key": "Yerevan City|id:197775|4150|2900"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հատուկ նշան. ուժերի հավաքածու բաճկոնով Դ17",
-    "old": 4150,
-    "new": 2900,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183027.png",
-    "url": "https://yerevan-city.am/shop/product-details/197776",
-    "key": "Yerevan City|id:197776|4150|2900"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ավտոմատ ԱԿ47 գելային փամփուշտ.մարտկոցով ՋԴ-24Բ",
-    "old": 3990,
-    "new": 2790,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183163.png",
-    "url": "https://yerevan-city.am/shop/product-details/197908",
-    "key": "Yerevan City|id:197908|3990|2790"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ավտոմատ ԱԿ47 գելային փամփուշտ.մարտկոցով ՋԴ-24Ա",
-    "old": 3990,
-    "new": 2790,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183162.png",
-    "url": "https://yerevan-city.am/shop/product-details/197907",
-    "key": "Yerevan City|id:197907|3990|2790"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ամենագնաց իներցիոն+կենդանիներ 661-51Դ",
-    "old": 3990,
-    "new": 2790,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183121.png",
-    "url": "https://yerevan-city.am/shop/product-details/197866",
-    "key": "Yerevan City|id:197866|3990|2790"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ավտոբուս իներցիոն+կենդանիներ 661-50Դ",
-    "old": 3990,
-    "new": 2790,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183120.png",
-    "url": "https://yerevan-city.am/shop/product-details/197865",
-    "key": "Yerevan City|id:197865|3990|2790"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ավտոմեքենա իներցիոն+կենդանիներ 661-49Դ",
-    "old": 3990,
-    "new": 2790,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183099.png",
-    "url": "https://yerevan-city.am/shop/product-details/197864",
-    "key": "Yerevan City|id:197864|3990|2790"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մոտոցիկլ իներցիոն+դինոզավրեր 661-48Դ",
-    "old": 3990,
-    "new": 2790,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183098.png",
-    "url": "https://yerevan-city.am/shop/product-details/197863",
-    "key": "Yerevan City|id:197863|3990|2790"
-   },
    {
     "store": "Yerevan City",
     "title": "Շտապօգնության+հրշեջ մեքենա իներց. 1:20 661-021Ֆ",
@@ -13684,12 +13581,89 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177365.png",
     "url": "https://yerevan-city.am/shop/product-details/193616",
     "key": "Yerevan City|id:193616|3690|2950"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ավտոմեքենա կոլեկցիոն 15հտ ՀՋ-4",
+    "old": 3650,
+    "new": 2550,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182126.png",
+    "url": "https://yerevan-city.am/shop/product-details/196878",
+    "key": "Yerevan City|id:196878|3650|2550"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Խոհանոցային տեխնիկա+մթերք ԼՍ8280Ց",
+    "old": 3650,
+    "new": 2550,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182397.png",
+    "url": "https://yerevan-city.am/shop/product-details/197145",
+    "key": "Yerevan City|id:197145|3650|2550"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Խոհանոցային կշեռք «Դ.Հոմ» բամբուկ 5կգ ՍՍ065",
+    "old": 3590,
+    "new": 2870,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167323.png",
+    "url": "https://yerevan-city.am/shop/product-details/173726",
+    "key": "Yerevan City|id:173726|3590|2870"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Երաժշտական բարձրախոս ՎՍ858",
+    "old": 3590,
+    "new": 2510,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178866.png",
+    "url": "https://yerevan-city.am/shop/product-details/195066",
+    "key": "Yerevan City|id:195066|3590|2510"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հյութի բաժակներ «Սթանինգ» 550մլ 6հտ ՅՖԳ-40",
+    "old": 3590,
+    "new": 2590,
+    "pct": 28,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179131.png",
+    "url": "https://yerevan-city.am/shop/product-details/195327",
+    "key": "Yerevan City|id:195327|3590|2590"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հյութի բաժակներ «Սթանինգ» 500մլ 6հտ ՕՋ/ՅՖԳ-27",
+    "old": 3590,
+    "new": 2750,
+    "pct": 23,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179136.png",
+    "url": "https://yerevan-city.am/shop/product-details/195332",
+    "key": "Yerevan City|id:195332|3590|2750"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Էլեկտրական սրճեփ «Սփիդա» ապ. 0.6լ 600Վտ ՄԱ1634",
+    "old": 3590,
+    "new": 2870,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182248.png",
+    "url": "https://yerevan-city.am/shop/product-details/197006",
+    "key": "Yerevan City|id:197006|3590|2870"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-29T03:17:31.281531+04:00",
+ "last_publish": "2026-12-29T03:32:36.534604+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13698,9 +13672,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 43,
+ "city_page": 44,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-29 03:1"
+ "last_slot": "2026-12-29 03:2"
 }
