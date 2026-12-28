@@ -12475,16 +12475,99 @@
    "Yerevan City|id:194050|760|380": "2027-02-26",
    "Yerevan City|id:191569|750|680": "2027-02-26",
    "Yerevan City|id:198264|750|220": "2027-02-26",
-   "Yerevan City|id:195444|750|220": "2027-02-26"
+   "Yerevan City|id:195444|750|220": "2027-02-26",
+   "Yerevan City|id:197345|750|220": "2027-02-26",
+   "Yerevan City|id:197348|750|220": "2027-02-26",
+   "Yerevan City|id:167323|750|490": "2027-02-26",
+   "Yerevan City|id:174153|750|580": "2027-02-26",
+   "Yerevan City|id:170517|750|650": "2027-02-26",
+   "Yerevan City|id:173028|750|650": "2027-02-26",
+   "Yerevan City|id:194121|750|520": "2027-02-26",
+   "Yerevan City|id:191571|750|680": "2027-02-26",
+   "Yerevan City|id:174691|750|580": "2027-02-26",
+   "Yerevan City|id:197018|750|520": "2027-02-26",
+   "Yerevan City|id:170518|750|650": "2027-02-26",
+   "Yerevan City|id:195135|750|520": "2027-02-26",
+   "Yerevan City|id:195095|750|520": "2027-02-26",
+   "Yerevan City|id:173027|750|590": "2027-02-26",
+   "Yerevan City|id:8284|750|650": "2027-02-26",
+   "Yerevan City|id:198265|750|220": "2027-02-26"
   }
  },
  "queues": {
   "SAS": [],
-  "Yerevan City": []
+  "Yerevan City": [
+   {
+    "store": "Yerevan City",
+    "title": "Նեկտար «Մոյ» խնձոր 1.93լ",
+    "old": 750,
+    "new": 650,
+    "pct": 13,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1164233.png",
+    "url": "https://yerevan-city.am/shop/product-details/170518",
+    "key": "Yerevan City|id:170518|750|650"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սեղանի խաղ «Մաֆիա» 0134Ռ-19",
+    "old": 750,
+    "new": 520,
+    "pct": 31,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178938.png",
+    "url": "https://yerevan-city.am/shop/product-details/195135",
+    "key": "Yerevan City|id:195135|750|520"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Զենքի հավաքածու 210",
+    "old": 750,
+    "new": 520,
+    "pct": 31,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178905.png",
+    "url": "https://yerevan-city.am/shop/product-details/195095",
+    "key": "Yerevan City|id:195095|750|520"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շոկոլադե սալիկ «Միլկա» ալպիական կաթով 80գր",
+    "old": 750,
+    "new": 590,
+    "pct": 21,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1166615.png",
+    "url": "https://yerevan-city.am/shop/product-details/173027",
+    "key": "Yerevan City|id:173027|750|590"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շոկոլադե սալիկ «Միլկա» Լու 87գր",
+    "old": 750,
+    "new": 650,
+    "pct": 13,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1086642.png",
+    "url": "https://yerevan-city.am/shop/product-details/8284",
+    "key": "Yerevan City|id:8284|750|650"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղ. «Գունդ» կապ.անփայլ-փայլ. 6սմ 7հտ",
+    "old": 750,
+    "new": 220,
+    "pct": 71,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183508.png",
+    "url": "https://yerevan-city.am/shop/product-details/198265",
+    "key": "Yerevan City|id:198265|750|220"
+   }
+  ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-28T05:31:29.556866+04:00",
+ "last_publish": "2026-12-28T05:46:16.295409+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -12493,9 +12576,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 146,
+ "city_page": 147,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-28 05:2"
+ "last_slot": "2026-12-28 05:3"
 }
