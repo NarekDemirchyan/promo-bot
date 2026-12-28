@@ -4597,7 +4597,8 @@
    "SAS|id:667807|450|220": "2027-01-18",
    "SAS|id:665754|1450|720": "2027-01-18",
    "SAS|id:621788|1610|1520": "2027-01-03",
-   "SAS|id:923025|580|530": "2027-01-08"
+   "SAS|id:923025|580|530": "2027-01-08",
+   "SAS|id:744893|20330|16290": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -12495,16 +12496,30 @@
    "Yerevan City|id:52195|750|650": "2027-02-26",
    "Yerevan City|id:192256|745|650": "2027-02-26",
    "Yerevan City|id:2937|740|370": "2027-02-26",
-   "Yerevan City|id:192200|740|370": "2027-02-26"
+   "Yerevan City|id:192200|740|370": "2027-02-26",
+   "Yerevan City|id:18111|705|595": "2027-02-26"
   }
  },
  "queues": {
-  "SAS": [],
+  "SAS": [
+   {
+    "store": "SAS",
+    "title": "Օղի «Belvedere Organic» 0.7լ",
+    "old": 20330,
+    "new": 16290,
+    "pct": 20,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/importnoe/744893/",
+    "unit": "",
+    "key": "SAS|id:744893|20330|16290"
+   }
+  ],
   "Yerevan City": []
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-28T06:02:49.556231+04:00",
+ "last_publish": "2026-12-28T06:34:46.248816+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -12513,9 +12528,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 149,
+ "city_page": 150,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-28 06:0"
+ "last_slot": "2026-12-28 06:2"
 }
