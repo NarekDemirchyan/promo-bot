@@ -12572,39 +12572,18 @@
    "Yerevan City|id:195907|590|175": "2027-02-26",
    "Yerevan City|id:195908|590|60": "2027-02-26",
    "Yerevan City|id:196864|590|410": "2027-02-26",
-   "Yerevan City|id:194052|570|390": "2027-02-26"
+   "Yerevan City|id:194052|570|390": "2027-02-26",
+   "Yerevan City|id:192215|560|480": "2027-02-26",
+   "Yerevan City|id:178108|550|275": "2027-02-26"
   }
  },
  "queues": {
   "SAS": [],
-  "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Ջրային խաղ օղակներով 2928ՈՒ-13Ա",
-    "old": 590,
-    "new": 410,
-    "pct": 31,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182110.png",
-    "url": "https://yerevan-city.am/shop/product-details/196864",
-    "key": "Yerevan City|id:196864|590|410"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կաթ պարուն․մթերք «Կուրսկոյե» 8.5% թ/տ 370գր",
-    "old": 570,
-    "new": 390,
-    "pct": 32,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177818.png",
-    "url": "https://yerevan-city.am/shop/product-details/194052",
-    "key": "Yerevan City|id:194052|570|390"
-   }
-  ]
+  "Yerevan City": []
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-28T09:17:19.557474+04:00",
+ "last_publish": "2026-12-28T09:32:36.206858+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -12613,9 +12592,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 162,
+ "city_page": 163,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-28 09:1"
+ "last_slot": "2026-12-28 09:2"
 }
