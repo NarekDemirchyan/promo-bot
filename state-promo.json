@@ -4632,7 +4632,9 @@
    "SAS|id:966514|3590|2490": "2027-01-18",
    "SAS|id:964075|2490|1240": "2027-01-18",
    "SAS|id:853788|1750|1220": "2027-01-18",
-   "SAS|id:555107|2990|1990": "2027-01-11"
+   "SAS|id:555107|2990|1990": "2027-01-11",
+   "SAS|id:100081|3490|2620": "2027-01-03",
+   "SAS|id:80900|750|630": "2027-01-11"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -12873,7 +12875,18 @@
    "Yerevan City|id:197469|9250|6470": "2027-02-26",
    "Yerevan City|id:197470|9250|6470": "2027-02-26",
    "Yerevan City|id:197477|9250|6470": "2027-02-26",
-   "Yerevan City|id:45488|9090|8250": "2027-02-26"
+   "Yerevan City|id:45488|9090|8250": "2027-02-26",
+   "Yerevan City|id:194559|8990|6790": "2027-02-26",
+   "Yerevan City|id:197179|8990|6290": "2027-02-26",
+   "Yerevan City|id:195299|8990|6550": "2027-02-26",
+   "Yerevan City|id:197463|8990|6290": "2027-02-26",
+   "Yerevan City|id:197532|8990|6290": "2027-02-26",
+   "Yerevan City|id:174249|8890|4990": "2027-02-26",
+   "Yerevan City|id:195280|8890|6690": "2027-02-26",
+   "Yerevan City|id:197566|8890|6220": "2027-02-26",
+   "Yerevan City|id:195120|8850|6190": "2027-02-26",
+   "Yerevan City|id:197701|8750|6120": "2027-02-26",
+   "Yerevan City|id:197700|8750|6120": "2027-02-26"
   }
  },
  "queues": {
@@ -13076,12 +13089,133 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1075563.png",
     "url": "https://yerevan-city.am/shop/product-details/45488",
     "key": "Yerevan City|id:45488|9090|8250"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ճաշի պարագաների հավաքածու «Սանլի» 24կտոր 6601-19Բ",
+    "old": 8990,
+    "new": 6790,
+    "pct": 24,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178341.png",
+    "url": "https://yerevan-city.am/shop/product-details/194559",
+    "key": "Yerevan City|id:194559|8990|6790"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոնստրուկտոր-խորանարդներ մագնիս. 100կտոր 25Ց-52",
+    "old": 8990,
+    "new": 6290,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182430.png",
+    "url": "https://yerevan-city.am/shop/product-details/197179",
+    "key": "Yerevan City|id:197179|8990|6290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շամպայնի գավաթ «Սթանինգ» 175մլ 6հտ ՅՖԳ-25",
+    "old": 8990,
+    "new": 6550,
+    "pct": 27,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179111.png",
+    "url": "https://yerevan-city.am/shop/product-details/195299",
+    "key": "Yerevan City|id:195299|8990|6550"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ավտոմեքենա հեռակառավարումով 1:18 6398ՑՀ",
+    "old": 8990,
+    "new": 6290,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182696.png",
+    "url": "https://yerevan-city.am/shop/product-details/197463",
+    "key": "Yerevan City|id:197463|8990|6290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մեքենատար+8ավտոմեքենա մետաղ. իներցիոն ՏՆ-1327",
+    "old": 8990,
+    "new": 6290,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182785.png",
+    "url": "https://yerevan-city.am/shop/product-details/197532",
+    "key": "Yerevan City|id:197532|8990|6290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սփռոց «Դեննի Հոմ» 140х180սմ ԴԿ04-4",
+    "old": 8890,
+    "new": 4990,
+    "pct": 44,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167845.png",
+    "url": "https://yerevan-city.am/shop/product-details/174249",
+    "key": "Yerevan City|id:174249|8890|4990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գինու գավաթ «Սթանինգ» 300մլ 6հտ ՅՖԳ-34",
+    "old": 8890,
+    "new": 6690,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179084.png",
+    "url": "https://yerevan-city.am/shop/product-details/195280",
+    "key": "Yerevan City|id:195280|8890|6690"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Անօդաչու թռչող սարք հեռակառավարումով 123",
+    "old": 8890,
+    "new": 6220,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182825.png",
+    "url": "https://yerevan-city.am/shop/product-details/197566",
+    "key": "Yerevan City|id:197566|8890|6220"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոնստրուկտոր մագնիսական 93կտոր",
+    "old": 8850,
+    "new": 6190,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178924.png",
+    "url": "https://yerevan-city.am/shop/product-details/195120",
+    "key": "Yerevan City|id:195120|8850|6190"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ավտոմեքենա հեռակառավարումով 1:16 9900-160Բ-3",
+    "old": 8750,
+    "new": 6120,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182990.png",
+    "url": "https://yerevan-city.am/shop/product-details/197701",
+    "key": "Yerevan City|id:197701|8750|6120"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ավտոմեքենա հեռակառավարումով 1:16 9900-160Բ-2",
+    "old": 8750,
+    "new": 6120,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182876.png",
+    "url": "https://yerevan-city.am/shop/product-details/197700",
+    "key": "Yerevan City|id:197700|8750|6120"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-28T20:02:51.978241+04:00",
+ "last_publish": "2026-12-28T20:21:10.358731+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13090,9 +13224,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 13,
+ "city_page": 14,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-28 20:0"
+ "last_slot": "2026-12-28 20:1"
 }
