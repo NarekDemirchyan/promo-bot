@@ -12527,7 +12527,15 @@
    "Yerevan City|id:196814|690|205": "2027-02-26",
    "Yerevan City|id:196853|690|205": "2027-02-26",
    "Yerevan City|id:196970|690|205": "2027-02-26",
-   "Yerevan City|id:197040|690|480": "2027-02-26"
+   "Yerevan City|id:197040|690|480": "2027-02-26",
+   "Yerevan City|id:197402|690|480": "2027-02-26",
+   "Yerevan City|id:197433|690|480": "2027-02-26",
+   "Yerevan City|id:197434|690|480": "2027-02-26",
+   "Yerevan City|id:198205|690|490": "2027-02-26",
+   "Yerevan City|id:198206|690|490": "2027-02-26",
+   "Yerevan City|id:198289|690|205": "2027-02-26",
+   "Yerevan City|id:198387|690|460": "2027-02-26",
+   "Yerevan City|id:9015|690|590": "2027-02-26"
   }
  },
  "queues": {
@@ -12752,6 +12760,94 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182293.png",
     "url": "https://yerevan-city.am/shop/product-details/197040",
     "key": "Yerevan City|id:197040|690|480"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Զինվորական հավաքածու",
+    "old": 690,
+    "new": 480,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182664.png",
+    "url": "https://yerevan-city.am/shop/product-details/197402",
+    "key": "Yerevan City|id:197402|690|480"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Զսպանակ ծիածան «Լաբուբու» ՍՄ87-Ու1",
+    "old": 690,
+    "new": 480,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182686.png",
+    "url": "https://yerevan-city.am/shop/product-details/197433",
+    "key": "Yerevan City|id:197433|690|480"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Զսպանակ ծիածան «Տրակտոր» ՍՄ87-26",
+    "old": 690,
+    "new": 480,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182687.png",
+    "url": "https://yerevan-city.am/shop/product-details/197434",
+    "key": "Yerevan City|id:197434|690|480"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ափսե կերամիկական «Հեփփի Գո» 18.8սմ 199Ֆ-006-Ս",
+    "old": 690,
+    "new": 490,
+    "pct": 29,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183473.png",
+    "url": "https://yerevan-city.am/shop/product-details/198205",
+    "key": "Yerevan City|id:198205|690|490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ափսե կերամիկական «Հեփփի Գո» 20սմ 199Գ-027-Ս",
+    "old": 690,
+    "new": 490,
+    "pct": 29,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183474.png",
+    "url": "https://yerevan-city.am/shop/product-details/198206",
+    "key": "Yerevan City|id:198206|690|490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տոնածառի խաղալիք «Նվերի տուփ» 7սմ 3հտ 25ՑՋՀԲ-002",
+    "old": 690,
+    "new": 205,
+    "pct": 70,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183560.png",
+    "url": "https://yerevan-city.am/shop/product-details/198289",
+    "key": "Yerevan City|id:198289|690|205"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մրգաման «Կավեհ» Արթուր 28սմ",
+    "old": 690,
+    "new": 460,
+    "pct": 33,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1184570.png",
+    "url": "https://yerevan-city.am/shop/product-details/198387",
+    "key": "Yerevan City|id:198387|690|460"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Նեկտար «Սանտալ» կարմիր նարինջ ա/տ 250մլ",
+    "old": 690,
+    "new": 590,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1043367.png",
+    "url": "https://yerevan-city.am/shop/product-details/9015",
+    "key": "Yerevan City|id:9015|690|590"
    }
   ]
  },
@@ -12766,7 +12862,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 152,
+ "city_page": 153,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
