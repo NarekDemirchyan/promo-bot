@@ -12992,122 +12992,20 @@
    "Yerevan City|id:197310|5490|3840": "2027-02-26",
    "Yerevan City|id:197275|5490|3840": "2027-02-26",
    "Yerevan City|id:197135|5490|3840": "2027-02-26",
-   "Yerevan City|id:193199|5490|3840": "2027-02-26"
+   "Yerevan City|id:193199|5490|3840": "2027-02-26",
+   "Yerevan City|id:196910|5450|3810": "2027-02-26",
+   "Yerevan City|id:196906|5450|3810": "2027-02-26",
+   "Yerevan City|id:196905|5450|3810": "2027-02-26",
+   "Yerevan City|id:197604|5350|3740": "2027-02-26",
+   "Yerevan City|id:197602|5350|3740": "2027-02-26",
+   "Yerevan City|id:197600|5350|3740": "2027-02-26",
+   "Yerevan City|id:197490|5300|3710": "2027-02-26",
+   "Yerevan City|id:197595|5290|3700": "2027-02-26"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Օղի «Կրեմլյովսկայա» 0.5լ",
-    "old": 5990,
-    "new": 4990,
-    "pct": 17,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1172907.png",
-    "url": "https://yerevan-city.am/shop/product-details/179199",
-    "key": "Yerevan City|id:179199|5990|4990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տիկնիկ Բեյբի սո լովելի 236-1",
-    "old": 5990,
-    "new": 4190,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170830.png",
-    "url": "https://yerevan-city.am/shop/product-details/177187",
-    "key": "Yerevan City|id:177187|5990|4190"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տիկնիկ-նորածին ՍՆԲ222Ց",
-    "old": 5990,
-    "new": 4190,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170520.png",
-    "url": "https://yerevan-city.am/shop/product-details/176874",
-    "key": "Yerevan City|id:176874|5990|4190"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տիկնիկ աքսեսուարներով «Լիթլ Միլի» 30.5սմ 92050-Դ",
-    "old": 5990,
-    "new": 4190,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170089.png",
-    "url": "https://yerevan-city.am/shop/product-details/176474",
-    "key": "Yerevan City|id:176474|5990|4190"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սուրճ լուծվող «Իլլի» դասական թ/տ 95գր",
-    "old": 5940,
-    "new": 4990,
-    "pct": 16,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1172469.png",
-    "url": "https://yerevan-city.am/shop/product-details/178768",
-    "key": "Yerevan City|id:178768|5940|4990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սուրճ լուծվող «Իլլի» Ինտենսո թ/տ 95գր",
-    "old": 5940,
-    "new": 4990,
-    "pct": 16,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1172468.png",
-    "url": "https://yerevan-city.am/shop/product-details/178767",
-    "key": "Yerevan City|id:178767|5940|4990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Երաժշտական սինթեզատոր բարձրախոսով ԲՕ-36/ԲՕ-37",
-    "old": 5890,
-    "new": 4120,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182859.png",
-    "url": "https://yerevan-city.am/shop/product-details/197613",
-    "key": "Yerevan City|id:197613|5890|4120"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Շտապօգնության+հրշեջ մեք+ուղղ.իներց. 1:20 661-045",
-    "old": 5890,
-    "new": 4120,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183095.png",
-    "url": "https://yerevan-city.am/shop/product-details/197860",
-    "key": "Yerevan City|id:197860|5890|4120"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հրշեջ+աղբատար մեք+տրակտոր իներց. 1:20 661-046",
-    "old": 5890,
-    "new": 4120,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183096.png",
-    "url": "https://yerevan-city.am/shop/product-details/197861",
-    "key": "Yerevan City|id:197861|5890|4120"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ուղղաթիռ+մեք+մոտ.իներց. «Ոստիկանական» 1:20 661-044",
-    "old": 5850,
-    "new": 4090,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183097.png",
-    "url": "https://yerevan-city.am/shop/product-details/197862",
-    "key": "Yerevan City|id:197862|5850|4090"
-   },
    {
     "store": "Yerevan City",
     "title": "Թևնոց պատրաստելու հավաքածու Ց2611",
@@ -13239,12 +13137,100 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176950.png",
     "url": "https://yerevan-city.am/shop/product-details/193199",
     "key": "Yerevan City|id:193199|5490|3840"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ավտոմեքենա մետաղ. իներց. Թրաք Ա346-1",
+    "old": 5450,
+    "new": 3810,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182159.png",
+    "url": "https://yerevan-city.am/shop/product-details/196910",
+    "key": "Yerevan City|id:196910|5450|3810"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ավտոմեքենա մետաղ. իներց. Թրաք Ա345-1",
+    "old": 5450,
+    "new": 3810,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182155.png",
+    "url": "https://yerevan-city.am/shop/product-details/196906",
+    "key": "Yerevan City|id:196906|5450|3810"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ավտոմեքենա մետաղ. իներց. Թրաք Ա345-2",
+    "old": 5450,
+    "new": 3810,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182154.png",
+    "url": "https://yerevan-city.am/shop/product-details/196905",
+    "key": "Yerevan City|id:196905|5450|3810"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ավտոմեքենա հեռակառավարումով 1։16 3689-Ա1",
+    "old": 5350,
+    "new": 3740,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182855.png",
+    "url": "https://yerevan-city.am/shop/product-details/197604",
+    "key": "Yerevan City|id:197604|5350|3740"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ավտոմեքենա հեռակառավարումով 1։16 3689-Ա2",
+    "old": 5350,
+    "new": 3740,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182853.png",
+    "url": "https://yerevan-city.am/shop/product-details/197602",
+    "key": "Yerevan City|id:197602|5350|3740"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ավտոմեքենա հեռակառավարումով 1։16 3689-Ա3",
+    "old": 5350,
+    "new": 3740,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182851.png",
+    "url": "https://yerevan-city.am/shop/product-details/197600",
+    "key": "Yerevan City|id:197600|5350|3740"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ատրճանակ սպունգանման փամփուշտներով 9951-1",
+    "old": 5300,
+    "new": 3710,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182742.png",
+    "url": "https://yerevan-city.am/shop/product-details/197490",
+    "key": "Yerevan City|id:197490|5300|3710"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Երաժշտ.բարձրախոս+նվագարկիչ բլյութութով ՄՏԿ003-5",
+    "old": 5290,
+    "new": 3700,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182846.png",
+    "url": "https://yerevan-city.am/shop/product-details/197595",
+    "key": "Yerevan City|id:197595|5290|3700"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-28T23:17:30.229578+04:00",
+ "last_publish": "2026-12-28T23:32:41.202846+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13253,9 +13239,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 26,
+ "city_page": 27,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-28 23:1"
+ "last_slot": "2026-12-28 23:2"
 }
