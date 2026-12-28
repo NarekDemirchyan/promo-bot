@@ -13058,7 +13058,13 @@
    "Yerevan City|id:197628|4590|3210": "2027-02-27",
    "Yerevan City|id:197588|4590|3210": "2027-02-27",
    "Yerevan City|id:193584|4590|3670": "2027-02-27",
-   "Yerevan City|id:161527|4590|1370": "2027-02-27"
+   "Yerevan City|id:161527|4590|1370": "2027-02-27",
+   "Yerevan City|id:196802|4490|3140": "2027-02-27",
+   "Yerevan City|id:195133|4490|3140": "2027-02-27",
+   "Yerevan City|id:193609|4490|3590": "2027-02-27",
+   "Yerevan City|id:193573|4490|3590": "2027-02-27",
+   "Yerevan City|id:197417|4450|3110": "2027-02-27",
+   "Yerevan City|id:197168|4450|3110": "2027-02-27"
   }
  },
  "queues": {
@@ -13444,6 +13450,72 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1159167.png",
     "url": "https://yerevan-city.am/shop/product-details/161527",
     "key": "Yerevan City|id:161527|4590|1370"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տիկնիկ-նորածին տուփով ՆՅՈՒ258Ց",
+    "old": 4490,
+    "new": 3140,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182049.png",
+    "url": "https://yerevan-city.am/shop/product-details/196802",
+    "key": "Yerevan City|id:196802|4490|3140"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սեղանի խաղ «Անսահման Ռուսաստան» 0134Ռ-40",
+    "old": 4490,
+    "new": 3140,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178936.png",
+    "url": "https://yerevan-city.am/shop/product-details/195133",
+    "key": "Yerevan City|id:195133|4490|3140"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մազ կտրելու սարք «Սոնիֆեր» 5Վտ",
+    "old": 4490,
+    "new": 3590,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177362.png",
+    "url": "https://yerevan-city.am/shop/product-details/193609",
+    "key": "Yerevan City|id:193609|4490|3590"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Նրբաբլիթ պատր.էլ.սարք «Սոնիֆեր» 20սմ 600Վտ",
+    "old": 4490,
+    "new": 3590,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177326.png",
+    "url": "https://yerevan-city.am/shop/product-details/193573",
+    "key": "Yerevan City|id:193573|4490|3590"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ռոբոտ-տրանսֆորմեր գնացքներով 3-ը 1-ում 9698-32",
+    "old": 4450,
+    "new": 3110,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182670.png",
+    "url": "https://yerevan-city.am/shop/product-details/197417",
+    "key": "Yerevan City|id:197417|4450|3110"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կոնստրուկտոր-խորանարդներ մագնիս. 48կտոր 25Ց-51",
+    "old": 4450,
+    "new": 3110,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182419.png",
+    "url": "https://yerevan-city.am/shop/product-details/197168",
+    "key": "Yerevan City|id:197168|4450|3110"
    }
   ]
  },
@@ -13458,7 +13530,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 35,
+ "city_page": 36,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
