@@ -12732,53 +12732,125 @@
    "Yerevan City|id:194122|250|180": "2027-02-26",
    "Yerevan City|id:194120|250|180": "2027-02-26",
    "Yerevan City|id:32412|250|75": "2027-02-26",
-   "Yerevan City|id:11103|250|225": "2027-02-26"
+   "Yerevan City|id:11103|250|225": "2027-02-26",
+   "Yerevan City|id:128549|220|65": "2027-02-26",
+   "Yerevan City|id:65007|220|65": "2027-02-26",
+   "Yerevan City|id:25058|220|65": "2027-02-26",
+   "Yerevan City|id:24779|220|65": "2027-02-26",
+   "Yerevan City|id:24776|220|65": "2027-02-26",
+   "Yerevan City|id:193192|190|130": "2027-02-26",
+   "Yerevan City|id:181379|190|130": "2027-02-26",
+   "Yerevan City|id:160583|190|95": "2027-02-26",
+   "Yerevan City|id:100908|190|55": "2027-02-26"
   }
  },
  "queues": {
-  "SAS": [
+  "SAS": [],
+  "Yerevan City": [
    {
-    "store": "SAS",
-    "title": "Ամանորյա բաժակ 1 հատ",
-    "old": 3193,
-    "new": 1770,
-    "pct": 45,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/123/124/124102499538016.webp",
-    "url": "https://www.sas.am/catalog/stakany_chashki_kruzhki/864777/",
-    "unit": "",
-    "key": "SAS|id:864777|3193|1770"
+    "store": "Yerevan City",
+    "title": "Ամանորյա փայլ, ճտքակոշիկներով 8սմ",
+    "old": 220,
+    "new": 65,
+    "pct": 70,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1148355.png",
+    "url": "https://yerevan-city.am/shop/product-details/128549",
+    "key": "Yerevan City|id:128549|220|65"
    },
    {
-    "store": "SAS",
-    "title": "Կոնյակ «Նոյ Առասպել» 0.7լ",
-    "old": 6590,
-    "new": 5890,
-    "pct": 11,
-    "until": "08.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/armyanskiy_konyak/81488/",
-    "unit": "",
-    "key": "SAS|id:81488|6590|5890"
+    "store": "Yerevan City",
+    "title": "Ամանորյա փայլ 9սմ",
+    "old": 220,
+    "new": 65,
+    "pct": 70,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1029754.png",
+    "url": "https://yerevan-city.am/shop/product-details/65007",
+    "key": "Yerevan City|id:65007|220|65"
    },
    {
-    "store": "SAS",
-    "title": "Օղի «Онегин» 0.5լ",
-    "old": 12900,
-    "new": 12200,
-    "pct": 5,
-    "until": "08.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/importnoe/33124/",
-    "unit": "",
-    "key": "SAS|id:33124|12900|12200"
+    "store": "Yerevan City",
+    "title": "Ամանորյա փայլ, սպիտակ եզրերով 11սմ 2մ",
+    "old": 220,
+    "new": 65,
+    "pct": 70,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1074888.png",
+    "url": "https://yerevan-city.am/shop/product-details/25058",
+    "key": "Yerevan City|id:25058|220|65"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա փայլ, փաթիլներով 8սմ 2մ",
+    "old": 220,
+    "new": 65,
+    "pct": 70,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1013582.png",
+    "url": "https://yerevan-city.am/shop/product-details/24779",
+    "key": "Yerevan City|id:24779|220|65"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա փայլ, կանաչ 11սմ 2մ",
+    "old": 220,
+    "new": 65,
+    "pct": 70,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1010549.png",
+    "url": "https://yerevan-city.am/shop/product-details/24776",
+    "key": "Yerevan City|id:24776|220|65"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Խաղալիք թռչող ափսե 15սմ 821-35",
+    "old": 190,
+    "new": 130,
+    "pct": 32,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176942.png",
+    "url": "https://yerevan-city.am/shop/product-details/193192",
+    "key": "Yerevan City|id:193192|190|130"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Խաղաքարտեր 56հտ 966",
+    "old": 190,
+    "new": 130,
+    "pct": 32,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175097.png",
+    "url": "https://yerevan-city.am/shop/product-details/181379",
+    "key": "Yerevan City|id:181379|190|130"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Աղի ձողիկ «Իզոբիլիե» 100գր",
+    "old": 190,
+    "new": 95,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1158203.png",
+    "url": "https://yerevan-city.am/shop/product-details/160583",
+    "key": "Yerevan City|id:160583|190|95"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա զարդարանք կտորից 2.5x270սմ 1հտ",
+    "old": 190,
+    "new": 55,
+    "pct": 71,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1135801.png",
+    "url": "https://yerevan-city.am/shop/product-details/100908",
+    "key": "Yerevan City|id:100908|190|55"
    }
-  ],
-  "Yerevan City": []
+  ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-28T15:32:38.507703+04:00",
+ "last_publish": "2026-12-28T15:46:12.165206+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -12787,9 +12859,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 188,
+ "city_page": 189,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-28 15:2"
+ "last_slot": "2026-12-28 15:3"
 }
