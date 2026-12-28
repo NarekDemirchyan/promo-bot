@@ -12985,122 +12985,19 @@
    "Yerevan City|id:197533|5790|4050": "2027-02-26",
    "Yerevan City|id:197515|5750|4020": "2027-02-26",
    "Yerevan City|id:197514|5750|4020": "2027-02-26",
-   "Yerevan City|id:197577|5590|3910": "2027-02-26"
+   "Yerevan City|id:197577|5590|3910": "2027-02-26",
+   "Yerevan City|id:197227|5550|3880": "2027-02-26",
+   "Yerevan City|id:195342|5550|3880": "2027-02-26",
+   "Yerevan City|id:197311|5490|3840": "2027-02-26",
+   "Yerevan City|id:197310|5490|3840": "2027-02-26",
+   "Yerevan City|id:197275|5490|3840": "2027-02-26",
+   "Yerevan City|id:197135|5490|3840": "2027-02-26",
+   "Yerevan City|id:193199|5490|3840": "2027-02-26"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Կոնստրուկտոր մագնիսական 66կտոր",
-    "old": 6250,
-    "new": 4370,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178922.png",
-    "url": "https://yerevan-city.am/shop/product-details/195117",
-    "key": "Yerevan City|id:195117|6250|4370"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Փափուկ խաղալիք «Բոքսինգ»",
-    "old": 6190,
-    "new": 4330,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175821.png",
-    "url": "https://yerevan-city.am/shop/product-details/192098",
-    "key": "Yerevan City|id:192098|6190|4330"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հավաքածու կանացի «Բի ընդ Էյջ» Ֆեսթիվ Գլոբ",
-    "old": 6190,
-    "new": 4850,
-    "pct": 22,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1184189.png",
-    "url": "https://yerevan-city.am/shop/product-details/198360",
-    "key": "Yerevan City|id:198360|6190|4850"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ավտոմրցարշավ «Բեռնատար» 633Ա-1",
-    "old": 5990,
-    "new": 4190,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182582.png",
-    "url": "https://yerevan-city.am/shop/product-details/197332",
-    "key": "Yerevan City|id:197332|5990|4190"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Խոհանոցային տեխնիկա+մթերք ԸՑ-57/ԼՍ8349Ց",
-    "old": 5990,
-    "new": 4190,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182371.png",
-    "url": "https://yerevan-city.am/shop/product-details/197118",
-    "key": "Yerevan City|id:197118|5990|4190"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Խոհանոցային տեխնիկա+մթերք ԸՑ-58/ԼՍ8350Ց",
-    "old": 5990,
-    "new": 4190,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182370.png",
-    "url": "https://yerevan-city.am/shop/product-details/197117",
-    "key": "Yerevan City|id:197117|5990|4190"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կենցաղային տեխնիկայի հավաքածու ԸՑ-56/ԼՍ8344Ց",
-    "old": 5990,
-    "new": 4190,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182369.png",
-    "url": "https://yerevan-city.am/shop/product-details/197116",
-    "key": "Yerevan City|id:197116|5990|4190"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Խաղալիք «Լվացքի մեքենա» 998-1Լ",
-    "old": 5990,
-    "new": 4190,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182058.png",
-    "url": "https://yerevan-city.am/shop/product-details/196812",
-    "key": "Yerevan City|id:196812|5990|4190"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մաքրության հավաքածու 388-9",
-    "old": 5990,
-    "new": 4190,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178885.png",
-    "url": "https://yerevan-city.am/shop/product-details/195082",
-    "key": "Yerevan City|id:195082|5990|4190"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Օճառափրփուր «Ատրճանակ» միքս",
-    "old": 5990,
-    "new": 4190,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177729.png",
-    "url": "https://yerevan-city.am/shop/product-details/193962",
-    "key": "Yerevan City|id:193962|5990|4190"
-   },
    {
     "store": "Yerevan City",
     "title": "Օղի «Կրեմլյովսկայա» 0.5լ",
@@ -13265,12 +13162,89 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182836.png",
     "url": "https://yerevan-city.am/shop/product-details/197577",
     "key": "Yerevan City|id:197577|5590|3910"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սեղանի խաղ «Միջատների որս» ՀԵԲ-002",
+    "old": 5550,
+    "new": 3880,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182469.png",
+    "url": "https://yerevan-city.am/shop/product-details/197227",
+    "key": "Yerevan City|id:197227|5550|3880"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ավտոմեքենա հեռակառավարումով",
+    "old": 5550,
+    "new": 3880,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179153.png",
+    "url": "https://yerevan-city.am/shop/product-details/195342",
+    "key": "Yerevan City|id:195342|5550|3880"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ավտոմրցարշավ «Ստերեո» Կոկորդիլոս 8899-8",
+    "old": 5490,
+    "new": 3840,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182559.png",
+    "url": "https://yerevan-city.am/shop/product-details/197311",
+    "key": "Yerevan City|id:197311|5490|3840"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ավտոմրցարշավ «Ստերեո» Ոստիկանական 8899-7",
+    "old": 5490,
+    "new": 3840,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182558.png",
+    "url": "https://yerevan-city.am/shop/product-details/197310",
+    "key": "Yerevan City|id:197310|5490|3840"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թևնոց պատրաստելու հավաքածու 6528-6/7",
+    "old": 5490,
+    "new": 3840,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182526.png",
+    "url": "https://yerevan-city.am/shop/product-details/197275",
+    "key": "Yerevan City|id:197275|5490|3840"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Խաղալիք «Շուն պայուսակով» աքսեսուար.ԸՑ-73/ՋԸ140",
+    "old": 5490,
+    "new": 3840,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182386.png",
+    "url": "https://yerevan-city.am/shop/product-details/197135",
+    "key": "Yerevan City|id:197135|5490|3840"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գնդակներ պայուսակով 100հտ 60-100",
+    "old": 5490,
+    "new": 3840,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176950.png",
+    "url": "https://yerevan-city.am/shop/product-details/193199",
+    "key": "Yerevan City|id:193199|5490|3840"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-28T23:02:57.365156+04:00",
+ "last_publish": "2026-12-28T23:17:30.229578+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13279,9 +13253,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 25,
+ "city_page": 26,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-28 23:0"
+ "last_slot": "2026-12-28 23:1"
 }
