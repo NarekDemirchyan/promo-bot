@@ -4620,7 +4620,8 @@
    "SAS|id:41643|840|490": "2027-01-18",
    "SAS|id:864777|3193|1770": "2027-01-18",
    "SAS|id:81488|6590|5890": "2027-01-11",
-   "SAS|id:33124|12900|12200": "2027-01-11"
+   "SAS|id:33124|12900|12200": "2027-01-11",
+   "SAS|id:549035|1890|1320": "2027-01-18"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -12753,39 +12754,33 @@
    "Yerevan City|id:191450|170|140": "2027-02-26",
    "Yerevan City|id:194372|170|85": "2027-02-26",
    "Yerevan City|id:13159|160|125": "2027-02-26",
-   "Yerevan City|id:158500|160|130": "2027-02-26"
+   "Yerevan City|id:158500|160|130": "2027-02-26",
+   "Yerevan City|id:158506|160|130": "2027-02-26",
+   "Yerevan City|id:12794|150|120": "2027-02-26",
+   "Yerevan City|id:54964|150|90": "2027-02-26",
+   "Yerevan City|id:67973|150|54": "2027-02-26"
   }
  },
  "queues": {
-  "SAS": [],
-  "Yerevan City": [
+  "SAS": [
    {
-    "store": "Yerevan City",
-    "title": "Քիմիոն «Մագիա Վոստոկա» 10գր",
-    "old": 160,
-    "new": 125,
-    "pct": 22,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1091950.png",
-    "url": "https://yerevan-city.am/shop/product-details/13159",
-    "key": "Yerevan City|id:13159|160|125"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Անիսոնի սերմ «Մագիա Վոստոկա» 10գր",
-    "old": 160,
-    "new": 130,
-    "pct": 19,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1156137.png",
-    "url": "https://yerevan-city.am/shop/product-details/158500",
-    "key": "Yerevan City|id:158500|160|130"
+    "store": "SAS",
+    "title": "Ամանորյա խաղալիք 1 հատ",
+    "old": 1890,
+    "new": 1320,
+    "pct": 30,
+    "until": "15.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/elochnye_igrushki/549035/",
+    "unit": "",
+    "key": "SAS|id:549035|1890|1320"
    }
-  ]
+  ],
+  "Yerevan City": []
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-28T16:17:20.114997+04:00",
+ "last_publish": "2026-12-28T16:34:52.722013+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -12794,9 +12789,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 191,
+ "city_page": 192,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-28 16:1"
+ "last_slot": "2026-12-28 16:2"
 }
