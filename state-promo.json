@@ -12571,24 +12571,12 @@
    "Yerevan City|id:195906|590|60": "2027-02-26",
    "Yerevan City|id:195907|590|175": "2027-02-26",
    "Yerevan City|id:195908|590|60": "2027-02-26",
-   "Yerevan City|id:196864|590|410": "2027-02-26"
+   "Yerevan City|id:196864|590|410": "2027-02-26",
+   "Yerevan City|id:194052|570|390": "2027-02-26"
   }
  },
  "queues": {
-  "SAS": [
-   {
-    "store": "SAS",
-    "title": "Կոմպոտ սերկևիլի «Արարատ» 1լ",
-    "old": 950,
-    "new": 890,
-    "pct": 6,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/kompot/2909/",
-    "unit": "",
-    "key": "SAS|id:2909|950|890"
-   }
-  ],
+  "SAS": [],
   "Yerevan City": [
    {
     "store": "Yerevan City",
@@ -12600,12 +12588,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182110.png",
     "url": "https://yerevan-city.am/shop/product-details/196864",
     "key": "Yerevan City|id:196864|590|410"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կաթ պարուն․մթերք «Կուրսկոյե» 8.5% թ/տ 370գր",
+    "old": 570,
+    "new": 390,
+    "pct": 32,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177818.png",
+    "url": "https://yerevan-city.am/shop/product-details/194052",
+    "key": "Yerevan City|id:194052|570|390"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-28T09:05:03.391117+04:00",
+ "last_publish": "2026-12-28T09:17:19.557474+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -12614,9 +12613,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 161,
+ "city_page": 162,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-28 09:0"
+ "last_slot": "2026-12-28 09:1"
 }
