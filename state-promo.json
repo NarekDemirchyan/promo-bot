@@ -13000,122 +13000,19 @@
    "Yerevan City|id:197602|5350|3740": "2027-02-26",
    "Yerevan City|id:197600|5350|3740": "2027-02-26",
    "Yerevan City|id:197490|5300|3710": "2027-02-26",
-   "Yerevan City|id:197595|5290|3700": "2027-02-26"
+   "Yerevan City|id:197595|5290|3700": "2027-02-26",
+   "Yerevan City|id:162292|5290|4790": "2027-02-26",
+   "Yerevan City|id:195329|5250|3670": "2027-02-26",
+   "Yerevan City|id:196908|5250|3670": "2027-02-26",
+   "Yerevan City|id:197438|5250|3670": "2027-02-26",
+   "Yerevan City|id:197439|5250|3670": "2027-02-26",
+   "Yerevan City|id:197710|5250|3670": "2027-02-26",
+   "Yerevan City|id:197772|5250|3670": "2027-02-26"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Թևնոց պատրաստելու հավաքածու Ց2611",
-    "old": 5850,
-    "new": 4090,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182525.png",
-    "url": "https://yerevan-city.am/shop/product-details/197274",
-    "key": "Yerevan City|id:197274|5850|4090"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մեքենատար իներց. «Դինոզավր» +6ավտոմ/դինոզ.ՏՆ-1236Ա",
-    "old": 5790,
-    "new": 4050,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182786.png",
-    "url": "https://yerevan-city.am/shop/product-details/197533",
-    "key": "Yerevan City|id:197533|5790|4050"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ինքնաթիռ իներց.մեքենաներով «Շինարարական» ՏՆ-1342Բ",
-    "old": 5750,
-    "new": 4020,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182766.png",
-    "url": "https://yerevan-city.am/shop/product-details/197515",
-    "key": "Yerevan City|id:197515|5750|4020"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ինքնաթիռ իներց.մեքենաներով «Ոստիկանական» ՏՆ-1342Ա",
-    "old": 5750,
-    "new": 4020,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182765.png",
-    "url": "https://yerevan-city.am/shop/product-details/197514",
-    "key": "Yerevan City|id:197514|5750|4020"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կոնստրուկտոր «Ռոբոտ» 93կտ 1235-36",
-    "old": 5590,
-    "new": 3910,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182836.png",
-    "url": "https://yerevan-city.am/shop/product-details/197577",
-    "key": "Yerevan City|id:197577|5590|3910"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սեղանի խաղ «Միջատների որս» ՀԵԲ-002",
-    "old": 5550,
-    "new": 3880,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182469.png",
-    "url": "https://yerevan-city.am/shop/product-details/197227",
-    "key": "Yerevan City|id:197227|5550|3880"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ավտոմեքենա հեռակառավարումով",
-    "old": 5550,
-    "new": 3880,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179153.png",
-    "url": "https://yerevan-city.am/shop/product-details/195342",
-    "key": "Yerevan City|id:195342|5550|3880"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ավտոմրցարշավ «Ստերեո» Կոկորդիլոս 8899-8",
-    "old": 5490,
-    "new": 3840,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182559.png",
-    "url": "https://yerevan-city.am/shop/product-details/197311",
-    "key": "Yerevan City|id:197311|5490|3840"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ավտոմրցարշավ «Ստերեո» Ոստիկանական 8899-7",
-    "old": 5490,
-    "new": 3840,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182558.png",
-    "url": "https://yerevan-city.am/shop/product-details/197310",
-    "key": "Yerevan City|id:197310|5490|3840"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Թևնոց պատրաստելու հավաքածու 6528-6/7",
-    "old": 5490,
-    "new": 3840,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182526.png",
-    "url": "https://yerevan-city.am/shop/product-details/197275",
-    "key": "Yerevan City|id:197275|5490|3840"
-   },
    {
     "store": "Yerevan City",
     "title": "Խաղալիք «Շուն պայուսակով» աքսեսուար.ԸՑ-73/ՋԸ140",
@@ -13225,12 +13122,89 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182846.png",
     "url": "https://yerevan-city.am/shop/product-details/197595",
     "key": "Yerevan City|id:197595|5290|3700"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շոկ.կոնֆետներ «Բեյբիֆոքս» Գալաքսի, կաթ.միջ.կգ",
+    "old": 5290,
+    "new": 4790,
+    "pct": 9,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1159928.png",
+    "url": "https://yerevan-city.am/shop/product-details/162292",
+    "key": "Yerevan City|id:162292|5290|4790"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ավտոմեքենա հեռակառավարումով 8854Ա",
+    "old": 5250,
+    "new": 3670,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179133.png",
+    "url": "https://yerevan-city.am/shop/product-details/195329",
+    "key": "Yerevan City|id:195329|5250|3670"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ավտոմեքենա մետաղ. իներց. Թրաք Ա345-5",
+    "old": 5250,
+    "new": 3670,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182157.png",
+    "url": "https://yerevan-city.am/shop/product-details/196908",
+    "key": "Yerevan City|id:196908|5250|3670"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հավաքածու «Օվկիանոս» նկարչություն ջրի վրա Դ-09",
+    "old": 5250,
+    "new": 3670,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182688.png",
+    "url": "https://yerevan-city.am/shop/product-details/197438",
+    "key": "Yerevan City|id:197438|5250|3670"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հավաքածու «Դինոզավր» նկարչություն ջրի վրա Դ-11",
+    "old": 5250,
+    "new": 3670,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182689.png",
+    "url": "https://yerevan-city.am/shop/product-details/197439",
+    "key": "Yerevan City|id:197439|5250|3670"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ավտոմատ հիդրոգելային փամփ.և լազ.մարտկոցով Հ15-Բ",
+    "old": 5250,
+    "new": 3670,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183031.png",
+    "url": "https://yerevan-city.am/shop/product-details/197710",
+    "key": "Yerevan City|id:197710|5250|3670"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ավտոմատ հիդրոգելային փամփ.և լույս, մարտկոցով M21",
+    "old": 5250,
+    "new": 3670,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183023.png",
+    "url": "https://yerevan-city.am/shop/product-details/197772",
+    "key": "Yerevan City|id:197772|5250|3670"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-28T23:32:41.202846+04:00",
+ "last_publish": "2026-12-28T23:46:21.123233+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13239,9 +13213,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 27,
+ "city_page": 28,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-28 23:2"
+ "last_slot": "2026-12-28 23:3"
 }
