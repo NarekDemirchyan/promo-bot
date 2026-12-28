@@ -12796,7 +12796,14 @@
    "Yerevan City|id:197083|17490|12240": "2027-02-26",
    "Yerevan City|id:197619|17450|12210": "2027-02-26",
    "Yerevan City|id:198353|16990|13189": "2027-02-26",
-   "Yerevan City|id:198358|16990|13189": "2027-02-26"
+   "Yerevan City|id:198358|16990|13189": "2027-02-26",
+   "Yerevan City|id:197283|16490|11540": "2027-02-26",
+   "Yerevan City|id:197085|16290|11400": "2027-02-26",
+   "Yerevan City|id:198350|15890|12490": "2027-02-26",
+   "Yerevan City|id:195123|15490|10840": "2027-02-26",
+   "Yerevan City|id:67421|15470|13891": "2027-02-26",
+   "Yerevan City|id:197080|15390|10770": "2027-02-26",
+   "Yerevan City|id:197626|15390|10770": "2027-02-26"
   }
  },
  "queues": {
@@ -12804,64 +12811,31 @@
   "Yerevan City": [
    {
     "store": "Yerevan City",
-    "title": "Ավտոմեքենա հեռակառավարումով 1:16ԸՑ-51/333ՊԶ22168",
-    "old": 18490,
-    "new": 12939,
+    "title": "Ավտոմեքենա հեռակառավարումով 1:16ԸՑ-54/333ԽԶ26161",
+    "old": 15390,
+    "new": 10770,
     "pct": 30,
     "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182328.png",
-    "url": "https://yerevan-city.am/shop/product-details/197075",
-    "key": "Yerevan City|id:197075|18490|12939"
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182332.png",
+    "url": "https://yerevan-city.am/shop/product-details/197080",
+    "key": "Yerevan City|id:197080|15390|10770"
    },
    {
     "store": "Yerevan City",
-    "title": "Ավտոմեքենա հեռակառավարումով 1:16 ԸՑ-50/333ԲԲ2601",
-    "old": 17490,
-    "new": 12240,
+    "title": "Ավտոմեքենա հեռակառավարումով 1։12 ԶՋ132Ա",
+    "old": 15390,
+    "new": 10770,
     "pct": 30,
     "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182335.png",
-    "url": "https://yerevan-city.am/shop/product-details/197083",
-    "key": "Yerevan City|id:197083|17490|12240"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Երաժշտ.սինթեզատոր+բարձրախոս ոտիկ.աթոռով ԲՕ-27-3",
-    "old": 17450,
-    "new": 12210,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182870.png",
-    "url": "https://yerevan-city.am/shop/product-details/197619",
-    "key": "Yerevan City|id:197619|17450|12210"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հավաքածու պայուսակ կան. «Բի ընդ Էյջ» մանդ.-թուրինջ",
-    "old": 16990,
-    "new": 13189,
-    "pct": 22,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1184182.png",
-    "url": "https://yerevan-city.am/shop/product-details/198353",
-    "key": "Yerevan City|id:198353|16990|13189"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հավաքածու կանացի «Բի ընդ Էյջ» Լաքշրի կոսմ.պայուսակ",
-    "old": 16990,
-    "new": 13189,
-    "pct": 22,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1184187.png",
-    "url": "https://yerevan-city.am/shop/product-details/198358",
-    "key": "Yerevan City|id:198358|16990|13189"
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182871.png",
+    "url": "https://yerevan-city.am/shop/product-details/197626",
+    "key": "Yerevan City|id:197626|15390|10770"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-28T18:02:42.002691+04:00",
+ "last_publish": "2026-12-28T18:17:27.335764+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -12870,9 +12844,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 5,
+ "city_page": 6,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-28 18:0"
+ "last_slot": "2026-12-28 18:1"
 }
