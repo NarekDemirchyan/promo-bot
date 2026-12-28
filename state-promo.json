@@ -12803,39 +12803,24 @@
    "Yerevan City|id:195123|15490|10840": "2027-02-26",
    "Yerevan City|id:67421|15470|13891": "2027-02-26",
    "Yerevan City|id:197080|15390|10770": "2027-02-26",
-   "Yerevan City|id:197626|15390|10770": "2027-02-26"
+   "Yerevan City|id:197626|15390|10770": "2027-02-26",
+   "Yerevan City|id:195344|14850|10391": "2027-02-26",
+   "Yerevan City|id:195343|14770|10330": "2027-02-26",
+   "Yerevan City|id:197475|14490|10140": "2027-02-26",
+   "Yerevan City|id:197474|14490|10140": "2027-02-26",
+   "Yerevan City|id:197466|14490|10140": "2027-02-26",
+   "Yerevan City|id:197465|14490|10140": "2027-02-26",
+   "Yerevan City|id:197464|14490|10140": "2027-02-26",
+   "Yerevan City|id:197189|14390|10070": "2027-02-26"
   }
  },
  "queues": {
   "SAS": [],
-  "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Ավտոմեքենա հեռակառավարումով 1:16ԸՑ-54/333ԽԶ26161",
-    "old": 15390,
-    "new": 10770,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182332.png",
-    "url": "https://yerevan-city.am/shop/product-details/197080",
-    "key": "Yerevan City|id:197080|15390|10770"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ավտոմեքենա հեռակառավարումով 1։12 ԶՋ132Ա",
-    "old": 15390,
-    "new": 10770,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182871.png",
-    "url": "https://yerevan-city.am/shop/product-details/197626",
-    "key": "Yerevan City|id:197626|15390|10770"
-   }
-  ]
+  "Yerevan City": []
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-28T18:17:27.335764+04:00",
+ "last_publish": "2026-12-28T18:32:53.893431+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -12844,9 +12829,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 6,
+ "city_page": 7,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-28 18:1"
+ "last_slot": "2026-12-28 18:2"
 }
