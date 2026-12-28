@@ -12543,116 +12543,6 @@
   "Yerevan City": [
    {
     "store": "Yerevan City",
-    "title": "Հավաքածու աղջ.համար «Աքսեսուարներ» 838-2104-2Ց",
-    "old": 690,
-    "new": 480,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170253.png",
-    "url": "https://yerevan-city.am/shop/product-details/176618",
-    "key": "Yerevan City|id:176618|690|480"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ավտոմեքենա մանկական փրկարարական 4հտ 999-12",
-    "old": 690,
-    "new": 480,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176925.png",
-    "url": "https://yerevan-city.am/shop/product-details/193175",
-    "key": "Yerevan City|id:193175|690|480"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ավտոմեքենա մանկական շինարարական 4հտ 999-1",
-    "old": 690,
-    "new": 480,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176928.png",
-    "url": "https://yerevan-city.am/shop/product-details/193178",
-    "key": "Yerevan City|id:193178|690|480"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գործիքների հավաքածու 666-35",
-    "old": 690,
-    "new": 480,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177025.png",
-    "url": "https://yerevan-city.am/shop/product-details/193278",
-    "key": "Yerevan City|id:193278|690|480"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գործիքների հավաքածու 666-34",
-    "old": 690,
-    "new": 480,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177027.png",
-    "url": "https://yerevan-city.am/shop/product-details/193280",
-    "key": "Yerevan City|id:193280|690|480"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տիկնիկ 2079/2069",
-    "old": 690,
-    "new": 480,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177028.png",
-    "url": "https://yerevan-city.am/shop/product-details/193281",
-    "key": "Yerevan City|id:193281|690|480"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Օճառափրփուր «Ձեռք» օդափոխիչով",
-    "old": 690,
-    "new": 480,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177838.png",
-    "url": "https://yerevan-city.am/shop/product-details/194101",
-    "key": "Yerevan City|id:194101|690|480"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Օճառափրփուր «Փիղ» օդափոխիչով",
-    "old": 690,
-    "new": 480,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177839.png",
-    "url": "https://yerevan-city.am/shop/product-details/194102",
-    "key": "Yerevan City|id:194102|690|480"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Օճառափրփուր «Ձի»",
-    "old": 690,
-    "new": 480,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177870.png",
-    "url": "https://yerevan-city.am/shop/product-details/194103",
-    "key": "Yerevan City|id:194103|690|480"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Օճառափրփուր «Ավտոմեքենա»",
-    "old": 690,
-    "new": 480,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177871.png",
-    "url": "https://yerevan-city.am/shop/product-details/194104",
-    "key": "Yerevan City|id:194104|690|480"
-   },
-   {
-    "store": "Yerevan City",
     "title": "Օճառափրփուր «Ավտոմեքենա բադիկով»",
     "old": 690,
     "new": 480,
@@ -12853,7 +12743,7 @@
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-28T07:02:43.530944+04:00",
+ "last_publish": "2026-12-28T07:16:09.105044+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -12862,9 +12752,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 153,
+ "city_page": 154,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-28 07:0"
+ "last_slot": "2026-12-28 07:1"
 }
