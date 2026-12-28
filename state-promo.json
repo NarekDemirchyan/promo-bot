@@ -12758,29 +12758,113 @@
    "Yerevan City|id:158506|160|130": "2027-02-26",
    "Yerevan City|id:12794|150|120": "2027-02-26",
    "Yerevan City|id:54964|150|90": "2027-02-26",
-   "Yerevan City|id:67973|150|54": "2027-02-26"
+   "Yerevan City|id:67973|150|54": "2027-02-26",
+   "Yerevan City|id:24061|130|35": "2027-02-26",
+   "Yerevan City|id:177935|125|95": "2027-02-26",
+   "Yerevan City|id:177936|125|95": "2027-02-26",
+   "Yerevan City|id:177948|125|95": "2027-02-26",
+   "Yerevan City|id:127793|100|50": "2027-02-26",
+   "Yerevan City|id:127794|100|50": "2027-02-26",
+   "Yerevan City|id:127795|100|50": "2027-02-26",
+   "Yerevan City|id:112669|90|62": "2027-02-26"
   }
  },
  "queues": {
-  "SAS": [
+  "SAS": [],
+  "Yerevan City": [
    {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 1890,
-    "new": 1320,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/549035/",
-    "unit": "",
-    "key": "SAS|id:549035|1890|1320"
+    "store": "Yerevan City",
+    "title": "Տոնածառ փայտե տակդիրով 10սմ",
+    "old": 130,
+    "new": 35,
+    "pct": 73,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1084044.png",
+    "url": "https://yerevan-city.am/shop/product-details/24061",
+    "key": "Yerevan City|id:24061|130|35"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կիսել «Ռուսսկիյ Պրոդուկտ» անտառ.հատապ. 30գր",
+    "old": 125,
+    "new": 95,
+    "pct": 24,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1171608.png",
+    "url": "https://yerevan-city.am/shop/product-details/177935",
+    "key": "Yerevan City|id:177935|125|95"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կիսել «Ռուսսկիյ Պրոդուկտ» ելակ 30գր",
+    "old": 125,
+    "new": 95,
+    "pct": 24,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1171609.png",
+    "url": "https://yerevan-city.am/shop/product-details/177936",
+    "key": "Yerevan City|id:177936|125|95"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կիսել «Ռուսսկիյ Պրոդուկտ» լոռամիրգ 30գր",
+    "old": 125,
+    "new": 95,
+    "pct": 24,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1171630.png",
+    "url": "https://yerevan-city.am/shop/product-details/177948",
+    "key": "Yerevan City|id:177948|125|95"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Վաֆլի «Սորբեն» մեղր 33գր",
+    "old": 100,
+    "new": 50,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1147684.png",
+    "url": "https://yerevan-city.am/shop/product-details/127793",
+    "key": "Yerevan City|id:127793|100|50"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Վաֆլի «Սորբեն» դարչին 33գր",
+    "old": 100,
+    "new": 50,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1147685.png",
+    "url": "https://yerevan-city.am/shop/product-details/127794",
+    "key": "Yerevan City|id:127794|100|50"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Վաֆլի «Սորբեն» կարամել 33գր",
+    "old": 100,
+    "new": 50,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1147686.png",
+    "url": "https://yerevan-city.am/shop/product-details/127795",
+    "key": "Yerevan City|id:127795|100|50"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սրիչ «Արտ Սփեյս»",
+    "old": 90,
+    "new": 62,
+    "pct": 31,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1143125.png",
+    "url": "https://yerevan-city.am/shop/product-details/112669",
+    "key": "Yerevan City|id:112669|90|62"
    }
-  ],
-  "Yerevan City": []
+  ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-28T16:34:52.722013+04:00",
+ "last_publish": "2026-12-28T16:47:28.593284+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -12789,9 +12873,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 192,
+ "city_page": 193,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-28 16:2"
+ "last_slot": "2026-12-28 16:3"
 }
