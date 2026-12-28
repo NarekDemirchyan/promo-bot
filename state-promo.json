@@ -12544,83 +12544,17 @@
    "Yerevan City|id:196568|650|190": "2027-02-26",
    "Yerevan City|id:197009|650|450": "2027-02-26",
    "Yerevan City|id:197418|650|450": "2027-02-26",
-   "Yerevan City|id:100043|650|580": "2027-02-26"
+   "Yerevan City|id:100043|650|580": "2027-02-26",
+   "Yerevan City|id:194049|630|490": "2027-02-26"
   }
  },
  "queues": {
   "SAS": [],
-  "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառ փայտե տակդիրով, ոսկեգույն 30սմ",
-    "old": 650,
-    "new": 190,
-    "pct": 71,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179239.png",
-    "url": "https://yerevan-city.am/shop/product-details/195441",
-    "key": "Yerevan City|id:195441|650|190"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառ փայտե տակդիրով, վարդագույն 30սմ",
-    "old": 650,
-    "new": 190,
-    "pct": 71,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179251.png",
-    "url": "https://yerevan-city.am/shop/product-details/195443",
-    "key": "Yerevan City|id:195443|650|190"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տոնածառի խաղալիք «Գավաթներ» ոսկեգույն",
-    "old": 650,
-    "new": 190,
-    "pct": 71,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1181676.png",
-    "url": "https://yerevan-city.am/shop/product-details/196568",
-    "key": "Yerevan City|id:196568|650|190"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կինետիկ.ավազ «Մեջիք Սենդ» 150գր ՀԻՔՍ-1801ԱԲՑԴ",
-    "old": 650,
-    "new": 450,
-    "pct": 31,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182258.png",
-    "url": "https://yerevan-city.am/shop/product-details/197009",
-    "key": "Yerevan City|id:197009|650|450"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Զինվորական հավաքածու",
-    "old": 650,
-    "new": 450,
-    "pct": 31,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182671.png",
-    "url": "https://yerevan-city.am/shop/product-details/197418",
-    "key": "Yerevan City|id:197418|650|450"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մարինացված լոլիկ «Արտֆուդ» 670գր",
-    "old": 650,
-    "new": 580,
-    "pct": 11,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1135329.png",
-    "url": "https://yerevan-city.am/shop/product-details/100043",
-    "key": "Yerevan City|id:100043|650|580"
-   }
-  ]
+  "Yerevan City": []
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-28T07:50:20.953584+04:00",
+ "last_publish": "2026-12-28T08:01:29.443501+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -12629,9 +12563,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 156,
+ "city_page": 157,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-28 07:3"
+ "last_slot": "2026-12-28 08:0"
 }
