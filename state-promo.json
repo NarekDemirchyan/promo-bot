@@ -13247,122 +13247,14 @@
    "Yerevan City|id:197517|2750|1920": "2027-02-27",
    "Yerevan City|id:197518|2750|1920": "2027-02-27",
    "Yerevan City|id:191911|2740|1950": "2027-02-27",
-   "Yerevan City|id:176340|2690|1880": "2027-02-27"
+   "Yerevan City|id:176340|2690|1880": "2027-02-27",
+   "Yerevan City|id:177113|2650|1850": "2027-02-27",
+   "Yerevan City|id:197489|2650|1850": "2027-02-27"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Թեյի հավաքածու 5Պ",
-    "old": 2950,
-    "new": 2060,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178888.png",
-    "url": "https://yerevan-city.am/shop/product-details/195085",
-    "key": "Yerevan City|id:195085|2950|2060"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ավտոմեքենա կոլեկցիոն 12հտ ՀՋ-31",
-    "old": 2950,
-    "new": 2060,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182124.png",
-    "url": "https://yerevan-city.am/shop/product-details/196876",
-    "key": "Yerevan City|id:196876|2950|2060"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կոնստրուկտոր մագնիսական 42կտոր ՏԴ21/22",
-    "old": 2950,
-    "new": 2060,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182180.png",
-    "url": "https://yerevan-city.am/shop/product-details/196931",
-    "key": "Yerevan City|id:196931|2950|2060"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կոնստրուկտոր 300հտ 188-685",
-    "old": 2950,
-    "new": 2060,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182380.png",
-    "url": "https://yerevan-city.am/shop/product-details/197128",
-    "key": "Yerevan City|id:197128|2950|2060"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Բուրգ «Յոուչենգ»",
-    "old": 2950,
-    "new": 2060,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183001.png",
-    "url": "https://yerevan-city.am/shop/product-details/197755",
-    "key": "Yerevan City|id:197755|2950|2060"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Էլեկտրական սրճեփ «Սոնիֆեր» 0.5լ 600Վտ",
-    "old": 2890,
-    "new": 2310,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177311.png",
-    "url": "https://yerevan-city.am/shop/product-details/193557",
-    "key": "Yerevan City|id:193557|2890|2310"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սեղանի ֆուտբոլ 606-35",
-    "old": 2890,
-    "new": 2020,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182439.png",
-    "url": "https://yerevan-city.am/shop/product-details/197191",
-    "key": "Yerevan City|id:197191|2890|2020"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Չորահաց սև բրնձե «Լե Փեյն դե Ֆլեր» Բիո ա/գ 150գր",
-    "old": 2890,
-    "new": 2490,
-    "pct": 14,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1157226.png",
-    "url": "https://yerevan-city.am/shop/product-details/159553",
-    "key": "Yerevan City|id:159553|2890|2490"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Չորահաց բրնձե «Լե Փեյն դե Ֆլեր» Բիո, սագ.ա/գ 150գր",
-    "old": 2890,
-    "new": 2290,
-    "pct": 21,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1157229.png",
-    "url": "https://yerevan-city.am/shop/product-details/159556",
-    "key": "Yerevan City|id:159556|2890|2290"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գոֆրե սարք մազերի համար «Սոնիֆեր» 30-35Վտ",
-    "old": 2850,
-    "new": 2280,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177436.png",
-    "url": "https://yerevan-city.am/shop/product-details/193679",
-    "key": "Yerevan City|id:193679|2850|2280"
-   },
    {
     "store": "Yerevan City",
     "title": "Կոնֆետների հավաքածու «Գրացիա» տեսականի 400գր",
@@ -13615,12 +13507,34 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169972.png",
     "url": "https://yerevan-city.am/shop/product-details/176340",
     "key": "Yerevan City|id:176340|2690|1880"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ավտոմեքենա իներցիոն կցորդով 1:43 ԿԼԻքս600-348",
+    "old": 2650,
+    "new": 1850,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170759.png",
+    "url": "https://yerevan-city.am/shop/product-details/177113",
+    "key": "Yerevan City|id:177113|2650|1850"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ատրճանակ սպունգանման փամփուշտներով 9979-3",
+    "old": 2650,
+    "new": 1850,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182741.png",
+    "url": "https://yerevan-city.am/shop/product-details/197489",
+    "key": "Yerevan City|id:197489|2650|1850"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-29T07:16:22.858515+04:00",
+ "last_publish": "2026-12-29T07:32:32.878211+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13629,9 +13543,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 59,
+ "city_page": 60,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-29 07:1"
+ "last_slot": "2026-12-29 07:2"
 }
