@@ -13375,7 +13375,13 @@
    "Yerevan City|id:128559|1850|550": "2027-02-27",
    "Yerevan City|id:99801|1850|550": "2027-02-27",
    "Yerevan City|id:24662|1850|550": "2027-02-27",
-   "Yerevan City|id:24578|1850|550": "2027-02-27"
+   "Yerevan City|id:24578|1850|550": "2027-02-27",
+   "Yerevan City|id:197342|1790|1250": "2027-02-27",
+   "Yerevan City|id:197341|1790|1250": "2027-02-27",
+   "Yerevan City|id:196867|1790|1250": "2027-02-27",
+   "Yerevan City|id:194290|1790|1350": "2027-02-27",
+   "Yerevan City|id:194269|1790|1350": "2027-02-27",
+   "Yerevan City|id:176651|1790|1250": "2027-02-27"
   }
  },
  "queues": {
@@ -13408,116 +13414,6 @@
   "Yerevan City": [
    {
     "store": "Yerevan City",
-    "title": "Տիկնիկ «Ֆեյշն գիրլս»",
-    "old": 1850,
-    "new": 1290,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183009.png",
-    "url": "https://yerevan-city.am/shop/product-details/197761",
-    "key": "Yerevan City|id:197761|1850|1290"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Բժշկական կլինիկա 23Ց",
-    "old": 1850,
-    "new": 1290,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182844.png",
-    "url": "https://yerevan-city.am/shop/product-details/197590",
-    "key": "Yerevan City|id:197590|1850|1290"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ատրճանակ սպունգանման գնդիկ.փամփուշտ. ԱԿ-47 Լ7789",
-    "old": 1850,
-    "new": 1290,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182829.png",
-    "url": "https://yerevan-city.am/shop/product-details/197570",
-    "key": "Yerevan City|id:197570|1850|1290"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ատրճանակ սպունգանման գնդիկ.փամփուշտ. Մ416 Լ7790",
-    "old": 1850,
-    "new": 1290,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182743.png",
-    "url": "https://yerevan-city.am/shop/product-details/197492",
-    "key": "Yerevan City|id:197492|1850|1290"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Լոգասենյակի հավաքածու նապաստակով ԸՑ-62/ԸՔԼՏ-2",
-    "old": 1850,
-    "new": 1290,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182389.png",
-    "url": "https://yerevan-city.am/shop/product-details/197138",
-    "key": "Yerevan City|id:197138|1850|1290"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ավտոմեքենա իներցիոն",
-    "old": 1850,
-    "new": 1290,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182169.png",
-    "url": "https://yerevan-city.am/shop/product-details/196920",
-    "key": "Yerevan City|id:196920|1850|1290"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Դաշնամուր «Առյուծ» 856-45",
-    "old": 1850,
-    "new": 1290,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178918.png",
-    "url": "https://yerevan-city.am/shop/product-details/195113",
-    "key": "Yerevan City|id:195113|1850|1290"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հավաքածու աղջ.համար «Դրամարկղ» 6686/777-19",
-    "old": 1850,
-    "new": 1290,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178867.png",
-    "url": "https://yerevan-city.am/shop/product-details/195067",
-    "key": "Yerevan City|id:195067|1850|1290"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Երաժշտ.խաղալիք «Շնաձուկ» 777-39",
-    "old": 1850,
-    "new": 1290,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175577.png",
-    "url": "https://yerevan-city.am/shop/product-details/191852",
-    "key": "Yerevan City|id:191852|1850|1290"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ամանորյա լույսեր դեղին, երկարացվող 100լեդ 10մ",
-    "old": 1850,
-    "new": 550,
-    "pct": 70,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1148365.png",
-    "url": "https://yerevan-city.am/shop/product-details/128559",
-    "key": "Yerevan City|id:128559|1850|550"
-   },
-   {
-    "store": "Yerevan City",
     "title": "Ամանորյա լույսեր սպիտակ, տաք լույս, երկարացվող 100լեդ 10մ",
     "old": 1850,
     "new": 550,
@@ -13548,12 +13444,78 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1012441.png",
     "url": "https://yerevan-city.am/shop/product-details/24578",
     "key": "Yerevan City|id:24578|1850|550"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ռոբոտ-տրանսֆորմեր 9698-24",
+    "old": 1790,
+    "new": 1250,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182585.png",
+    "url": "https://yerevan-city.am/shop/product-details/197342",
+    "key": "Yerevan City|id:197342|1790|1250"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ռոբոտ-տրանսֆորմեր «Ոստիկան» 2-ը 1-ում 9698-23",
+    "old": 1790,
+    "new": 1250,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182584.png",
+    "url": "https://yerevan-city.am/shop/product-details/197341",
+    "key": "Yerevan City|id:197341|1790|1250"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Երաժշտական ավտոմատ 2078Ա",
+    "old": 1790,
+    "new": 1250,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182113.png",
+    "url": "https://yerevan-city.am/shop/product-details/196867",
+    "key": "Yerevan City|id:196867|1790|1250"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սալյամի «Ֆեռարինի» Ունգերեզե ա/գ/լ/կաթ 100գր",
+    "old": 1790,
+    "new": 1350,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178062.png",
+    "url": "https://yerevan-city.am/shop/product-details/194290",
+    "key": "Yerevan City|id:194290|1790|1350"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սալյամի «Ֆեռարինի» Միլանո, կտր. ա/գ/լ/կաթ 100գր",
+    "old": 1790,
+    "new": 1350,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178041.png",
+    "url": "https://yerevan-city.am/shop/product-details/194269",
+    "key": "Yerevan City|id:194269|1790|1350"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կուբիկ-Ռուբիկ Ջ258-6",
+    "old": 1790,
+    "new": 1250,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170287.png",
+    "url": "https://yerevan-city.am/shop/product-details/176651",
+    "key": "Yerevan City|id:176651|1790|1250"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-29T13:17:39.340683+04:00",
+ "last_publish": "2026-12-29T13:32:38.928854+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13562,9 +13524,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 84,
+ "city_page": 85,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-29 13:1"
+ "last_slot": "2026-12-29 13:2"
 }
