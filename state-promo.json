@@ -4682,7 +4682,19 @@
    "SAS|id:3075|2540|2170": "2027-01-03",
    "SAS|id:987174|44500|38900": "2027-01-03",
    "SAS|id:987173|39900|37900": "2027-01-03",
-   "SAS|id:987172|39900|34900": "2027-01-03"
+   "SAS|id:987172|39900|34900": "2027-01-03",
+   "SAS|id:745720|3990|3190": "2027-01-03",
+   "SAS|id:874385|5990|4190": "2027-01-18",
+   "SAS|id:874356|1750|870": "2027-01-18",
+   "SAS|id:853753|1350|670": "2027-01-18",
+   "SAS|id:724819|13500|6750": "2027-01-11",
+   "SAS|id:676012|2750|1370": "2027-01-18",
+   "SAS|id:604866|8590|7590": "2027-01-11",
+   "SAS|id:83284|1880|1420": "2027-01-03",
+   "SAS|id:33416|11200|10590": "2027-01-11",
+   "SAS|id:33415|8360|7890": "2027-01-11",
+   "SAS|id:29087|6790|5790": "2027-01-11",
+   "SAS|id:29086|6790|5290": "2027-01-11"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -13348,16 +13360,163 @@
    "Yerevan City|id:193631|1950|1560": "2027-02-27",
    "Yerevan City|id:103085|1950|1290": "2027-02-27",
    "Yerevan City|id:197218|1890|1320": "2027-02-27",
-   "Yerevan City|id:193196|1890|1320": "2027-02-27"
+   "Yerevan City|id:193196|1890|1320": "2027-02-27",
+   "Yerevan City|id:867|1890|1490": "2027-02-27",
+   "Yerevan City|id:194409|1870|1290": "2027-02-27"
   }
  },
  "queues": {
-  "SAS": [],
+  "SAS": [
+   {
+    "store": "SAS",
+    "title": "Շոկոլադե կոնֆետների հավաքածու «Սոնուար Էքսկլյուզիվ» 220գ",
+    "old": 3990,
+    "new": 3190,
+    "pct": 20,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/nabory_konfet/745720/",
+    "unit": "",
+    "key": "SAS|id:745720|3990|3190"
+   },
+   {
+    "store": "SAS",
+    "title": "Ամանորյա դեկորացիա 1 հատ",
+    "old": 5990,
+    "new": 4190,
+    "pct": 30,
+    "until": "15.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/874385/",
+    "unit": "",
+    "key": "SAS|id:874385|5990|4190"
+   },
+   {
+    "store": "SAS",
+    "title": "Ամանորյա խաղալիք 1 հատ",
+    "old": 1750,
+    "new": 870,
+    "pct": 50,
+    "until": "15.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/elochnye_igrushki/874356/",
+    "unit": "",
+    "key": "SAS|id:874356|1750|870"
+   },
+   {
+    "store": "SAS",
+    "title": "Ամանորյա նվերի փաթեթավորման թուղթ 1 հատ",
+    "old": 1350,
+    "new": 670,
+    "pct": 50,
+    "until": "15.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/podarochnye_aksessuary/853753/",
+    "unit": "",
+    "key": "SAS|id:853753|1350|670"
+   },
+   {
+    "store": "SAS",
+    "title": "Կոնյակ «Քոչարի 10*» 0.5լ",
+    "old": 13500,
+    "new": 6750,
+    "pct": 50,
+    "until": "08.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/armyanskiy_konyak/724819/",
+    "unit": "",
+    "key": "SAS|id:724819|13500|6750"
+   },
+   {
+    "store": "SAS",
+    "title": "Ամանորյա խաղալիք «Goodwill» 1 հատ",
+    "old": 2750,
+    "new": 1370,
+    "pct": 50,
+    "until": "15.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/elochnye_igrushki/676012/",
+    "unit": "",
+    "key": "SAS|id:676012|2750|1370"
+   },
+   {
+    "store": "SAS",
+    "title": "Փրփրուն գինի «Blue nun» 0.75լ",
+    "old": 8590,
+    "new": 7590,
+    "pct": 12,
+    "until": "08.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/shampanskoe_igristoe_vino/604866/",
+    "unit": "",
+    "key": "SAS|id:604866|8590|7590"
+   },
+   {
+    "store": "SAS",
+    "title": "Սուրճ լուծվող «Nescafe Gold» 47.5գ",
+    "old": 1880,
+    "new": 1420,
+    "pct": 24,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/rastvorimyy_kofe/83284/",
+    "unit": "",
+    "key": "SAS|id:83284|1880|1420"
+   },
+   {
+    "store": "SAS",
+    "title": "Օղի «Царская Золотая» 0.7լ",
+    "old": 11200,
+    "new": 10590,
+    "pct": 5,
+    "until": "08.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/importnoe/33416/",
+    "unit": "",
+    "key": "SAS|id:33416|11200|10590"
+   },
+   {
+    "store": "SAS",
+    "title": "Օղի «Царская Золотая» 0.5լ",
+    "old": 8360,
+    "new": 7890,
+    "pct": 6,
+    "until": "08.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/importnoe/33415/",
+    "unit": "",
+    "key": "SAS|id:33415|8360|7890"
+   },
+   {
+    "store": "SAS",
+    "title": "Գինի սպիտակ «Քոթոթ Ոսկեհատ» 0.75լ",
+    "old": 6790,
+    "new": 5790,
+    "pct": 15,
+    "until": "08.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/armyanskoe_vino/29087/",
+    "unit": "",
+    "key": "SAS|id:29087|6790|5790"
+   },
+   {
+    "store": "SAS",
+    "title": "Գինի կարմիր «Քոթոթ Արենի» 0.75լ",
+    "old": 6790,
+    "new": 5290,
+    "pct": 22,
+    "until": "08.01.2027",
+    "img": "https://www.sas.am/upload/Sh/imageCache/378/642/6426163844938570.webp",
+    "url": "https://www.sas.am/catalog/armyanskoe_vino/29086/",
+    "unit": "",
+    "key": "SAS|id:29086|6790|5290"
+   }
+  ],
   "Yerevan City": []
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-29T12:48:43.698960+04:00",
+ "last_publish": "2026-12-29T13:04:47.242876+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13366,9 +13525,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 82,
+ "city_page": 83,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-29 12:3"
+ "last_slot": "2026-12-29 13:0"
 }
