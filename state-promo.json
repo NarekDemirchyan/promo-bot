@@ -13532,34 +13532,11 @@
  },
  "queues": {
   "SAS": [],
-  "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Շերտավոր խմոր «Ֆիննի» գրտնակած 450գր",
-    "old": 1090,
-    "new": 870,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1154469.png",
-    "url": "https://yerevan-city.am/shop/product-details/155013",
-    "key": "Yerevan City|id:155013|1090|870"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Շերտավոր խմոր «Ֆիննի» 500գր",
-    "old": 1090,
-    "new": 870,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1154465.png",
-    "url": "https://yerevan-city.am/shop/product-details/155009",
-    "key": "Yerevan City|id:155009|1090|870"
-   }
-  ]
+  "Yerevan City": []
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-29T21:52:13.410905+04:00",
+ "last_publish": "2026-12-29T22:02:52.218537+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13568,9 +13545,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 119,
+ "city_page": 120,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-29 21:3"
+ "last_slot": "2026-12-29 22:0"
 }
