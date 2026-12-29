@@ -4696,7 +4696,20 @@
    "SAS|id:29087|6790|5790": "2027-01-11",
    "SAS|id:29086|6790|5290": "2027-01-11",
    "SAS|id:667424|2590|1290": "2027-01-18",
-   "SAS|id:855582|4790|4390": "2027-01-11"
+   "SAS|id:855582|4790|4390": "2027-01-11",
+   "SAS|id:927740|1115|590": "2027-01-18",
+   "SAS|id:876738|7750|6740": "2027-01-03",
+   "SAS|id:981770|3553|1950": "2027-01-18",
+   "SAS|id:977966|7950|5550": "2027-01-18",
+   "SAS|id:977965|7950|5550": "2027-01-18",
+   "SAS|id:977964|9950|6950": "2027-01-18",
+   "SAS|id:977963|3950|2750": "2027-01-18",
+   "SAS|id:977962|14900|9970": "2027-01-18",
+   "SAS|id:977961|19900|13900": "2027-01-18",
+   "SAS|id:977960|8950|6250": "2027-01-18",
+   "SAS|id:977958|3950|2750": "2027-01-18",
+   "SAS|id:977957|3950|2750": "2027-01-18",
+   "SAS|id:977956|3950|2750": "2027-01-18"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -13395,16 +13408,102 @@
    "Yerevan City|id:71105|1660|830": "2027-02-27",
    "Yerevan City|id:161377|1650|490": "2027-02-27",
    "Yerevan City|id:196919|1650|1150": "2027-02-27",
-   "Yerevan City|id:181147|1650|1150": "2027-02-27"
+   "Yerevan City|id:181147|1650|1150": "2027-02-27",
+   "Yerevan City|id:197905|1590|1110": "2027-02-27",
+   "Yerevan City|id:19165|1590|1195": "2027-02-27",
+   "Yerevan City|id:193920|1590|1110": "2027-02-27",
+   "Yerevan City|id:197329|1590|1110": "2027-02-27"
   }
  },
  "queues": {
-  "SAS": [],
-  "Yerevan City": []
+  "SAS": [
+   {
+    "store": "SAS",
+    "title": "Մարմնի խնամքի հավաքածու «Old Spice Captain» 2 հատ",
+    "old": 3950,
+    "new": 2750,
+    "pct": 30,
+    "until": "15.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/vse_dlya_ukhoda_za_telom_ustarelo/977958/",
+    "unit": "",
+    "key": "SAS|id:977958|3950|2750"
+   },
+   {
+    "store": "SAS",
+    "title": "Մարմնի խնամքի հավաքածու «Old Spice Epic Legend» 2 հատ",
+    "old": 3950,
+    "new": 2750,
+    "pct": 30,
+    "until": "15.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/vse_dlya_ukhoda_za_telom_ustarelo/977957/",
+    "unit": "",
+    "key": "SAS|id:977957|3950|2750"
+   },
+   {
+    "store": "SAS",
+    "title": "Մարմնի խնամքի հավաքածու «Old Spice Wolfthorn» 2 հատ",
+    "old": 3950,
+    "new": 2750,
+    "pct": 30,
+    "until": "15.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/vse_dlya_ukhoda_za_telom_ustarelo/977956/",
+    "unit": "",
+    "key": "SAS|id:977956|3950|2750"
+   }
+  ],
+  "Yerevan City": [
+   {
+    "store": "Yerevan City",
+    "title": "Տիկնիկ աքսեսուարներով «Բյութիֆուլ» ՋՍ999-2Բ4Ա",
+    "old": 1590,
+    "new": 1110,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183160.png",
+    "url": "https://yerevan-city.am/shop/product-details/197905",
+    "key": "Yerevan City|id:197905|1590|1110"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Դդմիկ ջերմոցի կգ",
+    "old": 1590,
+    "new": 1195,
+    "pct": 25,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1046586.png",
+    "url": "https://yerevan-city.am/shop/product-details/19165",
+    "key": "Yerevan City|id:19165|1590|1195"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Կախազարդ «Սթրենջեր թինգս» ՍԼ-32/1701",
+    "old": 1590,
+    "new": 1110,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177683.png",
+    "url": "https://yerevan-city.am/shop/product-details/193920",
+    "key": "Yerevan City|id:193920|1590|1110"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Երաժշտական կիթառ 386Բ",
+    "old": 1590,
+    "new": 1110,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182579.png",
+    "url": "https://yerevan-city.am/shop/product-details/197329",
+    "key": "Yerevan City|id:197329|1590|1110"
+   }
+  ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-29T14:46:22.894195+04:00",
+ "last_publish": "2026-12-29T15:21:43.125810+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13413,9 +13512,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 91,
+ "city_page": 92,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-29 14:3"
+ "last_slot": "2026-12-29 15:1"
 }
