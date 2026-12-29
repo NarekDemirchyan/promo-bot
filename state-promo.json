@@ -13391,94 +13391,17 @@
    "Yerevan City|id:176637|1690|1180": "2027-02-27",
    "Yerevan City|id:176546|1690|1180": "2027-02-27",
    "Yerevan City|id:155208|1690|1390": "2027-02-27",
-   "Yerevan City|id:155206|1690|1390": "2027-02-27"
+   "Yerevan City|id:155206|1690|1390": "2027-02-27",
+   "Yerevan City|id:71105|1660|830": "2027-02-27"
   }
  },
  "queues": {
   "SAS": [],
-  "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Տիկնիկ աքսեսուարներով «Բյութիֆուլ» ՋՍ999-2Բ3Ա",
-    "old": 1690,
-    "new": 1180,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183129.png",
-    "url": "https://yerevan-city.am/shop/product-details/197903",
-    "key": "Yerevan City|id:197903|1690|1180"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Երաժշտական ավտոմատ 2077Ա",
-    "old": 1690,
-    "new": 1180,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182114.png",
-    "url": "https://yerevan-city.am/shop/product-details/196868",
-    "key": "Yerevan City|id:196868|1690|1180"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գործիքների հավաքածու 0022-6/0022-12",
-    "old": 1690,
-    "new": 1180,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178863.png",
-    "url": "https://yerevan-city.am/shop/product-details/195063",
-    "key": "Yerevan City|id:195063|1690|1180"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Դաշնամուր մինի 666-63Դ",
-    "old": 1690,
-    "new": 1180,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170273.png",
-    "url": "https://yerevan-city.am/shop/product-details/176637",
-    "key": "Yerevan City|id:176637|1690|1180"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Խաղ «Կոնսոլ» Ը12-1",
-    "old": 1690,
-    "new": 1180,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170178.png",
-    "url": "https://yerevan-city.am/shop/product-details/176546",
-    "key": "Yerevan City|id:176546|1690|1180"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Չիպս «Լեյս» խորոված 90գր",
-    "old": 1690,
-    "new": 1390,
-    "pct": 18,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1154621.png",
-    "url": "https://yerevan-city.am/shop/product-details/155208",
-    "key": "Yerevan City|id:155208|1690|1390"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Չիպս «Լեյս» Ստաքս, լոլիկ 90գր",
-    "old": 1690,
-    "new": 1390,
-    "pct": 18,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1154619.png",
-    "url": "https://yerevan-city.am/shop/product-details/155206",
-    "key": "Yerevan City|id:155206|1690|1390"
-   }
-  ]
+  "Yerevan City": []
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-29T14:22:02.741294+04:00",
+ "last_publish": "2026-12-29T14:32:40.044291+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13487,9 +13410,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 88,
+ "city_page": 89,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-29 14:1"
+ "last_slot": "2026-12-29 14:2"
 }
