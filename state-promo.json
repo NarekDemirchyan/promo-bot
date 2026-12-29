@@ -13507,61 +13507,20 @@
    "Yerevan City|id:194143|1150|800": "2027-02-27",
    "Yerevan City|id:176880|1150|800": "2027-02-27",
    "Yerevan City|id:171912|1150|575": "2027-02-27",
-   "Yerevan City|id:8772|1150|690": "2027-02-27"
+   "Yerevan City|id:8772|1150|690": "2027-02-27",
+   "Yerevan City|id:181154|1125|975": "2027-02-27",
+   "Yerevan City|id:178804|1125|975": "2027-02-27",
+   "Yerevan City|id:178803|1125|975": "2027-02-27",
+   "Yerevan City|id:178802|1125|975": "2027-02-27"
   }
  },
  "queues": {
   "SAS": [],
-  "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Ապարանջան պատրաստելու հավաքածու Ա087",
-    "old": 1150,
-    "new": 800,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177912.png",
-    "url": "https://yerevan-city.am/shop/product-details/194143",
-    "key": "Yerevan City|id:194143|1150|800"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տիկնիկ աքսեսուարներով «Լիթլ Սալլի» 91026-Ց",
-    "old": 1150,
-    "new": 800,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170526.png",
-    "url": "https://yerevan-city.am/shop/product-details/176880",
-    "key": "Yerevan City|id:176880|1150|800"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կանաչ կծու պղպեղի թթու «Արարատ» 450գր",
-    "old": 1150,
-    "new": 575,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1165467.png",
-    "url": "https://yerevan-city.am/shop/product-details/171912",
-    "key": "Yerevan City|id:171912|1150|575"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Պանիր հալած «Պրեզիդենտ» չիզբուրգեր 150գր",
-    "old": 1150,
-    "new": 690,
-    "pct": 40,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1077668.png",
-    "url": "https://yerevan-city.am/shop/product-details/8772",
-    "key": "Yerevan City|id:8772|1150|690"
-   }
-  ]
+  "Yerevan City": []
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-29T20:47:20.262991+04:00",
+ "last_publish": "2026-12-29T21:03:04.069521+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13570,9 +13529,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 115,
+ "city_page": 116,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-29 20:3"
+ "last_slot": "2026-12-29 21:0"
 }
