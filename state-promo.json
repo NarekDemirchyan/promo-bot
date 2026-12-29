@@ -13301,7 +13301,12 @@
    "Yerevan City|id:194108|2350|1640": "2027-02-27",
    "Yerevan City|id:195417|2350|1640": "2027-02-27",
    "Yerevan City|id:197601|2350|1640": "2027-02-27",
-   "Yerevan City|id:197559|2350|1640": "2027-02-27"
+   "Yerevan City|id:197559|2350|1640": "2027-02-27",
+   "Yerevan City|id:176185|2290|1600": "2027-02-27",
+   "Yerevan City|id:195091|2290|1600": "2027-02-27",
+   "Yerevan City|id:195420|2290|1600": "2027-02-27",
+   "Yerevan City|id:176873|2290|1600": "2027-02-27",
+   "Yerevan City|id:193619|2290|1830": "2027-02-27"
   }
  },
  "queues": {
@@ -13313,7 +13318,7 @@
     "old": 2390,
     "new": 1950,
     "pct": 18,
-    "until": "",
+    "until": "03.01.2027",
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1173395.png",
     "url": "https://yerevan-city.am/shop/product-details/179674",
     "key": "Yerevan City|id:179674|2390|1950"
@@ -13324,7 +13329,7 @@
     "old": 2390,
     "new": 1670,
     "pct": 30,
-    "until": "",
+    "until": "15.01.2027",
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183079.png",
     "url": "https://yerevan-city.am/shop/product-details/197825",
     "key": "Yerevan City|id:197825|2390|1670"
@@ -13335,7 +13340,7 @@
     "old": 2390,
     "new": 1670,
     "pct": 30,
-    "until": "",
+    "until": "15.01.2027",
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182393.png",
     "url": "https://yerevan-city.am/shop/product-details/197141",
     "key": "Yerevan City|id:197141|2390|1670"
@@ -13346,7 +13351,7 @@
     "old": 2390,
     "new": 1890,
     "pct": 21,
-    "until": "",
+    "until": "06.01.2027",
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1161307.png",
     "url": "https://yerevan-city.am/shop/product-details/165571",
     "key": "Yerevan City|id:165571|2390|1890"
@@ -13357,7 +13362,7 @@
     "old": 2350,
     "new": 1640,
     "pct": 30,
-    "until": "",
+    "until": "15.01.2027",
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182676.png",
     "url": "https://yerevan-city.am/shop/product-details/197423",
     "key": "Yerevan City|id:197423|2350|1640"
@@ -13379,7 +13384,7 @@
     "old": 2350,
     "new": 1640,
     "pct": 30,
-    "until": "",
+    "until": "15.01.2027",
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177875.png",
     "url": "https://yerevan-city.am/shop/product-details/194108",
     "key": "Yerevan City|id:194108|2350|1640"
@@ -13390,7 +13395,7 @@
     "old": 2350,
     "new": 1640,
     "pct": 30,
-    "until": "",
+    "until": "15.01.2027",
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179224.png",
     "url": "https://yerevan-city.am/shop/product-details/195417",
     "key": "Yerevan City|id:195417|2350|1640"
@@ -13401,7 +13406,7 @@
     "old": 2350,
     "new": 1640,
     "pct": 30,
-    "until": "",
+    "until": "15.01.2027",
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182852.png",
     "url": "https://yerevan-city.am/shop/product-details/197601",
     "key": "Yerevan City|id:197601|2350|1640"
@@ -13412,10 +13417,65 @@
     "old": 2350,
     "new": 1640,
     "pct": 30,
-    "until": "",
+    "until": "15.01.2027",
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182788.png",
     "url": "https://yerevan-city.am/shop/product-details/197559",
     "key": "Yerevan City|id:197559|2350|1640"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տիկնիկ «Լիթլ Միլի» 92009-ԱՅ",
+    "old": 2290,
+    "new": 1600,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169815.png",
+    "url": "https://yerevan-city.am/shop/product-details/176185",
+    "key": "Yerevan City|id:176185|2290|1600"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թեյի հավաքածու Ա99-25",
+    "old": 2290,
+    "new": 1600,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178901.png",
+    "url": "https://yerevan-city.am/shop/product-details/195091",
+    "key": "Yerevan City|id:195091|2290|1600"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շախմատ «Լոջիք չիս» 777Ա",
+    "old": 2290,
+    "new": 1600,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179228.png",
+    "url": "https://yerevan-city.am/shop/product-details/195420",
+    "key": "Yerevan City|id:195420|2290|1600"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տիկնիկ «Լիթլ Միլի» 91033-Հ",
+    "old": 2290,
+    "new": 1600,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170509.png",
+    "url": "https://yerevan-city.am/shop/product-details/176873",
+    "key": "Yerevan City|id:176873|2290|1600"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սարք մազահեռացման համար «Սոնիֆեր» 3Վտ",
+    "old": 2290,
+    "new": 1830,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177368.png",
+    "url": "https://yerevan-city.am/shop/product-details/193619",
+    "key": "Yerevan City|id:193619|2290|1830"
    }
   ]
  },
@@ -13430,7 +13490,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 68,
+ "city_page": 69,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
