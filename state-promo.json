@@ -13258,122 +13258,21 @@
    "Yerevan City|id:197142|2590|1810": "2027-02-27",
    "Yerevan City|id:197429|2590|1810": "2027-02-27",
    "Yerevan City|id:197493|2590|1810": "2027-02-27",
-   "Yerevan City|id:195099|2550|1780": "2027-02-27"
+   "Yerevan City|id:195099|2550|1780": "2027-02-27",
+   "Yerevan City|id:195077|2490|1740": "2027-02-27",
+   "Yerevan City|id:196848|2490|1740": "2027-02-27",
+   "Yerevan City|id:197011|2490|1890": "2027-02-27",
+   "Yerevan City|id:197119|2490|1740": "2027-02-27",
+   "Yerevan City|id:197487|2490|1740": "2027-02-27",
+   "Yerevan City|id:197578|2490|1740": "2027-02-27",
+   "Yerevan City|id:197579|2490|1740": "2027-02-27",
+   "Yerevan City|id:197580|2490|1740": "2027-02-27",
+   "Yerevan City|id:159888|2490|1245": "2027-02-27"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Երաժշտ.խաղալիք «Կոալա» 373-75Ա",
-    "old": 2790,
-    "new": 1950,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178933.png",
-    "url": "https://yerevan-city.am/shop/product-details/195130",
-    "key": "Yerevan City|id:195130|2790|1950"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ավտոմեքենա իներց. Թրաք 386-1",
-    "old": 2790,
-    "new": 1950,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182152.png",
-    "url": "https://yerevan-city.am/shop/product-details/196903",
-    "key": "Yerevan City|id:196903|2790|1950"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ամենագնաց իներցիոն «Մոնստր» 2հտ ՋՄ666-143",
-    "old": 2790,
-    "new": 1950,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183076.png",
-    "url": "https://yerevan-city.am/shop/product-details/197822",
-    "key": "Yerevan City|id:197822|2790|1950"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ամենագնաց իներցիոն «Մոնստր» 2հտ ՋՄ666-144",
-    "old": 2790,
-    "new": 1950,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183077.png",
-    "url": "https://yerevan-city.am/shop/product-details/197823",
-    "key": "Yerevan City|id:197823|2790|1950"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ամենագնաց իներցիոն «Մոնստր» 2հտ ՋՄ666-145",
-    "old": 2790,
-    "new": 1950,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183078.png",
-    "url": "https://yerevan-city.am/shop/product-details/197824",
-    "key": "Yerevan City|id:197824|2790|1950"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հարթաշուրթ «Ինգկո» 200մմ ՀՑՊ08208",
-    "old": 2770,
-    "new": 2490,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1091557.png",
-    "url": "https://yerevan-city.am/shop/product-details/32658",
-    "key": "Yerevan City|id:32658|2770|2490"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տիկնիկ Բեյբի սո լովելի 263-7",
-    "old": 2750,
-    "new": 1920,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170878.png",
-    "url": "https://yerevan-city.am/shop/product-details/177232",
-    "key": "Yerevan City|id:177232|2750|1920"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տիկնիկ Բեյբի սո լովելի 263-4",
-    "old": 2750,
-    "new": 1920,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170880.png",
-    "url": "https://yerevan-city.am/shop/product-details/177234",
-    "key": "Yerevan City|id:177234|2750|1920"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սեղանի բասկետբոլ 606-34",
-    "old": 2750,
-    "new": 1920,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182438.png",
-    "url": "https://yerevan-city.am/shop/product-details/197190",
-    "key": "Yerevan City|id:197190|2750|1920"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հավաքածու տղ.համար «Փարքինգ» Շինարարական ՏՆ-1318Բ",
-    "old": 2750,
-    "new": 1920,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182768.png",
-    "url": "https://yerevan-city.am/shop/product-details/197517",
-    "key": "Yerevan City|id:197517|2750|1920"
-   },
    {
     "store": "Yerevan City",
     "title": "Հավաքածու տղ.համար «Փարքինգ» Սիթի ՏՆ-1318Ա",
@@ -13527,12 +13426,111 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178909.png",
     "url": "https://yerevan-city.am/shop/product-details/195099",
     "key": "Yerevan City|id:195099|2550|1780"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թևնոց պատրաստելու հավաքածու+ դիմ.պարագա 6507-2",
+    "old": 2490,
+    "new": 1740,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178880.png",
+    "url": "https://yerevan-city.am/shop/product-details/195077",
+    "key": "Yerevan City|id:195077|2490|1740"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Խաղ «Ուլունքներով ստեղծ. հավաք.» ՏՍՔ-12",
+    "old": 2490,
+    "new": 1740,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182086.png",
+    "url": "https://yerevan-city.am/shop/product-details/196848",
+    "key": "Yerevan City|id:196848|2490|1740"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Էլեկտրական սրճեփ «Սփիդա» 0.5լ 600Վտ ԴԼ1625",
+    "old": 2490,
+    "new": 1890,
+    "pct": 24,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182261.png",
+    "url": "https://yerevan-city.am/shop/product-details/197011",
+    "key": "Yerevan City|id:197011|2490|1890"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Թևնոց պատրաստելու հավաքածու+պայուսակ ԸՑ-84/ԲՑ34",
+    "old": 2490,
+    "new": 1740,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182372.png",
+    "url": "https://yerevan-city.am/shop/product-details/197119",
+    "key": "Yerevan City|id:197119|2490|1740"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ատրճանակ սպունգանման փամփուշտներով 9977-1",
+    "old": 2490,
+    "new": 1740,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182739.png",
+    "url": "https://yerevan-city.am/shop/product-details/197487",
+    "key": "Yerevan City|id:197487|2490|1740"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ավտոմեքենա հեռակառավարումով 3688-73",
+    "old": 2490,
+    "new": 1740,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182837.png",
+    "url": "https://yerevan-city.am/shop/product-details/197578",
+    "key": "Yerevan City|id:197578|2490|1740"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ավտոմեքենա հեռակառավարումով 3688-72",
+    "old": 2490,
+    "new": 1740,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182838.png",
+    "url": "https://yerevan-city.am/shop/product-details/197579",
+    "key": "Yerevan City|id:197579|2490|1740"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ավտոմեքենա հեռակառավարումով 3688-71",
+    "old": 2490,
+    "new": 1740,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182839.png",
+    "url": "https://yerevan-city.am/shop/product-details/197580",
+    "key": "Yerevan City|id:197580|2490|1740"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Երշիկ հ/ա Միլանո «Դելիկատես» 250գր",
+    "old": 2490,
+    "new": 1245,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1157559.png",
+    "url": "https://yerevan-city.am/shop/product-details/159888",
+    "key": "Yerevan City|id:159888|2490|1245"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-29T07:46:16.998850+04:00",
+ "last_publish": "2026-12-29T08:03:02.211070+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13541,9 +13539,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 61,
+ "city_page": 62,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-29 07:3"
+ "last_slot": "2026-12-29 08:0"
 }
