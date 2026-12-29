@@ -13249,122 +13249,21 @@
    "Yerevan City|id:191911|2740|1950": "2027-02-27",
    "Yerevan City|id:176340|2690|1880": "2027-02-27",
    "Yerevan City|id:177113|2650|1850": "2027-02-27",
-   "Yerevan City|id:197489|2650|1850": "2027-02-27"
+   "Yerevan City|id:197489|2650|1850": "2027-02-27",
+   "Yerevan City|id:193597|2590|2070": "2027-02-27",
+   "Yerevan City|id:193678|2590|2070": "2027-02-27",
+   "Yerevan City|id:194032|2590|1390": "2027-02-27",
+   "Yerevan City|id:197016|2590|1810": "2027-02-27",
+   "Yerevan City|id:197129|2590|1810": "2027-02-27",
+   "Yerevan City|id:197142|2590|1810": "2027-02-27",
+   "Yerevan City|id:197429|2590|1810": "2027-02-27",
+   "Yerevan City|id:197493|2590|1810": "2027-02-27",
+   "Yerevan City|id:195099|2550|1780": "2027-02-27"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Կոնֆետների հավաքածու «Գրացիա» տեսականի 400գր",
-    "old": 2810,
-    "new": 2160,
-    "pct": 23,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1096841.png",
-    "url": "https://yerevan-city.am/shop/product-details/20631",
-    "key": "Yerevan City|id:20631|2810|2160"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Իրիս «Ազովսկայա» Մոլոկա դո Պոտոլկա, կաթ.միջ. կգ",
-    "old": 2790,
-    "new": 1395,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1063225.png",
-    "url": "https://yerevan-city.am/shop/product-details/11629",
-    "key": "Yerevan City|id:11629|2790|1395"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Վաֆլի «Ազովսկայա» շոկոլադե կգ",
-    "old": 2790,
-    "new": 1395,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174115.png",
-    "url": "https://yerevan-city.am/shop/product-details/180388",
-    "key": "Yerevan City|id:180388|2790|1395"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մոնոպոլիա ռուսերեն 5211Ռ",
-    "old": 2790,
-    "new": 1950,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1073780.png",
-    "url": "https://yerevan-city.am/shop/product-details/38541",
-    "key": "Yerevan City|id:38541|2790|1950"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կոնստրուկտոր «ԾիեՓին» Ավտոմեքենա 1:32 Պ24",
-    "old": 2790,
-    "new": 1950,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169922.png",
-    "url": "https://yerevan-city.am/shop/product-details/176293",
-    "key": "Yerevan City|id:176293|2790|1950"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մազերի արդուկ «Սոնիֆեր» 30-35Վտ",
-    "old": 2790,
-    "new": 2230,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177351.png",
-    "url": "https://yerevan-city.am/shop/product-details/193598",
-    "key": "Yerevan City|id:193598|2790|2230"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Քորքոտ մաքրելու սարք «Սոնիֆեր» 5Վտ",
-    "old": 2790,
-    "new": 2230,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177390.png",
-    "url": "https://yerevan-city.am/shop/product-details/193632",
-    "key": "Yerevan City|id:193632|2790|2230"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Խոհանոցային կշեռք «Սոնիֆեր» 3գր-5կգ",
-    "old": 2790,
-    "new": 2230,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177437.png",
-    "url": "https://yerevan-city.am/shop/product-details/193680",
-    "key": "Yerevan City|id:193680|2790|2230"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Խոհանոցային հավաքածու 228-137Ց",
-    "old": 2790,
-    "new": 1950,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178882.png",
-    "url": "https://yerevan-city.am/shop/product-details/195079",
-    "key": "Yerevan City|id:195079|2790|1950"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Խաղալիք «Հավ» ձվերով 707-52",
-    "old": 2790,
-    "new": 1950,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178914.png",
-    "url": "https://yerevan-city.am/shop/product-details/195109",
-    "key": "Yerevan City|id:195109|2790|1950"
-   },
    {
     "store": "Yerevan City",
     "title": "Երաժշտ.խաղալիք «Կոալա» 373-75Ա",
@@ -13529,12 +13428,111 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182741.png",
     "url": "https://yerevan-city.am/shop/product-details/197489",
     "key": "Yerevan City|id:197489|2650|1850"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մազերի արդուկ «Սոնիֆեր» 20-25Վտ",
+    "old": 2590,
+    "new": 2070,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177350.png",
+    "url": "https://yerevan-city.am/shop/product-details/193597",
+    "key": "Yerevan City|id:193597|2590|2070"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հատակի կշեռք «Սոնիֆեր» 180կգ",
+    "old": 2590,
+    "new": 2070,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177435.png",
+    "url": "https://yerevan-city.am/shop/product-details/193678",
+    "key": "Yerevan City|id:193678|2590|2070"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սփռոց «Մեջիք Վիզ» 132х178սմ ՄՑԳ031",
+    "old": 2590,
+    "new": 1390,
+    "pct": 46,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177802.png",
+    "url": "https://yerevan-city.am/shop/product-details/194032",
+    "key": "Yerevan City|id:194032|2590|1390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ավտոմեքենա կոլեկցիոն 1:64 ՀՋ-60",
+    "old": 2590,
+    "new": 1810,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182274.png",
+    "url": "https://yerevan-city.am/shop/product-details/197016",
+    "key": "Yerevan City|id:197016|2590|1810"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Խաղալիք «Սուրճ պատրաստող սարք» ԼՍ820Ց14",
+    "old": 2590,
+    "new": 1810,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182390.png",
+    "url": "https://yerevan-city.am/shop/product-details/197129",
+    "key": "Yerevan City|id:197129|2590|1810"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Խաղալիք «Կարի մեքենա» ԼՍ820Ց28",
+    "old": 2590,
+    "new": 1810,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182394.png",
+    "url": "https://yerevan-city.am/shop/product-details/197142",
+    "key": "Yerevan City|id:197142|2590|1810"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Խաղալիք «Միրգ և Բանջարեղեն» ՖԴ20253-2/3/7",
+    "old": 2590,
+    "new": 1810,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182682.png",
+    "url": "https://yerevan-city.am/shop/product-details/197429",
+    "key": "Yerevan City|id:197429|2590|1810"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Խաղալիք «Լվացքի մեքենա» Ռ888-13Ա",
+    "old": 2590,
+    "new": 1810,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182744.png",
+    "url": "https://yerevan-city.am/shop/product-details/197493",
+    "key": "Yerevan City|id:197493|2590|1810"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Երաժշտական թմբուկ ՋԴ355Բ",
+    "old": 2550,
+    "new": 1780,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178909.png",
+    "url": "https://yerevan-city.am/shop/product-details/195099",
+    "key": "Yerevan City|id:195099|2550|1780"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-29T07:32:32.878211+04:00",
+ "last_publish": "2026-12-29T07:46:16.998850+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13543,9 +13541,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 60,
+ "city_page": 61,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-29 07:2"
+ "last_slot": "2026-12-29 07:3"
 }
