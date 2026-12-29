@@ -4666,7 +4666,8 @@
    "SAS|id:907686|1660|1490": "2027-01-03",
    "SAS|id:970806|9990|9390": "2027-01-03",
    "SAS|id:32143|9550|8300": "2027-01-03",
-   "SAS|id:30590|5180|4590": "2027-01-03"
+   "SAS|id:30590|5180|4590": "2027-01-03",
+   "SAS|id:30482|4830|3990": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -13218,122 +13219,30 @@
    "Yerevan City|id:196876|2950|2060": "2027-02-27",
    "Yerevan City|id:196931|2950|2060": "2027-02-27",
    "Yerevan City|id:197128|2950|2060": "2027-02-27",
-   "Yerevan City|id:197755|2950|2060": "2027-02-27"
+   "Yerevan City|id:197755|2950|2060": "2027-02-27",
+   "Yerevan City|id:193557|2890|2310": "2027-02-27",
+   "Yerevan City|id:197191|2890|2020": "2027-02-27",
+   "Yerevan City|id:159553|2890|2490": "2027-02-27",
+   "Yerevan City|id:159556|2890|2290": "2027-02-27",
+   "Yerevan City|id:193679|2850|2280": "2027-02-27"
   }
  },
  "queues": {
-  "SAS": [],
+  "SAS": [
+   {
+    "store": "SAS",
+    "title": "Գինի կարմիր «Զուլալ Արենի» 0.75լ",
+    "old": 4830,
+    "new": 3990,
+    "pct": 17,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/armyanskoe_vino/30482/",
+    "unit": "",
+    "key": "SAS|id:30482|4830|3990"
+   }
+  ],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Թեյի հավաքածու 5Կ",
-    "old": 3250,
-    "new": 2270,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178889.png",
-    "url": "https://yerevan-city.am/shop/product-details/195086",
-    "key": "Yerevan City|id:195086|3250|2270"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Աքցան «Ինգկո» 180մմ ՀԵՑՊ02180",
-    "old": 3240,
-    "new": 2890,
-    "pct": 11,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1134638.png",
-    "url": "https://yerevan-city.am/shop/product-details/99195",
-    "key": "Yerevan City|id:99195|3240|2890"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Երաժշտ.խաղալիք «Նինջա» ՀՅ1048Ռ",
-    "old": 3190,
-    "new": 2230,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182280.png",
-    "url": "https://yerevan-city.am/shop/product-details/197022",
-    "key": "Yerevan City|id:197022|3190|2230"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Դարթս 9301-3/9301-4",
-    "old": 3190,
-    "new": 2230,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179229.png",
-    "url": "https://yerevan-city.am/shop/product-details/195421",
-    "key": "Yerevan City|id:195421|3190|2230"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Սեղանի խաղ «Փրկեք պինգվինին» 707-19",
-    "old": 3190,
-    "new": 2230,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178931.png",
-    "url": "https://yerevan-city.am/shop/product-details/195127",
-    "key": "Yerevan City|id:195127|3190|2230"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Խաղ «Նետել և բռնել» 777-661-32",
-    "old": 3190,
-    "new": 2230,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177879.png",
-    "url": "https://yerevan-city.am/shop/product-details/194114",
-    "key": "Yerevan City|id:194114|3190|2230"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տիկնիկ սևամորթ ԲՅ703Ց-1",
-    "old": 3190,
-    "new": 2230,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167572.png",
-    "url": "https://yerevan-city.am/shop/product-details/173977",
-    "key": "Yerevan City|id:173977|3190|2230"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Խոհանոցային կշեռք «Սոնիֆեր» 2գր-5կգ",
-    "old": 3150,
-    "new": 2520,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177406.png",
-    "url": "https://yerevan-city.am/shop/product-details/193648",
-    "key": "Yerevan City|id:193648|3150|2520"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Խոհանոցային կշեռք տարայով «Սոնիֆեր» 2գր-5կգ",
-    "old": 3150,
-    "new": 2520,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177407.png",
-    "url": "https://yerevan-city.am/shop/product-details/193649",
-    "key": "Yerevan City|id:193649|3150|2520"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հատակի կշեռք «Սոնիֆեր» 180կգ",
-    "old": 3150,
-    "new": 2520,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177412.png",
-    "url": "https://yerevan-city.am/shop/product-details/193655",
-    "key": "Yerevan City|id:193655|3150|2520"
-   },
    {
     "store": "Yerevan City",
     "title": "Մեքենատար+2շին.մեքենա մետաղ. իներցիոն ՏՆ-1320",
@@ -13608,12 +13517,67 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183001.png",
     "url": "https://yerevan-city.am/shop/product-details/197755",
     "key": "Yerevan City|id:197755|2950|2060"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Էլեկտրական սրճեփ «Սոնիֆեր» 0.5լ 600Վտ",
+    "old": 2890,
+    "new": 2310,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177311.png",
+    "url": "https://yerevan-city.am/shop/product-details/193557",
+    "key": "Yerevan City|id:193557|2890|2310"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Սեղանի ֆուտբոլ 606-35",
+    "old": 2890,
+    "new": 2020,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182439.png",
+    "url": "https://yerevan-city.am/shop/product-details/197191",
+    "key": "Yerevan City|id:197191|2890|2020"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Չորահաց սև բրնձե «Լե Փեյն դե Ֆլեր» Բիո ա/գ 150գր",
+    "old": 2890,
+    "new": 2490,
+    "pct": 14,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1157226.png",
+    "url": "https://yerevan-city.am/shop/product-details/159553",
+    "key": "Yerevan City|id:159553|2890|2490"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Չորահաց բրնձե «Լե Փեյն դե Ֆլեր» Բիո, սագ.ա/գ 150գր",
+    "old": 2890,
+    "new": 2290,
+    "pct": 21,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1157229.png",
+    "url": "https://yerevan-city.am/shop/product-details/159556",
+    "key": "Yerevan City|id:159556|2890|2290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գոֆրե սարք մազերի համար «Սոնիֆեր» 30-35Վտ",
+    "old": 2850,
+    "new": 2280,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177436.png",
+    "url": "https://yerevan-city.am/shop/product-details/193679",
+    "key": "Yerevan City|id:193679|2850|2280"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-29T06:17:24.842951+04:00",
+ "last_publish": "2026-12-29T06:35:00.659322+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13622,9 +13586,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 55,
+ "city_page": 56,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-29 06:1"
+ "last_slot": "2026-12-29 06:2"
 }
