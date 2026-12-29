@@ -13435,94 +13435,17 @@
    "Yerevan City|id:195084|1490|1040": "2027-02-27",
    "Yerevan City|id:193179|1490|1040": "2027-02-27",
    "Yerevan City|id:193176|1490|1040": "2027-02-27",
-   "Yerevan City|id:165277|1490|1040": "2027-02-27"
+   "Yerevan City|id:165277|1490|1040": "2027-02-27",
+   "Yerevan City|id:3232|1490|1295": "2027-02-27"
   }
  },
  "queues": {
   "SAS": [],
-  "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Խաղ «Այքյու» ԻՔ-6",
-    "old": 1490,
-    "new": 1040,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179222.png",
-    "url": "https://yerevan-city.am/shop/product-details/195415",
-    "key": "Yerevan City|id:195415|1490|1040"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Խաղ «Այքյու» ԻՔ-8",
-    "old": 1490,
-    "new": 1040,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179221.png",
-    "url": "https://yerevan-city.am/shop/product-details/195414",
-    "key": "Yerevan City|id:195414|1490|1040"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Փափուկ խաղալիք «Գնդակ» 4հտ 444",
-    "old": 1490,
-    "new": 1040,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178950.png",
-    "url": "https://yerevan-city.am/shop/product-details/195138",
-    "key": "Yerevan City|id:195138|1490|1040"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Խաղ «Բալանս» 929-51",
-    "old": 1490,
-    "new": 1040,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178887.png",
-    "url": "https://yerevan-city.am/shop/product-details/195084",
-    "key": "Yerevan City|id:195084|1490|1040"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ավտոմեքենա մանկական շինարարական 8հտ 999-57",
-    "old": 1490,
-    "new": 1040,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176929.png",
-    "url": "https://yerevan-city.am/shop/product-details/193179",
-    "key": "Yerevan City|id:193179|1490|1040"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ավտոմեքենա մանկական փրկարարական 8հտ 999-58",
-    "old": 1490,
-    "new": 1040,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176926.png",
-    "url": "https://yerevan-city.am/shop/product-details/193176",
-    "key": "Yerevan City|id:193176|1490|1040"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Փափուկ բարձ ամանորյա «Երևան Սիթի»",
-    "old": 1490,
-    "new": 1040,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1161011.png",
-    "url": "https://yerevan-city.am/shop/product-details/165277",
-    "key": "Yerevan City|id:165277|1490|1040"
-   }
-  ]
+  "Yerevan City": []
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-29T16:16:08.620796+04:00",
+ "last_publish": "2026-12-29T16:31:39.968509+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13531,9 +13454,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 97,
+ "city_page": 98,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-29 16:1"
+ "last_slot": "2026-12-29 16:2"
 }
