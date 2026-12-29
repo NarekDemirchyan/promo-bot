@@ -13434,24 +13434,12 @@
    "Yerevan City|id:195138|1490|1040": "2027-02-27",
    "Yerevan City|id:195084|1490|1040": "2027-02-27",
    "Yerevan City|id:193179|1490|1040": "2027-02-27",
-   "Yerevan City|id:193176|1490|1040": "2027-02-27"
+   "Yerevan City|id:193176|1490|1040": "2027-02-27",
+   "Yerevan City|id:165277|1490|1040": "2027-02-27"
   }
  },
  "queues": {
-  "SAS": [
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 1345,
-    "new": 690,
-    "pct": 49,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/408/669/6693941697031414.webp",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/975108/",
-    "unit": "",
-    "key": "SAS|id:975108|1345|690"
-   }
-  ],
+  "SAS": [],
   "Yerevan City": [
    {
     "store": "Yerevan City",
@@ -13518,12 +13506,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176926.png",
     "url": "https://yerevan-city.am/shop/product-details/193176",
     "key": "Yerevan City|id:193176|1490|1040"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Փափուկ բարձ ամանորյա «Երևան Սիթի»",
+    "old": 1490,
+    "new": 1040,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1161011.png",
+    "url": "https://yerevan-city.am/shop/product-details/165277",
+    "key": "Yerevan City|id:165277|1490|1040"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-29T16:03:03.595607+04:00",
+ "last_publish": "2026-12-29T16:16:08.620796+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13532,9 +13531,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 96,
+ "city_page": 97,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-29 16:0"
+ "last_slot": "2026-12-29 16:1"
 }
