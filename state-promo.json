@@ -13305,92 +13305,7 @@
   }
  },
  "queues": {
-  "SAS": [
-   {
-    "store": "SAS",
-    "title": "Օղի «Finlandia» 1լ",
-    "old": 12500,
-    "new": 10990,
-    "pct": 12,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/importnoe/32187/",
-    "unit": "",
-    "key": "SAS|id:32187|12500|10990"
-   },
-   {
-    "store": "SAS",
-    "title": "Օղի «Finlandia» 0.7լ",
-    "old": 9250,
-    "new": 7580,
-    "pct": 18,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/importnoe/32184/",
-    "unit": "",
-    "key": "SAS|id:32184|9250|7580"
-   },
-   {
-    "store": "SAS",
-    "title": "Օղի «Absolut» 1լ",
-    "old": 12500,
-    "new": 11890,
-    "pct": 5,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/importnoe/32020/",
-    "unit": "",
-    "key": "SAS|id:32020|12500|11890"
-   },
-   {
-    "store": "SAS",
-    "title": "Վիսկի «Jack Daniel's Tennessee Honey» 0.5լ",
-    "old": 18700,
-    "new": 17750,
-    "pct": 5,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/viski/6677/",
-    "unit": "",
-    "key": "SAS|id:6677|18700|17750"
-   },
-   {
-    "store": "SAS",
-    "title": "Շոկոլադե կոնֆետ «Lindt» 70գ",
-    "old": 2290,
-    "new": 1120,
-    "pct": 51,
-    "until": "11.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/konfety_v_upakovke/80323/",
-    "unit": "",
-    "key": "SAS|id:80323|2290|1120"
-   },
-   {
-    "store": "SAS",
-    "title": "Գինի կարմիր «Վեդի ալկո Գետափ Վերնաշեն» 0.75լ",
-    "old": 2090,
-    "new": 1850,
-    "pct": 11,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/armyanskoe_vino/30512/",
-    "unit": "",
-    "key": "SAS|id:30512|2090|1850"
-   },
-   {
-    "store": "SAS",
-    "title": "Գինի կարմիր «Վեդի Ալկո Արենի» 0.75լ",
-    "old": 2090,
-    "new": 1790,
-    "pct": 14,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/armyanskoe_vino/30503/",
-    "unit": "",
-    "key": "SAS|id:30503|2090|1790"
-   }
-  ],
+  "SAS": [],
   "Yerevan City": [
    {
     "store": "Yerevan City",
@@ -13506,7 +13421,7 @@
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-29T09:04:57.577313+04:00",
+ "last_publish": "2026-12-29T09:17:22.746467+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13515,9 +13430,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 67,
+ "city_page": 68,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-29 09:0"
+ "last_slot": "2026-12-29 09:1"
 }
