@@ -13267,7 +13267,10 @@
    "Yerevan City|id:197578|2490|1740": "2027-02-27",
    "Yerevan City|id:197579|2490|1740": "2027-02-27",
    "Yerevan City|id:197580|2490|1740": "2027-02-27",
-   "Yerevan City|id:159888|2490|1245": "2027-02-27"
+   "Yerevan City|id:159888|2490|1245": "2027-02-27",
+   "Yerevan City|id:75497|2490|1245": "2027-02-27",
+   "Yerevan City|id:99967|2490|1245": "2027-02-27",
+   "Yerevan City|id:179109|2490|1245": "2027-02-27"
   }
  },
  "queues": {
@@ -13525,6 +13528,39 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1157559.png",
     "url": "https://yerevan-city.am/shop/product-details/159888",
     "key": "Yerevan City|id:159888|2490|1245"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Երշիկ հում-ապխտած ավստրիական «Դիմով» 230գր",
+    "old": 2490,
+    "new": 1245,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1118442.png",
+    "url": "https://yerevan-city.am/shop/product-details/75497",
+    "key": "Yerevan City|id:75497|2490|1245"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Երշիկ հում-ապխտած կոնյակով «Դիմով» 230գր",
+    "old": 2490,
+    "new": 1245,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1135319.png",
+    "url": "https://yerevan-city.am/shop/product-details/99967",
+    "key": "Yerevan City|id:99967|2490|1245"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Չիպս «Դորիտոս» քաղցր չիլի 250գր",
+    "old": 2490,
+    "new": 1245,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1172814.png",
+    "url": "https://yerevan-city.am/shop/product-details/179109",
+    "key": "Yerevan City|id:179109|2490|1245"
    }
   ]
  },
@@ -13539,7 +13575,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 62,
+ "city_page": 63,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
