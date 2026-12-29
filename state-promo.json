@@ -13417,53 +13417,41 @@
    "Yerevan City|id:193921|1590|1110": "2027-02-27",
    "Yerevan City|id:197932|1590|1110": "2027-02-27",
    "Yerevan City|id:115479|1590|890": "2027-02-27",
-   "Yerevan City|id:196512|1590|990": "2027-02-27"
+   "Yerevan City|id:196512|1590|990": "2027-02-27",
+   "Yerevan City|id:195126|1550|1080": "2027-02-27",
+   "Yerevan City|id:197219|1550|1080": "2027-02-27"
   }
  },
  "queues": {
-  "SAS": [
+  "SAS": [],
+  "Yerevan City": [
    {
-    "store": "SAS",
-    "title": "Մարմնի խնամքի հավաքածու «Old Spice Captain» 2 հատ",
-    "old": 3950,
-    "new": 2750,
+    "store": "Yerevan City",
+    "title": "Մոնոպոլիա ռուսերեն 2030Ռ",
+    "old": 1550,
+    "new": 1080,
     "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/vse_dlya_ukhoda_za_telom_ustarelo/977958/",
-    "unit": "",
-    "key": "SAS|id:977958|3950|2750"
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178930.png",
+    "url": "https://yerevan-city.am/shop/product-details/195126",
+    "key": "Yerevan City|id:195126|1550|1080"
    },
    {
-    "store": "SAS",
-    "title": "Մարմնի խնամքի հավաքածու «Old Spice Epic Legend» 2 հատ",
-    "old": 3950,
-    "new": 2750,
+    "store": "Yerevan City",
+    "title": "Սեղանի խաղ «Քրեյզի Ֆրի» 606-33",
+    "old": 1550,
+    "new": 1080,
     "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/vse_dlya_ukhoda_za_telom_ustarelo/977957/",
-    "unit": "",
-    "key": "SAS|id:977957|3950|2750"
-   },
-   {
-    "store": "SAS",
-    "title": "Մարմնի խնամքի հավաքածու «Old Spice Wolfthorn» 2 հատ",
-    "old": 3950,
-    "new": 2750,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/vse_dlya_ukhoda_za_telom_ustarelo/977956/",
-    "unit": "",
-    "key": "SAS|id:977956|3950|2750"
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182466.png",
+    "url": "https://yerevan-city.am/shop/product-details/197219",
+    "key": "Yerevan City|id:197219|1550|1080"
    }
-  ],
-  "Yerevan City": []
+  ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-29T15:31:26.916703+04:00",
+ "last_publish": "2026-12-29T15:46:19.185123+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13472,9 +13460,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 93,
+ "city_page": 94,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-29 15:2"
+ "last_slot": "2026-12-29 15:3"
 }
