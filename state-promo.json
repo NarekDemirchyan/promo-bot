@@ -13206,7 +13206,13 @@
    "Yerevan City|id:24575|2990|890": "2027-02-27",
    "Yerevan City|id:197410|2990|2090": "2027-02-27",
    "Yerevan City|id:195097|2990|2090": "2027-02-27",
-   "Yerevan City|id:196832|2990|2090": "2027-02-27"
+   "Yerevan City|id:196832|2990|2090": "2027-02-27",
+   "Yerevan City|id:197528|2990|2090": "2027-02-27",
+   "Yerevan City|id:179011|2990|1495": "2027-02-27",
+   "Yerevan City|id:177237|2990|2090": "2027-02-27",
+   "Yerevan City|id:193659|2990|2390": "2027-02-27",
+   "Yerevan City|id:179012|2990|1495": "2027-02-27",
+   "Yerevan City|id:173530|2990|1990": "2027-02-27"
   }
  },
  "queues": {
@@ -13684,6 +13690,72 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182080.png",
     "url": "https://yerevan-city.am/shop/product-details/196832",
     "key": "Yerevan City|id:196832|2990|2090"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մեքենատար+2ավտոմեքենա մետաղ. իներցիոն ՏՆ-1319Ա",
+    "old": 2990,
+    "new": 2090,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182781.png",
+    "url": "https://yerevan-city.am/shop/product-details/197528",
+    "key": "Yerevan City|id:197528|2990|2090"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Չիպս «Լեյս» Բյուգլս 3Դ, ֆրոմաժ 300գր",
+    "old": 2990,
+    "new": 1495,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1172713.png",
+    "url": "https://yerevan-city.am/shop/product-details/179011",
+    "key": "Yerevan City|id:179011|2990|1495"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տիկնիկ աքսեսուարներով 91012-1",
+    "old": 2990,
+    "new": 2090,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170884.png",
+    "url": "https://yerevan-city.am/shop/product-details/177237",
+    "key": "Yerevan City|id:177237|2990|2090"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Էլ.թեյնիկ «Սոնիֆեր» ներժ 0.5լ 600Վտ",
+    "old": 2990,
+    "new": 2390,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177416.png",
+    "url": "https://yerevan-city.am/shop/product-details/193659",
+    "key": "Yerevan City|id:193659|2990|2390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Չիպս «Լեյս» Բյուգլս 3Դ, բնական 300գր",
+    "old": 2990,
+    "new": 1495,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1172714.png",
+    "url": "https://yerevan-city.am/shop/product-details/179012",
+    "key": "Yerevan City|id:179012|2990|1495"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հողաթափ կանացի ձմեռային, բաց, ժապավենով",
+    "old": 2990,
+    "new": 1990,
+    "pct": 33,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167127.png",
+    "url": "https://yerevan-city.am/shop/product-details/173530",
+    "key": "Yerevan City|id:173530|2990|1990"
    }
   ]
  },
@@ -13698,7 +13770,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 52,
+ "city_page": 53,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
