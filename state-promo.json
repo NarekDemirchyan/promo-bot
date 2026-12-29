@@ -4709,7 +4709,8 @@
    "SAS|id:977960|8950|6250": "2027-01-18",
    "SAS|id:977958|3950|2750": "2027-01-18",
    "SAS|id:977957|3950|2750": "2027-01-18",
-   "SAS|id:977956|3950|2750": "2027-01-18"
+   "SAS|id:977956|3950|2750": "2027-01-18",
+   "SAS|id:975108|1345|690": "2027-01-18"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -13419,39 +13420,74 @@
    "Yerevan City|id:115479|1590|890": "2027-02-27",
    "Yerevan City|id:196512|1590|990": "2027-02-27",
    "Yerevan City|id:195126|1550|1080": "2027-02-27",
-   "Yerevan City|id:197219|1550|1080": "2027-02-27"
+   "Yerevan City|id:197219|1550|1080": "2027-02-27",
+   "Yerevan City|id:197574|1490|1040": "2027-02-27",
+   "Yerevan City|id:197573|1490|1040": "2027-02-27",
+   "Yerevan City|id:197572|1490|1040": "2027-02-27",
+   "Yerevan City|id:197571|1490|1040": "2027-02-27",
+   "Yerevan City|id:197308|1490|1040": "2027-02-27",
+   "Yerevan City|id:196894|1490|1040": "2027-02-27",
+   "Yerevan City|id:196888|1490|1040": "2027-02-27",
+   "Yerevan City|id:195416|1490|1040": "2027-02-27",
+   "Yerevan City|id:195415|1490|1040": "2027-02-27",
+   "Yerevan City|id:195414|1490|1040": "2027-02-27",
+   "Yerevan City|id:195138|1490|1040": "2027-02-27"
   }
  },
  "queues": {
-  "SAS": [],
+  "SAS": [
+   {
+    "store": "SAS",
+    "title": "Ամանորյա խաղալիք 1 հատ",
+    "old": 1345,
+    "new": 690,
+    "pct": 49,
+    "until": "15.01.2027",
+    "img": "https://www.sas.am/upload/Sh/imageCache/408/669/6693941697031414.webp",
+    "url": "https://www.sas.am/catalog/elochnye_igrushki/975108/",
+    "unit": "",
+    "key": "SAS|id:975108|1345|690"
+   }
+  ],
   "Yerevan City": [
    {
     "store": "Yerevan City",
-    "title": "Մոնոպոլիա ռուսերեն 2030Ռ",
-    "old": 1550,
-    "new": 1080,
+    "title": "Խաղ «Այքյու» ԻՔ-6",
+    "old": 1490,
+    "new": 1040,
     "pct": 30,
     "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178930.png",
-    "url": "https://yerevan-city.am/shop/product-details/195126",
-    "key": "Yerevan City|id:195126|1550|1080"
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179222.png",
+    "url": "https://yerevan-city.am/shop/product-details/195415",
+    "key": "Yerevan City|id:195415|1490|1040"
    },
    {
     "store": "Yerevan City",
-    "title": "Սեղանի խաղ «Քրեյզի Ֆրի» 606-33",
-    "old": 1550,
-    "new": 1080,
+    "title": "Խաղ «Այքյու» ԻՔ-8",
+    "old": 1490,
+    "new": 1040,
     "pct": 30,
     "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182466.png",
-    "url": "https://yerevan-city.am/shop/product-details/197219",
-    "key": "Yerevan City|id:197219|1550|1080"
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179221.png",
+    "url": "https://yerevan-city.am/shop/product-details/195414",
+    "key": "Yerevan City|id:195414|1490|1040"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Փափուկ խաղալիք «Գնդակ» 4հտ 444",
+    "old": 1490,
+    "new": 1040,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178950.png",
+    "url": "https://yerevan-city.am/shop/product-details/195138",
+    "key": "Yerevan City|id:195138|1490|1040"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-29T15:46:19.185123+04:00",
+ "last_publish": "2026-12-29T16:03:03.595607+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13460,9 +13496,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 94,
+ "city_page": 95,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-29 15:3"
+ "last_slot": "2026-12-29 16:0"
 }
