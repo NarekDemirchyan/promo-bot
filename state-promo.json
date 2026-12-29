@@ -13323,7 +13323,15 @@
    "Yerevan City|id:129272|2190|295": "2027-02-27",
    "Yerevan City|id:54922|2190|1290": "2027-02-27",
    "Yerevan City|id:194203|2190|1590": "2027-02-27",
-   "Yerevan City|id:7880|2190|1980": "2027-02-27"
+   "Yerevan City|id:7880|2190|1980": "2027-02-27",
+   "Yerevan City|id:197759|2150|1500": "2027-02-27",
+   "Yerevan City|id:197516|2150|1500": "2027-02-27",
+   "Yerevan City|id:197427|2150|1500": "2027-02-27",
+   "Yerevan City|id:197419|2150|1500": "2027-02-27",
+   "Yerevan City|id:197235|2150|1500": "2027-02-27",
+   "Yerevan City|id:197234|2150|1500": "2027-02-27",
+   "Yerevan City|id:197233|2150|1500": "2027-02-27",
+   "Yerevan City|id:197232|2150|1500": "2027-02-27"
   }
  },
  "queues": {
@@ -13331,119 +13339,97 @@
   "Yerevan City": [
    {
     "store": "Yerevan City",
-    "title": "Մոտոցիկլ իներցիոն «Սիթի» 1:20 661-061Դ",
-    "old": 2250,
-    "new": 1570,
+    "title": "Հերոսների հավաքածու «Էվենջրս» 3099-16",
+    "old": 2150,
+    "new": 1500,
     "pct": 30,
     "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183069.png",
-    "url": "https://yerevan-city.am/shop/product-details/197815",
-    "key": "Yerevan City|id:197815|2250|1570"
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183005.png",
+    "url": "https://yerevan-city.am/shop/product-details/197759",
+    "key": "Yerevan City|id:197759|2150|1500"
    },
    {
     "store": "Yerevan City",
-    "title": "Մոտոցիկլ իներցիոն «Ռազմական» 1:20 661-059Դ",
-    "old": 2250,
-    "new": 1570,
+    "title": "Ավտոմեքենաների հավաքածու, մետաղ. 1:64 6հտ",
+    "old": 2150,
+    "new": 1500,
     "pct": 30,
     "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183072.png",
-    "url": "https://yerevan-city.am/shop/product-details/197818",
-    "key": "Yerevan City|id:197818|2250|1570"
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182767.png",
+    "url": "https://yerevan-city.am/shop/product-details/197516",
+    "key": "Yerevan City|id:197516|2150|1500"
    },
    {
     "store": "Yerevan City",
-    "title": "Շոկ.սալիկ «Միլկա» կարամել-ամբ․անտ․ընկույզ 300գր",
-    "old": 2190,
-    "new": 1750,
-    "pct": 20,
+    "title": "Խոհանոցային տեխնիկա+մթերք ՖԴ20253-6",
+    "old": 2150,
+    "new": 1500,
+    "pct": 30,
     "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1154230.png",
-    "url": "https://yerevan-city.am/shop/product-details/153657",
-    "key": "Yerevan City|id:153657|2190|1750"
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182680.png",
+    "url": "https://yerevan-city.am/shop/product-details/197427",
+    "key": "Yerevan City|id:197427|2150|1500"
    },
    {
     "store": "Yerevan City",
-    "title": "Շոկոլադե սալիկ «Միլկա» գետնանուշ և կարամել 270գր",
-    "old": 2190,
-    "new": 1750,
-    "pct": 20,
+    "title": "Խոհանոցային տեխնիկա+մթերք 622-6",
+    "old": 2150,
+    "new": 1500,
+    "pct": 30,
     "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1121525.png",
-    "url": "https://yerevan-city.am/shop/product-details/79245",
-    "key": "Yerevan City|id:79245|2190|1750"
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182672.png",
+    "url": "https://yerevan-city.am/shop/product-details/197419",
+    "key": "Yerevan City|id:197419|2150|1500"
    },
    {
     "store": "Yerevan City",
-    "title": "Նրբերշիկ կաթնային հնդկահավի «Ինդի Լայտ» 440գր",
-    "old": 2190,
-    "new": 295,
-    "pct": 87,
+    "title": "Փազլ մագնիսով «Կենդանիներ» 47կտոր",
+    "old": 2150,
+    "new": 1500,
+    "pct": 30,
     "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1148106.png",
-    "url": "https://yerevan-city.am/shop/product-details/128259",
-    "key": "Yerevan City|id:128259|2190|295"
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182487.png",
+    "url": "https://yerevan-city.am/shop/product-details/197235",
+    "key": "Yerevan City|id:197235|2150|1500"
    },
    {
     "store": "Yerevan City",
-    "title": "Նրբերշիկ սերուցքային հնդկահավի «Ինդի Լայտ» 440գր",
-    "old": 2190,
-    "new": 295,
-    "pct": 87,
+    "title": "Փազլ մագնիսով «Դինոզավրեր» 36կտոր",
+    "old": 2150,
+    "new": 1500,
+    "pct": 30,
     "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1149050.png",
-    "url": "https://yerevan-city.am/shop/product-details/129259",
-    "key": "Yerevan City|id:129259|2190|295"
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182486.png",
+    "url": "https://yerevan-city.am/shop/product-details/197234",
+    "key": "Yerevan City|id:197234|2150|1500"
    },
    {
     "store": "Yerevan City",
-    "title": "Նրբերշիկ պանրով, հնդկահավի «Ինդի Լայտ» 440գր",
-    "old": 2190,
-    "new": 295,
-    "pct": 87,
+    "title": "Փազլ մագնիսով «Աղջկա հագուստ» 81կտոր",
+    "old": 2150,
+    "new": 1500,
+    "pct": 30,
     "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1149046.png",
-    "url": "https://yerevan-city.am/shop/product-details/129272",
-    "key": "Yerevan City|id:129272|2190|295"
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182485.png",
+    "url": "https://yerevan-city.am/shop/product-details/197233",
+    "key": "Yerevan City|id:197233|2150|1500"
    },
    {
     "store": "Yerevan City",
-    "title": "Երկարացման լար «Յաուեյթայ» 3 վարդակով 3մ",
-    "old": 2190,
-    "new": 1290,
-    "pct": 41,
+    "title": "Փազլ մագնիսով «Աղջկա հագուստ» 51կտոր",
+    "old": 2150,
+    "new": 1500,
+    "pct": 30,
     "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1109113.png",
-    "url": "https://yerevan-city.am/shop/product-details/54922",
-    "key": "Yerevan City|id:54922|2190|1290"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Աղաման ակրիլից տակդիրով «Շենգյա» 2հտ Ֆ4000",
-    "old": 2190,
-    "new": 1590,
-    "pct": 27,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177974.png",
-    "url": "https://yerevan-city.am/shop/product-details/194203",
-    "key": "Yerevan City|id:194203|2190|1590"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Մարինացված վարունգ «Լուտիկ» մանր 3-6սմ 1415մլ",
-    "old": 2190,
-    "new": 1980,
-    "pct": 10,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1048638.png",
-    "url": "https://yerevan-city.am/shop/product-details/7880",
-    "key": "Yerevan City|id:7880|2190|1980"
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182484.png",
+    "url": "https://yerevan-city.am/shop/product-details/197232",
+    "key": "Yerevan City|id:197232|2150|1500"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-29T10:21:25.878531+04:00",
+ "last_publish": "2026-12-29T10:32:38.052906+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13452,9 +13438,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 72,
+ "city_page": 73,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-29 10:1"
+ "last_slot": "2026-12-29 10:2"
 }
