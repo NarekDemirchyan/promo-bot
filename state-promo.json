@@ -13189,122 +13189,17 @@
    "Yerevan City|id:195421|3190|2230": "2027-02-27",
    "Yerevan City|id:195127|3190|2230": "2027-02-27",
    "Yerevan City|id:194114|3190|2230": "2027-02-27",
-   "Yerevan City|id:173977|3190|2230": "2027-02-27"
+   "Yerevan City|id:173977|3190|2230": "2027-02-27",
+   "Yerevan City|id:193648|3150|2520": "2027-02-27",
+   "Yerevan City|id:193649|3150|2520": "2027-02-27",
+   "Yerevan City|id:193655|3150|2520": "2027-02-27",
+   "Yerevan City|id:197529|3150|2200": "2027-02-27",
+   "Yerevan City|id:197760|3150|2200": "2027-02-27"
   }
  },
  "queues": {
   "SAS": [],
   "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Խոհանոցային տեխնիկա+մթերք ԼՍ8280Ց",
-    "old": 3650,
-    "new": 2550,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182397.png",
-    "url": "https://yerevan-city.am/shop/product-details/197145",
-    "key": "Yerevan City|id:197145|3650|2550"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Խոհանոցային կշեռք «Դ.Հոմ» բամբուկ 5կգ ՍՍ065",
-    "old": 3590,
-    "new": 2870,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167323.png",
-    "url": "https://yerevan-city.am/shop/product-details/173726",
-    "key": "Yerevan City|id:173726|3590|2870"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Երաժշտական բարձրախոս ՎՍ858",
-    "old": 3590,
-    "new": 2510,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178866.png",
-    "url": "https://yerevan-city.am/shop/product-details/195066",
-    "key": "Yerevan City|id:195066|3590|2510"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հյութի բաժակներ «Սթանինգ» 550մլ 6հտ ՅՖԳ-40",
-    "old": 3590,
-    "new": 2590,
-    "pct": 28,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179131.png",
-    "url": "https://yerevan-city.am/shop/product-details/195327",
-    "key": "Yerevan City|id:195327|3590|2590"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հյութի բաժակներ «Սթանինգ» 500մլ 6հտ ՕՋ/ՅՖԳ-27",
-    "old": 3590,
-    "new": 2750,
-    "pct": 23,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1179136.png",
-    "url": "https://yerevan-city.am/shop/product-details/195332",
-    "key": "Yerevan City|id:195332|3590|2750"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Էլեկտրական սրճեփ «Սփիդա» ապ. 0.6լ 600Վտ ՄԱ1634",
-    "old": 3590,
-    "new": 2870,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182248.png",
-    "url": "https://yerevan-city.am/shop/product-details/197006",
-    "key": "Yerevan City|id:197006|3590|2870"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կոնստրուկտոր մագնիսական ԲԼԿ3008/9/10/11",
-    "old": 3590,
-    "new": 2510,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182418.png",
-    "url": "https://yerevan-city.am/shop/product-details/197167",
-    "key": "Yerevan City|id:197167|3590|2510"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ուղղաթիռ+տանկ իներցիոն «Ռազմական» 1:20 661-019Ֆ",
-    "old": 3590,
-    "new": 2510,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183092.png",
-    "url": "https://yerevan-city.am/shop/product-details/197834",
-    "key": "Yerevan City|id:197834|3590|2510"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ուղղաթիռ+տանկ իներցիոն «Ոստիկանական» 1:20 661-018Ֆ",
-    "old": 3590,
-    "new": 2510,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183093.png",
-    "url": "https://yerevan-city.am/shop/product-details/197839",
-    "key": "Yerevan City|id:197839|3590|2510"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Թերմոսանր «Սոնիֆեր» 40Վտ",
-    "old": 3550,
-    "new": 2840,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177359.png",
-    "url": "https://yerevan-city.am/shop/product-details/193606",
-    "key": "Yerevan City|id:193606|3550|2840"
-   },
    {
     "store": "Yerevan City",
     "title": "Ավտոմեքենա հեռակառավարումով 6622Ա",
@@ -13711,12 +13606,67 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167572.png",
     "url": "https://yerevan-city.am/shop/product-details/173977",
     "key": "Yerevan City|id:173977|3190|2230"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Խոհանոցային կշեռք «Սոնիֆեր» 2գր-5կգ",
+    "old": 3150,
+    "new": 2520,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177406.png",
+    "url": "https://yerevan-city.am/shop/product-details/193648",
+    "key": "Yerevan City|id:193648|3150|2520"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Խոհանոցային կշեռք տարայով «Սոնիֆեր» 2գր-5կգ",
+    "old": 3150,
+    "new": 2520,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177407.png",
+    "url": "https://yerevan-city.am/shop/product-details/193649",
+    "key": "Yerevan City|id:193649|3150|2520"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հատակի կշեռք «Սոնիֆեր» 180կգ",
+    "old": 3150,
+    "new": 2520,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177412.png",
+    "url": "https://yerevan-city.am/shop/product-details/193655",
+    "key": "Yerevan City|id:193655|3150|2520"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մեքենատար+2շին.մեքենա մետաղ. իներցիոն ՏՆ-1320",
+    "old": 3150,
+    "new": 2200,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182782.png",
+    "url": "https://yerevan-city.am/shop/product-details/197529",
+    "key": "Yerevan City|id:197529|3150|2200"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հերոսների հավաքածու «Էվենջրս» 3099-18",
+    "old": 3150,
+    "new": 2200,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183006.png",
+    "url": "https://yerevan-city.am/shop/product-details/197760",
+    "key": "Yerevan City|id:197760|3150|2200"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-29T04:47:31.217850+04:00",
+ "last_publish": "2026-12-29T05:01:59.226952+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13725,9 +13675,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 49,
+ "city_page": 50,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-29 04:3"
+ "last_slot": "2026-12-29 05:0"
 }
