@@ -13331,105 +13331,17 @@
    "Yerevan City|id:197235|2150|1500": "2027-02-27",
    "Yerevan City|id:197234|2150|1500": "2027-02-27",
    "Yerevan City|id:197233|2150|1500": "2027-02-27",
-   "Yerevan City|id:197232|2150|1500": "2027-02-27"
+   "Yerevan City|id:197232|2150|1500": "2027-02-27",
+   "Yerevan City|id:63619|2140|1350": "2027-02-27"
   }
  },
  "queues": {
   "SAS": [],
-  "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Հերոսների հավաքածու «Էվենջրս» 3099-16",
-    "old": 2150,
-    "new": 1500,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183005.png",
-    "url": "https://yerevan-city.am/shop/product-details/197759",
-    "key": "Yerevan City|id:197759|2150|1500"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ավտոմեքենաների հավաքածու, մետաղ. 1:64 6հտ",
-    "old": 2150,
-    "new": 1500,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182767.png",
-    "url": "https://yerevan-city.am/shop/product-details/197516",
-    "key": "Yerevan City|id:197516|2150|1500"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Խոհանոցային տեխնիկա+մթերք ՖԴ20253-6",
-    "old": 2150,
-    "new": 1500,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182680.png",
-    "url": "https://yerevan-city.am/shop/product-details/197427",
-    "key": "Yerevan City|id:197427|2150|1500"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Խոհանոցային տեխնիկա+մթերք 622-6",
-    "old": 2150,
-    "new": 1500,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182672.png",
-    "url": "https://yerevan-city.am/shop/product-details/197419",
-    "key": "Yerevan City|id:197419|2150|1500"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Փազլ մագնիսով «Կենդանիներ» 47կտոր",
-    "old": 2150,
-    "new": 1500,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182487.png",
-    "url": "https://yerevan-city.am/shop/product-details/197235",
-    "key": "Yerevan City|id:197235|2150|1500"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Փազլ մագնիսով «Դինոզավրեր» 36կտոր",
-    "old": 2150,
-    "new": 1500,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182486.png",
-    "url": "https://yerevan-city.am/shop/product-details/197234",
-    "key": "Yerevan City|id:197234|2150|1500"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Փազլ մագնիսով «Աղջկա հագուստ» 81կտոր",
-    "old": 2150,
-    "new": 1500,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182485.png",
-    "url": "https://yerevan-city.am/shop/product-details/197233",
-    "key": "Yerevan City|id:197233|2150|1500"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Փազլ մագնիսով «Աղջկա հագուստ» 51կտոր",
-    "old": 2150,
-    "new": 1500,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182484.png",
-    "url": "https://yerevan-city.am/shop/product-details/197232",
-    "key": "Yerevan City|id:197232|2150|1500"
-   }
-  ]
+  "Yerevan City": []
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-29T10:32:38.052906+04:00",
+ "last_publish": "2026-12-29T10:47:21.230159+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13438,9 +13350,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 73,
+ "city_page": 74,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-29 10:2"
+ "last_slot": "2026-12-29 10:3"
 }
