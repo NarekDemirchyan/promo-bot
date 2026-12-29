@@ -13381,36 +13381,12 @@
    "Yerevan City|id:196867|1790|1250": "2027-02-27",
    "Yerevan City|id:194290|1790|1350": "2027-02-27",
    "Yerevan City|id:194269|1790|1350": "2027-02-27",
-   "Yerevan City|id:176651|1790|1250": "2027-02-27"
+   "Yerevan City|id:176651|1790|1250": "2027-02-27",
+   "Yerevan City|id:155205|1790|1390": "2027-02-27"
   }
  },
  "queues": {
-  "SAS": [
-   {
-    "store": "SAS",
-    "title": "Գինի սպիտակ «Քոթոթ Ոսկեհատ» 0.75լ",
-    "old": 6790,
-    "new": 5790,
-    "pct": 15,
-    "until": "08.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/armyanskoe_vino/29087/",
-    "unit": "",
-    "key": "SAS|id:29087|6790|5790"
-   },
-   {
-    "store": "SAS",
-    "title": "Գինի կարմիր «Քոթոթ Արենի» 0.75լ",
-    "old": 6790,
-    "new": 5290,
-    "pct": 22,
-    "until": "08.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/378/642/6426163844938570.webp",
-    "url": "https://www.sas.am/catalog/armyanskoe_vino/29086/",
-    "unit": "",
-    "key": "SAS|id:29086|6790|5290"
-   }
-  ],
+  "SAS": [],
   "Yerevan City": [
    {
     "store": "Yerevan City",
@@ -13510,12 +13486,23 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170287.png",
     "url": "https://yerevan-city.am/shop/product-details/176651",
     "key": "Yerevan City|id:176651|1790|1250"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Չիպս «Լեյս» վարունգ 90գր",
+    "old": 1790,
+    "new": 1390,
+    "pct": 22,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1154618.png",
+    "url": "https://yerevan-city.am/shop/product-details/155205",
+    "key": "Yerevan City|id:155205|1790|1390"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-29T13:32:38.928854+04:00",
+ "last_publish": "2026-12-29T13:47:29.450780+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13524,9 +13511,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 85,
+ "city_page": 86,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-29 13:2"
+ "last_slot": "2026-12-29 13:3"
 }
