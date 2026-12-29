@@ -4674,7 +4674,9 @@
    "SAS|id:6677|18700|17750": "2027-01-03",
    "SAS|id:80323|2290|1120": "2027-01-14",
    "SAS|id:30512|2090|1850": "2027-01-03",
-   "SAS|id:30503|2090|1790": "2027-01-03"
+   "SAS|id:30503|2090|1790": "2027-01-03",
+   "SAS|id:986846|36900|33900": "2027-01-03",
+   "SAS|id:983977|1850|1220": "2027-01-18"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -13314,7 +13316,14 @@
    "Yerevan City|id:197420|2250|1570": "2027-02-27",
    "Yerevan City|id:197815|2250|1570": "2027-02-27",
    "Yerevan City|id:197818|2250|1570": "2027-02-27",
-   "Yerevan City|id:153657|2190|1750": "2027-02-27"
+   "Yerevan City|id:153657|2190|1750": "2027-02-27",
+   "Yerevan City|id:79245|2190|1750": "2027-02-27",
+   "Yerevan City|id:128259|2190|295": "2027-02-27",
+   "Yerevan City|id:129259|2190|295": "2027-02-27",
+   "Yerevan City|id:129272|2190|295": "2027-02-27",
+   "Yerevan City|id:54922|2190|1290": "2027-02-27",
+   "Yerevan City|id:194203|2190|1590": "2027-02-27",
+   "Yerevan City|id:7880|2190|1980": "2027-02-27"
   }
  },
  "queues": {
@@ -13352,12 +13361,89 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1154230.png",
     "url": "https://yerevan-city.am/shop/product-details/153657",
     "key": "Yerevan City|id:153657|2190|1750"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Շոկոլադե սալիկ «Միլկա» գետնանուշ և կարամել 270գր",
+    "old": 2190,
+    "new": 1750,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1121525.png",
+    "url": "https://yerevan-city.am/shop/product-details/79245",
+    "key": "Yerevan City|id:79245|2190|1750"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Նրբերշիկ կաթնային հնդկահավի «Ինդի Լայտ» 440գր",
+    "old": 2190,
+    "new": 295,
+    "pct": 87,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1148106.png",
+    "url": "https://yerevan-city.am/shop/product-details/128259",
+    "key": "Yerevan City|id:128259|2190|295"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Նրբերշիկ սերուցքային հնդկահավի «Ինդի Լայտ» 440գր",
+    "old": 2190,
+    "new": 295,
+    "pct": 87,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1149050.png",
+    "url": "https://yerevan-city.am/shop/product-details/129259",
+    "key": "Yerevan City|id:129259|2190|295"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Նրբերշիկ պանրով, հնդկահավի «Ինդի Լայտ» 440գր",
+    "old": 2190,
+    "new": 295,
+    "pct": 87,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1149046.png",
+    "url": "https://yerevan-city.am/shop/product-details/129272",
+    "key": "Yerevan City|id:129272|2190|295"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Երկարացման լար «Յաուեյթայ» 3 վարդակով 3մ",
+    "old": 2190,
+    "new": 1290,
+    "pct": 41,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1109113.png",
+    "url": "https://yerevan-city.am/shop/product-details/54922",
+    "key": "Yerevan City|id:54922|2190|1290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Աղաման ակրիլից տակդիրով «Շենգյա» 2հտ Ֆ4000",
+    "old": 2190,
+    "new": 1590,
+    "pct": 27,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177974.png",
+    "url": "https://yerevan-city.am/shop/product-details/194203",
+    "key": "Yerevan City|id:194203|2190|1590"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Մարինացված վարունգ «Լուտիկ» մանր 3-6սմ 1415մլ",
+    "old": 2190,
+    "new": 1980,
+    "pct": 10,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1048638.png",
+    "url": "https://yerevan-city.am/shop/product-details/7880",
+    "key": "Yerevan City|id:7880|2190|1980"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-29T10:02:41.090268+04:00",
+ "last_publish": "2026-12-29T10:21:25.878531+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13366,9 +13452,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 71,
+ "city_page": 72,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-29 10:0"
+ "last_slot": "2026-12-29 10:1"
 }
