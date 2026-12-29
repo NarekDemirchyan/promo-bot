@@ -4736,7 +4736,10 @@
    "SAS|id:853728|640|490": "2027-01-03",
    "SAS|id:135777|750|670": "2027-01-08",
    "SAS|id:86202|5290|4150": "2027-01-03",
-   "SAS|id:20208|2070|1370": "2027-01-07"
+   "SAS|id:20208|2070|1370": "2027-01-07",
+   "SAS|id:879107|6790|5690": "2027-01-03",
+   "SAS|id:792766|1590|1490": "2027-01-11",
+   "SAS|id:7491|1040|930": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -13539,16 +13542,55 @@
    "Yerevan City|id:193293|1060|930": "2027-02-27",
    "Yerevan City|id:169978|1050|690": "2027-02-27",
    "Yerevan City|id:174899|1030|890": "2027-02-27",
-   "Yerevan City|id:92667|1030|890": "2027-02-27"
+   "Yerevan City|id:92667|1030|890": "2027-02-27",
+   "Yerevan City|id:196925|990|690": "2027-02-27",
+   "Yerevan City|id:198451|990|495": "2027-02-27"
   }
  },
  "queues": {
-  "SAS": [],
+  "SAS": [
+   {
+    "store": "SAS",
+    "title": "Փրփրուն գինի «Astoria Prosecco Rose DOC Butterfly» 0.75լ",
+    "old": 6790,
+    "new": 5690,
+    "pct": 16,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/shampanskoe_igristoe_vino/879107/",
+    "unit": "",
+    "key": "SAS|id:879107|6790|5690"
+   },
+   {
+    "store": "SAS",
+    "title": "Գինի կարմիր «Նարդվան» 0.75լ",
+    "old": 1590,
+    "new": 1490,
+    "pct": 6,
+    "until": "08.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/armyanskoe_vino/792766/",
+    "unit": "",
+    "key": "SAS|id:792766|1590|1490"
+   },
+   {
+    "store": "SAS",
+    "title": "Տոմատի մածուկ «ԱՊԳ» 1020գ",
+    "old": 1040,
+    "new": 930,
+    "pct": 11,
+    "until": "31.12.2026",
+    "img": "",
+    "url": "https://www.sas.am/catalog/pasta_tomatnaya/7491/",
+    "unit": "",
+    "key": "SAS|id:7491|1040|930"
+   }
+  ],
   "Yerevan City": []
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-29T22:32:37.216197+04:00",
+ "last_publish": "2026-12-29T23:04:50.034859+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13557,9 +13599,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 123,
+ "city_page": 124,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-29 22:2"
+ "last_slot": "2026-12-29 23:0"
 }
