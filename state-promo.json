@@ -13454,100 +13454,11 @@
  },
  "queues": {
   "SAS": [],
-  "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Ամենագնաց իներցիոն «Մոնստր» ՋՄ666-204",
-    "old": 1450,
-    "new": 1010,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183075.png",
-    "url": "https://yerevan-city.am/shop/product-details/197821",
-    "key": "Yerevan City|id:197821|1450|1010"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ամենագնաց իներցիոն «Մոնստր» ՋՄ666-205",
-    "old": 1450,
-    "new": 1010,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183074.png",
-    "url": "https://yerevan-city.am/shop/product-details/197820",
-    "key": "Yerevan City|id:197820|1450|1010"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ամենագնաց իներցիոն «Մոնստր» ՋՄ666-206",
-    "old": 1450,
-    "new": 1010,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183073.png",
-    "url": "https://yerevan-city.am/shop/product-details/197819",
-    "key": "Yerevan City|id:197819|1450|1010"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Բարձրախոս Ֆ06",
-    "old": 1450,
-    "new": 1010,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183033.png",
-    "url": "https://yerevan-city.am/shop/product-details/197781",
-    "key": "Yerevan City|id:197781|1450|1010"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ատրճանակ փամփուշտներով ԲԴ-01",
-    "old": 1450,
-    "new": 1010,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183028.png",
-    "url": "https://yerevan-city.am/shop/product-details/197779",
-    "key": "Yerevan City|id:197779|1450|1010"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Կոնստրուկտոր մագնիսական 21կտոր ՏԴ10",
-    "old": 1450,
-    "new": 1010,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182190.png",
-    "url": "https://yerevan-city.am/shop/product-details/196940",
-    "key": "Yerevan City|id:196940|1450|1010"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Ավտոմեքենա կոլեկցիոն 1:32 182-4Ա",
-    "old": 1450,
-    "new": 1010,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182144.png",
-    "url": "https://yerevan-city.am/shop/product-details/196895",
-    "key": "Yerevan City|id:196895|1450|1010"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հոլ 860",
-    "old": 1450,
-    "new": 1010,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1009691.png",
-    "url": "https://yerevan-city.am/shop/product-details/47570",
-    "key": "Yerevan City|id:47570|1450|1010"
-   }
-  ]
+  "Yerevan City": []
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-29T16:49:25.763793+04:00",
+ "last_publish": "2026-12-29T17:02:49.006364+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13556,9 +13467,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 99,
+ "city_page": 100,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-29 16:3"
+ "last_slot": "2026-12-29 17:0"
 }
