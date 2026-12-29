@@ -13545,28 +13545,18 @@
    "Yerevan City|id:92667|1030|890": "2027-02-27",
    "Yerevan City|id:196925|990|690": "2027-02-27",
    "Yerevan City|id:198451|990|495": "2027-02-27",
-   "Yerevan City|id:181119|990|860": "2027-02-27"
+   "Yerevan City|id:181119|990|860": "2027-02-27",
+   "Yerevan City|id:73174|990|495": "2027-02-27",
+   "Yerevan City|id:54960|990|790": "2027-02-27"
   }
  },
  "queues": {
   "SAS": [],
-  "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Չիզքեյք «Պաստուխով» դասական 45գր",
-    "old": 990,
-    "new": 860,
-    "pct": 13,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1174845.png",
-    "url": "https://yerevan-city.am/shop/product-details/181119",
-    "key": "Yerevan City|id:181119|990|860"
-   }
-  ]
+  "Yerevan City": []
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-29T23:17:15.871426+04:00",
+ "last_publish": "2026-12-29T23:32:52.451935+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13575,9 +13565,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 125,
+ "city_page": 126,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-29 23:1"
+ "last_slot": "2026-12-29 23:2"
 }
