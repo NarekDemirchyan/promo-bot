@@ -4742,7 +4742,9 @@
    "SAS|id:7491|1040|930": "2027-01-03",
    "SAS|id:975033|870|490": "2027-01-18",
    "SAS|id:974624|990|690": "2027-01-18",
-   "SAS|id:173906|390|280": "2027-01-03"
+   "SAS|id:173906|390|280": "2027-01-03",
+   "SAS|id:974200|1150|470": "2027-01-08",
+   "SAS|id:974199|1150|470": "2027-01-08"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -13559,7 +13561,32 @@
   }
  },
  "queues": {
-  "SAS": [],
+  "SAS": [
+   {
+    "store": "SAS",
+    "title": "Յոգուրտ սպիտակուցային ելակով «Ehrmann Hyper Strawberry» , յուղայնությունը՝ 0.4",
+    "old": 1150,
+    "new": 470,
+    "pct": 59,
+    "until": "05.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/yogurt_puding/974200/",
+    "unit": "",
+    "key": "SAS|id:974200|1150|470"
+   },
+   {
+    "store": "SAS",
+    "title": "Յոգուրտ սպիտակուցային մանգոյով «Ehrmann Hyper Mango» , յուղայնությունը՝ 0.4",
+    "old": 1150,
+    "new": 470,
+    "pct": 59,
+    "until": "05.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/yogurt_puding/974199/",
+    "unit": "",
+    "key": "SAS|id:974199|1150|470"
+   }
+  ],
   "Yerevan City": []
  },
  "seeded": true,
@@ -13573,7 +13600,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 140,
+ "city_page": 141,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
