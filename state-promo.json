@@ -13563,23 +13563,11 @@
  },
  "queues": {
   "SAS": [],
-  "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Կաթնաշոռ «Մինսկայա մարկա» 5% 350գր",
-    "old": 820,
-    "new": 410,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1131144.png",
-    "url": "https://yerevan-city.am/shop/product-details/94427",
-    "key": "Yerevan City|id:94427|820|410"
-   }
-  ]
+  "Yerevan City": []
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-30T03:17:25.906191+04:00",
+ "last_publish": "2026-12-30T03:32:40.948678+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13588,9 +13576,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 142,
+ "city_page": 143,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-30 03:1"
+ "last_slot": "2026-12-30 03:2"
 }
