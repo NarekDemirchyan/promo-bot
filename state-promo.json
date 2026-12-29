@@ -13362,131 +13362,24 @@
    "Yerevan City|id:197218|1890|1320": "2027-02-27",
    "Yerevan City|id:193196|1890|1320": "2027-02-27",
    "Yerevan City|id:867|1890|1490": "2027-02-27",
-   "Yerevan City|id:194409|1870|1290": "2027-02-27"
+   "Yerevan City|id:194409|1870|1290": "2027-02-27",
+   "Yerevan City|id:197761|1850|1290": "2027-02-27",
+   "Yerevan City|id:197590|1850|1290": "2027-02-27",
+   "Yerevan City|id:197570|1850|1290": "2027-02-27",
+   "Yerevan City|id:197492|1850|1290": "2027-02-27",
+   "Yerevan City|id:197138|1850|1290": "2027-02-27",
+   "Yerevan City|id:196920|1850|1290": "2027-02-27",
+   "Yerevan City|id:195113|1850|1290": "2027-02-27",
+   "Yerevan City|id:195067|1850|1290": "2027-02-27",
+   "Yerevan City|id:191852|1850|1290": "2027-02-27",
+   "Yerevan City|id:128559|1850|550": "2027-02-27",
+   "Yerevan City|id:99801|1850|550": "2027-02-27",
+   "Yerevan City|id:24662|1850|550": "2027-02-27",
+   "Yerevan City|id:24578|1850|550": "2027-02-27"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Շոկոլադե կոնֆետների հավաքածու «Սոնուար Էքսկլյուզիվ» 220գ",
-    "old": 3990,
-    "new": 3190,
-    "pct": 20,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/nabory_konfet/745720/",
-    "unit": "",
-    "key": "SAS|id:745720|3990|3190"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 5990,
-    "new": 4190,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/874385/",
-    "unit": "",
-    "key": "SAS|id:874385|5990|4190"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 1750,
-    "new": 870,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/874356/",
-    "unit": "",
-    "key": "SAS|id:874356|1750|870"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա նվերի փաթեթավորման թուղթ 1 հատ",
-    "old": 1350,
-    "new": 670,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/podarochnye_aksessuary/853753/",
-    "unit": "",
-    "key": "SAS|id:853753|1350|670"
-   },
-   {
-    "store": "SAS",
-    "title": "Կոնյակ «Քոչարի 10*» 0.5լ",
-    "old": 13500,
-    "new": 6750,
-    "pct": 50,
-    "until": "08.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/armyanskiy_konyak/724819/",
-    "unit": "",
-    "key": "SAS|id:724819|13500|6750"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք «Goodwill» 1 հատ",
-    "old": 2750,
-    "new": 1370,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/676012/",
-    "unit": "",
-    "key": "SAS|id:676012|2750|1370"
-   },
-   {
-    "store": "SAS",
-    "title": "Փրփրուն գինի «Blue nun» 0.75լ",
-    "old": 8590,
-    "new": 7590,
-    "pct": 12,
-    "until": "08.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/shampanskoe_igristoe_vino/604866/",
-    "unit": "",
-    "key": "SAS|id:604866|8590|7590"
-   },
-   {
-    "store": "SAS",
-    "title": "Սուրճ լուծվող «Nescafe Gold» 47.5գ",
-    "old": 1880,
-    "new": 1420,
-    "pct": 24,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/rastvorimyy_kofe/83284/",
-    "unit": "",
-    "key": "SAS|id:83284|1880|1420"
-   },
-   {
-    "store": "SAS",
-    "title": "Օղի «Царская Золотая» 0.7լ",
-    "old": 11200,
-    "new": 10590,
-    "pct": 5,
-    "until": "08.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/importnoe/33416/",
-    "unit": "",
-    "key": "SAS|id:33416|11200|10590"
-   },
-   {
-    "store": "SAS",
-    "title": "Օղի «Царская Золотая» 0.5լ",
-    "old": 8360,
-    "new": 7890,
-    "pct": 6,
-    "until": "08.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/importnoe/33415/",
-    "unit": "",
-    "key": "SAS|id:33415|8360|7890"
-   },
    {
     "store": "SAS",
     "title": "Գինի սպիտակ «Քոթոթ Ոսկեհատ» 0.75լ",
@@ -13512,11 +13405,155 @@
     "key": "SAS|id:29086|6790|5290"
    }
   ],
-  "Yerevan City": []
+  "Yerevan City": [
+   {
+    "store": "Yerevan City",
+    "title": "Տիկնիկ «Ֆեյշն գիրլս»",
+    "old": 1850,
+    "new": 1290,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183009.png",
+    "url": "https://yerevan-city.am/shop/product-details/197761",
+    "key": "Yerevan City|id:197761|1850|1290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Բժշկական կլինիկա 23Ց",
+    "old": 1850,
+    "new": 1290,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182844.png",
+    "url": "https://yerevan-city.am/shop/product-details/197590",
+    "key": "Yerevan City|id:197590|1850|1290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ատրճանակ սպունգանման գնդիկ.փամփուշտ. ԱԿ-47 Լ7789",
+    "old": 1850,
+    "new": 1290,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182829.png",
+    "url": "https://yerevan-city.am/shop/product-details/197570",
+    "key": "Yerevan City|id:197570|1850|1290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ատրճանակ սպունգանման գնդիկ.փամփուշտ. Մ416 Լ7790",
+    "old": 1850,
+    "new": 1290,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182743.png",
+    "url": "https://yerevan-city.am/shop/product-details/197492",
+    "key": "Yerevan City|id:197492|1850|1290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Լոգասենյակի հավաքածու նապաստակով ԸՑ-62/ԸՔԼՏ-2",
+    "old": 1850,
+    "new": 1290,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182389.png",
+    "url": "https://yerevan-city.am/shop/product-details/197138",
+    "key": "Yerevan City|id:197138|1850|1290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ավտոմեքենա իներցիոն",
+    "old": 1850,
+    "new": 1290,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182169.png",
+    "url": "https://yerevan-city.am/shop/product-details/196920",
+    "key": "Yerevan City|id:196920|1850|1290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Դաշնամուր «Առյուծ» 856-45",
+    "old": 1850,
+    "new": 1290,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178918.png",
+    "url": "https://yerevan-city.am/shop/product-details/195113",
+    "key": "Yerevan City|id:195113|1850|1290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հավաքածու աղջ.համար «Դրամարկղ» 6686/777-19",
+    "old": 1850,
+    "new": 1290,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178867.png",
+    "url": "https://yerevan-city.am/shop/product-details/195067",
+    "key": "Yerevan City|id:195067|1850|1290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Երաժշտ.խաղալիք «Շնաձուկ» 777-39",
+    "old": 1850,
+    "new": 1290,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175577.png",
+    "url": "https://yerevan-city.am/shop/product-details/191852",
+    "key": "Yerevan City|id:191852|1850|1290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա լույսեր դեղին, երկարացվող 100լեդ 10մ",
+    "old": 1850,
+    "new": 550,
+    "pct": 70,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1148365.png",
+    "url": "https://yerevan-city.am/shop/product-details/128559",
+    "key": "Yerevan City|id:128559|1850|550"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա լույսեր սպիտակ, տաք լույս, երկարացվող 100լեդ 10մ",
+    "old": 1850,
+    "new": 550,
+    "pct": 70,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1058774.png",
+    "url": "https://yerevan-city.am/shop/product-details/99801",
+    "key": "Yerevan City|id:99801|1850|550"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա լույսեր սպիտակ, երկարացվող 100լեդ 10մ",
+    "old": 1850,
+    "new": 550,
+    "pct": 70,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1004437.png",
+    "url": "https://yerevan-city.am/shop/product-details/24662",
+    "key": "Yerevan City|id:24662|1850|550"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ամանորյա լույսեր բազմերանգ, երկարացվող 100լեդ 10մ",
+    "old": 1850,
+    "new": 550,
+    "pct": 70,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1012441.png",
+    "url": "https://yerevan-city.am/shop/product-details/24578",
+    "key": "Yerevan City|id:24578|1850|550"
+   }
+  ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-29T13:04:47.242876+04:00",
+ "last_publish": "2026-12-29T13:17:39.340683+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13525,9 +13562,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 83,
+ "city_page": 84,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-29 13:0"
+ "last_slot": "2026-12-29 13:1"
 }
