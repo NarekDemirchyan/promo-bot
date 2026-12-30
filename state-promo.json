@@ -13645,61 +13645,20 @@
    "Yerevan City|id:101155|39950|29499": "2027-02-28",
    "Yerevan City|id:198362|33790|28988": "2027-02-28",
    "Yerevan City|id:193639|32990|26389": "2027-02-28",
-   "Yerevan City|id:193640|29990|23989": "2027-02-28"
+   "Yerevan City|id:193640|29990|23989": "2027-02-28",
+   "Yerevan City|id:193644|24990|19990": "2027-02-28",
+   "Yerevan City|id:70170|24950|19900": "2027-02-28",
+   "Yerevan City|id:193645|22990|18390": "2027-02-28",
+   "Yerevan City|id:193638|22990|18390": "2027-02-28"
   }
  },
  "queues": {
   "SAS": [],
-  "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Գինի «Շատո» Լասկոմբ, Մարգո, կարմիր անապակ 0.75լ",
-    "old": 39950,
-    "new": 29499,
-    "pct": 26,
-    "until": "13.01.2027",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1136045.png",
-    "url": "https://yerevan-city.am/shop/product-details/101155",
-    "key": "Yerevan City|id:101155|39950|29499"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հավաքածու կանացի «Բի ընդ Էյջ» Ֆեսթիվ Ադվենթ",
-    "old": 33790,
-    "new": 28988,
-    "pct": 14,
-    "until": "07.01.2027",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1184211.png",
-    "url": "https://yerevan-city.am/shop/product-details/198362",
-    "key": "Yerevan City|id:198362|33790|28988"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Փոշեկուլ «Սոնիֆեր» 2600Վտ",
-    "old": 32990,
-    "new": 26389,
-    "pct": 20,
-    "until": "10.01.2027",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177397.png",
-    "url": "https://yerevan-city.am/shop/product-details/193639",
-    "key": "Yerevan City|id:193639|32990|26389"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Փոշեկուլ «Սոնիֆեր» 2600Վտ",
-    "old": 29990,
-    "new": 23989,
-    "pct": 20,
-    "until": "10.01.2027",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177398.png",
-    "url": "https://yerevan-city.am/shop/product-details/193640",
-    "key": "Yerevan City|id:193640|29990|23989"
-   }
-  ]
+  "Yerevan City": []
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-30T16:47:47.806249+04:00",
+ "last_publish": "2026-12-30T17:17:18.487674+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13708,9 +13667,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 3,
+ "city_page": 4,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-30 16:3"
+ "last_slot": "2026-12-30 17:1"
 }
