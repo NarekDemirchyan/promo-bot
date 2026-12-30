@@ -4752,7 +4752,13 @@
    "SAS|id:432739|2450|1220": "2027-01-18",
    "SAS|id:81491|6250|5850": "2027-01-11",
    "SAS|id:45028|155000|77500": "2027-01-18",
-   "SAS|id:2306|16700|14700": "2027-01-11"
+   "SAS|id:2306|16700|14700": "2027-01-11",
+   "SAS|id:855591|16500|15500": "2027-01-11",
+   "SAS|id:647537|2790|2390": "2027-01-03",
+   "SAS|id:45011|2750|1920": "2027-01-18",
+   "SAS|id:39886|1940|1570": "2027-01-03",
+   "SAS|id:30597|7350|6850": "2027-01-11",
+   "SAS|id:5603|1580|1390": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -13591,16 +13597,29 @@
    "Yerevan City|id:100979|450|225": "2027-02-28",
    "Yerevan City|id:84169|450|395": "2027-02-28",
    "Yerevan City|id:44397|450|380": "2027-02-28",
-   "Yerevan City|id:191742|440|220": "2027-02-28"
+   "Yerevan City|id:191742|440|220": "2027-02-28",
+   "Yerevan City|id:193194|390|270": "2027-02-28"
   }
  },
  "queues": {
   "SAS": [],
-  "Yerevan City": []
+  "Yerevan City": [
+   {
+    "store": "Yerevan City",
+    "title": "Խաղալիք թռչող ափսե 20սմ 821-36",
+    "old": 390,
+    "new": 270,
+    "pct": 31,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176944.png",
+    "url": "https://yerevan-city.am/shop/product-details/193194",
+    "key": "Yerevan City|id:193194|390|270"
+   }
+  ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-30T11:46:22.945927+04:00",
+ "last_publish": "2026-12-30T12:19:39.056864+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13609,9 +13628,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 179,
+ "city_page": 180,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-30 11:3"
+ "last_slot": "2026-12-30 12:1"
 }
