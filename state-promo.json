@@ -13560,28 +13560,17 @@
    "Yerevan City|id:194051|890|445": "2027-02-28",
    "Yerevan City|id:94427|820|410": "2027-02-28",
    "Yerevan City|id:193282|790|395": "2027-02-28",
-   "Yerevan City|id:175495|790|340": "2027-02-28"
+   "Yerevan City|id:175495|790|340": "2027-02-28",
+   "Yerevan City|id:11076|790|395": "2027-02-28"
   }
  },
  "queues": {
   "SAS": [],
-  "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Սրբիչ ամանորյա վաֆլենման 42х61սմ",
-    "old": 790,
-    "new": 340,
-    "pct": 57,
-    "until": "15.01.2027",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169120.png",
-    "url": "https://yerevan-city.am/shop/product-details/175495",
-    "key": "Yerevan City|id:175495|790|340"
-   }
-  ]
+  "Yerevan City": []
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-30T03:32:40.948678+04:00",
+ "last_publish": "2026-12-30T04:02:46.535664+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13590,9 +13579,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 144,
+ "city_page": 145,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-30 03:2"
+ "last_slot": "2026-12-30 04:0"
 }
