@@ -13654,7 +13654,13 @@
    "Yerevan City|id:101117|21950|13901": "2027-02-28",
    "Yerevan City|id:193653|21350|16990": "2027-02-28",
    "Yerevan City|id:193636|19990|15990": "2027-02-28",
-   "Yerevan City|id:101118|18950|13900": "2027-02-28"
+   "Yerevan City|id:101118|18950|13900": "2027-02-28",
+   "Yerevan City|id:193572|15990|11989": "2027-02-28",
+   "Yerevan City|id:193633|15990|12790": "2027-02-28",
+   "Yerevan City|id:180492|15900|11130": "2027-02-28",
+   "Yerevan City|id:111688|15690|12550": "2027-02-28",
+   "Yerevan City|id:193643|15490|12390": "2027-02-28",
+   "Yerevan City|id:196937|14990|10490": "2027-02-28"
   }
  },
  "queues": {
@@ -13663,7 +13669,7 @@
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-30T17:49:04.362219+04:00",
+ "last_publish": "2026-12-30T18:03:10.358076+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13672,9 +13678,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 6,
+ "city_page": 7,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-30 17:3"
+ "last_slot": "2026-12-30 18:0"
 }
