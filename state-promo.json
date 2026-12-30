@@ -13695,7 +13695,10 @@
    "Yerevan City|id:197782|8990|6290": "2027-02-28",
    "Yerevan City|id:196803|8990|6290": "2027-02-28",
    "Yerevan City|id:193580|8990|7190": "2027-02-28",
-   "Yerevan City|id:162920|8990|7190": "2027-02-28"
+   "Yerevan City|id:162920|8990|7190": "2027-02-28",
+   "Yerevan City|id:193554|8690|6950": "2027-02-28",
+   "Yerevan City|id:193556|8550|6840": "2027-02-28",
+   "Yerevan City|id:193551|8490|6790": "2027-02-28"
   }
  },
  "queues": {
@@ -13707,7 +13710,7 @@
     "old": 9590,
     "new": 7670,
     "pct": 20,
-    "until": "",
+    "until": "10.01.2027",
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177307.png",
     "url": "https://yerevan-city.am/shop/product-details/193553",
     "key": "Yerevan City|id:193553|9590|7670"
@@ -13718,7 +13721,7 @@
     "old": 8990,
     "new": 6290,
     "pct": 30,
-    "until": "",
+    "until": "15.01.2027",
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183034.png",
     "url": "https://yerevan-city.am/shop/product-details/197782",
     "key": "Yerevan City|id:197782|8990|6290"
@@ -13729,7 +13732,7 @@
     "old": 8990,
     "new": 6290,
     "pct": 30,
-    "until": "",
+    "until": "15.01.2027",
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182050.png",
     "url": "https://yerevan-city.am/shop/product-details/196803",
     "key": "Yerevan City|id:196803|8990|6290"
@@ -13740,7 +13743,7 @@
     "old": 8990,
     "new": 7190,
     "pct": 20,
-    "until": "",
+    "until": "10.01.2027",
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177329.png",
     "url": "https://yerevan-city.am/shop/product-details/193580",
     "key": "Yerevan City|id:193580|8990|7190"
@@ -13751,10 +13754,43 @@
     "old": 8990,
     "new": 7190,
     "pct": 20,
-    "until": "",
+    "until": "10.01.2027",
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1160566.png",
     "url": "https://yerevan-city.am/shop/product-details/162920",
     "key": "Yerevan City|id:162920|8990|7190"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գոլորշիով արդուկ ձեռքի «Սոնիֆեր» 1400Վտ",
+    "old": 8690,
+    "new": 6950,
+    "pct": 20,
+    "until": "10.01.2027",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177308.png",
+    "url": "https://yerevan-city.am/shop/product-details/193554",
+    "key": "Yerevan City|id:193554|8690|6950"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Գոլորշիով արդուկ ճամփորդական «Սոնիֆեր» 1300Վտ",
+    "old": 8550,
+    "new": 6840,
+    "pct": 20,
+    "until": "10.01.2027",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177310.png",
+    "url": "https://yerevan-city.am/shop/product-details/193556",
+    "key": "Yerevan City|id:193556|8550|6840"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Արդուկ «Սոնիֆեր» 2400Վտ",
+    "old": 8490,
+    "new": 6790,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177305.png",
+    "url": "https://yerevan-city.am/shop/product-details/193551",
+    "key": "Yerevan City|id:193551|8490|6790"
    }
   ]
  },
@@ -13769,7 +13805,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 15,
+ "city_page": 16,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
