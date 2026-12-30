@@ -13688,131 +13688,12 @@
    "Yerevan City|id:176820|11990|2990": "2027-02-28",
    "Yerevan City|id:170856|11990|9590": "2027-02-28",
    "Yerevan City|id:193581|10990|8790": "2027-02-28",
-   "Yerevan City|id:193578|10990|8790": "2027-02-28"
+   "Yerevan City|id:193578|10990|8790": "2027-02-28",
+   "Yerevan City|id:193552|10490|8390": "2027-02-28"
   }
  },
  "queues": {
   "SAS": [
-   {
-    "store": "SAS",
-    "title": "Քերիչ «Excellent Houseware»",
-    "old": 590,
-    "new": 290,
-    "pct": 51,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/tara_polovnik/188079/",
-    "unit": "",
-    "key": "SAS|id:188079|590|290"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա բաժակ 1 հատ",
-    "old": 4490,
-    "new": 3140,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/stakany_chashki_kruzhki/966516/",
-    "unit": "",
-    "key": "SAS|id:966516|4490|3140"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա մոմ 2 հատ",
-    "old": 840,
-    "new": 490,
-    "pct": 42,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/svechi_fakel/966505/",
-    "unit": "",
-    "key": "SAS|id:966505|840|490"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 1150,
-    "new": 570,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/874447/",
-    "unit": "",
-    "key": "SAS|id:874447|1150|570"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 990,
-    "new": 490,
-    "pct": 51,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/874433/",
-    "unit": "",
-    "key": "SAS|id:874433|990|490"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 990,
-    "new": 490,
-    "pct": 51,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/874431/",
-    "unit": "",
-    "key": "SAS|id:874431|990|490"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 990,
-    "new": 490,
-    "pct": 51,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/874366/",
-    "unit": "",
-    "key": "SAS|id:874366|990|490"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 990,
-    "new": 490,
-    "pct": 51,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/854129/",
-    "unit": "",
-    "key": "SAS|id:854129|990|490"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 1550,
-    "new": 770,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/849925/",
-    "unit": "",
-    "key": "SAS|id:849925|1550|770"
-   },
-   {
-    "store": "SAS",
-    "title": "Կոկտեյլ ալկոհոլային «Zonin» 0․75լ",
-    "old": 5900,
-    "new": 5500,
-    "pct": 7,
-    "until": "08.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/shampanskoe_igristoe_vino/792714/",
-    "unit": "",
-    "key": "SAS|id:792714|5900|5500"
-   },
    {
     "store": "SAS",
     "title": "Ամանորյա խաղալիք 1 հատ",
@@ -13898,11 +13779,23 @@
     "key": "SAS|id:275033|10550|9800"
    }
   ],
-  "Yerevan City": []
+  "Yerevan City": [
+   {
+    "store": "Yerevan City",
+    "title": "Արդուկ «Սոնիֆեր» 2400Վտ",
+    "old": 10490,
+    "new": 8390,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177306.png",
+    "url": "https://yerevan-city.am/shop/product-details/193552",
+    "key": "Yerevan City|id:193552|10490|8390"
+   }
+  ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-30T19:05:08.996094+04:00",
+ "last_publish": "2026-12-30T19:17:45.823947+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13911,9 +13804,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 11,
+ "city_page": 12,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-30 19:0"
+ "last_slot": "2026-12-30 19:1"
 }
