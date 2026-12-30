@@ -13590,12 +13590,25 @@
    "Yerevan City|id:195988|460|270": "2027-02-28",
    "Yerevan City|id:100979|450|225": "2027-02-28",
    "Yerevan City|id:84169|450|395": "2027-02-28",
-   "Yerevan City|id:44397|450|380": "2027-02-28"
+   "Yerevan City|id:44397|450|380": "2027-02-28",
+   "Yerevan City|id:191742|440|220": "2027-02-28"
   }
  },
  "queues": {
   "SAS": [],
-  "Yerevan City": []
+  "Yerevan City": [
+   {
+    "store": "Yerevan City",
+    "title": "Թթվասեր «Սվեժիե Նովոստի» բիֆիդոբակտ.20% 180գր",
+    "old": 440,
+    "new": 220,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1175457.png",
+    "url": "https://yerevan-city.am/shop/product-details/191742",
+    "key": "Yerevan City|id:191742|440|220"
+   }
+  ]
  },
  "seeded": true,
  "rr": 0,
@@ -13608,7 +13621,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 177,
+ "city_page": 178,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
