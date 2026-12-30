@@ -13709,50 +13709,18 @@
    "Yerevan City|id:193615|8190|6550": "2027-02-28",
    "Yerevan City|id:193579|7990|6390": "2027-02-28",
    "Yerevan City|id:193146|7990|6390": "2027-02-28",
-   "Yerevan City|id:177023|7990|2990": "2027-02-28"
+   "Yerevan City|id:177023|7990|2990": "2027-02-28",
+   "Yerevan City|id:193628|7690|6150": "2027-02-28",
+   "Yerevan City|id:193608|7390|5910": "2027-02-28"
   }
  },
  "queues": {
   "SAS": [],
-  "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Խառնիչ «Սոնիֆեր» 2ը 1ում 1.5լ 300Վտ",
-    "old": 7990,
-    "new": 6390,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177328.png",
-    "url": "https://yerevan-city.am/shop/product-details/193579",
-    "key": "Yerevan City|id:193579|7990|6390"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Արդուկ «Սփիդա» 2200Վտ ՅԳ290",
-    "old": 7990,
-    "new": 6390,
-    "pct": 20,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176895.png",
-    "url": "https://yerevan-city.am/shop/product-details/193146",
-    "key": "Yerevan City|id:193146|7990|6390"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տիկնիկ-նորածին 1917-1",
-    "old": 7990,
-    "new": 2990,
-    "pct": 63,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170663.png",
-    "url": "https://yerevan-city.am/shop/product-details/177023",
-    "key": "Yerevan City|id:177023|7990|2990"
-   }
-  ]
+  "Yerevan City": []
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-30T20:36:03.466119+04:00",
+ "last_publish": "2026-12-30T20:47:25.329531+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13761,9 +13729,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 18,
+ "city_page": 19,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-30 20:2"
+ "last_slot": "2026-12-30 20:3"
 }
