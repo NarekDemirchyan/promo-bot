@@ -13706,7 +13706,10 @@
    "Yerevan City|id:193556|8550|6840": "2027-02-28",
    "Yerevan City|id:193551|8490|6790": "2027-02-28",
    "Yerevan City|id:197188|8290|5800": "2027-02-28",
-   "Yerevan City|id:193615|8190|6550": "2027-02-28"
+   "Yerevan City|id:193615|8190|6550": "2027-02-28",
+   "Yerevan City|id:193579|7990|6390": "2027-02-28",
+   "Yerevan City|id:193146|7990|6390": "2027-02-28",
+   "Yerevan City|id:177023|7990|2990": "2027-02-28"
   }
  },
  "queues": {
@@ -13714,119 +13717,42 @@
   "Yerevan City": [
    {
     "store": "Yerevan City",
-    "title": "Արդուկ «Սոնիֆեր» 2400Վտ",
-    "old": 9590,
-    "new": 7670,
-    "pct": 20,
-    "until": "10.01.2027",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177307.png",
-    "url": "https://yerevan-city.am/shop/product-details/193553",
-    "key": "Yerevan City|id:193553|9590|7670"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Խաղալիք պաշտպանիչ գլխարկ հետախուզական Մ14Բ",
-    "old": 8990,
-    "new": 6290,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183034.png",
-    "url": "https://yerevan-city.am/shop/product-details/197782",
-    "key": "Yerevan City|id:197782|8990|6290"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տիկնիկ-նորածին տուփով ՆՅՈՒ329Ֆ",
-    "old": 8990,
-    "new": 6290,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182050.png",
-    "url": "https://yerevan-city.am/shop/product-details/196803",
-    "key": "Yerevan City|id:196803|8990|6290"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Խառնիչ «Սոնիֆեր» 2ը 1ում 1.5լ 400Վտ",
-    "old": 8990,
-    "new": 7190,
-    "pct": 20,
-    "until": "10.01.2027",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177329.png",
-    "url": "https://yerevan-city.am/shop/product-details/193580",
-    "key": "Yerevan City|id:193580|8990|7190"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Հարիչ «Սոնիֆեր» 500Վտ",
-    "old": 8990,
-    "new": 7190,
-    "pct": 20,
-    "until": "10.01.2027",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1160566.png",
-    "url": "https://yerevan-city.am/shop/product-details/162920",
-    "key": "Yerevan City|id:162920|8990|7190"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գոլորշիով արդուկ ձեռքի «Սոնիֆեր» 1400Վտ",
-    "old": 8690,
-    "new": 6950,
-    "pct": 20,
-    "until": "10.01.2027",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177308.png",
-    "url": "https://yerevan-city.am/shop/product-details/193554",
-    "key": "Yerevan City|id:193554|8690|6950"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Գոլորշիով արդուկ ճամփորդական «Սոնիֆեր» 1300Վտ",
-    "old": 8550,
-    "new": 6840,
-    "pct": 20,
-    "until": "10.01.2027",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177310.png",
-    "url": "https://yerevan-city.am/shop/product-details/193556",
-    "key": "Yerevan City|id:193556|8550|6840"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Արդուկ «Սոնիֆեր» 2400Վտ",
-    "old": 8490,
-    "new": 6790,
+    "title": "Խառնիչ «Սոնիֆեր» 2ը 1ում 1.5լ 300Վտ",
+    "old": 7990,
+    "new": 6390,
     "pct": 20,
     "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177305.png",
-    "url": "https://yerevan-city.am/shop/product-details/193551",
-    "key": "Yerevan City|id:193551|8490|6790"
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177328.png",
+    "url": "https://yerevan-city.am/shop/product-details/193579",
+    "key": "Yerevan City|id:193579|7990|6390"
    },
    {
     "store": "Yerevan City",
-    "title": "Ավտոմրցարշավ մագնիսական 58կտոր 606-38",
-    "old": 8290,
-    "new": 5800,
-    "pct": 30,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182436.png",
-    "url": "https://yerevan-city.am/shop/product-details/197188",
-    "key": "Yerevan City|id:197188|8290|5800"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Էլեկտրական ածելի «Սոնիֆեր» 5Վտ",
-    "old": 8190,
-    "new": 6550,
+    "title": "Արդուկ «Սփիդա» 2200Վտ ՅԳ290",
+    "old": 7990,
+    "new": 6390,
     "pct": 20,
     "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177364.png",
-    "url": "https://yerevan-city.am/shop/product-details/193615",
-    "key": "Yerevan City|id:193615|8190|6550"
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1176895.png",
+    "url": "https://yerevan-city.am/shop/product-details/193146",
+    "key": "Yerevan City|id:193146|7990|6390"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տիկնիկ-նորածին 1917-1",
+    "old": 7990,
+    "new": 2990,
+    "pct": 63,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1170663.png",
+    "url": "https://yerevan-city.am/shop/product-details/177023",
+    "key": "Yerevan City|id:177023|7990|2990"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-30T20:19:30.150545+04:00",
+ "last_publish": "2026-12-30T20:36:03.466119+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13835,9 +13761,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 17,
+ "city_page": 18,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-30 20:1"
+ "last_slot": "2026-12-30 20:2"
 }
