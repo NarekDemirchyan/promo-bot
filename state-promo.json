@@ -13796,73 +13796,12 @@
   }
  },
  "queues": {
-  "SAS": [
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 665,
-    "new": 250,
-    "pct": 62,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/966610/",
-    "unit": "",
-    "key": "SAS|id:966610|665|250"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա բաժակ 1 հատ",
-    "old": 2150,
-    "new": 1490,
-    "pct": 31,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/stakany_chashki_kruzhki/966601/",
-    "unit": "",
-    "key": "SAS|id:966601|2150|1490"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 1390,
-    "new": 690,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/stakany_chashki_kruzhki/966600/",
-    "unit": "",
-    "key": "SAS|id:966600|1390|690"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 1175,
-    "new": 590,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/stakany_chashki_kruzhki/966592/",
-    "unit": "",
-    "key": "SAS|id:966592|1175|590"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա մատուցաման 4 հատ",
-    "old": 6950,
-    "new": 4850,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/prinadlezhnosti_dlya_dekoratsii_stola/966587/",
-    "unit": "",
-    "key": "SAS|id:966587|6950|4850"
-   }
-  ],
+  "SAS": [],
   "Yerevan City": []
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-31T03:17:24.202675+04:00",
+ "last_publish": "2026-12-31T03:32:35.326591+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13871,9 +13810,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 46,
+ "city_page": 47,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-31 03:1"
+ "last_slot": "2026-12-31 03:2"
 }
