@@ -13690,7 +13690,8 @@
    "Yerevan City|id:193581|10990|8790": "2027-02-28",
    "Yerevan City|id:193578|10990|8790": "2027-02-28",
    "Yerevan City|id:193552|10490|8390": "2027-02-28",
-   "Yerevan City|id:18014|9990|8690": "2027-02-28"
+   "Yerevan City|id:18014|9990|8690": "2027-02-28",
+   "Yerevan City|id:193553|9590|7670": "2027-02-28"
   }
  },
  "queues": {
@@ -13780,7 +13781,19 @@
     "key": "SAS|id:275033|10550|9800"
    }
   ],
-  "Yerevan City": []
+  "Yerevan City": [
+   {
+    "store": "Yerevan City",
+    "title": "Արդուկ «Սոնիֆեր» 2400Վտ",
+    "old": 9590,
+    "new": 7670,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177307.png",
+    "url": "https://yerevan-city.am/shop/product-details/193553",
+    "key": "Yerevan City|id:193553|9590|7670"
+   }
+  ]
  },
  "seeded": true,
  "rr": 0,
@@ -13793,7 +13806,7 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 13,
+ "city_page": 14,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
