@@ -4801,7 +4801,15 @@
    "SAS|id:854107|5350|3740": "2027-01-18",
    "SAS|id:594267|9990|7910": "2027-01-03",
    "SAS|id:83296|2140|1720": "2027-01-03",
-   "SAS|id:75097|950|890": "2027-01-03"
+   "SAS|id:75097|950|890": "2027-01-03",
+   "SAS|id:969768|3950|2750": "2027-01-18",
+   "SAS|id:864684|6950|4860": "2027-01-18",
+   "SAS|id:675915|2840|2350": "2027-01-03",
+   "SAS|id:665470|4370|2180": "2027-01-18",
+   "SAS|id:59937|2680|2150": "2027-01-03",
+   "SAS|id:34591|1260|1050": "2027-01-03",
+   "SAS|id:19642|1930|1680": "2027-01-03",
+   "SAS|id:4219|590|510": "2027-01-08"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -13738,16 +13746,89 @@
    "Yerevan City|id:193563|5990|4790": "2027-02-28",
    "Yerevan City|id:193567|5990|4790": "2027-02-28",
    "Yerevan City|id:194766|5990|4790": "2027-02-28",
-   "Yerevan City|id:195009|5990|1990": "2027-02-28"
+   "Yerevan City|id:195009|5990|1990": "2027-02-28",
+   "Yerevan City|id:48970|5750|2890": "2027-02-28",
+   "Yerevan City|id:193620|5690|4550": "2027-02-28",
+   "Yerevan City|id:193622|5690|4550": "2027-02-28",
+   "Yerevan City|id:193623|5690|4550": "2027-02-28",
+   "Yerevan City|id:193536|5590|4470": "2027-02-28",
+   "Yerevan City|id:193541|5590|4470": "2027-02-28"
   }
  },
  "queues": {
   "SAS": [],
-  "Yerevan City": []
+  "Yerevan City": [
+   {
+    "store": "Yerevan City",
+    "title": "Խոզի ոսկրահան բուդ «Մոյա Սեմյա» կգ",
+    "old": 5750,
+    "new": 2890,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1061438.png",
+    "url": "https://yerevan-city.am/shop/product-details/48970",
+    "key": "Yerevan City|id:48970|5750|2890"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Վարսահարդարիչ «Սոնիֆեր» 1900-2300Վտ",
+    "old": 5690,
+    "new": 4550,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177369.png",
+    "url": "https://yerevan-city.am/shop/product-details/193620",
+    "key": "Yerevan City|id:193620|5690|4550"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Վարսահարդարիչ «Սոնիֆեր» 1800Վտ",
+    "old": 5690,
+    "new": 4550,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177380.png",
+    "url": "https://yerevan-city.am/shop/product-details/193622",
+    "key": "Yerevan City|id:193622|5690|4550"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Վարսահարդարիչ «Սոնիֆեր» 1800-2200Վտ",
+    "old": 5690,
+    "new": 4550,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177381.png",
+    "url": "https://yerevan-city.am/shop/product-details/193623",
+    "key": "Yerevan City|id:193623|5690|4550"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Էլ.թեյնիկ «Սոնիֆեր» ներժ 1.7լ 1500Վտ",
+    "old": 5590,
+    "new": 4470,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177241.png",
+    "url": "https://yerevan-city.am/shop/product-details/193536",
+    "key": "Yerevan City|id:193536|5590|4470"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Էլ.թեյնիկ «Սոնիֆեր» ապակյա 1.8լ 1500Վտ",
+    "old": 5590,
+    "new": 4470,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177246.png",
+    "url": "https://yerevan-city.am/shop/product-details/193541",
+    "key": "Yerevan City|id:193541|5590|4470"
+   }
+  ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-30T22:17:30.514024+04:00",
+ "last_publish": "2026-12-30T22:49:08.578985+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13756,9 +13837,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 26,
+ "city_page": 27,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-30 22:1"
+ "last_slot": "2026-12-30 22:3"
 }
