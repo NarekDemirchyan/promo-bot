@@ -13691,96 +13691,15 @@
    "Yerevan City|id:193578|10990|8790": "2027-02-28",
    "Yerevan City|id:193552|10490|8390": "2027-02-28",
    "Yerevan City|id:18014|9990|8690": "2027-02-28",
-   "Yerevan City|id:193553|9590|7670": "2027-02-28"
+   "Yerevan City|id:193553|9590|7670": "2027-02-28",
+   "Yerevan City|id:197782|8990|6290": "2027-02-28",
+   "Yerevan City|id:196803|8990|6290": "2027-02-28",
+   "Yerevan City|id:193580|8990|7190": "2027-02-28",
+   "Yerevan City|id:162920|8990|7190": "2027-02-28"
   }
  },
  "queues": {
-  "SAS": [
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 1790,
-    "new": 890,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/670228/",
-    "unit": "",
-    "key": "SAS|id:670228|1790|890"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 750,
-    "new": 370,
-    "pct": 51,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/670219/",
-    "unit": "",
-    "key": "SAS|id:670219|750|370"
-   },
-   {
-    "store": "SAS",
-    "title": "Շամպուն «Head & Shoulders» 300մլ",
-    "old": 2990,
-    "new": 2670,
-    "pct": 11,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/dlya_volos2/661507/",
-    "unit": "",
-    "key": "SAS|id:661507|2990|2670"
-   },
-   {
-    "store": "SAS",
-    "title": "Նվերի փաթեթավորման թուղթ 1 հատ",
-    "old": 450,
-    "new": 220,
-    "pct": 51,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/podarochnye_aksessuary/658986/",
-    "unit": "",
-    "key": "SAS|id:658986|450|220"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 450,
-    "new": 220,
-    "pct": 51,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/541106/",
-    "unit": "",
-    "key": "SAS|id:541106|450|220"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա լույսեր 6մ",
-    "old": 4150,
-    "new": 2070,
-    "pct": 50,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/539728/",
-    "unit": "",
-    "key": "SAS|id:539728|4150|2070"
-   },
-   {
-    "store": "SAS",
-    "title": "Օղի «Organic» 0.7լ",
-    "old": 10550,
-    "new": 9800,
-    "pct": 7,
-    "until": "31.12.2026",
-    "img": "",
-    "url": "https://www.sas.am/catalog/importnoe/275033/",
-    "unit": "",
-    "key": "SAS|id:275033|10550|9800"
-   }
-  ],
+  "SAS": [],
   "Yerevan City": [
    {
     "store": "Yerevan City",
@@ -13792,12 +13711,56 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177307.png",
     "url": "https://yerevan-city.am/shop/product-details/193553",
     "key": "Yerevan City|id:193553|9590|7670"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Խաղալիք պաշտպանիչ գլխարկ հետախուզական Մ14Բ",
+    "old": 8990,
+    "new": 6290,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183034.png",
+    "url": "https://yerevan-city.am/shop/product-details/197782",
+    "key": "Yerevan City|id:197782|8990|6290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տիկնիկ-նորածին տուփով ՆՅՈՒ329Ֆ",
+    "old": 8990,
+    "new": 6290,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182050.png",
+    "url": "https://yerevan-city.am/shop/product-details/196803",
+    "key": "Yerevan City|id:196803|8990|6290"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Խառնիչ «Սոնիֆեր» 2ը 1ում 1.5լ 400Վտ",
+    "old": 8990,
+    "new": 7190,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177329.png",
+    "url": "https://yerevan-city.am/shop/product-details/193580",
+    "key": "Yerevan City|id:193580|8990|7190"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Հարիչ «Սոնիֆեր» 500Վտ",
+    "old": 8990,
+    "new": 7190,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1160566.png",
+    "url": "https://yerevan-city.am/shop/product-details/162920",
+    "key": "Yerevan City|id:162920|8990|7190"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-30T19:32:36.962430+04:00",
+ "last_publish": "2026-12-30T19:47:20.349387+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13806,9 +13769,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 14,
+ "city_page": 15,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-30 19:2"
+ "last_slot": "2026-12-30 19:3"
 }
