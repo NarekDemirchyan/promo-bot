@@ -4789,7 +4789,13 @@
    "SAS|id:658986|450|220": "2027-01-18",
    "SAS|id:541106|450|220": "2027-01-18",
    "SAS|id:539728|4150|2070": "2027-01-18",
-   "SAS|id:275033|10550|9800": "2027-01-03"
+   "SAS|id:275033|10550|9800": "2027-01-03",
+   "SAS|id:854132|1180|690": "2027-01-18",
+   "SAS|id:964511|1070|640": "2027-01-18",
+   "SAS|id:874325|7990|5590": "2027-01-18",
+   "SAS|id:819292|2250|1990": "2027-01-03",
+   "SAS|id:550280|2990|2490": "2027-01-11",
+   "SAS|id:98350|4690|4150": "2027-01-03"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -13698,7 +13704,9 @@
    "Yerevan City|id:162920|8990|7190": "2027-02-28",
    "Yerevan City|id:193554|8690|6950": "2027-02-28",
    "Yerevan City|id:193556|8550|6840": "2027-02-28",
-   "Yerevan City|id:193551|8490|6790": "2027-02-28"
+   "Yerevan City|id:193551|8490|6790": "2027-02-28",
+   "Yerevan City|id:197188|8290|5800": "2027-02-28",
+   "Yerevan City|id:193615|8190|6550": "2027-02-28"
   }
  },
  "queues": {
@@ -13791,12 +13799,34 @@
     "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177305.png",
     "url": "https://yerevan-city.am/shop/product-details/193551",
     "key": "Yerevan City|id:193551|8490|6790"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Ավտոմրցարշավ մագնիսական 58կտոր 606-38",
+    "old": 8290,
+    "new": 5800,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1182436.png",
+    "url": "https://yerevan-city.am/shop/product-details/197188",
+    "key": "Yerevan City|id:197188|8290|5800"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Էլեկտրական ածելի «Սոնիֆեր» 5Վտ",
+    "old": 8190,
+    "new": 6550,
+    "pct": 20,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1177364.png",
+    "url": "https://yerevan-city.am/shop/product-details/193615",
+    "key": "Yerevan City|id:193615|8190|6550"
    }
   ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-30T19:47:20.349387+04:00",
+ "last_publish": "2026-12-30T20:19:30.150545+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13805,9 +13835,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 16,
+ "city_page": 17,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-30 19:3"
+ "last_slot": "2026-12-30 20:1"
 }
