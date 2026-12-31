@@ -13862,61 +13862,12 @@
   }
  },
  "queues": {
-  "SAS": [
-   {
-    "store": "SAS",
-    "title": "Օղի «Նալբանդյան 888» 0.5լ",
-    "old": 36700,
-    "new": 32700,
-    "pct": 11,
-    "until": "08.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/armyanskoe_vodka/439289/",
-    "unit": "",
-    "key": "SAS|id:439289|36700|32700"
-   },
-   {
-    "store": "SAS",
-    "title": "Գարեջուր «Carlsberg» 0.5լ",
-    "old": 740,
-    "new": 670,
-    "pct": 9,
-    "until": "05.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/importnoe_pivo/135521/",
-    "unit": "",
-    "key": "SAS|id:135521|740|670"
-   },
-   {
-    "store": "SAS",
-    "title": "Լիկյոր մեղրի «Jim Beam» 0.7լ",
-    "old": 18900,
-    "new": 13700,
-    "pct": 28,
-    "until": "08.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/liker/31268/",
-    "unit": "",
-    "key": "SAS|id:31268|18900|13700"
-   },
-   {
-    "store": "SAS",
-    "title": "Փրփրուն գինի «Santa Margherita Valdobbiadene» , D.O.C.G. 0.75լ",
-    "old": 12500,
-    "new": 8900,
-    "pct": 29,
-    "until": "08.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/shampanskoe_igristoe_vino/30686/",
-    "unit": "",
-    "key": "SAS|id:30686|12500|8900"
-   }
-  ],
+  "SAS": [],
   "Yerevan City": []
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-31T17:31:40.495876+04:00",
+ "last_publish": "2026-12-31T17:46:38.149909+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13925,9 +13876,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 105,
+ "city_page": 106,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-31 17:2"
+ "last_slot": "2026-12-31 17:3"
 }
