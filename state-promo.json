@@ -4850,7 +4850,8 @@
    "SAS|id:966381|2550|1780": "2027-01-18",
    "SAS|id:493691|29600|20900": "2027-02-04",
    "SAS|id:477020|39100|27500": "2027-02-04",
-   "SAS|id:986946|61500|57500": "2027-01-11"
+   "SAS|id:986946|61500|57500": "2027-01-11",
+   "SAS|id:968188|89900|62900": "2027-02-04"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -13817,16 +13818,30 @@
    "Yerevan City|id:133447|2590|1590": "2027-03-01",
    "Yerevan City|id:196412|2390|2190": "2027-03-01",
    "Yerevan City|id:134241|2350|1880": "2027-03-01",
-   "Yerevan City|id:197494|2350|1640": "2027-03-01"
+   "Yerevan City|id:197494|2350|1640": "2027-03-01",
+   "Yerevan City|id:78427|2190|1750": "2027-03-01"
   }
  },
  "queues": {
-  "SAS": [],
+  "SAS": [
+   {
+    "store": "SAS",
+    "title": "Ձկնկիթ սև «Lemberg Beluga» 50գ",
+    "old": 89900,
+    "new": 62900,
+    "pct": 30,
+    "until": "01.02.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/ikra/968188/",
+    "unit": "",
+    "key": "SAS|id:968188|89900|62900"
+   }
+  ],
   "Yerevan City": []
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-31T09:17:30.693605+04:00",
+ "last_publish": "2026-12-31T09:33:46.841363+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13835,9 +13850,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 71,
+ "city_page": 72,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-31 09:1"
+ "last_slot": "2026-12-31 09:2"
 }
