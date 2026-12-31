@@ -4873,7 +4873,9 @@
    "SAS|id:439289|36700|32700": "2027-01-11",
    "SAS|id:135521|740|670": "2027-01-08",
    "SAS|id:31268|18900|13700": "2027-01-11",
-   "SAS|id:30686|12500|8900": "2027-01-11"
+   "SAS|id:30686|12500|8900": "2027-01-11",
+   "SAS|id:931767|53500|37500": "2027-02-04",
+   "SAS|id:439286|14700|10390": "2027-01-11"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -13859,16 +13861,29 @@
    "Yerevan City|id:20506|1350|990": "2027-03-01",
    "Yerevan City|id:20505|1350|990": "2027-03-01",
    "Yerevan City|id:20504|1350|990": "2027-03-01",
-   "Yerevan City|id:78438|1290|990": "2027-03-01"
+   "Yerevan City|id:78438|1290|990": "2027-03-01",
+   "Yerevan City|id:195115|1290|900": "2027-03-01"
   }
  },
  "queues": {
   "SAS": [],
-  "Yerevan City": []
+  "Yerevan City": [
+   {
+    "store": "Yerevan City",
+    "title": "Նկարչական տախտակ 3661/3652",
+    "old": 1290,
+    "new": 900,
+    "pct": 30,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1178920.png",
+    "url": "https://yerevan-city.am/shop/product-details/195115",
+    "key": "Yerevan City|id:195115|1290|900"
+   }
+  ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-31T18:01:47.251462+04:00",
+ "last_publish": "2026-12-31T18:20:02.892356+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13877,9 +13892,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 107,
+ "city_page": 108,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-31 18:0"
+ "last_slot": "2026-12-31 18:1"
 }
