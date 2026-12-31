@@ -13825,23 +13825,11 @@
  },
  "queues": {
   "SAS": [],
-  "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Լվացքի գել «Գրանվալդ» ունիվերսալ 2լ",
-    "old": 2150,
-    "new": 1075,
-    "pct": 50,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1163313.png",
-    "url": "https://yerevan-city.am/shop/product-details/169474",
-    "key": "Yerevan City|id:169474|2150|1075"
-   }
-  ]
+  "Yerevan City": []
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-31T09:47:23.825328+04:00",
+ "last_publish": "2026-12-31T10:02:42.550617+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13850,9 +13838,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 73,
+ "city_page": 74,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-31 09:3"
+ "last_slot": "2026-12-31 10:0"
 }
