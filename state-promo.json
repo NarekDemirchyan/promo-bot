@@ -13840,121 +13840,12 @@
   }
  },
  "queues": {
-  "SAS": [
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 890,
-    "new": 620,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/966219/",
-    "unit": "",
-    "key": "SAS|id:966219|890|620"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 1390,
-    "new": 970,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/966218/",
-    "unit": "",
-    "key": "SAS|id:966218|1390|970"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա դեկորացիա 1 հատ",
-    "old": 32900,
-    "new": 22900,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodnie_dekoratsii/966154/",
-    "unit": "",
-    "key": "SAS|id:966154|32900|22900"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 890,
-    "new": 620,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "https://www.sas.am/upload/Sh/imageCache/268/456/4560121352089779.webp",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/966137/",
-    "unit": "",
-    "key": "SAS|id:966137|890|620"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 840,
-    "new": 490,
-    "pct": 42,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/966135/",
-    "unit": "",
-    "key": "SAS|id:966135|840|490"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 1060,
-    "new": 620,
-    "pct": 42,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/966115/",
-    "unit": "",
-    "key": "SAS|id:966115|1060|620"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 1485,
-    "new": 870,
-    "pct": 41,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/966112/",
-    "unit": "",
-    "key": "SAS|id:966112|1485|870"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա խաղալիք 1 հատ",
-    "old": 1060,
-    "new": 490,
-    "pct": 54,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/elochnye_igrushki/966102/",
-    "unit": "",
-    "key": "SAS|id:966102|1060|490"
-   },
-   {
-    "store": "SAS",
-    "title": "Ամանորյա գլխազարդ 1 հատ",
-    "old": 890,
-    "new": 620,
-    "pct": 30,
-    "until": "15.01.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/novogodniy_naryad/965879/",
-    "unit": "",
-    "key": "SAS|id:965879|890|620"
-   }
-  ],
+  "SAS": [],
   "Yerevan City": []
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2027-01-01T01:17:13.208474+04:00",
+ "last_publish": "2027-01-01T01:31:35.741188+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13963,9 +13854,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 137,
+ "city_page": 138,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2027-01-01 01:1"
+ "last_slot": "2027-01-01 01:2"
 }
