@@ -13819,29 +13819,29 @@
    "Yerevan City|id:196412|2390|2190": "2027-03-01",
    "Yerevan City|id:134241|2350|1880": "2027-03-01",
    "Yerevan City|id:197494|2350|1640": "2027-03-01",
-   "Yerevan City|id:78427|2190|1750": "2027-03-01"
+   "Yerevan City|id:78427|2190|1750": "2027-03-01",
+   "Yerevan City|id:169474|2150|1075": "2027-03-01"
   }
  },
  "queues": {
-  "SAS": [
+  "SAS": [],
+  "Yerevan City": [
    {
-    "store": "SAS",
-    "title": "Ձկնկիթ սև «Lemberg Beluga» 50գ",
-    "old": 89900,
-    "new": 62900,
-    "pct": 30,
-    "until": "01.02.2027",
-    "img": "",
-    "url": "https://www.sas.am/catalog/ikra/968188/",
-    "unit": "",
-    "key": "SAS|id:968188|89900|62900"
+    "store": "Yerevan City",
+    "title": "Լվացքի գել «Գրանվալդ» ունիվերսալ 2լ",
+    "old": 2150,
+    "new": 1075,
+    "pct": 50,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1163313.png",
+    "url": "https://yerevan-city.am/shop/product-details/169474",
+    "key": "Yerevan City|id:169474|2150|1075"
    }
-  ],
-  "Yerevan City": []
+  ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-31T09:33:46.841363+04:00",
+ "last_publish": "2026-12-31T09:47:23.825328+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13850,9 +13850,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 72,
+ "city_page": 73,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-31 09:2"
+ "last_slot": "2026-12-31 09:3"
 }
