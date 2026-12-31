@@ -4859,7 +4859,21 @@
    "SAS|id:304204|5680|4950": "2027-01-11",
    "SAS|id:323807|990|690": "2027-01-18",
    "SAS|id:42373|1950|970": "2027-01-18",
-   "SAS|id:33420|9150|8590": "2027-01-11"
+   "SAS|id:33420|9150|8590": "2027-01-11",
+   "SAS|id:876117|9990|6990": "2027-01-18",
+   "SAS|id:876195|8990|6290": "2027-01-18",
+   "SAS|id:906814|11400|10800": "2027-01-11",
+   "SAS|id:876806|1630|990": "2027-01-18",
+   "SAS|id:876226|550|350": "2027-01-18",
+   "SAS|id:876109|9990|6990": "2027-01-18",
+   "SAS|id:870492|15700|12750": "2027-01-09",
+   "SAS|id:855586|7450|6950": "2027-01-11",
+   "SAS|id:850910|3350|1670": "2027-01-18",
+   "SAS|id:604658|5490|4390": "2027-01-11",
+   "SAS|id:439289|36700|32700": "2027-01-11",
+   "SAS|id:135521|740|670": "2027-01-08",
+   "SAS|id:31268|18900|13700": "2027-01-11",
+   "SAS|id:30686|12500|8900": "2027-01-11"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -13840,16 +13854,114 @@
    "Yerevan City|id:177489|1990|1390": "2027-03-01",
    "Yerevan City|id:176341|1990|1390": "2027-03-01",
    "Yerevan City|id:173815|1490|990": "2027-03-01",
-   "Yerevan City|id:171848|1350|940": "2027-03-01"
+   "Yerevan City|id:171848|1350|940": "2027-03-01",
+   "Yerevan City|id:171099|1350|990": "2027-03-01",
+   "Yerevan City|id:20506|1350|990": "2027-03-01",
+   "Yerevan City|id:20505|1350|990": "2027-03-01",
+   "Yerevan City|id:20504|1350|990": "2027-03-01"
   }
  },
  "queues": {
-  "SAS": [],
-  "Yerevan City": []
+  "SAS": [
+   {
+    "store": "SAS",
+    "title": "Օղի «Նալբանդյան 888» 0.5լ",
+    "old": 36700,
+    "new": 32700,
+    "pct": 11,
+    "until": "08.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/armyanskoe_vodka/439289/",
+    "unit": "",
+    "key": "SAS|id:439289|36700|32700"
+   },
+   {
+    "store": "SAS",
+    "title": "Գարեջուր «Carlsberg» 0.5լ",
+    "old": 740,
+    "new": 670,
+    "pct": 9,
+    "until": "05.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/importnoe_pivo/135521/",
+    "unit": "",
+    "key": "SAS|id:135521|740|670"
+   },
+   {
+    "store": "SAS",
+    "title": "Լիկյոր մեղրի «Jim Beam» 0.7լ",
+    "old": 18900,
+    "new": 13700,
+    "pct": 28,
+    "until": "08.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/liker/31268/",
+    "unit": "",
+    "key": "SAS|id:31268|18900|13700"
+   },
+   {
+    "store": "SAS",
+    "title": "Փրփրուն գինի «Santa Margherita Valdobbiadene» , D.O.C.G. 0.75լ",
+    "old": 12500,
+    "new": 8900,
+    "pct": 29,
+    "until": "08.01.2027",
+    "img": "",
+    "url": "https://www.sas.am/catalog/shampanskoe_igristoe_vino/30686/",
+    "unit": "",
+    "key": "SAS|id:30686|12500|8900"
+   }
+  ],
+  "Yerevan City": [
+   {
+    "store": "Yerevan City",
+    "title": "Վաֆլե մինի կոներ «Սորբոն» սուրճ 200գր",
+    "old": 1350,
+    "new": 990,
+    "pct": 27,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1164766.png",
+    "url": "https://yerevan-city.am/shop/product-details/171099",
+    "key": "Yerevan City|id:171099|1350|990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Վաֆլե մինի կոներ «Սորբոն» մուգ շոկոլադ-նուշ 200գ",
+    "old": 1350,
+    "new": 990,
+    "pct": 27,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1098912.png",
+    "url": "https://yerevan-city.am/shop/product-details/20506",
+    "key": "Yerevan City|id:20506|1350|990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Վաֆլե մինի կոներ «Սորբոն» պայթուցիկ կարամել 200գ",
+    "old": 1350,
+    "new": 990,
+    "pct": 27,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1098910.png",
+    "url": "https://yerevan-city.am/shop/product-details/20505",
+    "key": "Yerevan City|id:20505|1350|990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Վաֆլե մինի կոներ «Սորբոն» գետնանուշով 200գր",
+    "old": 1350,
+    "new": 990,
+    "pct": 27,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1098909.png",
+    "url": "https://yerevan-city.am/shop/product-details/20504",
+    "key": "Yerevan City|id:20504|1350|990"
+   }
+  ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2026-12-31T17:01:36.710716+04:00",
+ "last_publish": "2026-12-31T17:17:50.522440+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13858,9 +13970,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 103,
+ "city_page": 104,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2026-12-31 17:0"
+ "last_slot": "2026-12-31 17:1"
 }
