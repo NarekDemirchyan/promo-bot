@@ -4820,7 +4820,8 @@
    "SAS|id:230969|3990|2790": "2027-01-11",
    "SAS|id:403439|5650|4470": "2027-01-11",
    "SAS|id:965874|16500|11550": "2027-01-18",
-   "SAS|id:965873|1150|790": "2027-01-18"
+   "SAS|id:965873|1150|790": "2027-01-18",
+   "SAS|id:436462|1230|1090": "2027-01-10"
   },
   "Yerevan City": {
    "Yerevan City|id:52485|89990|59987": "2027-02-01",
@@ -13837,16 +13838,41 @@
    "Yerevan City|id:196627|9900|8990": "2027-03-02",
    "Yerevan City|id:12360|1990|1390": "2027-03-03",
    "Yerevan City|id:155114|1790|895": "2027-03-03",
-   "Yerevan City|id:162528|1790|1690": "2027-03-03"
+   "Yerevan City|id:162528|1790|1690": "2027-03-03",
+   "Yerevan City|id:173816|1490|990": "2027-03-03",
+   "Yerevan City|id:76862|1490|1290": "2027-03-03"
   }
  },
  "queues": {
   "SAS": [],
-  "Yerevan City": []
+  "Yerevan City": [
+   {
+    "store": "Yerevan City",
+    "title": "Լաքահանող միջ-սփրեյ բուս. «Սմարտ» կիտ.ունիվ.500մլ",
+    "old": 1490,
+    "new": 990,
+    "pct": 34,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167387.png",
+    "url": "https://yerevan-city.am/shop/product-details/173816",
+    "key": "Yerevan City|id:173816|1490|990"
+   },
+   {
+    "store": "Yerevan City",
+    "title": "Տանձ Կոնֆերանս կգ",
+    "old": 1490,
+    "new": 1290,
+    "pct": 13,
+    "until": "",
+    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1119321.png",
+    "url": "https://yerevan-city.am/shop/product-details/76862",
+    "key": "Yerevan City|id:76862|1490|1290"
+   }
+  ]
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2027-01-02T11:31:30.840819+04:00",
+ "last_publish": "2027-01-02T14:21:22.483443+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13855,9 +13881,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 95,
+ "city_page": 96,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2027-01-02 11:2"
+ "last_slot": "2027-01-02 14:1"
 }
