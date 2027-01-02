@@ -13845,34 +13845,11 @@
  },
  "queues": {
   "SAS": [],
-  "Yerevan City": [
-   {
-    "store": "Yerevan City",
-    "title": "Լաքահանող միջ-սփրեյ բուս. «Սմարտ» կիտ.ունիվ.500մլ",
-    "old": 1490,
-    "new": 990,
-    "pct": 34,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1167387.png",
-    "url": "https://yerevan-city.am/shop/product-details/173816",
-    "key": "Yerevan City|id:173816|1490|990"
-   },
-   {
-    "store": "Yerevan City",
-    "title": "Տանձ Կոնֆերանս կգ",
-    "old": 1490,
-    "new": 1290,
-    "pct": 13,
-    "until": "",
-    "img": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1119321.png",
-    "url": "https://yerevan-city.am/shop/product-details/76862",
-    "key": "Yerevan City|id:76862|1490|1290"
-   }
-  ]
+  "Yerevan City": []
  },
  "seeded": true,
  "rr": 0,
- "last_publish": "2027-01-02T14:21:22.483443+04:00",
+ "last_publish": "2027-01-02T14:32:25.991584+04:00",
  "version": 6,
  "cursor": {
   "SAS": 15,
@@ -13881,9 +13858,9 @@
  "reset_done": true,
  "junk_cleaned": true,
  "flowers_cleaned": true,
- "city_page": 96,
+ "city_page": 97,
  "city_key_migrated": true,
  "city_price_migrated": true,
  "sas_queue_reset_v2": true,
- "last_slot": "2027-01-02 14:1"
+ "last_slot": "2027-01-02 14:2"
 }
